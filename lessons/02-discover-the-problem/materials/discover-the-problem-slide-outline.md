@@ -2,11 +2,11 @@
 title: "Discover the Problem"
 lesson_file: "discover-the-problem-lesson.md"
 level: ""
-slide_count: 69
+slide_count: 70
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/5imC8V6rhuh6XrztMw32F6"
-last_synced: 2026-11-27
+last_synced: 2026-11-29
 ---
 
 ## Session metadata
@@ -645,6 +645,27 @@ last_synced: 2026-11-27
   - Mỗi câu chỉ hỏi một ý, để người bận trả lời được trong vài dòng.
   - Câu đã có trả lời được ghi vào scope là confirmed. Câu chưa có thì ghi assumed, kèm người cần xác nhận.
 - 🎨 Visual hint: SCHEMATIC. Năm card line-art cùng cấp: hình ở trên, số tím, tên mục, một câu hỏi.
+---
+
+### IMAGE · A project timeline example
+- Kicker: Ví dụ về project timeline · Giai đoạn Discovery
+- Title: None (ảnh gần full bleed, nhãn nhỏ ở góc dưới)
+- On-slide:
+  - Hình: bảng timeline giai đoạn Discovery của một project: các method, ngày dự kiến, ngày bắt đầu, status
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Năm câu hỏi vừa rồi có câu 05 về timeline. Trước khi đi vào chi tiết từng việc, chúng ta dựng khung timeline của cả project. Đây là một ví dụ từ một project thật.
+  - Chúng ta đọc bảng theo thứ tự:
+    1. Goal của giai đoạn: một câu nói chúng ta cần biết gì trước khi định nghĩa bất cứ điều gì.
+    2. Các method: mỗi dòng một method, ví dụ desk research, Lean UX Canvas, competitor analysis, phỏng vấn chuyên gia và khảo sát.
+    3. Các cột Planned, Started, Done và Status: kế hoạch đặt trước, ngày bắt đầu và ngày xong ghi khi làm, status cho biết việc đang ở đâu. Có việc chạy song song, như 1.4 và 1.5.
+    4. Phần bên dưới là chi tiết của từng method, ví dụ 1.1 Desk research có checklist các việc cần làm.
+  - Có khung này trước, cả nhóm biết mình làm gì, theo thứ tự nào và đang ở đâu. Nếu business đã ấn định thời hạn, chúng ta ghi nó là constraint trong scope.
+
+  > Trong case này, giai đoạn Discovery cần bao nhiêu tuần, và việc nào chạy song song được?
+- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; nhãn nhỏ ở góc dưới; chữ trong ảnh giữ nguyên tiếng Anh. Ảnh: assets/project-timeline-example.png.
+
 ---
 
 ### NUMBERED · Three access levels

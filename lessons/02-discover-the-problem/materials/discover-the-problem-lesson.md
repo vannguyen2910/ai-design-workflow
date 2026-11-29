@@ -206,6 +206,10 @@ Brief có thể là product brief (từ product hoặc business) hay design brie
 
 Tầng gửi business có năm câu: outcome, success metric, baseline, ràng buộc, thời hạn và người quyết định. Bạn viết thêm **quyết định** mà câu trả lời sẽ phục vụ. Câu đã có trả lời ghi vào scope là **confirmed**; câu chưa có ghi **assumed**, kèm người cần xác nhận. **Agreement status** có ba giá trị: agreed, pending, not available.
 
+**Dựng khung timeline trước khi vào chi tiết.** Câu về thời hạn trong năm câu trên cần một khung timeline của cả project. Bảng dưới là ví dụ cho giai đoạn Discovery: mỗi method một dòng, có ngày dự kiến, ngày bắt đầu, ngày xong và status; việc chạy song song ghi rõ; chi tiết từng method nằm bên dưới bảng. Có khung này trước, cả nhóm biết mình làm gì, theo thứ tự nào và đang ở đâu. Nếu business đã ấn định thời hạn, ghi nó là ràng buộc trong scope.
+
+![Ví dụ timeline giai đoạn Discovery](../assets/project-timeline-example.png)
+
 **AI không đóng vai PO hay user.** Các nghiên cứu về người dùng do AI mô phỏng cho thấy chúng thiên về câu trả lời dễ nghe. Với stakeholder, AI còn bịa dữ kiện business và metric nghe hợp lý. AI chuẩn bị câu hỏi và soạn nháp ghi chú, còn câu trả lời luôn do người thật đưa ra.
 
 **Cách dùng AI 1: Brief thành vấn đề.** Brief thường đến dưới dạng giải pháp ("thêm onboarding bốn bước"). Đưa AI brief, đánh số từng dòng để nó chỉ đúng chỗ, nhờ nó phân loại (mục tiêu, vấn đề, giải pháp, assumption, ràng buộc), rồi viết lại mỗi dòng giải pháp thành một câu vấn đề không nhắc đến giải pháp, kèm điều giải pháp đó đang ngầm giả định. Trên brief mẫu của Delivery App, AI tách được dòng gộp hai ý (B09), chỉ ra B02 và B07 nói ngược nhau về giá, và nhận ra cả hai giải pháp đều không đụng vào nguyên nhân mà brief nêu, vì giá bị khoá. Bạn kiểm tra bản viết lại có đổi nghĩa không, rồi viết scope theo câu vấn đề.
