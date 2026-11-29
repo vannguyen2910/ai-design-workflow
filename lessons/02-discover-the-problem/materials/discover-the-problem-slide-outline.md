@@ -2,7 +2,7 @@
 title: "Discover the Problem"
 lesson_file: "discover-the-problem-lesson.md"
 level: ""
-slide_count: 70
+slide_count: 74
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/5imC8V6rhuh6XrztMw32F6"
@@ -834,11 +834,11 @@ last_synced: 2026-11-29
 - Title: Kiểm tra\n*assumption*
 - On-slide:
   - Bốn assumption của Delivery App, ba kết quả kiểm tra
-  - Bảng bốn cột: Assumption, Type, Evidence, Kiểm tra
+  - Bảng bốn cột: Assumption, Type, Evidence, Validation
   - Khách gặp vấn đề ở bước chọn hoặc đổi khung giờ giao | Problem | chọn nhầm khung giờ, đơn đến lúc đang họp (R01, RET-01); không đổi được khung giờ sau khi đặt (F02, RET-05) | Đạt
-  - Giá là lý do chính khiến khách rời đi | Problem | “Giá là lý do chính khiến họ rời đi” (B02); chê giá cao, mua tại quán rẻ hơn một nửa (F07); đi ngược: chờ lâu phiền hơn giá (RET-08) | Không đạt
-  - Khách mới bật thông báo đẩy và sẽ đọc nó | User | “Gửi thông báo đẩy nhắc đặt lại” (B04); chưa có nguồn từ người dùng; cần user interview | Chưa kiểm chứng
-  - Tỷ lệ đặt lại tăng 9 điểm trong một quý | Business | “từ 41% lên 50%” (B01); chưa có nguồn cho mốc một quý; cần hỏi stakeholder | Chưa kiểm chứng
+  - Giá là lý do chính khiến khách rời đi | Problem | chê giá cao, mua tại quán rẻ hơn một nửa (F07); đi ngược: chờ lâu phiền hơn giá (RET-08) | Không đạt
+  - Khách mới bật thông báo đẩy và sẽ đọc nó | User | “Gửi thông báo đẩy nhắc đặt lại” (B04); chưa có nguồn từ người dùng | Chưa kiểm chứng, cần user interview
+  - Tỷ lệ đặt lại tăng 9 điểm trong một quý | Business | “từ 41% lên 50%” (B01); chưa có nguồn cho mốc một quý | Chưa kiểm chứng, cần hỏi stakeholder
   - Chú thích mã nguồn: B brief, R review, F diễn đàn, RET ghi chú phỏng vấn
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
@@ -850,7 +850,7 @@ last_synced: 2026-11-29
     - Chưa kiểm chứng: chưa có nguồn nào ngoài brief. Muốn có câu trả lời, chúng ta cần thêm một buổi hỏi stakeholder hoặc một buổi phỏng vấn user.
   - Chúng ta đọc từng dòng:
     1. Khách gặp vấn đề ở bước chọn hoặc đổi khung giờ giao, loại problem: có hai nguồn khác nhau, một review và một ghi chú phỏng vấn nói chọn nhầm khung giờ (R01, RET-01), và một bài diễn đàn cùng một ghi chú phỏng vấn nói không đổi được khung giờ (F02, RET-05). Không nguồn nào đi ngược, nên đạt.
-    2. Giá là lý do chính khiến khách rời đi, loại problem: brief nói thẳng ở B02 và diễn đàn có người chê giá cao (F07). Nhưng một ghi chú phỏng vấn nói thời gian chờ làm phiền hơn giá (RET-08), đi ngược. Dòng này không đạt.
+    2. Giá là lý do chính khiến khách rời đi, loại problem: brief nói thẳng điều này, và trên diễn đàn có người chê giá cao (F07). Nhưng một ghi chú phỏng vấn nói thời gian chờ làm phiền hơn giá (RET-08), đi ngược. Dòng này không đạt.
     3. Khách mới bật thông báo đẩy và sẽ đọc nó, loại user: brief không nói điều này, nhưng giải pháp ở B04 chỉ chạy được nếu nó đúng. Đây là assumption ngầm trong giải pháp, và chưa có nguồn nào từ người dùng. Chúng ta cần user interview.
     4. Tỷ lệ đặt lại tăng 9 điểm trong một quý, loại business: nằm ngầm trong mục tiêu ở B01, từ 41% lên 50%. Chưa có nguồn nào nói 9 điểm làm được trong một quý, nên chúng ta cần hỏi stakeholder.
   - Evidence trong project của chúng ta có thể đến từ user interview, testing report hay ticket hỗ trợ, và mã ID cho biết nguồn nào.
@@ -914,29 +914,45 @@ last_synced: 2026-11-29
 
 ---
 
+### DIAGRAM · From assumption to interview guide
+- Kicker: Khung làm việc
+- Title: Từ assumption đến *interview guide*
+- On-slide:
+  - Assumption, rồi Research question, rồi 5 đến 8 interview question
+- Ví dụ: có (Delivery App, xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Ba slide trước đã chọn ra ba assumption hàng đầu. Bây giờ chúng ta biến mỗi assumption thành câu hỏi để đi tìm câu trả lời. Sơ đồ này là bản đồ của cả phần: một giả định dẫn đến một research question, và một research question tách ra thành 5 đến 8 interview question.
+  - Mỗi tầng trả lời một câu khác nhau, ví dụ trong Delivery App:
+    1. Assumption là điều chúng ta tin: “khách bỏ đơn vì không đổi được khung giờ giao”.
+    2. Research question là điều nhóm cần học để xác nhận hoặc bác giả định đó: “khách làm gì và nghĩ gì khi cần dời khung giờ giao?”.
+    3. Interview question là câu mồi đặt cho người tham gia, được viết sau ở bước research plan: “Kể cho tôi nghe lần gần nhất bạn muốn đổi giờ giao của một đơn đã đặt.”
+  - Chúng ta không bao giờ hỏi thẳng người dùng bằng research question. Họ kể chuyện của họ, và câu trả lời nằm trong những câu chuyện đó.
+  - Nếu một interview question không xuất phát từ research question nào thì đó là câu thừa. Còn nếu một research question không có assumption phía trên thì đó là câu hỏi lan man.
+
+  > Chúng ta có interview question nào trong tay mà không biết nó đang kiểm chứng giả định nào không?
+- 🎨 Visual hint: SCHEMATIC. Sơ đồ cây line-art đen trắng, accent purple ở phần được nhấn: Assumption, Research question chính, Q1 đến Q7.
+
+---
+
 ### NUMBERED · Research question
 - Kicker: Định nghĩa
 - Title: Research\n*Question*
 - On-slide:
-  - What: điều cần học từ người dùng, gốc từ một assumption; không phải câu khảo sát, không bao giờ là có hoặc không
-  - Why: giữ phỏng vấn bám vào điều cần học; neo mọi interview question về một assumption và một quyết định
-  - When: sau khi vẽ assumption map và chọn assumption rủi ro; trước khi viết interview guide
-- Ví dụ: Không cần.
+  - What: câu hỏi nhóm cần trả lời từ user hoặc stakeholder để xác nhận hoặc bác một assumption; ví dụ “Khách làm gì và nghĩ gì khi cần dời khung giờ giao?”
+  - Why: giữ phỏng vấn bám vào điều cần học, không lan man; mỗi câu gắn với một assumption và một quyết định
+  - When: sau khi chọn ba assumption hàng đầu; trước khi viết interview guide
+- Ví dụ: có (Delivery App)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Khi đã có ba giả định hàng đầu, bước tiếp theo là biến chúng thành câu hỏi điều tra được. Chuỗi đi từ giả định, đến research question, rồi đến 5 đến 8 interview question (nguồn 8).
+  - Slide trước cho thấy chuỗi từ assumption đến interview guide. Slide này nói tầng giữa của chuỗi đó: research question.
   - Trên slide có ba cột:
-    - What: research question là điều nhóm muốn học, xuất phát từ một assumption. Nó không phải câu khảo sát và không bao giờ là câu hỏi có/không. Interview question là câu mồi đặt cho người tham gia, được viết sau ở bước research plan.
-    - Why: nó giữ buổi phỏng vấn bám vào điều cần học, và gắn mọi interview question với một assumption và một quyết định.
-    - When: chúng ta viết sau khi vẽ assumption map và chọn assumption rủi ro, trước khi viết interview guide.
-  - Chúng ta nhắc lại method:
-    - Câu hỏi phải trung tính, hỏi về hành vi, thái độ hoặc bối cảnh, và không nói về giải pháp định đưa ra.
-    - Câu hỏi không quá rộng như “người dùng cảm thấy gì về ngân hàng?”, cũng không quá hẹp như “thích nút xanh hay xanh lá?”.
-    - Mỗi câu gắn với đúng một giả định và một quyết định, và chúng ta biết sẽ tìm câu trả lời ở đâu: file, desk research, phỏng vấn hay data.
-  - Có ba kiểu câu nên tránh: câu đi tìm phản hồi, câu kiểm tra sở thích, và câu hỏi về hành vi giả định như “có dùng tính năng X không?”.
-  - AI soạn research question cho từng giả định hàng đầu bằng prompt trung tính. Designer cắt câu dẫn dắt hoặc câu hỏi sở thích, sửa câu quá rộng hay quá hẹp, rồi quyết danh sách. Danh sách này là đầu vào của research plan và phỏng vấn.
+    - What: research question là câu hỏi nhóm cần trả lời từ user hoặc stakeholder, để xác nhận hoặc bác một assumption. Ví dụ, assumption “khách bỏ đơn vì không đổi được khung giờ giao” thành “khách làm gì và nghĩ gì khi cần dời khung giờ giao?”. Đây là câu của nhóm, không đặt thẳng cho người tham gia.
+    - Why: nó giữ buổi phỏng vấn bám vào điều cần học. Mỗi research question gắn với một assumption và một quyết định, nên câu trả lời dùng được ngay.
+    - When: chúng ta viết sau khi chọn ba assumption hàng đầu, trước khi viết interview guide.
+  - Hai slide sau là công thức để viết, rồi các kiểu câu chưa tốt và cách viết lại.
 
-  > Nếu viết giả định hàng đầu của case thành một câu hỏi mở, câu đó sẽ là gì?
+  > Assumption hàng đầu của case sẽ thành câu hỏi nào?
 - 🎨 Visual hint: TYPOGRAPHIC. Ba cột What, Why, When, mỗi cột hai dòng; kicker Định nghĩa, tiêu đề có accent ở dòng 2.
 
 ---
@@ -950,38 +966,43 @@ last_synced: 2026-11-29
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Research question xuất phát từ một giả định. Công thức có hai chỗ trống: điều cần hiểu về hành vi, vấn đề hay bối cảnh, và quyết định mà câu trả lời sẽ phục vụ.
+  - Slide trước định nghĩa research question. Slide này là cách viết. Công thức có hai chỗ trống: điều cần hiểu về hành vi, vấn đề hay bối cảnh, và quyết định mà câu trả lời sẽ phục vụ.
   - Ví dụ, giả định “khách bỏ đơn vì không đổi được khung giờ giao” trở thành câu hỏi về việc khách làm gì và nghĩ gì ở đúng thời điểm đó. Câu hỏi không chứa sẵn đáp án, và cũng không trả lời được bằng có hoặc không.
   - Có hai điều chúng ta cần giữ:
-    - Chúng ta hỏi về hành vi và bối cảnh, không hỏi ý kiến.
-    - Mỗi research question gắn với một giả định và một quyết định.
-  - AI soạn research question cho từng giả định hàng đầu. Designer cắt câu dẫn dắt và câu hỏi sở thích, rồi quyết danh sách.
+    1. Chúng ta hỏi về hành vi và bối cảnh, không hỏi ý kiến.
+    2. Mỗi research question gắn với một giả định và một quyết định.
+  - Slide sau cho thấy các kiểu câu chưa tốt và cách viết lại từ đúng giả định này.
 
   > Nếu viết giả định hàng đầu của chúng ta thành câu hỏi theo công thức này, câu đó sẽ ra sao?
 - 🎨 Visual hint: TYPOGRAPHIC. Công thức lớn ở giữa, hai chỗ trống đánh dấu bằng ngoặc vuông; ví dụ bên dưới. Nền tím, chữ trắng, hai card trắng.
+
 ---
 
-### DIAGRAM · From assumption to interview guide
-- Kicker: Khung làm việc
-- Title: Từ assumption đến *interview guide*
+### COMPARE · Research questions: chưa tốt và viết lại
+- Kicker: Ví dụ
+- Title: Chưa tốt và *viết lại*
 - On-slide:
-  - Assumption, rồi Research question, rồi 5 đến 8 interview question
-- Ví dụ: Không cần.
+  - Cùng một assumption về khung giờ giao, bốn kiểu câu hay gặp
+  - Bảng ba cột: Kiểu câu, Chưa tốt, Viết lại
+  - Hỏi có/không: “Khách có bỏ đơn vì không đổi được khung giờ không?” thành “Khách làm gì khi cần dời khung giờ giao, và điều gì khiến họ bỏ dở?”
+  - Kiểm tra sở thích: “Khách thích nút đổi giờ màu xanh hay xanh lá?” thành “Khách thường chọn khung giờ giao dựa trên điều gì?”
+  - Hành vi giả định: “Nếu có nút đổi khung giờ, khách có dùng không?” thành “Lần gần nhất khách cần đổi khung giờ, họ đã làm gì?”
+  - Tìm phản hồi: “Khách nghĩ gì về app?” thành “Khách gặp khó khăn gì ở bước chọn khung giờ giao?”
+- Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là chuỗi nối cả phần này lại: một giả định dẫn đến một research question, và một research question tách ra thành 5 đến 8 interview question.
-  - Mỗi tầng trả lời một câu khác nhau:
-    - Assumption là điều chúng ta tin.
-    - Research question là điều nhóm cần học để xác nhận hoặc bác bỏ giả định đó.
-    - Interview question là câu mồi đặt cho người tham gia, được viết sau ở bước research plan.
-  - Chúng ta không bao giờ hỏi thẳng người dùng bằng research question. Người dùng không cần trả lời câu hỏi của nhóm nghiên cứu. Họ kể chuyện của họ, và câu trả lời cho research question nằm trong những câu chuyện đó.
-  - Nếu một interview question không xuất phát từ research question nào thì đó là câu thừa. Còn nếu một research question không có assumption phía trên thì đó là câu hỏi lan man.
+  - Slide trước là công thức. Slide này cho thấy bốn kiểu câu hay gặp mà chưa tốt, và cách viết lại, đều từ assumption về khung giờ giao.
+  - Chúng ta đọc từng hàng:
+    1. Hỏi có/không: người trả lời chỉ gật hoặc lắc, và chúng ta không biết vì sao. Viết lại thành câu hỏi về việc khách làm gì.
+    2. Kiểm tra sở thích: câu hỏi về nút xanh hay xanh lá không nói gì về việc khách có bỏ đơn hay không. Viết lại thành câu hỏi về điều khách dựa vào khi chọn.
+    3. Hành vi giả định: khách nói “có” với một tính năng chưa tồn tại, nhưng điều đó không đo được hành vi thật. Viết lại thành lần gần nhất họ gặp tình huống đó.
+    4. Tìm phản hồi: “nghĩ gì về app” quá rộng, câu trả lời lan ra mọi hướng. Viết lại thành một bước cụ thể.
+  - AI soạn research question cho từng assumption hàng đầu bằng prompt trung tính. Designer cắt câu dẫn dắt hoặc câu hỏi sở thích, sửa câu quá rộng hay quá hẹp, rồi quyết danh sách. Mỗi câu còn phải gắn với đúng một assumption và một quyết định, và chúng ta biết tìm câu trả lời ở đâu: file, desk research, phỏng vấn hay data. Danh sách này là đầu vào của research plan và phỏng vấn.
 
-  > Chúng ta có interview question nào trong tay mà không biết nó đang kiểm chứng giả định nào không?
-- 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
+  > Trong research question nháp của chúng ta, câu nào thuộc một trong bốn kiểu chưa tốt này?
+- 🎨 Visual hint: TABLE. Bốn hàng, ba cột, hiện từng hàng theo click; cột Chưa tốt chữ xám, cột Viết lại chữ đậm hơn.
 
 ---
-
 
 ### MILESTONE · Quick check
 - Title: Quick check
@@ -1095,29 +1116,103 @@ last_synced: 2026-11-29
 - 🎨 Visual hint: SCHEMATIC. Ba cột không card nối bằng mũi tên: hình line-art, tiêu đề, hai gạch đầu dòng chấm purple; câu chốt dưới đường kẻ.
 ---
 
+### IMAGE · Research plan example
+- Kicker: Ví dụ về research plan
+- Title: None (ảnh gần full bleed, nhãn nhỏ ở góc dưới)
+- On-slide:
+  - Hình: Interview plan của một project khác (phỏng vấn mentor): mục Who to interview và bảng Dimension, Aim, Why
+  - Nhãn: Ví dụ research plan · Interview plan
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước nói ba bước chuẩn bị với AI. Đây là ví dụ cho bước đầu: một research plan thật của một project khác, phỏng vấn mentor, không phải Delivery App. Chúng ta chỉ cần học cấu trúc, nội dung của project này không cần nhớ.
+  - Chúng ta đọc plan theo thứ tự:
+    1. Đầu trang: tên tài liệu, giai đoạn, và dòng cảnh báo cho biết nội dung chưa được kiểm.
+    2. Dòng “Feeds research questions”: plan này phục vụ những research question nào. Nhờ đó mọi việc trong plan truy về được research question.
+    3. Mục Who to interview: số người cần phỏng vấn, rồi bảng ba cột Dimension, Aim và Why. Mỗi dòng nói nhóm người nào, cần bao nhiêu, và vì sao cần nhóm đó.
+    4. Cột Why nối với research question (ví dụ RQ2, RQ7). Nhóm người nào không nối với câu nào thì không cần tuyển.
+    5. Dòng cuối là một quy tắc tuyển chọn: không tuyển người phụ thuộc vào mình.
+  - AI soạn nháp bảng này từ research question, còn chúng ta quyết nhóm người và số lượng.
+
+  > Trong project của chúng ta, mỗi nhóm người tham gia nối với research question nào?
+- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; nhãn nhỏ ở góc dưới; chữ trong ảnh giữ nguyên. Ảnh: assets/research-plan-example.png.
+
+---
+
+### IMAGE · Interview script example
+- Kicker: Ví dụ về interview script
+- Title: None (ảnh gần full bleed, nhãn nhỏ ở góc dưới)
+- On-slide:
+  - Hình: Interview script của cùng project mentor: lời mở, ghi chú cho moderator, phần A và B với câu hỏi và probe
+  - Nhãn: Ví dụ interview script
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là ví dụ cho bước thứ ba: một interview script của cùng project mentor. Chúng ta đọc cách script được tổ chức, không đọc từng câu.
+  - Chúng ta đọc script theo thứ tự:
+    1. Phần Opening: lời mở được viết sẵn từng chữ. Có lời cảm ơn, hỏi cách xưng hô, nói rõ thời lượng, nói mình không đánh giá người tham gia, họ có thể bỏ qua câu hỏi, rồi mới xin phép ghi âm.
+    2. Ngay dưới lời mở là ghi chú cho moderator: chỉ bắt đầu ghi âm sau khi nghe một lời đồng ý rõ ràng, và đọc mã người tham gia thay vì tên.
+    3. Các phần A, B có tiêu đề và thời lượng, nên moderator biết mình đang ở đâu và còn bao lâu.
+    4. Mỗi phần có câu hỏi mở và các dòng Probe để hỏi sâu khi người tham gia nói chưa đủ. Câu hỏi có hai nhánh cho người đã và chưa mentor.
+    5. Dấu sao đánh dấu câu quan trọng nhất, để nếu hết giờ thì vẫn hỏi câu đó.
+  - AI soạn nháp script theo cấu trúc này, còn chúng ta cắt câu dẫn dắt, chạy thử và giữ vai moderator.
+
+  > Câu nào trong script của chúng ta nên có dấu sao?
+- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; nhãn nhỏ ở góc dưới. Ảnh: assets/interview-script-example.png.
+
+---
+
+### DIAGRAM · Recording and transcript
+- Kicker: Outcome
+- Title: Recording và *transcript*
+- On-slide:
+  - Nguyên liệu của mọi bước sau, và không chỉ cho phỏng vấn user
+  - Ba dải từ context cao xuống thấp, bốn cột: Mức, Cuộc họp, Cho ta context gì, Với AI
+  - Cao | Thông báo của lãnh đạo, all-hands | Vì sao làm: vision, mission, ưu tiên | AI đọc để biết mục tiêu đứng sau scope và principles
+  - Giữa | Họp business, họp với PO | Làm gì: quyết định, ràng buộc, người chịu trách nhiệm | AI trích quyết định và việc cần làm, kèm người và hạn
+  - Thấp | Daily meeting, user interview, user testing | Thực tế ra sao: người thật nói và làm gì | AI trích quote để làm evidence
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta đã có research plan và script để chạy với user. Vậy output của các session đó sẽ là gì? Câu trả lời là recording và transcript. Và cách ghi lại này dùng được rộng hơn phỏng vấn user.
+  - Chúng ta đọc slide từ trên xuống, từ context cao đến thấp:
+    1. Thông báo của lãnh đạo, all-hands: cho chúng ta biết vì sao team làm việc này, qua vision, mission và ưu tiên. AI đọc transcript để biết mục tiêu đứng sau scope và principles.
+    2. Họp business, họp với PO: cho chúng ta biết làm gì, qua quyết định, ràng buộc và người chịu trách nhiệm. AI trích quyết định và việc cần làm, kèm người và hạn.
+    3. Daily meeting, user interview và user testing: cho chúng ta biết thực tế ra sao. AI trích quote để làm evidence.
+  - Cột “Với AI” là suy luận của khoá, chưa đo.
+  - Vì sao ghi lại, thay vì chỉ ghi chép:
+    - Recording giữ nguyên lời người nói. Ghi chép chỉ giữ phần chúng ta nhớ, và quote thật là nền cho evidence note ở bước sau.
+    - Moderator tập trung nghe. Cách phổ biến là vừa ghi âm, vừa ghi ngắn các mốc quan trọng kèm thời điểm để tìm lại.
+    - Transcript cần cấu trúc mới dùng lại được. Một thư mục transcript chưa phải bộ nhớ của team, nên mỗi bản cần ngày, nguồn, quyết định và người chịu trách nhiệm.
+  - Giới hạn: AI phiên âm vẫn sai, nhất là khi nhiều người nói chồng, giọng nặng hoặc có thuật ngữ, và có thể gán lời cho nhầm người. Vì vậy phần Ingest có bước AI làm sạch rồi kiểm bằng chương trình. Về pháp lý, nhiều nơi chỉ cần một bên đồng ý nhưng có nơi cần tất cả mọi người, và tính năng nhận diện giọng có thể thu dữ liệu sinh trắc. Nguyên tắc của lớp là xin đồng ý rõ ràng trước khi ghi, như lời mở trong script mẫu. Đây là thông tin chung, không phải tư vấn pháp lý.
+
+  > Cuộc họp nào trong tuần này của chúng ta đang không được ghi lại, dù chứa một quyết định?
+- 🎨 Visual hint: SCHEMATIC. Ba dải ngang, mỗi dải có hình line-art nhỏ (loa, bàn họp, hai bong bóng thoại) và nhãn mức Cao, Giữa, Thấp; hiện từng dải theo click.
+- Nguồn: hướng dẫn của người làm nghề (Product Talk, 18F, Harvard user research guide), blog của hãng bán công cụ phiên âm (Rev, GoTranscript, Granola, Tana) và ghi chú của hãng luật (Littler, Proskauer, Bloomberg Law). Chưa có nghiên cứu chính thức; ý truyền vision, mission từ cấp cao xuống là suy luận của khoá `[to confirm]`
+
+---
+
 ### NUMBERED · Data rules before AI
 - Kicker: Trước khi đưa cho AI
 - Title: Quy tắc *dữ liệu* người dùng
 - On-slide:
-  - 01 · Participant đã đồng ý gì, gồm cả việc dùng AI?
-  - 02 · Công ty cho phép công cụ này không? Dùng công cụ đã được duyệt
-  - 03 · Công cụ có học từ dữ liệu không? Xem điều khoản huấn luyện và thời gian lưu trữ
-  - 04 · Đã ẩn danh trên máy chưa? Đổi tên thành P1, P2 trước khi tải lên
-  - Quy tắc: dữ liệu gốc ở ngoài vùng AI đọc
+  - 01 · Participant đã đồng ý gì, gồm cả việc dùng AI để xử lý dữ liệu của họ?
+  - 02 · Đã ẩn danh trên máy chưa? Đổi tên thành P1, P2 trước khi đưa cho AI
+  - 03 · Bản gốc có tên thật để ở đâu? Mặc định: ngoài folder của project, AI chỉ thấy bản đã gắn P1, P2. Muốn để trong folder: chỉ khi công ty cho phép xử lý dữ liệu chưa ẩn danh
+  - Quy tắc: dùng đúng công cụ AI đã chốt ở Lesson 1; không biết câu nào thì hỏi lead trước
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Sau phỏng vấn, chúng ta sẽ có transcript và recording, và rất muốn dán cho AI tóm tắt ngay. Slide này trả lời: trước khi làm vậy, chúng ta cần hỏi gì?
-  - Chúng ta trả lời đủ bốn câu rồi mới đưa dữ liệu cho AI:
-    - Participant đã đồng ý gì, kể cả việc dùng AI để xử lý? Nếu lúc xin phép chúng ta chưa nói đến AI thì dừng ở đây.
-    - Công ty có cho phép công cụ này không? Chúng ta dùng công cụ đã được duyệt thay vì công cụ cá nhân.
-    - Công cụ có huấn luyện trên dữ liệu chúng ta tải lên không, và lưu trong bao lâu? Chúng ta đọc điều khoản, không đoán.
-    - Đã ẩn danh trên máy chưa? Chúng ta đổi tên thành participant code như P1, P2 ngay trên máy, trước khi tải lên. Tên, số điện thoại và địa chỉ không đi vào AI.
-  - Đi kèm là hai quy tắc. Chúng ta tự ẩn danh trên máy, không nhờ AI làm giúp, vì như vậy dữ liệu gốc đã đi qua AI. Và bản gốc có tên thật phải nằm ngoài vùng AI đọc, AI chỉ thấy bản đã gắn P1, P2.
-  - Tuy nhiên, bỏ tên là chưa đủ. Câu "giám đốc sản phẩm ở Cần Thơ vừa chuyển nghề" không có tên, nhưng người trong ngành vẫn nhận ra đó là ai, nên chúng ta bỏ hoặc nói chung hơn những chi tiết như vậy. Nếu thay "chị Lan" bằng [NAME] thì chúng ta che được tên nhưng không còn phân biệt được các participant, còn dùng P3 thì vẫn phân biệt được. P3 vẫn là dữ liệu cá nhân, vì còn bảng đối chiếu P3 = Lan, nên bảng đó phải nằm ngoài vùng AI đọc.
+  - Slide trước nói recording và transcript là nguyên liệu của mọi bước sau. Sau phỏng vấn, chúng ta rất muốn dán chúng cho AI tóm tắt ngay.
+  - Slide này trả lời: trước khi làm vậy, chúng ta cần hỏi gì? Công cụ AI và điều khoản của nó, chúng ta đã chốt ở Lesson 1: công cụ được công ty duyệt, và đã hỏi IT dữ liệu lưu ở đâu, lưu bao lâu, có dùng để huấn luyện không. Ở đây chúng ta dùng đúng công cụ đó, và chỉ hỏi ba câu về chính dữ liệu phỏng vấn:
+    1. Participant đã đồng ý gì, kể cả việc dùng AI để xử lý? Nếu lúc xin phép chúng ta chưa nói đến AI thì dừng ở đây.
+    2. Đã ẩn danh trên máy chưa? Chúng ta đổi tên thành participant code như P1, P2 ngay trên máy, trước khi đưa cho AI. Tên, số điện thoại và địa chỉ không đi vào AI.
+    3. Bản gốc có tên thật để ở đâu? Mặc định là ngoài folder của project, tức ngoài vùng AI đọc được, và AI chỉ thấy bản đã gắn P1, P2. Chúng ta chỉ để bản gốc trong root folder của project khi công ty cho phép công cụ xử lý dữ liệu chưa ẩn danh, vì công cụ AI coding và agent đọc toàn bộ folder đó. Chưa chắc thì để ngoài.
+  - Đi kèm là một quy tắc: chúng ta tự ẩn danh trên máy, không nhờ AI làm giúp, vì như vậy dữ liệu gốc đã đi qua AI.
+  - Tuy nhiên, bỏ tên là chưa đủ. Câu "giám đốc sản phẩm ở Cần Thơ vừa chuyển nghề" không có tên, nhưng người trong ngành vẫn nhận ra đó là ai, nên chúng ta bỏ hoặc nói chung hơn những chi tiết như vậy. Nếu thay "chị Lan" bằng [NAME] thì chúng ta che được tên nhưng không còn phân biệt được các participant, còn dùng P3 thì vẫn phân biệt được. P3 vẫn là dữ liệu cá nhân, vì còn bảng đối chiếu P3 = Lan, nên bảng đó phải nằm ngoài folder của công cụ AI.
   - Nếu không biết câu trả lời cho câu nào, chúng ta hỏi lead hoặc người phụ trách dữ liệu trước. Đây là thói quen làm việc chứ không phải tư vấn pháp lý, và chính sách công ty luôn đi trước.
 
-  > Trong bốn câu này, câu nào chúng ta chưa biết đáp án ở công ty chúng ta?
+  > Trong ba câu này, câu nào chúng ta chưa biết đáp án ở công ty chúng ta?
 - 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink. Nền đen, chữ trắng, card trắng.
 
 ---
@@ -1202,7 +1297,7 @@ last_synced: 2026-11-29
 - On-slide:
   - Được đổi: bỏ chữ đệm đã khai báo trước (um, uh và chữ đệm tiếng Việt tương ứng); sửa dấu câu và chữ hoa; tách lượt, gắn người nói và số lượt
   - Không được đổi: thêm, bớt hoặc đổi chữ nào khác; gộp hay cắt ý, diễn giải lại câu cho gọn; chỗ nghi nghe sai thì đánh dấu [?], chúng ta nghe lại recording và quyết
-  - Lời participant nói chính là **dữ liệu**. Làm sạch không gắn chủ đề và không tóm tắt.
+  - Potential skill: gói hai quy tắc này thành skill làm sạch transcript, viết một lần, dùng cho mọi buổi phỏng vấn
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -1213,9 +1308,10 @@ last_synced: 2026-11-29
   - Ví dụ, participant nói “I did not think about whether I would be at my desk”. Nếu AI “làm cho gọn” thành “I didn’t think about being at my desk” thì câu đó đã khác lời họ nói. Lesson 3 trích quote từ chính bản sạch này, nên khi đó quote chỉ còn nguyên văn so với bản đã gọt.
   - Công cụ phiên âm có thể nghe nhầm tên riêng, từ chuyên ngành hoặc từ tiếng Anh xen trong câu tiếng Việt. Gặp những chỗ đó, AI không tự sửa mà đánh dấu [?]. Chúng ta nghe lại recording, sửa ở bản đã ẩn danh trước, rồi sửa đúng chỗ đó ở bản sạch.
   - Làm sạch cũng không gắn chủ đề và không tóm tắt. Gắn chủ đề là đã bắt đầu tổng hợp, nên chúng ta để việc đó cho Lesson 3.
+  - Làm sạch lặp lại ở mọi buổi phỏng vấn, nên việc này hợp để gói thành skill, như chúng ta đã học ở Lesson 1: làm tay vài lần, ghi lại bước nào chạy tốt, rồi viết thành một file skill. Skill này gồm danh sách chữ đệm đã khai báo, hai cột được đổi và không được đổi, và quy tắc đánh dấu [?]. Chúng ta viết một lần, lần sau chỉ gọi lại.
 
   > Trong transcript của chúng ta, câu nào AI dễ muốn gọt nhất?
-- 🎨 Visual hint: TWO CARDS. Hai cột Được đổi và Không được đổi; một câu chốt bên dưới.
+- 🎨 Visual hint: TWO CARDS. Hai line-art feature card Được đổi và Không được đổi, cùng nền trắng, hình line-art đen, bullet bên dưới; một dòng potential skill dưới tiêu đề.
 
 ---
 
