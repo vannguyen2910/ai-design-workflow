@@ -42,8 +42,7 @@ tests/           script tham chiếu và test cho các phép kiểm tra bằng c
 site/            website Astro dựng từ nội dung lesson
 landing/         trang đăng ký của khoá
 classes/         thông tin từng đợt học (batch-1: about, mentees, playback)
-docs/            spec và plan nội bộ
-_archive/        bản nháp đã thay thế
+_archive/        bản nháp, plan và spec đã thay thế
 .claude/         settings của project (plugin teaching và vietnamese-writing từ winnie-skills)
 
 lessons/<NN>-<slug>/
