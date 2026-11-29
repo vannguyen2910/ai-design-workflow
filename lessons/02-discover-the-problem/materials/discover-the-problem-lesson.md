@@ -174,11 +174,11 @@ Tên file và cấu trúc thư mục chỉ là gợi ý. Cách tổ chức nào 
 
 | | |
 |---|---|
-| **What** | Bản scope gồm business question, quyết định, outcome, metric, các điều đang tin và agreement status |
+| **What** | Bản scope gồm câu hỏi cần trả lời, quyết định, outcome, metric, các điều đang tin và agreement status |
 | **Why** | Thống nhất thế nào là thành công trước khi thiết kế |
 | **When** | Đầu tiên, trước mọi việc khác của Break the brief |
 
-Brief là điều business nhờ làm. **Scope** là phần bạn làm rõ từ brief đó: vấn đề cần trả lời, thế nào là thành công, giới hạn nào và ai xác nhận. Brief thường đưa sẵn giải pháp, còn scope cho thấy phần nào đang thiếu.
+Brief có thể là product brief (từ product hoặc business) hay design brief (từ chính team thiết kế), nên không phải lúc nào cũng đến từ business. **Scope** là phần bạn làm rõ từ brief đó: vấn đề cần trả lời, thế nào là thành công, giới hạn nào và ai xác nhận. Brief thường đưa sẵn giải pháp, còn scope cho thấy phần nào đang thiếu.
 
 Tầng gửi business có năm câu: outcome, success metric, baseline, ràng buộc, thời hạn và người quyết định. Bạn viết thêm **quyết định** mà câu trả lời sẽ phục vụ. Câu đã có trả lời ghi vào scope là **confirmed**; câu chưa có ghi **assumed**, kèm người cần xác nhận. **Agreement status** có ba giá trị: agreed, pending, not available.
 
@@ -186,7 +186,7 @@ Tầng gửi business có năm câu: outcome, success metric, baseline, ràng bu
 
 **Cách dùng AI 1: Brief thành vấn đề.** Brief thường đến dưới dạng giải pháp ("thêm onboarding bốn bước"). Đưa AI brief, đánh số từng dòng để nó chỉ đúng chỗ, nhờ nó phân loại (mục tiêu, vấn đề, giải pháp, assumption, ràng buộc), rồi viết lại mỗi dòng giải pháp thành một câu vấn đề không nhắc đến giải pháp, kèm điều giải pháp đó đang ngầm giả định. Trên brief mẫu của Delivery App, AI tách được dòng gộp hai ý (B09), chỉ ra B02 và B07 nói ngược nhau về giá, và nhận ra cả hai giải pháp đều không đụng vào nguyên nhân mà brief nêu, vì giá bị khoá. Bạn kiểm tra bản viết lại có đổi nghĩa không, rồi viết scope theo câu vấn đề.
 
-**Cách dùng AI 2: Phản biện scope.** Khi đã có scope nháp, nhờ AI đóng vai người phản biện, không đóng vai PO: nêu năm cách scope này có thể sai, ai sẽ phản đối, dấu hiệu sớm, một câu hỏi cần hỏi người thật, và một cách metric hoặc guardrail có thể bị lách. Trên bản scope mẫu, AI chỉ ra "new customer" chưa được định nghĩa, scope còn pending mà đã quyết việc cho sáu tuần, và guardrail hủy đơn có thể đạt bằng cách ẩn nút hủy. Đây là danh sách giả thuyết để hỏi người thật. AI không biết "new customer" của công ty bạn nghĩa là gì, nên bạn chọn câu đáng hỏi, và câu trả lời vẫn do người thật đưa.
+**Cách dùng AI 2: Phản biện scope.** Khi đã có scope nháp, nhờ AI đóng vai người phản biện, không đóng vai PO: nêu năm cách scope này có thể sai, ai sẽ phản đối, dấu hiệu sớm, một câu hỏi cần hỏi người thật, và một cách metric hoặc guardrail có thể bị lách. Trên bản scope mẫu, AI chỉ ra "new customer" chưa được định nghĩa, chưa ai xác nhận scope (agreement status còn pending) mà đã lên kế hoạch cho sáu tuần, và chỉ số an toàn (guardrail) về huỷ đơn có thể đạt chỉ vì nút huỷ bị ẩn. Guardrail là chỉ số không được xấu đi khi chúng ta tăng chỉ số chính; ở đây là tỷ lệ huỷ đơn không được tăng, nhưng ẩn nút huỷ thì tỷ lệ huỷ giảm mà khách bị kẹt chứ không hài lòng hơn. Đây là danh sách giả thuyết để hỏi người thật. AI không biết "new customer" của công ty bạn nghĩa là gì, nên bạn chọn câu đáng hỏi, và câu trả lời vẫn do người thật đưa.
 
 **Hỏi trung tính.** Câu nêu sẵn hypothesis có thể làm AI trả lời theo ý người hỏi, hoặc ít nhất đổi điều AI nói đầu tiên (blind synthesis ở Lesson 3 cho thấy điều này trên dữ liệu mẫu). "Liệt kê những điều có thể giải thích hiện tượng này" đáng tin hơn "giải thích vì sao giá là nguyên nhân".
 
