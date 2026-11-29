@@ -35,7 +35,7 @@ Phụ lục, ngoài 90 phút: AI làm được gì ở Discover, và competitor 
 2. Viết một principle riêng của sản phẩm có thể đảo ngược một quyết định và có dòng "điều này không đồng nghĩa với", và giải thích vì sao chuẩn đặt trước khi AI chạy
 3. Mô tả ba việc của Break the brief (scope, assumption, research question), file mỗi việc tạo ra và phần bạn kiểm tra, và chạy ba cách dùng AI (brief thành vấn đề, phản biện scope, tìm assumption từ tài liệu) với phần bạn kiểm tra ở mỗi cách dùng
 4. Giải thích vì sao AI không được đóng vai PO hay user, và gắn trạng thái confirmed hoặc assumed cho scope
-5. Nêu bốn thói quen của một buổi phỏng vấn tốt, vai trò của AI khi chuẩn bị phỏng vấn, và bốn câu hỏi trước khi đưa dữ liệu phỏng vấn cho AI
+5. Nêu bốn thói quen của một buổi phỏng vấn tốt, vai trò của AI khi chuẩn bị phỏng vấn, và ba câu hỏi trước khi đưa dữ liệu phỏng vấn cho AI
 6. Làm sạch một transcript theo đúng thứ tự (ẩn danh trên máy trước, AI làm sạch sau), nêu AI được đổi gì và không được đổi gì
 7. Giải thích một phép kiểm bản sạch bằng chương trình chứng minh gì và không chứng minh gì
 
@@ -260,15 +260,30 @@ Cách xếp này còn dùng được cho những việc ưu tiên khác, chỉ c
 
 | | |
 |---|---|
-| **What** | Câu hỏi cụ thể, điều tra được, trả lời xong thì xác nhận hoặc bác một assumption |
+| **What** | Câu hỏi nhóm cần trả lời từ user hoặc stakeholder để xác nhận hoặc bác một assumption |
 | **Why** | Giữ phỏng vấn bám vào điều cần học |
-| **When** | Sau Challenge assumptions, trước research plan và phỏng vấn |
+| **When** | Sau khi chọn ba assumption hàng đầu, trước research plan và phỏng vấn |
 
-Chuỗi là: **assumption**, **research question**, rồi **5 đến 8 interview question**. **Method cần nhắc:** viết research question trung tính về hành vi, thái độ hoặc bối cảnh, không nói về giải pháp định đưa ra; không quá rộng hay quá hẹp; viết trước khi phỏng vấn. Ba kiểu câu xấu: tìm phản hồi, kiểm tra sở thích, hỏi hành vi giả định. Hai tiêu chí thêm: gắn với đúng một assumption và một quyết định, và biết tìm câu trả lời ở đâu.
+**Chuỗi.** Ba assumption hàng đầu thành **research question**, rồi mỗi research question tách ra **5 đến 8 interview question**. Ví dụ trong Delivery App:
 
-**Công thức:** *"Chúng ta cần hiểu gì về [hành vi, vấn đề, bối cảnh] để [đưa ra quyết định]?"*. Research question không bao giờ được hỏi thẳng người dùng: họ kể chuyện của họ, và câu trả lời nằm trong những câu chuyện đó.
+1. **Assumption** là điều bạn tin: "khách bỏ đơn vì không đổi được khung giờ giao".
+2. **Research question** là điều nhóm cần học để xác nhận hoặc bác giả định đó: "Khách làm gì và nghĩ gì khi cần dời khung giờ giao?".
+3. **Interview question** là câu mồi đặt cho người tham gia, viết sau ở bước research plan: "Kể cho tôi nghe lần gần nhất bạn muốn đổi giờ giao của một đơn đã đặt."
 
-Ví dụ trong Delivery App: assumption "khách bỏ đơn vì không đổi được khung giờ giao" thành câu hỏi "Khách đang làm gì khi cần dời khung giờ giao của đơn đã đặt, và điều gì khiến họ bỏ dở?". AI soạn research question cho từng assumption hàng đầu bằng prompt trung tính. Bạn cắt câu dẫn dắt hoặc hỏi sở thích, sửa câu quá rộng hay quá hẹp và quyết danh sách.
+Research question không bao giờ được hỏi thẳng người dùng: họ kể chuyện của họ, và câu trả lời nằm trong những câu chuyện đó. Một interview question không xuất phát từ research question nào là câu thừa; một research question không có assumption phía trên là câu lan man.
+
+**Công thức:** *"Chúng ta cần hiểu gì về [hành vi, vấn đề, bối cảnh] để [đưa ra quyết định]?"*. Ví dụ trên thành "Khách làm gì và nghĩ gì khi cần dời khung giờ giao, và điều gì khiến họ bỏ dở?". Hỏi về hành vi và bối cảnh, không hỏi ý kiến; mỗi câu gắn với đúng một assumption và một quyết định, và bạn biết tìm câu trả lời ở đâu (file, desk research, phỏng vấn hay data).
+
+**Bốn kiểu câu chưa tốt**, cùng assumption về khung giờ giao:
+
+| Kiểu câu | Chưa tốt | Viết lại |
+|---|---|---|
+| Hỏi có/không | "Khách có bỏ đơn vì không đổi được khung giờ không?" | "Khách làm gì khi cần dời khung giờ giao, và điều gì khiến họ bỏ dở?" |
+| Kiểm tra sở thích | "Khách thích nút đổi giờ màu xanh hay xanh lá?" | "Khách thường chọn khung giờ giao dựa trên điều gì?" |
+| Hành vi giả định | "Nếu có nút đổi khung giờ, khách có dùng không?" | "Lần gần nhất khách cần đổi khung giờ, họ đã làm gì?" |
+| Tìm phản hồi | "Khách nghĩ gì về app?" | "Khách gặp khó khăn gì ở bước chọn khung giờ giao?" |
+
+AI soạn research question cho từng assumption hàng đầu bằng prompt trung tính. Bạn cắt câu dẫn dắt hoặc hỏi sở thích, sửa câu quá rộng hay quá hẹp và quyết danh sách. Danh sách này là đầu vào của research plan và phỏng vấn.
 
 ---
 
@@ -304,18 +319,29 @@ Hai điều bắt buộc. **Chạy thử với một đồng nghiệp hoặc ng�
 
 AI dễ trả lời theo cách bạn hỏi, nên hãy nhờ nó phản biện thay vì hỏi "đúng không?", và chỉ cho nó dùng tài liệu bạn đã đưa, thiếu thì ghi unknown. Bằng chứng riêng về AI ở ba bước assumption, research question và interview question còn mỏng. Điều đã khá chắc: AI soạn câu hỏi rõ ràng, nhưng bỏ sót những bias khó nhận ra và yếu ở bước thử với người thật.
 
-### 4.3 Four questions before sending interview data to AI
+Hai ví dụ tham khảo, từ một project khác (phỏng vấn mentor), để học cấu trúc chứ không để chép nội dung. **Research plan** có dòng cảnh báo chưa kiểm, dòng "Feeds research questions", rồi bảng Dimension, Aim, Why: cột Why nối với research question, nên nhóm người nào không nối với câu nào thì không cần tuyển.
 
-Sau phỏng vấn bạn có transcript và recording. Trả lời đủ bốn câu trước khi đưa dữ liệu cho AI. Câu nào chưa biết thì dừng lại và tìm câu trả lời trước. Đây là thói quen làm việc, không phải tư vấn pháp lý.
+![Ví dụ research plan](../assets/research-plan-example.png)
+
+**Interview script** có lời mở viết sẵn (thời lượng, không đánh giá, được bỏ qua câu hỏi, xin phép ghi âm), ghi chú cho moderator, các phần có thời lượng, dòng Probe để hỏi sâu, nhánh câu hỏi cho từng nhóm người và dấu sao cho câu quan trọng nhất.
+
+![Ví dụ interview script](../assets/interview-script-example.png)
+
+**Recording và transcript: nguyên liệu của mọi bước sau.** Sau khi có plan và script, thứ bạn cần mang ra khỏi buổi phỏng vấn là recording và transcript, và cách ghi lại này dùng được rộng hơn phỏng vấn user. Theo context từ cao xuống thấp: thông báo của lãnh đạo cho biết vì sao làm (vision, mission, ưu tiên); họp business hoặc họp với PO cho biết làm gì (quyết định, ràng buộc, người chịu trách nhiệm); daily meeting, user interview và user testing cho biết thực tế ra sao. AI đọc transcript ở từng mức để trích mục tiêu, quyết định hay quote, và mỗi dòng AI trích phải kèm quote và vị trí trong transcript. Phần "AI làm gì ở từng mức" là suy luận của khoá, chưa đo.
+
+Vì sao ghi lại thay vì chỉ ghi chép: recording giữ nguyên lời người nói, nên quote thật là nền cho evidence note; moderator tập trung nghe, và cách phổ biến là vừa ghi âm vừa ghi ngắn các mốc quan trọng kèm thời điểm; transcript cần cấu trúc (ngày, nguồn, quyết định, người chịu trách nhiệm) mới dùng lại được. Giới hạn: AI phiên âm vẫn sai, nhất là khi nhiều người nói chồng, giọng nặng hoặc có thuật ngữ, và có thể gán lời cho nhầm người, nên mục 5 có bước AI làm sạch rồi kiểm bằng chương trình. Về pháp lý, nhiều nơi chỉ cần một bên đồng ý nhưng có nơi cần tất cả mọi người, và tính năng nhận diện giọng có thể thu dữ liệu sinh trắc; nguyên tắc của lớp là xin đồng ý rõ ràng trước khi ghi. Đây là thông tin chung, không phải tư vấn pháp lý. Nguồn là hướng dẫn của người làm nghề, blog của hãng bán công cụ và ghi chú của hãng luật, chưa có nghiên cứu chính thức.
+
+### 4.3 Three questions before sending interview data to AI
+
+Sau phỏng vấn bạn có transcript và recording, và rất muốn dán chúng cho AI tóm tắt ngay. Công cụ AI và điều khoản của nó bạn đã chốt ở Lesson 1 (công cụ được công ty duyệt; dữ liệu lưu ở đâu, lưu bao lâu, có dùng để huấn luyện không), nên ở đây bạn dùng đúng công cụ đó và chỉ hỏi ba câu về chính dữ liệu phỏng vấn. Trả lời đủ ba câu trước khi đưa dữ liệu cho AI. Câu nào chưa biết thì dừng lại và tìm câu trả lời trước. Đây là thói quen làm việc, không phải tư vấn pháp lý.
 
 | # | Câu hỏi | Vì sao |
 |---|---|---|
 | 1 | Participant đã đồng ý điều gì, gồm cả việc dùng AI để xử lý? | Dùng dữ liệu vượt scope đã đồng ý là vấn đề đạo đức; hướng dẫn nghiên cứu (MRS, Esomar) khuyên nêu việc dùng AI trong consent |
-| 2 | Công cụ có huấn luyện trên dữ liệu tải lên không, và lưu bao lâu? | Đọc điều khoản, không đoán |
-| 3 | Đã ẩn danh trên máy chưa? | Đổi tên thành participant code (P1, P2) bằng find and replace trên máy, trước khi tải lên |
-| 4 | Bản gốc có tên thật đã nằm ngoài vùng AI đọc chưa? | Chỉ AI thấy bản đã gắn P1, P2 |
+| 2 | Đã ẩn danh trên máy chưa? | Đổi tên thành participant code (P1, P2) bằng find and replace trên máy, trước khi tải lên |
+| 3 | Bản gốc có tên thật để ở đâu? | Mặc định ngoài folder của project, tức ngoài vùng AI đọc được; AI chỉ thấy bản đã gắn P1, P2. Chỉ để trong root folder khi công ty cho phép công cụ xử lý dữ liệu chưa ẩn danh, vì công cụ AI coding và agent đọc toàn bộ folder đó; chưa chắc thì để ngoài |
 
-Không nhờ AI ẩn danh giúp, vì như vậy dữ liệu gốc đã đi qua AI.
+Đi kèm là một quy tắc: không nhờ AI ẩn danh giúp, vì như vậy dữ liệu gốc đã đi qua AI.
 
 Bỏ tên chưa đủ. Câu "giám đốc sản phẩm ở Cần Thơ vừa chuyển nghề" không có tên, nhưng người trong ngành vẫn nhận ra được đó là ai. Bạn nên bỏ hoặc nói chung hơn những chi tiết như vậy. Nếu thay "chị Lan" bằng `[NAME]` thì bạn che được tên, nhưng không còn phân biệt được các participant; dùng P3 thì vẫn phân biệt được. P3 vẫn là dữ liệu cá nhân, vì còn bảng đối chiếu P3 = Lan, nên bảng đó phải nằm ngoài vùng AI đọc.
 
@@ -348,6 +374,8 @@ Ba quy tắc ở Lesson 1 được áp dụng lần đầu ở đây: bản gố
 - **Không được đổi:** thêm, bớt hoặc đổi một chữ nào khác; gộp hay cắt ý; sửa ngữ pháp lời nói; diễn giải lại một câu cho gọn. Lời participant nói chính là dữ liệu.
 - **Chỗ nghi phiên âm sai:** công cụ phiên âm có thể nghe nhầm tên riêng, từ chuyên ngành hoặc từ tiếng Anh xen trong câu tiếng Việt. AI không tự sửa mà chỉ đánh dấu `[?]` cạnh chỗ đó. Bạn nghe lại recording, sửa chữ ở bản đã ẩn danh trước (đó là bản mốc của phép so), rồi sửa cùng chỗ ở bản sạch.
 - **Không có theme, không có kết luận.** Làm sạch không gắn nhãn chủ đề và không tóm tắt. Gắn chủ đề là bắt đầu tổng hợp, nên để Lesson 3, sau khi bạn có bộ tag.
+
+**Potential skill.** Làm sạch lặp lại ở mọi buổi phỏng vấn, nên bạn có thể gói thành một skill làm sạch transcript (Lesson 1 đã dạy cách tạo skill): danh sách chữ đệm đã khai báo, hai cột được đổi và không được đổi, và quy tắc đánh dấu `[?]`. Viết một lần, lần sau chỉ gọi lại.
 
 ### 5.3 Dạng của bản sạch
 
