@@ -2,11 +2,11 @@
 title: "Discover the Problem"
 lesson_file: "discover-the-problem-lesson.md"
 level: ""
-slide_count: 69
+slide_count: 70
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/5imC8V6rhuh6XrztMw32F6"
-last_synced: 2026-11-27
+last_synced: 2026-11-29
 ---
 
 ## Session metadata
@@ -18,7 +18,7 @@ last_synced: 2026-11-27
 | Stage           | Discover                                                                                                                                 |
 | Prior session   | Buổi 1: Your Design Process, with AI                                                                                                     |
 | Next session    | Practice 2                                                                                                                               |
-| Timing note      | Ingest data (bốn bước, kiểm bản sạch) thêm khoảng 8 phút, năm slide cách dùng AI của Break the brief (một sơ đồ chuỗi và bốn cách dùng) thêm khoảng 8 phút. Đã bớt khoảng 16 phút ở Understand our users: sáu slide nền tảng phỏng vấn (User interview, Research plan, một trang research plan, Interview fundamentals, Avoid and probe, Pilot with a colleague) và ba slide method recap của Break the brief chuyển sang Appendix, không xoá. Lớp cần ôn thì mở lại từ Appendix. Hai câu Quick check (sau Break the brief và trước Q&A) thêm khoảng 5 phút, chưa bớt phần nào để bù. Evidence notes và blind synthesis đã chuyển sang Lesson 3 |
+| Timing note      | Ingest data (bốn bước, kiểm bản sạch) thêm khoảng 8 phút, năm slide cách dùng AI của Break the brief (một sơ đồ chuỗi, ba cách dùng và một slide ví dụ assumption) thêm khoảng 8 phút. Đã bớt khoảng 16 phút ở Understand our users: sáu slide nền tảng phỏng vấn (User interview, Research plan, một trang research plan, Interview fundamentals, Avoid and probe, Pilot with a colleague) và ba slide method recap của Break the brief chuyển sang Appendix, không xoá. Lớp cần ôn thì mở lại từ Appendix. Hai câu Quick check (sau Break the brief và trước Q&A) thêm khoảng 5 phút, chưa bớt phần nào để bù. Evidence notes và blind synthesis đã chuyển sang Lesson 3 |
 | Running example | App giao đồ ăn                                                                                                                           |
 
 ---
@@ -361,12 +361,12 @@ last_synced: 2026-11-27
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Slide trước chia chuẩn thành design principles và business principles. Slide này cho thấy các công ty lớn đã công bố những design principles nào, để chúng ta có chỗ tham khảo khi tự viết.
-  - Năm chủ đề lặp lại nhiều nhất là các chủ đề dưới đây. Phần giải thích là cách hiểu của khoá, còn câu trong ngoặc kép là lời công ty công bố.
-    - Clear and simple: người dùng nhìn vào là hiểu màn hình này cho họ làm gì, không phải đọc những thứ thừa. Ví dụ: Apple “Clarity”, Google “Simplicity is powerful”, IBM “Carefully considered”.
-    - Focused: mỗi màn hình phục vụ một việc chính, và giao diện nhường chỗ cho nội dung. Ví dụ: Apple “Deference to content”, Microsoft “Built for focus”.
-    - Consistent: cùng một hành động thì trông và hoạt động giống nhau ở mọi nơi, nên người dùng không phải học lại. Ví dụ: Apple “Consistency”, IBM “Uniquely unified”, Airbnb “Unified”.
-    - Inclusive: thiết kế dùng được cho nhiều người khác nhau, kể cả khi họ khác về khả năng, ngôn ngữ hay thiết bị. Ví dụ: Microsoft “One for all, all for one”, Airbnb “Universal”, Google “Design for the world”.
-    - Trustworthy: người dùng tin được rằng sản phẩm nói đúng, giữ an toàn dữ liệu và làm đúng điều đã hứa. Ví dụ: Google “Be worthy of people’s trust”, Atlassian “Build trust in every interaction”.
+  - Năm chủ đề lặp lại nhiều nhất là các chủ đề dưới đây. Phần giải thích là cách hiểu của khoá, còn câu trong ngoặc kép là lời công ty công bố. Câu “Với AI” là cách khoá nối principle với output của AI, chưa phải kết quả đo.
+    1. Clear and simple: người dùng nhìn vào là hiểu màn hình này cho họ làm gì, không phải đọc những thứ thừa. Với AI: làm tiêu chí để AI chỉ ra màn hình thừa chữ, thừa bước.
+    2. Focused: mỗi màn hình phục vụ một việc chính, và giao diện nhường chỗ cho nội dung. Với AI: AI kiểm mỗi màn hình có một việc chính không và gợi ý bỏ phần phụ.
+    3. Consistent: cùng một hành động thì trông và hoạt động giống nhau ở mọi nơi, nên người dùng không phải học lại. Với AI: AI so các màn hình với pattern đã có, đánh dấu chỗ cùng hành động mà làm khác nhau.
+    4. Inclusive: thiết kế dùng được cho nhiều người khác nhau, kể cả khi họ khác về khả năng, ngôn ngữ hay thiết bị. Với AI: AI thêm các trường hợp ít gặp (ngôn ngữ, thiết bị, khả năng) khi soạn hoặc kiểm thiết kế.
+    5. Trustworthy: người dùng tin được rằng sản phẩm nói đúng, giữ an toàn dữ liệu và làm đúng điều đã hứa. Với AI: AI chỉ ra chỗ nói quá, thiếu thông tin hoặc đòi dữ liệu không cần thiết.
   - Ở slide AI principles, chúng ta đã thấy “đơn giản và dễ dùng” đúng với gần như mọi sản phẩm nên không giúp chọn gì. Năm chủ đề này cũng vậy: nhiều công ty cùng có, nên chúng chỉ là điểm xuất phát. Principle của chúng ta phải cụ thể cho sản phẩm và có thứ tự ưu tiên, đủ để chọn giữa hai hướng đều hợp lý.
   - Lưu ý: danh sách lấy từ các trang công bố công khai, và chúng ta chưa kiểm tra công ty còn dùng đúng bản này hôm nay hay không. Danh sách của Apple lấy từ một bài tổng hợp, chưa phải trang chính thức. Từ iOS 26, Apple dùng ba nguyên tắc Hierarchy, Harmony và Consistency cho Liquid Glass.
 
@@ -388,12 +388,12 @@ last_synced: 2026-11-27
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Slide trước nói business principles là ràng buộc mà thiết kế không được vi phạm. Slide này cho thấy một thứ khác, đó là cách các công ty lớn ra quyết định về sản phẩm. Đây không phải ràng buộc, nhưng là chỗ tham khảo tốt khi chúng ta viết principle cho case của mình.
-  - Năm chủ đề lặp lại nhiều nhất là các chủ đề dưới đây. Phần giải thích là cách hiểu của khoá, còn câu trong ngoặc kép là lời công ty công bố.
-    - Start with the customer: bắt đầu từ vấn đề của khách hàng rồi mới đi ngược về giải pháp. Ví dụ: Amazon “Customer Obsession”, Google “Focus on the user”, Shopify “Build what most merchants need, most of the time”.
-    - Do less, do it well: chọn ít việc hơn và làm cho thật tốt, thay vì cứ thêm tính năng. Ví dụ: Google “Do one thing really, really well”, Amazon “Invent and Simplify”.
-    - Fast, but reversible: với quyết định đảo ngược được, chúng ta nên làm nhanh, còn với quyết định khó đảo ngược, chúng ta cân nhắc kỹ. Ví dụ: Amazon “Bias for Action” (nhiều quyết định đảo ngược được), Google “Fast is better than slow”.
-    - Data informs, judgment decides: dữ liệu giúp hiểu tình hình, còn người vẫn là bên đưa ra quyết định. Ví dụ: Shopify “Be data informed, not data driven”, Netflix “Judgment”.
-    - High quality bar: đặt chuẩn chất lượng cao và không phát hành thứ chưa đạt chuẩn. Ví dụ: Amazon “Insist on the Highest Standards”, Shopify “Great UX and polish”.
+  - Năm chủ đề lặp lại nhiều nhất là các chủ đề dưới đây. Phần giải thích là cách hiểu của khoá, còn câu trong ngoặc kép là lời công ty công bố. Các câu “Với AI” là cách chúng ta nối mỗi principle với output của AI khi viết vào prompt hoặc rules file; đây là suy luận của khoá, chưa phải kết quả đo.
+    1. Start with the customer: bắt đầu từ vấn đề của khách hàng rồi mới đi ngược về giải pháp. Với AI: khi principle này nằm trong prompt, AI phải bắt đầu từ vấn đề của khách và nêu nguồn, nên brief thành vấn đề hay research question gắn với một hành vi khách có thật, thay vì nhảy sang tính năng.
+    2. Do less, do it well: chọn ít việc hơn và làm cho thật tốt, thay vì cứ thêm tính năng. Với AI: principle này cho AI mindset cải thiện những gì đang có hơn là nghĩ thêm nhiều problem hay solution mới. Khi phản biện scope hay gợi ý hướng làm, AI ưu tiên chỉ ra chỗ scope quá rộng và chỗ đang hỏng cần sửa, thay vì thêm tính năng.
+    3. Fast, but reversible: với quyết định đảo ngược được, chúng ta nên làm nhanh, còn với quyết định khó đảo ngược, chúng ta cân nhắc kỹ. Với AI: principle này giúp AI phân loại quyết định đảo ngược được hay không. Việc đảo ngược được thì AI đề xuất thử nhanh. Việc khó đảo ngược thì AI phải nêu rủi ro và đưa thành câu hỏi để hỏi người thật trước, nên nó ảnh hưởng tới cách AI phản biện scope và đánh dấu việc cần xác nhận.
+    4. Data informs, judgment decides: dữ liệu giúp hiểu tình hình, còn người vẫn là bên đưa ra quyết định. Với AI: AI đưa bằng chứng và nói rõ chỗ dữ liệu còn thiếu, nhưng không tự chốt quyết định. Vì vậy output của AI là danh sách giả thuyết kèm nguồn để chúng ta quyết, và chỗ chưa có nguồn thì ghi “chưa có nguồn”.
+    5. High quality bar: đặt chuẩn chất lượng cao và không phát hành thứ chưa đạt chuẩn. Với AI: principle này là tiêu chí để kiểm bản AI soạn. Nội dung nào không có nguồn hoặc chưa đạt chuẩn thì bị đánh dấu để sửa, chứ không đi thẳng vào hub.
   - Phần lớn trong số này là giá trị văn hoá và leadership, chỉ Shopify viết thẳng thành quy tắc ra quyết định sản phẩm. Vì vậy chúng ta không nên chép nguyên văn principle của công ty khác vào project, mà chọn điều chúng ta cần rồi viết lại cho sản phẩm.
   - Lưu ý: các câu của Google lấy từ bộ “Ten things we know to be true”, là bản cũ. Danh sách lấy từ các trang công bố công khai, và chúng ta chưa kiểm tra công ty còn dùng hôm nay hay không.
 
@@ -453,9 +453,9 @@ last_synced: 2026-11-27
 - Speaker notes:
   - Khi đã có principles, AI làm được nhiều việc hơn là chỉ đọc. Slide này trả lời ở từng bước, AI làm phần nào và chúng ta làm phần nào.
   - Chúng ta đi qua ba bước, bước nào cũng có phần của AI và phần của chúng ta:
-    - Viết principles: AI soạn nháp từ research và scope, rồi chỉ ra hai principle đang mâu thuẫn nhau. Chúng ta có thể nhờ AI chấm lại theo bốn tiêu chí của một principle tốt, sau đó tự chọn và quyết từng cái.
-    - Đối chiếu: AI cross-check finding với principle, ví dụ so finding “khách không tìm thấy nút đổi khung giờ” với principle “đổi ý phải dễ hơn cam kết”. Chúng ta kiểm tra lại, vì AI dễ gán sai principle cho finding.
-    - Kiểm tra: AI chấm output của chính nó hoặc của AI khác theo rubric viết từ bộ principles. Chúng ta viết tiêu chí sao cho quan sát được, và chạy thử vài vòng trước khi tin.
+    1. Viết principles: AI soạn nháp từ research và scope, rồi chỉ ra hai principle đang mâu thuẫn nhau. Chúng ta có thể nhờ AI chấm lại theo bốn tiêu chí của một principle tốt, sau đó tự chọn và quyết từng cái.
+    2. Đối chiếu: AI cross-check finding với principle, ví dụ so finding “khách không tìm thấy nút đổi khung giờ” với principle “đổi ý phải dễ hơn cam kết”. Chúng ta kiểm tra lại, vì AI dễ gán sai principle cho finding.
+    3. Kiểm tra: AI chấm output của chính nó hoặc của AI khác theo rubric viết từ bộ principles. Chúng ta viết tiêu chí sao cho quan sát được, và chạy thử vài vòng trước khi tin.
   - Lưu ý: AI rất giỏi biến principle thành những nhận xét nghe chắc chắn, như “vi phạm nhất quán”, mà không hỏi sự không nhất quán đó có giải quyết một vấn đề thật hay không. Principle giúp AI bám chuẩn, còn quyết định vẫn là của designer.
   - Cách đóng gói bộ principles để dùng lại nằm ở slide kế tiếp.
 
@@ -507,7 +507,7 @@ last_synced: 2026-11-27
     - Challenge assumptions giúp tách điều đang tin khỏi điều đã có bằng chứng.
     - Research questions biến những điều chưa biết thành câu hỏi điều tra được.
   - Mỗi việc tạo ra một file trong hub, để AI đọc được và người khác kiểm tra được.
-  - Trong ba việc này có bốn cách dùng AI, là những việc AI làm tốt hơn người ở bước này. Phần method chúng ta chỉ nhắc nhanh, còn thời gian chủ yếu dành cho bốn cách dùng đó.
+  - Trong ba việc này có ba cách dùng AI, là những việc AI làm tốt hơn người ở bước này. Phần method chúng ta chỉ nhắc nhanh, còn thời gian chủ yếu dành cho ba cách dùng đó.
 
   > Lần gần nhất chúng ta nhận một brief, chúng ta đã hỏi lại điều gì?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
@@ -515,7 +515,7 @@ last_synced: 2026-11-27
 ---
 
 ### DIAGRAM · Three tasks before accepting a brief
-- Trạng thái deck: slide này không còn trong deck từ 2026-11-28 (deck đi thẳng từ divider Break the brief sang Four ways to use AI in a chain). Giữ trong outline cho tới khi xác nhận bỏ có chủ ý hay không `[to confirm]`
+- Trạng thái deck: slide này không còn trong deck từ 2026-11-28 (deck đi thẳng từ divider Break the brief sang Three ways to use AI in a chain). Giữ trong outline cho tới khi xác nhận bỏ có chủ ý hay không `[to confirm]`
 - Kicker: Tổng quan
 - Title: Các việc làm trước *khi nhận brief*
 - On-slide:
@@ -538,27 +538,26 @@ last_synced: 2026-11-27
 
 ---
 
-### DIAGRAM · Four ways to use AI in a chain
+### DIAGRAM · Three ways to use AI in a chain
 - Kicker: Tổng quan
 - Title: Các việc làm trước khi nhận brief
 - On-slide:
-  - Brief của business đi qua Brief thành vấn đề, Phản biện scope, Challenge assumption, Kiểm tra evidence, rồi ra research question
+  - Brief của business đi qua Brief thành vấn đề, Phản biện scope, Tìm assumption từ tài liệu, rồi ra research question
   - Mỗi việc tạo ra một thứ bạn lưu vào hub, và thứ đó là đầu vào của việc sau
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Trước khi nhận brief, chúng ta kiểm tra nó qua bốn việc, và việc nào cũng có AI hỗ trợ. Thứ tự đi từ điều quan sát được đến điều cần học.
+  - Trước khi nhận brief, chúng ta kiểm tra nó qua ba việc, và việc nào cũng có AI hỗ trợ. Thứ tự đi từ điều quan sát được đến điều cần học.
   - Chúng ta đi theo sơ đồ từ trái sang phải:
-    - Brief thành vấn đề: AI tách brief thành mục tiêu, vấn đề, giải pháp, assumption và ràng buộc, rồi viết lại giải pháp thành câu vấn đề.
-    - Phản biện scope: sau khi có scope nháp, AI chỉ ra những chỗ scope dễ sai, và chúng ta mang câu hỏi đi hỏi người thật.
-    - Challenge assumption: AI liệt kê những điều brief đang tin, kèm quote, để chúng ta xếp theo mức cần kiểm chứng.
-    - Kiểm tra evidence: AI tìm trong hub xem mỗi assumption đã có nguồn ủng hộ hay đi ngược chưa.
+    1. Brief thành vấn đề: AI tách brief thành mục tiêu, vấn đề, giải pháp, assumption và ràng buộc, rồi viết lại giải pháp thành câu vấn đề.
+    2. Phản biện scope: sau khi có scope nháp, AI chỉ ra những chỗ scope dễ sai, và chúng ta mang câu hỏi đi hỏi người thật.
+    3. Tìm assumption từ tài liệu: AI liệt kê những điều brief đang tin, kèm quote, rồi đối chiếu với research có sẵn để chúng ta xếp theo mức cần kiểm chứng.
   - Kết quả cuối cùng là research question, tức là biến các assumption ưu tiên thành câu hỏi để hỏi user.
   - Mỗi việc tạo ra một thứ để lưu vào hub, và thứ đó trở thành đầu vào của việc sau. Vì vậy chúng ta nên làm đúng thứ tự.
-  - Việc nào cũng theo cùng một nhịp: chúng ta nhắc lại method, AI soạn nháp theo method đó, rồi designer kiểm tra từng dòng và quyết định. Tất cả đều bắt đầu từ các file context đã chuẩn bị ở Practice 1. Hôm nay chúng ta demo challenge assumption và research question.
+  - Việc nào cũng theo cùng một nhịp: chúng ta nhắc lại method, AI soạn nháp theo method đó, rồi designer kiểm tra từng dòng và quyết định. Tất cả đều bắt đầu từ các file context đã chuẩn bị ở Practice 1. Hôm nay chúng ta demo tìm assumption và research question.
 
   > Chúng ta đang làm bước nào rồi, dù chưa gọi tên?
-- 🎨 Visual hint: DIAGRAM. Bốn box line-art nối bằng mũi tên ngang, bốn box cùng một kiểu, hiện từng box theo click; brief đi vào từ trên, research question đi ra ở dưới.
+- 🎨 Visual hint: DIAGRAM. Ba box line-art nối bằng mũi tên ngang, ba box cùng một kiểu, hiện từng box theo click; brief đi vào từ trên, research question đi ra ở dưới.
 
 ---
 
@@ -566,16 +565,16 @@ last_synced: 2026-11-27
 - Kicker: Định nghĩa
 - Title: Scope\n*trong brief*
 - On-slide:
-  - What: Brief là điều business nhờ làm. Scope là phần chúng ta làm rõ từ brief đó. Gồm business question, quyết định, outcome, metric, điều đang tin và agreement status
+  - What: Brief có thể là product brief hay design brief, không luôn đến từ business. Scope là phần chúng ta làm rõ từ brief đó. Gồm câu hỏi cần trả lời, quyết định, outcome, metric, điều đang tin và agreement status
   - Why: Thống nhất thế nào là thành công trước khi thiết kế. Brief thường đưa sẵn giải pháp. Scope cho thấy phần nào còn thiếu hoặc chưa ai xác nhận
   - When: Làm đầu tiên, trước mọi việc khác của Break the brief. Trước khi challenge assumption và viết research question
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Trước khi tách brief, chúng ta cần hiểu scope là gì và nó liên quan gì đến brief.
-  - Brief là điều business nhờ chúng ta làm. Scope là phần chúng ta làm rõ từ brief đó, để mọi người cùng hiểu một việc.
+  - Brief có thể là product brief (từ product hoặc business) hay design brief (từ chính team thiết kế), nên không phải lúc nào cũng đến từ business. Scope là phần chúng ta làm rõ từ brief đó, để mọi người cùng hiểu một việc.
   - Trên slide có ba cột:
-    - What: scope gồm business question, quyết định mà câu trả lời sẽ phục vụ, outcome, metric, những điều đang tin và agreement status.
+    - What: scope gồm câu hỏi cần trả lời, quyết định mà câu trả lời sẽ phục vụ, outcome, metric, những điều đang tin và agreement status.
     - Why: chúng ta thống nhất thế nào là thành công trước khi thiết kế. Brief thường đưa sẵn giải pháp, còn scope cho thấy phần nào đang thiếu hoặc chưa ai xác nhận.
     - When: chúng ta làm scope đầu tiên, trước khi challenge assumption và viết research question.
   - Ví dụ, brief của app giao đồ ăn ghi “thêm màn hình onboarding bốn bước”. Trong scope, chúng ta ghi mục tiêu là tăng tỷ lệ khách mới đặt đơn thứ hai trong 30 ngày từ 41% lên 50%, với ràng buộc quý này không đổi giá và có sáu tuần. Chưa ai xác nhận thì agreement status là pending.
@@ -635,15 +634,37 @@ last_synced: 2026-11-27
   - Câu hỏi có hai tầng:
     - Tầng cao nói về vision và mission, tức là sản phẩm tồn tại để giải quyết việc gì cho người dùng.
     - Tầng low level hơn là những câu gửi cho business, gồm năm câu như trên slide.
-  - Với Outcome, chúng ta hỏi business muốn đạt kết quả gì.
-  - Success metric là cách đo thành công.
-  - Baseline là con số hiện tại.
-  - Constraints là ràng buộc về thời gian, ngân sách và quy định.
-  - Còn Timeline và decider cho biết cần khi nào và ai là người quyết.
+  - Năm câu, theo thứ tự trên slide:
+    1. Outcome: chúng ta hỏi business muốn đạt kết quả gì. Không hỏi thì mỗi người hiểu mục tiêu một kiểu, và team dễ thiết kế cho điều mình tự đoán. Ví dụ, “giữ khách quay lại” khác “tăng doanh thu”.
+    2. Success metric: là cách đo thành công. “Tốt hơn” thì không kiểm được, còn một con số thì cả nhóm biết khi nào xong và có chuẩn để đối chiếu. Ví dụ: tỷ lệ khách đặt đơn thứ hai trong 30 ngày.
+    3. Baseline: là con số hiện tại. Không có điểm xuất phát thì “tăng lên 50%” không có nghĩa gì. Nếu business chưa biết, chúng ta ghi là assumed và nêu ai cần xác nhận.
+    4. Constraints: là ràng buộc về thời gian, ngân sách và quy định. Hỏi sớm để loại các hướng không khả thi, thay vì làm ra một giải pháp rồi bị loại ở cuối. Ví dụ: quý này không đổi giá.
+    5. Timeline và decider: timeline cho biết cần khi nào, và thời hạn quyết định chúng ta làm được bao nhiêu. Decider là người xác nhận scope. Không biết ai quyết thì scope còn pending, và mọi việc sau dựa trên một thứ chưa ai đồng ý.
   - Designer nêu business question và quyết định mà câu trả lời sẽ phục vụ, AI soạn năm câu, rồi designer sửa và gửi bằng văn bản.
   - Mỗi câu chỉ hỏi một ý, để người bận trả lời được trong vài dòng.
   - Câu đã có trả lời được ghi vào scope là confirmed. Câu chưa có thì ghi assumed, kèm người cần xác nhận.
 - 🎨 Visual hint: SCHEMATIC. Năm card line-art cùng cấp: hình ở trên, số tím, tên mục, một câu hỏi.
+---
+
+### IMAGE · A project timeline example
+- Kicker: Ví dụ về project timeline · Giai đoạn Discovery
+- Title: None (ảnh gần full bleed, nhãn nhỏ ở góc dưới)
+- On-slide:
+  - Hình: bảng timeline giai đoạn Discovery của một project: các method, ngày dự kiến, ngày bắt đầu, status
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Năm câu hỏi vừa rồi có câu 05 về timeline. Trước khi đi vào chi tiết từng việc, chúng ta dựng khung timeline của cả project. Đây là một ví dụ từ một project thật.
+  - Chúng ta đọc bảng theo thứ tự:
+    1. Goal của giai đoạn: một câu nói chúng ta cần biết gì trước khi định nghĩa bất cứ điều gì.
+    2. Các method: mỗi dòng một method, ví dụ desk research, Lean UX Canvas, competitor analysis, phỏng vấn chuyên gia và khảo sát.
+    3. Các cột Planned, Started, Done và Status: kế hoạch đặt trước, ngày bắt đầu và ngày xong ghi khi làm, status cho biết việc đang ở đâu. Có việc chạy song song, như 1.4 và 1.5.
+    4. Phần bên dưới là chi tiết của từng method, ví dụ 1.1 Desk research có checklist các việc cần làm.
+  - Có khung này trước, cả nhóm biết mình làm gì, theo thứ tự nào và đang ở đâu. Nếu business đã ấn định thời hạn, chúng ta ghi nó là constraint trong scope.
+
+  > Trong case này, giai đoạn Discovery cần bao nhiêu tuần, và việc nào chạy song song được?
+- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; nhãn nhỏ ở góc dưới; chữ trong ảnh giữ nguyên tiếng Anh. Ảnh: assets/project-timeline-example.png.
+
 ---
 
 ### NUMBERED · Three access levels
@@ -658,9 +679,9 @@ last_synced: 2026-11-27
 - Speaker notes:
   - Scope viết được ở cả ba mức access. Điểm khác nhau là ai trả lời và scope mang trạng thái nào. Ở mức nào thì gửi câu hỏi bằng văn bản vẫn là đường chính, còn buổi họp chỉ là phần thêm.
   - Ba mức đó là:
-    - Full access: chúng ta gặp được PO và business. Chúng ta gửi câu hỏi, họp nếu được mời, và chia sẻ lại bản scope nháp. Status là agreed.
-    - Limited access: chúng ta chỉ tiếp cận gián tiếp, qua lead, PM hoặc account manager. Chúng ta gửi câu hỏi và danh sách điều đang tin kèm ngày cần trả lời, rồi xin chỉnh sửa thay vì xin họp. Status là pending cho đến khi có trả lời.
-    - No access: chúng ta dựng scope từ PRD, thông tin công khai và dữ liệu nhìn thấy được, và ghi mọi outcome, metric là assumed. Status là not available.
+    1. Full access: chúng ta gặp được PO và business. Chúng ta gửi câu hỏi, họp nếu được mời, và chia sẻ lại bản scope nháp. Status là agreed.
+    2. Limited access: chúng ta chỉ tiếp cận gián tiếp, qua lead, PM hoặc account manager. Chúng ta gửi câu hỏi và danh sách điều đang tin kèm ngày cần trả lời, rồi xin chỉnh sửa thay vì xin họp. Status là pending cho đến khi có trả lời.
+    3. No access: chúng ta dựng scope từ PRD, thông tin công khai và dữ liệu nhìn thấy được, và ghi mọi outcome, metric là assumed. Status là not available.
   - Ví dụ, designer chỉ nói chuyện được với PM. Designer gửi câu hỏi qua PM kèm một ngày cần trả lời và ghi pending vào scope. Nếu không có trả lời, chúng ta đi tiếp với assumption đã gắn nhãn.
   - Không có access là một vị thế yếu hơn. Quy trình này chỉ giảm nhẹ chứ không che đi điều đó.
 
@@ -739,8 +760,8 @@ last_synced: 2026-11-27
 - On-slide:
   - Ví dụ: AI phản biện bản scope mẫu của Delivery App
   - 01 · “New customer” chưa có định nghĩa
-  - 02 · Scope còn pending mà đã quyết việc cho sáu tuần
-  - 03 · Guardrail hủy đơn có thể đạt bằng cách ẩn nút hủy
+  - 02 · Chưa ai xác nhận scope mà đã lên timeline
+  - 03 · Chỉ số an toàn (guardrail) huỷ đơn có thể đạt chỉ vì nút huỷ bị ẩn
   - Mỗi dòng kèm một câu hỏi cho người thật
 - Ví dụ: có (scope mẫu của Delivery App)
 - Câu hỏi hay gặp: None.
@@ -749,8 +770,8 @@ last_synced: 2026-11-27
   - Chúng ta đưa AI bản scope nháp và nhờ nó đóng vai người phản biện, không phải đóng vai PO. Với mỗi chỗ scope có thể sai, AI nêu ai sẽ phản đối, dấu hiệu sớm, và một câu hỏi để hỏi người thật.
   - Trên scope mẫu, AI chỉ ra ba chỗ:
     - “New customer” chưa có định nghĩa.
-    - Scope còn pending mà đã quyết khối lượng việc cho sáu tuần.
-    - Guardrail huỷ đơn có thể đạt được chỉ bằng cách ẩn nút huỷ.
+    - Chưa ai xác nhận scope (agreement status còn pending) mà đã lên kế hoạch cho sáu tuần.
+    - Chỉ số an toàn (guardrail) về huỷ đơn có thể đạt chỉ vì nút huỷ bị ẩn. Guardrail là chỉ số không được xấu đi khi chúng ta tăng chỉ số chính; ở đây là tỷ lệ huỷ đơn không được tăng. Ẩn nút huỷ thì tỷ lệ huỷ giảm, nhưng khách bị kẹt chứ không hài lòng hơn.
   - Đây là danh sách giả thuyết để chúng ta đem đi hỏi, chưa phải sự thật về business. AI không biết “new customer” ở công ty chúng ta nghĩa là gì. Vì vậy chúng ta chọn hai câu đáng hỏi nhất và ghi vào scope thành việc cần xác nhận.
 
   > Với scope của chúng ta, người phản đối chắc chắn sẽ hỏi câu nào trước?
@@ -775,7 +796,7 @@ last_synced: 2026-11-27
     - Có bốn loại giả định: User (khách mới 25 đến 40 tuổi), Problem (giá là lý do chính), Solution (onboarding sẽ giữ chân khách) và Business (tăng được 9 điểm phần trăm trong một quý).
     - Mỗi giả định viết theo công thức: “Chúng ta tin rằng [nhóm người dùng nào] sẽ [làm gì] vì [vì sao]. Chúng ta biết mình đúng khi [tín hiệu].”
     - Chúng ta xếp lên ma trận Importance × Evidence. Giả định quan trọng cao mà bằng chứng thấp là chỗ phải kiểm chứng trước, và chúng ta chọn ba giả định hàng đầu vì thời gian của lớp có hạn.
-  - Về chia việc, AI liệt kê giả định theo công thức, gắn loại, tìm giả định ẩn và hỏi lại bằng chứng của từng cái (“dựa vào file nào? Nếu không có, ghi unknown”). Designer tự xếp lên ma trận, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh mà AI không có, rồi sửa ít nhất hai giả định cho cụ thể với project.
+  - Về chia việc, AI liệt kê giả định theo công thức, gắn loại, tìm giả định ẩn và hỏi lại bằng chứng của từng cái (“dựa vào file nào? Nếu không có, ghi unknown”). AI đề xuất vị trí trên ma trận và nêu lý do, designer chốt, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh mà AI không có, rồi sửa ít nhất hai giả định cho cụ thể với project.
   - Việc cập nhật bản đồ (Confirmed, Unconfirmed, Unknown) chúng ta làm ở nhà, sau khi phỏng vấn.
 
   > Trong case này, điều nào nghe rất hợp lý nhưng chúng ta chưa từng thấy bằng chứng?
@@ -783,60 +804,70 @@ last_synced: 2026-11-27
 
 ---
 
-### DIAGRAM · Cách dùng AI 3: mine assumptions
+### PROCESS · Cách dùng AI 3: mine assumptions
 - Kicker: Cách dùng AI 3
-- Title: Challenge assumption\n*từ tài liệu*
+- Title: Tìm assumption\n*từ tài liệu*
 - On-slide:
-  - Bạn đưa AI brief mẫu của Delivery App. AI trả về từng assumption, kèm quote nguyên văn và vị trí nó lấy trong brief
-  - Hai ví dụ, mỗi ví dụ một hàng: AI trả về (assumption, “trích từ dòng 2 của brief”, quote) rồi kiểm tra quote
-  - Hàng 1 đạt: quote có đúng ở dòng 2. Hàng 2 không đạt: quote nằm ở dòng 6, không có ở dòng 2
-- Ví dụ: có (brief mẫu: 18 dòng, 17 dòng đạt)
+  - Bốn bước, từ tài liệu có sẵn đến danh sách assumption có nguồn
+  - 01 · Đưa tài liệu: brief, PRD hoặc research cũ; đánh số dòng để AI chỉ đúng chỗ
+  - 02 · AI trả assumption: theo user, business, solution, problem; mỗi dòng kèm quote và vị trí
+  - 03 · Kiểm tra: đối chiếu bằng mắt, assumption có đúng với tài liệu không, có lệch khỏi scope không
+  - 04 · Cross-check: AI đối chiếu với research trong context library: validated hoặc cần thêm evidence
+- Ví dụ: có (brief mẫu: 18 dòng, 17 dòng đạt; xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Cách dùng AI 2 đã giúp chúng ta rà lại bản scope. Cách dùng AI 3 tìm xem brief còn đang tin điều gì mà chưa nói ra.
-  - Giả định nguy hiểm nhất thường nằm sau câu nói về giải pháp. Ví dụ, “Onboarding sẽ giữ chân khách” đang ngầm nói rằng khách rời đi vì không hiểu app.
+  - Cách dùng AI 2 đã giúp chúng ta rà lại bản scope. Cách dùng AI 3 tìm xem brief và các tài liệu có sẵn còn đang tin điều gì mà chưa nói ra. Giả định nguy hiểm nhất thường nằm sau câu nói về giải pháp. Ví dụ, “Onboarding sẽ giữ chân khách” đang ngầm nói rằng khách rời đi vì không hiểu app.
   - Chúng ta làm theo bốn bước:
-    - Đầu tiên, chúng ta đưa AI brief, PRD hoặc research cũ. Với brief ngắn như bản mẫu, chúng ta đánh số dòng để AI chỉ đúng chỗ. Với tài liệu dài, chúng ta có thể nhờ AI ghi vị trí theo đề mục hoặc số trang.
-    - AI trả về từng assumption, kèm vị trí trong tài liệu và quote chép nguyên văn. Đây là kiểu ghi nguồn chúng ta sẽ dùng lại ở Lesson 3, tức là quote đi kèm vị trí.
-    - Sau đó chúng ta kiểm tra quote bằng cách mở đúng chỗ AI ghi và đối chiếu bằng mắt xem quote có thật nằm trong đó không. Trên brief mẫu có 17 trong 18 dòng đạt. Dòng không đạt trích hai dòng của brief, nhưng quote chỉ nằm ở một dòng.
-    - Cuối cùng, chúng ta bỏ các dòng trùng và các dòng chỉ là sự kiện, rồi xếp phần còn lại lên ma trận.
-  - Phép kiểm tra này chỉ chứng minh quote có thật. Mức quan trọng của từng assumption vẫn do chúng ta quyết.
+    1. Đưa tài liệu: chúng ta đưa AI brief, PRD hoặc research cũ. Với brief ngắn như bản mẫu của Delivery App, chúng ta đánh số dòng để AI chỉ đúng chỗ. Với tài liệu dài, chúng ta nhờ AI ghi vị trí theo đề mục hoặc số trang.
+    2. AI trả về assumption: AI chia theo user, business, solution và problem, dựa trên tài liệu chúng ta đưa. Mỗi assumption kèm vị trí trong tài liệu và quote chép nguyên văn.
+    3. Kiểm tra: chúng ta mở đúng chỗ AI ghi và đối chiếu bằng mắt xem assumption có nói đúng với tài liệu không, và có lệch ra khỏi scope không. Ví dụ, AI ghi “Quý này không đổi giá” ở dòng 2, nhưng câu đó nằm ở dòng 6. Vậy dòng này không đạt. Trên brief mẫu có 17 trong 18 dòng đạt.
+    4. Cross-check: chúng ta nhờ AI đối chiếu các assumption với research có sẵn trong context library, rồi đánh dấu cái nào đã validated và cái nào cần thêm evidence. Với cái cần thêm evidence, AI có thể làm thêm desk research, và chúng ta kiểm lại nguồn trước khi tin.
+  - Bước 3 chỉ cho biết assumption có đúng tài liệu và nằm trong scope. Mức quan trọng của từng assumption vẫn do chúng ta quyết, và chúng ta xếp chúng lên ma trận ở slide sau.
 
   > Trong project của chúng ta, tài liệu nào chưa từng được đọc để tìm giả định?
-- 🎨 Visual hint: Hai hàng, mỗi hàng có card trái (assumption, vị trí, quote) nối bằng mũi tên với card phải (Đạt hoặc Không đạt); card Không đạt nền tối. Hình line-art nhỏ ở góc phải tiêu đề.
+- 🎨 Visual hint: SCHEMATIC. Bốn card line-art cùng cấp, hiện từng card theo click: hình ở trên, số tím, tên bước, một câu mô tả.
 
 ---
 
-### COMPARE · Cách dùng AI 4: audit the evidence
-- Kicker: Cách dùng AI 4
-- Title: Kiểm tra evidence\n*trong hub*
+### TABLE · Kiểm tra assumption
+- Kicker: Ví dụ
+- Title: Kiểm tra\n*assumption*
 - On-slide:
-  - Ví dụ: 10 evidence note mẫu của Delivery App (hai buổi phỏng vấn)
-  - Khung giờ giao có vấn đề: RET-01, RET-05 ủng hộ, evidence yếu
-  - Giá là lý do chính: RET-10 ủng hộ, RET-08 và RET-09 đi ngược, evidence yếu
-  - Nhắc đặt lại sau 7 ngày: chưa có nguồn
-  - Không có nguồn thì ghi “chưa có nguồn”
-- Ví dụ: có (assumption mẫu và 10 evidence note RET)
+  - Bốn assumption của Delivery App, ba kết quả kiểm tra
+  - Bảng bốn cột: Assumption, Type, Evidence, Kiểm tra
+  - Khách gặp vấn đề ở bước chọn hoặc đổi khung giờ giao | Problem | chọn nhầm khung giờ, đơn đến lúc đang họp (R01, RET-01); không đổi được khung giờ sau khi đặt (F02, RET-05) | Đạt
+  - Giá là lý do chính khiến khách rời đi | Problem | “Giá là lý do chính khiến họ rời đi” (B02); chê giá cao, mua tại quán rẻ hơn một nửa (F07); đi ngược: chờ lâu phiền hơn giá (RET-08) | Không đạt
+  - Khách mới bật thông báo đẩy và sẽ đọc nó | User | “Gửi thông báo đẩy nhắc đặt lại” (B04); chưa có nguồn từ người dùng; cần user interview | Chưa kiểm chứng
+  - Tỷ lệ đặt lại tăng 9 điểm trong một quý | Business | “từ 41% lên 50%” (B01); chưa có nguồn cho mốc một quý; cần hỏi stakeholder | Chưa kiểm chứng
+  - Chú thích mã nguồn: B brief, R review, F diễn đàn, RET ghi chú phỏng vấn
+- Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Cách dùng AI 3 đã cho chúng ta danh sách assumption. Cách dùng AI 4 hỏi tiếp: trong hub đã có gì để ủng hộ hoặc bác bỏ từng cái?
-  - Với mỗi assumption, AI tìm evidence note ủng hộ và evidence note đi ngược, mỗi note kèm mã và quote nguyên văn. Nếu không tìm thấy, AI ghi đúng cụm “chưa có nguồn”.
-  - Đây là kết quả trên 10 evidence note mẫu từ hai buổi phỏng vấn:
-    - Khung giờ giao có vấn đề: RET-01 và RET-05 ủng hộ, không note nào đi ngược. Evidence vẫn yếu vì chỉ có hai người.
-    - Giá là lý do chính: RET-10 ủng hộ, còn RET-08 và RET-09 đi ngược. Evidence yếu, và không note nào nói có người rời đi vì giá.
-    - Nhắc đặt lại sau 7 ngày: chưa có nguồn.
-  - Đây chính là cột Evidence của ma trận ở slide sau, chỉ khác là có mã note thay cho cảm giác. Nếu hub còn trống thì mọi dòng đều là “chưa có nguồn”. Kết quả đó vẫn đúng, và nó cho chúng ta biết việc cần làm là đi phỏng vấn.
-  - Về giới hạn, cả 10 note đến từ hai người, nên “yếu” là mức cao nhất mà bộ này cho được. Quote có thật cũng chưa chắc đã ủng hộ đúng assumption: chính AI ghi nhận RET-01 nói về hành vi của người dùng (không kiểm tra mình đang ở đâu) nhiều hơn là một lỗi thiết kế. Note cũng không cho biết participant có phải khách mới hay không. Vì vậy chúng ta đọc từng note trước khi tính, và nhớ rằng kết quả có thể đổi giữa các lần chạy.
+  - Slide trước nói bốn bước. Slide này cho thấy bước 2, 3 và 4 qua bốn assumption của Delivery App, mỗi cái có loại (user, business, problem hoặc solution), evidence và một trong ba kết quả kiểm tra. Một assumption có thể có nhiều evidence từ các nguồn khác nhau. Mã ở cuối mỗi evidence cho biết nguồn: B là dòng của brief, R là review công khai, F là bài trên diễn đàn, RET là ghi chú phỏng vấn.
+  - Ba kết quả kiểm tra:
+    - Đạt: có evidence ủng hộ và không có gì đi ngược.
+    - Không đạt: evidence đi ngược, hoặc AI trích sai nguồn.
+    - Chưa kiểm chứng: chưa có nguồn nào ngoài brief. Muốn có câu trả lời, chúng ta cần thêm một buổi hỏi stakeholder hoặc một buổi phỏng vấn user.
+  - Chúng ta đọc từng dòng:
+    1. Khách gặp vấn đề ở bước chọn hoặc đổi khung giờ giao, loại problem: có hai nguồn khác nhau, một review và một ghi chú phỏng vấn nói chọn nhầm khung giờ (R01, RET-01), và một bài diễn đàn cùng một ghi chú phỏng vấn nói không đổi được khung giờ (F02, RET-05). Không nguồn nào đi ngược, nên đạt.
+    2. Giá là lý do chính khiến khách rời đi, loại problem: brief nói thẳng ở B02 và diễn đàn có người chê giá cao (F07). Nhưng một ghi chú phỏng vấn nói thời gian chờ làm phiền hơn giá (RET-08), đi ngược. Dòng này không đạt.
+    3. Khách mới bật thông báo đẩy và sẽ đọc nó, loại user: brief không nói điều này, nhưng giải pháp ở B04 chỉ chạy được nếu nó đúng. Đây là assumption ngầm trong giải pháp, và chưa có nguồn nào từ người dùng. Chúng ta cần user interview.
+    4. Tỷ lệ đặt lại tăng 9 điểm trong một quý, loại business: nằm ngầm trong mục tiêu ở B01, từ 41% lên 50%. Chưa có nguồn nào nói 9 điểm làm được trong một quý, nên chúng ta cần hỏi stakeholder.
+  - Evidence trong project của chúng ta có thể đến từ user interview, testing report hay ticket hỗ trợ, và mã ID cho biết nguồn nào.
+  - Chúng ta thường có rất nhiều assumption chưa kiểm chứng hoặc không đạt, và không kiểm chứng hết được. Slide sau trả lời: cái nào làm trước, cái nào làm sau, và AI giúp ở bước đó thế nào.
 
-  > Assumption nào của chúng ta sẽ ra “chưa có nguồn”?
-- 🎨 Visual hint: COMPARE. Bảng bốn cột nền trắng (Assumption, Supports, Contradicts, Evidence); cột Evidence là chip viền: weak viền ink, none viền nét đứt. Hình line-art nhỏ ở góc phải tiêu đề.
+  > Trong project của chúng ta, assumption nào đang ở trạng thái chưa kiểm chứng?
+- 🎨 Visual hint: TABLE. Bốn hàng, bốn cột, hiện từng hàng theo click; mỗi ô Evidence có hai đến ba dòng, mỗi dòng kèm mã nguồn trong ngoặc; nhãn Kiểm tra có ba kiểu viền (liền, nét đứt, chấm); chú thích mã nguồn ở dưới bảng.
+- Ghi chú đồng bộ: slide này thay slide “Cách dùng AI 4: Kiểm tra evidence trong hub” (2026-11-29), vì bước 4 Cross-check đã nằm trong slide Cách dùng AI 3. Cột Type và ba kết quả kiểm tra là cách phân loại của deck, kết quả đã lưu của brief mẫu không ghi loại cho các dòng này `[to confirm]`
 
 ---
 
 ### DIAGRAM · Assumption map
-- Kicker: Khung
+- Kicker: Assumption Map
 - Title: Assumption *map*
 - On-slide:
+  - Nhiều assumption chưa kiểm chứng thì không làm hết được
+  - AI đề xuất thứ tự, bạn chốt cái nào làm trước, cái nào sau
   - Hai trục: Importance (cao, thấp) và Evidence (yếu, mạnh)
   - 01 · Quan trọng cao, bằng chứng yếu: kiểm chứng trước
   - 02 · Quan trọng cao, bằng chứng mạnh: kiểm chứng sớm
@@ -845,13 +876,15 @@ last_synced: 2026-11-27
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
+  - Slide trước cho thấy ba kết quả kiểm tra: đạt, không đạt và chưa kiểm chứng. Assumption chưa kiểm chứng cần thêm việc, như một buổi hỏi stakeholder hoặc phỏng vấn user. Chỉ vài cái thì chúng ta làm hết. Nhưng thường có rất nhiều assumption chưa kiểm chứng hoặc không đạt, mà thời gian có hạn. Vì vậy câu hỏi tiếp theo là cái nào làm trước, cái nào làm sau.
+  - AI giúp ở đúng chỗ này. Chúng ta đưa AI danh sách assumption chưa kiểm chứng và không đạt, kèm scope và quyết định sắp tới. AI đề xuất mức quan trọng (nếu sai thì ảnh hưởng thế nào tới quyết định), mức evidence đang có, thứ tự nên làm, và cách kiểm chứng phù hợp: hỏi stakeholder hay phỏng vấn user. Chúng ta xem lại và chốt.
   - Bản đồ giả định xếp mỗi giả định theo hai trục: mức quan trọng và mức bằng chứng đang có.
   - Bốn ô tương ứng với bốn hành động:
     - Ô 01 là quan trọng cao mà bằng chứng yếu, nên chúng ta kiểm chứng trước khi thiết kế. Đây là chỗ để chọn ba giả định hàng đầu.
     - Ô 02 là bằng chứng mạnh nhưng quan trọng cao, nên chúng ta kiểm tra nhanh trước khi cam kết.
     - Ô 03 chúng ta theo dõi sau, lúc này chưa cần nghiên cứu.
     - Ô 04 thì an toàn để đi tiếp.
-  - Designer là người tự xếp, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh mà AI không có. AI chỉ gợi ý và hỏi lại bằng chứng.
+  - Designer là người chốt vị trí, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh mà AI không có. AI đề xuất và nêu lý do, rồi hỏi lại bằng chứng.
   - Lưu ý, ở slide này bằng chứng yếu nằm bên trái. Một số bản ma trận đảo trục, như ví dụ ở slide kế tiếp, nên chúng ta luôn đọc nhãn trục trước khi đọc vị trí.
 
   > Trong case này, giả định nào nằm ở ô 01, và vì sao chúng ta chắc rằng bằng chứng của nó còn yếu?
@@ -861,7 +894,7 @@ last_synced: 2026-11-27
 
 ### IMAGE · Assumptions on a 2x2
 - Kicker: Ví dụ
-- Title: Xếp assumptions lên *ma trận 2x2*
+- Title: AI xếp assumptions lên *ma trận 2x2*
 - On-slide:
   - Ảnh ma trận 2x2 thật, của một học viên
 - Ví dụ: có (xem speaker notes)
@@ -873,7 +906,7 @@ last_synced: 2026-11-27
     - Trục ngang là bằng chứng, strong evidence nằm bên trái và weak evidence nằm bên phải.
     - Mỗi sticky là một giả định, màu của sticky cho biết mức risk.
   - Trên ma trận này, quan trọng cao mà bằng chứng thấp nằm ở góc trên bên phải, nên đó là chỗ phải kiểm chứng trước. Chúng ta chọn ba giả định hàng đầu ở góc đó để đưa vào research question. Vì một số bản ma trận đảo trục ngang khiến góc này nằm bên trái, chúng ta đọc nhãn trục trước khi đọc vị trí.
-  - Designer tự xếp, AI không xếp thay, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh AI không có.
+  - AI có thể đề xuất vị trí và nêu lý do, nhưng designer chốt, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh AI không có.
   - Cách xếp này còn dùng được cho những việc ưu tiên khác, chỉ cần đổi trục. Ví dụ, khi muốn biết nên làm gì trước, chúng ta xếp theo impact và effort, còn việc nào bằng chứng yếu thì nên kiểm chứng trước khi làm. Sau vài lần làm tay, chúng ta có thể gói các trục và cách xếp thành một skill: AI tìm bằng chứng, còn chúng ta chấm mức quan trọng, impact và effort.
 
   > Trong case này, chúng ta sẽ đặt giả định nào vào góc cần kiểm chứng trước?
@@ -885,7 +918,7 @@ last_synced: 2026-11-27
 - Kicker: Định nghĩa
 - Title: Research\n*Question*
 - On-slide:
-  - What: câu hỏi tập trung dẫn dắt điều cần học từ người dùng, gốc từ một assumption; không phải câu khảo sát, không bao giờ là có hoặc không
+  - What: điều cần học từ người dùng, gốc từ một assumption; không phải câu khảo sát, không bao giờ là có hoặc không
   - Why: giữ phỏng vấn bám vào điều cần học; neo mọi interview question về một assumption và một quyết định
   - When: sau khi vẽ assumption map và chọn assumption rủi ro; trước khi viết interview guide
 - Ví dụ: Không cần.
@@ -1215,6 +1248,7 @@ last_synced: 2026-11-27
 - Title: Chương trình so hai bản
 - On-slide:
   - Version đã ẩn danh và Version đã được clean up, so từng lượt
+  - Nhờ công cụ AI coding viết script từ instruction, kèm danh sách chữ đệm và danh sách tên
   - Chương trình báo gì? Lượt 02 Đạt; Lượt 04 Đạt; Lượt 08 Không đạt: chữ bị đổi; Lượt 11 Không đạt: còn tên Lan
   - Chứng minh: AI không đổi chữ nào ngoài chữ đệm đã khai báo; không còn tên trong danh sách
   - Chưa chứng minh: đã hết thông tin định danh gián tiếp; bản phiên âm khớp recording
@@ -1222,11 +1256,14 @@ last_synced: 2026-11-27
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Slide trước nói về cách viết prompt. Slide này trả lời: làm sao biết AI không đổi lời người nói?
-  - Card “Chương trình báo gì?” là kết quả chạy script: mỗi lượt nói đạt hoặc không đạt, kèm lý do. Trong ví dụ có hai lượt không đạt, và chúng ta mở lại để sửa trước khi dùng.
-  - Chúng ta nhờ công cụ AI coding viết một script nhỏ theo instruction trong check-clean-instruction.md, rồi chạy nó. Script ghép từng lượt của bản sạch với dòng tương ứng của bản đã ẩn danh và kiểm tra: số lượt tăng đều, người nói giống nhau, dãy chữ giống hệt sau khi bỏ khác biệt về dấu câu, chữ hoa, khoảng trắng và chữ đệm đã khai báo, không còn [?], và không còn tên nào trong danh sách.
+  - Câu chuyện của slide đi theo bốn nhịp: so sánh cái gì, ai làm việc so sánh, kết quả trông thế nào, và kết quả đó nói được gì.
+  - Hai khối trên cùng là hai bản của cùng một buổi phỏng vấn: bản đã ẩn danh trước khi qua AI, và bản AI vừa làm sạch. Mũi tên “so từng lượt” là việc của chương trình.
+  - Chúng ta nhờ công cụ AI coding viết một script nhỏ theo instruction trong check-clean-instruction.md, kèm danh sách chữ đệm đã khai báo và danh sách tên cần chắc chắn đã bị xoá, rồi chạy nó. Script ghép từng lượt của bản sạch với dòng tương ứng của bản đã ẩn danh và kiểm tra: số lượt tăng đều, người nói giống nhau, dãy chữ giống hệt sau khi bỏ khác biệt về dấu câu, chữ hoa, khoảng trắng và chữ đệm đã khai báo, không còn [?], và không còn tên nào trong danh sách.
+  - Kết quả là danh sách từng lượt, như card “Chương trình báo gì?”. Trong ví dụ, lượt 08 không đạt vì chữ bị đổi, kiểu “I did not” thành “I didn’t” như ở slide trước, và lượt 11 không đạt vì còn tên Lan. Lượt không đạt thì chúng ta mở hai bản ở đúng lượt đó, sửa, rồi chạy lại cho tới khi không còn lượt nào không đạt.
   - Đây là phép so khớp chuỗi do chương trình làm, không phải một AI khác đánh giá. Lý do là một AI duyệt giúp có thể bỏ qua chỗ bị đổi theo đúng cách mà AI đầu tiên đã đổi nó. Đây là suy luận, không phải kết quả đo.
   - Script tham chiếu có mười test và đạt trên bản mẫu I01 (16 lượt). Chúng ta chưa thử với một công cụ AI tự viết script từ instruction.
   - Phép kiểm tra này không thay được việc của chúng ta. Chúng ta vẫn đọc lại bản ẩn danh để tìm thông tin định danh gián tiếp như nơi làm, chức danh, chi tiết hiếm, và nghe lại recording ở những câu sẽ trích.
+  - Bản sạch đã qua kiểm là thứ chúng ta đưa vào hub, và Lesson 3 bắt đầu từ đó.
 
   > Trong transcript của chúng ta, ngoài tên riêng thì chi tiết nào có thể làm lộ người tham gia?
 - 🎨 Visual hint: SCHEMATIC. Hàng trên: hai card transcript nối bằng mũi tên; hàng dưới: card kết quả và card chứng minh.

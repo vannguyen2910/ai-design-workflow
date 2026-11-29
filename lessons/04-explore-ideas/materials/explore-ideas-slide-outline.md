@@ -250,9 +250,9 @@ last_synced: 2026-11-27
 
   > Slide trước nói chúng ta nghĩ trước, AI hỏi sau. Slide này cho một bằng chứng cho thứ tự đó.
 
-  - Ý riêng lẻ tốt hơn: Meincke, Nave và Terwiesch (Nature Human Behaviour, 2025, Wharton) làm năm thí nghiệm brainstorming; ChatGPT có thể nâng mức sáng tạo của từng ý
-  - Cả nhóm giống nhau hơn: nhóm có ChatGPT ra tập ý hẹp hơn nhóm không có; 37 trên 45 phép so sánh thống kê cho thấy độ đa dạng giảm
-  - Vì vậy nghĩ trước: đây là suy luận của chương trình, chưa phải kết quả của bài. Mỗi người nghĩ trước thì giữ được sự khác nhau giữa người với người
+  1. Ý riêng lẻ tốt hơn: Meincke, Nave và Terwiesch (Nature Human Behaviour, 2025, Wharton) làm năm thí nghiệm brainstorming; ChatGPT có thể nâng mức sáng tạo của từng ý
+  2. Cả nhóm giống nhau hơn: nhóm có ChatGPT ra tập ý hẹp hơn nhóm không có; 37 trên 45 phép so sánh thống kê cho thấy độ đa dạng giảm
+  3. Vì vậy nghĩ trước: đây là suy luận của chương trình, chưa phải kết quả của bài. Mỗi người nghĩ trước thì giữ được sự khác nhau giữa người với người
   - Giới hạn: brainstorming đơn giản, chưa phải thiết kế sản phẩm thật. Khoảng 2 phút cho slide này
 
   > Nhóm của bạn thường có mấy ý khác nhau cho một vấn đề, trước và sau khi dùng AI?
@@ -275,9 +275,9 @@ last_synced: 2026-11-27
 
   > Slide trước cho thấy AI thu hẹp độ đa dạng của nhóm. Slide này nói ba lúc nên cân nhắc trước khi mở AI.
 
-  - Chưa có ý của mình: thí nghiệm CHI 2024 ở phần concept sketching cho thấy nhóm dùng AI tạo ảnh bám vào ví dụ đầu nhiều hơn
-  - Cần ý khác số đông: thử nghiệm design sprint của thoughtbot (ChatGPT cùng DALL·E, 2024) thấy AI nhanh nhưng ý nông; đây là thử nghiệm của một người, công cụ khi đó đã cũ, chỉ coi là một ví dụ
-  - Cần giữ kỹ năng: nghiên cứu phỏng vấn 22 người làm sản phẩm về vibe coding ghi nhận lo ngại mất kỹ năng và không rõ ai sở hữu kết quả
+  1. Chưa có ý của mình: thí nghiệm CHI 2024 ở phần concept sketching cho thấy nhóm dùng AI tạo ảnh bám vào ví dụ đầu nhiều hơn
+  2. Cần ý khác số đông: thử nghiệm design sprint của thoughtbot (ChatGPT cùng DALL·E, 2024) thấy AI nhanh nhưng ý nông; đây là thử nghiệm của một người, công cụ khi đó đã cũ, chỉ coi là một ví dụ
+  3. Cần giữ kỹ năng: nghiên cứu phỏng vấn 22 người làm sản phẩm về vibe coding ghi nhận lo ngại mất kỹ năng và không rõ ai sở hữu kết quả
   - Khoảng 2 phút cho slide này
 
   > Trong ba tình huống này, bạn hay rơi vào tình huống nào nhất?
@@ -366,9 +366,9 @@ last_synced: 2026-11-27
 
   > Slide trước nói concept sketch là gì. Slide này trả lời câu lớp hay hỏi: AI dựng mockup trong vài giây, vì sao chúng ta vẫn sketch?
 
-  - Dễ bám vào hình AI đưa ra: Wadinambiarachchi và cộng sự (CHI 2024, 60 người). Một thí nghiệm, một dạng nhiệm vụ, các nghiên cứu khác chưa thống nhất
-  - Hình hoàn chỉnh khó sửa: Zhang, Ranscombe, Coutts (DRS 2026), khảo sát 55 sinh viên thiết kế; tác giả gọi là nghịch lý giữa fidelity và flexibility. Đây là khảo sát tự báo cáo, cỡ mẫu nhỏ
-  - Sketch thô còn mở: Buxton mô tả sketch là nhanh, nhiều, mơ hồ và ít chi tiết; mình trích lại qua một bài tổng quan về model sketching (2023), chưa đọc sách gốc `[to confirm]`
+  1. Dễ bám vào hình AI đưa ra: Wadinambiarachchi và cộng sự (CHI 2024, 60 người). Một thí nghiệm, một dạng nhiệm vụ, các nghiên cứu khác chưa thống nhất
+  2. Hình hoàn chỉnh khó sửa: Zhang, Ranscombe, Coutts (DRS 2026), khảo sát 55 sinh viên thiết kế; tác giả gọi là nghịch lý giữa fidelity và flexibility. Đây là khảo sát tự báo cáo, cỡ mẫu nhỏ
+  3. Sketch thô còn mở: Buxton mô tả sketch là nhanh, nhiều, mơ hồ và ít chi tiết; mình trích lại qua một bài tổng quan về model sketching (2023), chưa đọc sách gốc `[to confirm]`
   - Suy luận của chương trình, chưa phải kết quả nghiên cứu: ở giai đoạn chọn hướng, sketch đi trước, AI dựng sau
   - Khoảng 3 phút cho slide này
 
@@ -440,9 +440,9 @@ last_synced: 2026-11-27
 
   > Slide trước nói vì sao chúng ta vẫn sketch. Slide này nói chuyện sau đó: đưa sketch cho AI thì chuyện gì xảy ra.
 
-  - Mô hình khó đọc sketch thô: Sketch2Code (Li, Zhang, Yang, 2024), benchmark cho 10 mô hình thị giác biến sketch thành trang web. Đây là preprint, chưa qua bình duyệt
-  - Chuyên gia UX thích AI hỏi lại: trong nghiên cứu với chuyên gia UI/UX của cùng bài, họ ưa mô hình hỏi câu làm rõ hơn là chờ nhận phản hồi
-  - Suy ra: đây là suy luận của chương trình, không phải kết quả của bài trên. Nhãn từng thành phần, ghi chú ý đồ và câu "This works because..." là phần AI không phải đoán
+  1. Mô hình khó đọc sketch thô: Sketch2Code (Li, Zhang, Yang, 2024), benchmark cho 10 mô hình thị giác biến sketch thành trang web. Đây là preprint, chưa qua bình duyệt
+  2. Chuyên gia UX thích AI hỏi lại: trong nghiên cứu với chuyên gia UI/UX của cùng bài, họ ưa mô hình hỏi câu làm rõ hơn là chờ nhận phản hồi
+  3. Suy ra: đây là suy luận của chương trình, không phải kết quả của bài trên. Nhãn từng thành phần, ghi chú ý đồ và câu "This works because..." là phần AI không phải đoán
   - Cách đưa sketch cho AI cụ thể trong khoá này sẽ bổ sung sau `[to confirm]`
   - Khoảng 2 phút cho slide này
 
@@ -488,9 +488,9 @@ last_synced: 2026-11-27
   > Slide trước nói sketch vẫn có giá trị. Slide này cho thấy một team thật làm thế nào khi AI dựng được rất nhanh.
 
   - Đây là bài tự thuật của một designer trong team Adobe Firefly, chưa phải nghiên cứu độc lập; nguồn: Adobe Design. Chúng ta dùng nó như một ví dụ
-  - Sketch vài màn chính: chỉ sketch những màn quan trọng, khoảng 20 phút đến một giờ, rồi dựng phần còn lại trực tiếp
-  - Dựng và xin feedback liên tục: một product manager, ba engineer và một designer dựng trong codebase thật; hai tính năng lên production trong tám ngày làm việc
-  - Lộ ra điều mockup tĩnh không thấy: thời gian, chuyển động, phản hồi, trạng thái; cộng tác với engineer tăng lên
+  1. Sketch vài màn chính: chỉ sketch những màn quan trọng, khoảng 20 phút đến một giờ, rồi dựng phần còn lại trực tiếp
+  2. Dựng và xin feedback liên tục: một product manager, ba engineer và một designer dựng trong codebase thật; hai tính năng lên production trong tám ngày làm việc
+  3. Lộ ra điều mockup tĩnh không thấy: thời gian, chuyển động, phản hồi, trạng thái; cộng tác với engineer tăng lên
   - Tác giả nói nền tảng của nghề không đổi, và còn câu hỏi mở về nhịp làm việc và khi nào quy trình truyền thống vẫn tốt hơn
   - Phần dựng prototype nằm ở buổi 5. Khoảng 2 phút cho slide này
 

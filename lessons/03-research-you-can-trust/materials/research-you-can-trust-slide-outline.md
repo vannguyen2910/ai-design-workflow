@@ -280,10 +280,10 @@ last_synced: 2026-11-28
 - Speaker notes:
   - Slide trước cho thấy transcript thành evidence note trông thế nào. Slide này trả lời: chúng ta viết note từ transcript của mình ra sao?
   - Bốn bước:
-    - Chọn: đọc transcript và chọn một quan sát mà participant làm hoặc nói. Mỗi quan sát là một note
-    - Đặt tiêu đề: viết điều participant làm hoặc nói, trung tính, chưa có nguyên nhân, đánh giá hay giải pháp. “P1 could not find where to cancel”, không phải “The cancel button is hidden”. Vì ở Lesson 3 AI tổng hợp từ các note này: nếu tiêu đề đã chứa kết luận của chúng ta thì AI đọc lại kết luận thay vì dữ liệu
-    - Chép quote: một đến ba quote, giữ nguyên lời người nói, kể cả câu dở dang, kèm tên transcript và số lượt, ví dụ (I01, turn 06). Không tóm tắt, không sửa chính tả
-    - Gắn mã và tag: mã outcome trong Scope của chúng ta cộng số thứ tự, ví dụ RET-02. Đã đặt mã thì không đổi và không dùng lại, để insight đã trích vẫn trỏ đúng note. Tag chỉ lấy trong bộ cố định tags.md, ví dụ order/cancel; chưa có tag phù hợp thì chúng ta quyết định có thêm vào bộ hay không
+    1. Chọn: đọc transcript và chọn một quan sát mà participant làm hoặc nói. Mỗi quan sát là một note
+    2. Đặt tiêu đề: viết điều participant làm hoặc nói, trung tính, chưa có nguyên nhân, đánh giá hay giải pháp. “P1 could not find where to cancel”, không phải “The cancel button is hidden”. Vì ở Lesson 3 AI tổng hợp từ các note này: nếu tiêu đề đã chứa kết luận của chúng ta thì AI đọc lại kết luận thay vì dữ liệu
+    3. Chép quote: một đến ba quote, giữ nguyên lời người nói, kể cả câu dở dang, kèm tên transcript và số lượt, ví dụ (I01, turn 06). Không tóm tắt, không sửa chính tả
+    4. Gắn mã và tag: mã outcome trong Scope của chúng ta cộng số thứ tự, ví dụ RET-02. Đã đặt mã thì không đổi và không dùng lại, để insight đã trích vẫn trỏ đúng note. Tag chỉ lấy trong bộ cố định tags.md, ví dụ order/cancel; chưa có tag phù hợp thì chúng ta quyết định có thêm vào bộ hay không
   - Các note của một buổi phỏng vấn nằm chung một file,
   - ví dụ I01.md. Hai buổi phỏng vấn cho khoảng 8 đến 20 note là đủ.
   - Chúng ta có thể nhờ AI soạn nháp, nhưng phải đọc lại tiêu đề và so từng quote với transcript, vì AI hay diễn giải lại lời người nói.
@@ -1143,9 +1143,9 @@ last_synced: 2026-11-28
 - Speaker notes:
   - Slide trước nói AI giúp gì ở từng bước. Slide này trả lời: nếu đã có insight, dựng journey map theo quy trình nào.
   - Ba bước chính, gom từ sáu bước của các nguồn practitioner (NN/g, Smaply và vài nguồn khác):
-    - Chúng ta chuẩn bị: chốt phạm vi (journey nào, actor nào, map phục vụ quyết định nào), đưa dữ liệu đã có (research cũ, support ticket, analytics), tự liệt kê các giai đoạn
-    - AI soạn nháp: gom dữ liệu thành evidence notes có mã như bước ingest ở Lesson 2, đề xuất bước còn thiếu và nhóm thành giai đoạn, rồi điền mục tiêu, hành động, touchpoint, pain point, cảm xúc từ insight, mỗi ô kèm insight ID
-    - Chúng ta kiểm tra: ô không có dữ liệu ghi assumption, không coi là finding (làm ở practice: nhờ AI liệt kê ô thiếu insight và đề xuất câu hỏi phỏng vấn); team review chọn chỗ cần research thêm; khi ổn mới vẽ thành hình để showcase
+    1. Chúng ta chuẩn bị: chốt phạm vi (journey nào, actor nào, map phục vụ quyết định nào), đưa dữ liệu đã có (research cũ, support ticket, analytics), tự liệt kê các giai đoạn
+    2. AI soạn nháp: gom dữ liệu thành evidence notes có mã như bước ingest ở Lesson 2, đề xuất bước còn thiếu và nhóm thành giai đoạn, rồi điền mục tiêu, hành động, touchpoint, pain point, cảm xúc từ insight, mỗi ô kèm insight ID
+    3. Chúng ta kiểm tra: ô không có dữ liệu ghi assumption, không coi là finding (làm ở practice: nhờ AI liệt kê ô thiếu insight và đề xuất câu hỏi phỏng vấn); team review chọn chỗ cần research thêm; khi ổn mới vẽ thành hình để showcase
   - Bản nháp này giống một proto-journey: low-fi, ghi lại giả định của team. Nhiều nguồn nói map chỉ dựa dữ liệu nội bộ thì yếu hơn, nên cần kiểm lại với người dùng thật. Chúng ta mới chỉ đọc phần tóm tắt của các nguồn, chưa có nghiên cứu đo journey map do AI dựng.
   - Định dạng bản nháp: file md hoặc bảng đều được, miễn mỗi ô có insight ID hoặc ghi assumption. Khoá dùng md vì script kiểm ID đọc được; nếu làm bằng bảng thì chuyển về dạng “dòng | insight ID” trước khi chạy script
 
@@ -1966,9 +1966,9 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Đường cảm xúc là hàng dễ đọc sai nhất vì nó trông như một số đo. Chúng ta đọc nó qua ba việc.
-    - Tìm đáy: đó là nơi trải nghiệm tiêu cực dồn lại nhiều nhất. Ở Delivery App, đó là bước huỷ hoặc sửa đơn (IN-02): RET-02 không tìm thấy chỗ huỷ, và RET-06 muốn biết hạn chót trước khi bị tính tiền.
-    - Hỏi điều gì xảy ra trước đáy: map cho thấy chỗ đau xảy ra ở đâu và sau điều gì, không chỉ là một danh sách pain point rời rạc.
-    - Đối chiếu với insight: mỗi điểm trên đường cần insight ID; điểm nào không có thì ghi assumption.
+    1. Tìm đáy: đó là nơi trải nghiệm tiêu cực dồn lại nhiều nhất. Ở Delivery App, đó là bước huỷ hoặc sửa đơn (IN-02): RET-02 không tìm thấy chỗ huỷ, và RET-06 muốn biết hạn chót trước khi bị tính tiền.
+    2. Hỏi điều gì xảy ra trước đáy: map cho thấy chỗ đau xảy ra ở đâu và sau điều gì, không chỉ là một danh sách pain point rời rạc.
+    3. Đối chiếu với insight: mỗi điểm trên đường cần insight ID; điểm nào không có thì ghi assumption.
   - Một bản đồ có thể trông đầy đủ ngay cả khi các bước là bịa, nên chúng ta phải kiểm tra từng điểm.
 
   > Đường cảm xúc của journey chúng ta đang vẽ thấp nhất ở giai đoạn nào, và insight nào nằm ở đó?
@@ -2173,10 +2173,10 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Slide này gom lại cả buổi: AI chạy xuyên bốn bước, nhưng mỗi bước vẫn có một việc chúng ta phải tự làm.
-  - Insight là đầu vào đã kiểm tra, có ID. Từ đây, mỗi đầu ra của AI là một file markdown, mỗi dòng mang insight ID.
-    - Persona: AI gom theme và soạn dòng, chúng ta đối chiếu với insight ID.
-    - Journey map: AI đề xuất bước còn thiếu và điền ô từ insight; ô nào không có insight thì chúng ta ghi assumption.
-    - Opportunity: AI viết lại sticky thành nhu cầu, còn chúng ta chạy test ba giải pháp rồi chọn.
+  - 1. Insight: là đầu vào đã kiểm tra, có ID. Từ đây, mỗi đầu ra của AI là một file markdown, mỗi dòng mang insight ID.
+    2. Persona: AI gom theme và soạn dòng, chúng ta đối chiếu với insight ID.
+    3. Journey map: AI đề xuất bước còn thiếu và điền ô từ insight; ô nào không có insight thì chúng ta ghi assumption.
+    4. Opportunity: AI viết lại sticky thành nhu cầu, còn chúng ta chạy test ba giải pháp rồi chọn.
   - Phần đóng gói thành agent nằm ở Appendix. Tiếp theo là Q&A.
 - 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
 

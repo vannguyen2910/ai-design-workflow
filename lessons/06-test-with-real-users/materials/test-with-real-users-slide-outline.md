@@ -52,11 +52,11 @@ last_synced: 2026-11-27
 
   > Buổi này có năm phần. Mình đi từ UX Audit cùng AI đến lúc đưa kết quả lên hub cho stakeholder xem.
 
-  - 01: Mình làm UX Audit cùng AI, dựa trên bốn bộ tiêu chí, mỗi bộ là một file markdown.
-  - 02: Với accessibility, mình dùng một checklist, kiểm ba lượt, và bàn xem khi nào nên tin kết quả của AI.
-  - 03: Usability test với người thật, từ test plan đến lúc có recording.
-  - 04: Mình gộp kết quả test vào một audit report, chốt severity, làm việc với dev rồi chia sẻ trên hub.
-  - 05: Cuối buổi là handoff UX foundation và nhìn lại cả khoá.
+  1. Mình làm UX Audit cùng AI, dựa trên bốn bộ tiêu chí, mỗi bộ là một file markdown.
+  2. Với accessibility, mình dùng một checklist, kiểm ba lượt, và bàn xem khi nào nên tin kết quả của AI.
+  3. Usability test với người thật, từ test plan đến lúc có recording.
+  4. Mình gộp kết quả test vào một audit report, chốt severity, làm việc với dev rồi chia sẻ trên hub.
+  5. Cuối buổi là handoff UX foundation và nhìn lại cả khoá.
 
   > Bạn đã có ai để mời test chưa?
 - 🎨 Visual hint: TYPOGRAPHIC. Năm dòng đánh số lớn.
@@ -653,10 +653,10 @@ last_synced: 2026-11-27
 
   > Mỗi lượt sau tốn công hơn lượt trước một chút, nhưng chính lượt sau mới cho mình thấy vấn đề thật.
 
-  - Lượt 1: công cụ tự động chạy trên HTML của prototype. AI coding tool chạy giúp bạn.
-  - Lượt 2: đưa AI HTML của prototype, accessibility-rules.md và requirement của flow. Prompt ngắn: trả lời từng dòng, chỗ nào không chắc thì ghi unknown.
+  1. công cụ tự động chạy trên HTML của prototype. AI coding tool chạy giúp bạn.
+  2. đưa AI HTML của prototype, accessibility-rules.md và requirement của flow. Prompt ngắn: trả lời từng dòng, chỗ nào không chắc thì ghi unknown.
   - AI trả pass, fail, unknown hoặc cần người. Mỗi fail có evidence là đoạn code và thành một finding có ID. Bạn mở đúng đoạn code đó để kiểm; dòng pass mà không dẫn được code thì nên nghi ngờ.
-  - Lượt 3: bạn bấm Tab qua flow, nghe thử bằng screen reader và làm các dòng “cần người”. Dòng nào chưa kiểm thì ghi vào audit report là accessibility còn hở.
+  3. bạn bấm Tab qua flow, nghe thử bằng screen reader và làm các dòng “cần người”. Dòng nào chưa kiểm thì ghi vào audit report là accessibility còn hở.
   - Kết quả chạy thử của chương trình nằm ở slide “AI audit tốt đến đâu”. Bài Audit Hunt nằm trong Appendix.
   - Khoảng 3 phút cho slide này
 
@@ -1489,9 +1489,9 @@ last_synced: 2026-11-27
 
   > Ba metric chính:
 
-  - Task success: hoàn thành không cần trợ giúp, mục tiêu 80% trở lên mỗi task, dưới 60% là ưu tiên thiết kế lại
-  - Time on task: không đặt mục tiêu, so tương đối và gắn cờ giá trị cao hơn hai lần median
-  - SUS: 68 trở lên là trên trung bình, dùng để kiểm sức khoẻ chung, không phải ngưỡng đạt
+  1. Task success: hoàn thành không cần trợ giúp, mục tiêu 80% trở lên mỗi task, dưới 60% là ưu tiên thiết kế lại
+  2. Time on task: không đặt mục tiêu, so tương đối và gắn cờ giá trị cao hơn hai lần median
+  3. SUS: 68 trở lên là trên trung bình, dùng để kiểm sức khoẻ chung, không phải ngưỡng đạt
 
   > Dự án ghi thẳng baseline là chưa có và mục tiêu chưa được PO xác nhận. Ghi rõ điều chưa biết tốt hơn là giả vờ có chuẩn.
 

@@ -113,10 +113,10 @@ last_synced: 2026-11-27
   > Cách làm quen thuộc: chụp màn hình hiện tại, thêm yêu cầu từ BA và yêu cầu thiết kế, rồi đưa hết cho AI tạo feature mới. AI tự tạo những chi tiết nhỏ như combo nền hay component không khớp với hệ thống, và bạn phải đưa thêm thông tin để sửa cho khớp. Đây là tình huống của một học viên, kể lại trong buổi mentoring.
 
   - Giả sử bạn dựng ba màn của một delivery app: giỏ hàng, chọn thời gian giao, thanh toán, mỗi màn một prompt riêng. Màn một và màn hai thường ổn. Màn ba có thể đã đổi thanh điều hướng và màu nút.
-  - Vấn đề một: mọi thứ lệch dần, nút ở màn một hơi khác nút ở màn ba. Cách sửa là mọi màn dùng chung bố cục.
-  - Vấn đề hai: AI quên hết, mỗi yêu cầu bắt đầu lại từ đầu. Cách sửa là một pattern viết sẵn, đọc lại ở mỗi prompt.
-  - Vấn đề ba: trạng thái rỗng, đang tải, lỗi bị quên đến khi người dùng gặp. Component inventory ghi mọi trạng thái từ đầu.
-  - Vấn đề bốn: mỗi lần prompt lại, AI xử lý lại phần đi trước, nên làm lại tốn thời gian và tiền. Ít phải suy lại thì ít phải thử lại.
+  1. mọi thứ lệch dần, nút ở màn một hơi khác nút ở màn ba. Cách sửa là mọi màn dùng chung bố cục.
+  2. AI quên hết, mỗi yêu cầu bắt đầu lại từ đầu. Cách sửa là một pattern viết sẵn, đọc lại ở mỗi prompt.
+  3. trạng thái rỗng, đang tải, lỗi bị quên đến khi người dùng gặp. Component inventory ghi mọi trạng thái từ đầu.
+  4. mỗi lần prompt lại, AI xử lý lại phần đi trước, nên làm lại tốn thời gian và tiền. Ít phải suy lại thì ít phải thử lại.
   - Vấn đề hai và bốn cùng một gốc: AI không có context cố định, nên cùng một cách sửa giải quyết cả hai. Đây là quan sát từ thực hành của chương trình, không phải kết quả đo.
   - Cả bốn vấn đề quy về một gốc: AI không có gì cố định để bám.
 
@@ -151,9 +151,9 @@ last_synced: 2026-11-27
 
   > Với delivery app, thay vì dựng màn giỏ hàng rồi màn thanh toán từ đầu, bạn định nghĩa hệ thống một lần. Ba màn sau đó là ba cách sắp xếp những thứ đã có.
 
-  - Ý một: tư duy hệ thống. Hệ thống đi trước, màn hình đi sau.
-  - Ý hai: pattern first. Design system là đầu vào của prototype, không phải đầu ra của việc thiết kế. Design Pattern là tên chung cho bộ token, component, template và shell.
-  - Ý ba: AI-assisted. AI lắp ráp, còn bạn định nghĩa hệ thống, đặt ràng buộc và review từng màn. Học viên giữ các quyết định này, nên không phải AI-generated.
+  1. tư duy hệ thống. Hệ thống đi trước, màn hình đi sau.
+  2. pattern first. Design system là đầu vào của prototype, không phải đầu ra của việc thiết kế. Design Pattern là tên chung cho bộ token, component, template và shell.
+  3. AI-assisted. AI lắp ráp, còn bạn định nghĩa hệ thống, đặt ràng buộc và review từng màn. Học viên giữ các quyết định này, nên không phải AI-generated.
   - Cách nghĩ của lập trình: định nghĩa một mẫu một lần, dùng lại nhiều lần và chỉ tuỳ chỉnh phần khác biệt.
   - Hệ thống là đầu vào của prototype, không phải đầu ra.
 
