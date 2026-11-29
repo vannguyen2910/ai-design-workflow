@@ -109,6 +109,30 @@ Không có chuẩn, AI đối chiếu công việc với "điều nghe hợp lý
 | UX principles | 3 đến 5 principle riêng của sản phẩm (2.2) | Bạn viết |
 | Business principles | Ràng buộc và ưu tiên của business mà thiết kế không được vi phạm: mission, brand value, compliance, KPI, guardrail | Từ business hoặc PRD; không tiếp cận được business thì lấy từ PRD và thông tin công khai, ghi **assumed** |
 
+**Tham khảo từ nguyên tắc của các công ty lớn.** Hai bảng dưới là các theme chung mà nhiều công ty công bố. Bạn không chép lại. Dùng chúng để thấy một principle tốt trông thế nào, rồi viết bản của project mình. Cột "Với AI" cho biết AI dùng theme đó để làm gì khi bạn đưa nó vào làm tiêu chí.
+
+Design themes (phần UX principles):
+
+| Theme | Ý nghĩa | Với AI |
+|---|---|---|
+| Clear and simple | Người dùng hiểu màn hình cho họ làm gì, không phải đọc thừa | Dùng làm tiêu chí để AI chỉ ra màn hình thừa chữ, thừa bước |
+| Focused | Mỗi màn hình có một việc chính | AI kiểm màn hình có nhiều việc ngang nhau không và gợi ý bỏ phần phụ |
+| Consistent | Cùng một hành động thì trông và hoạt động giống nhau | AI so với pattern đã có và đánh dấu chỗ khác |
+| Inclusive | Nhiều kiểu người dùng khác nhau đều dùng được | AI thêm các trường hợp ít gặp về ngôn ngữ, thiết bị, khả năng |
+| Trustworthy | Sản phẩm nói đúng, giữ an toàn dữ liệu, làm đúng điều đã hứa | AI chỉ ra chỗ nói quá, thiếu thông tin, hoặc đòi dữ liệu không cần |
+
+Business themes (phần business principles):
+
+| Theme | Ý nghĩa | Với AI |
+|---|---|---|
+| Start with the customer | Đi từ vấn đề của khách hàng | AI bắt đầu từ vấn đề của khách và nêu nguồn |
+| Do less, do it well | Cải thiện cái đang có trước khi nghĩ thêm problem hay solution mới | AI chỉ ra scope quá rộng và chỗ đang hỏng |
+| Fast but reversible | Quyết định có thể đảo ngược được làm nhanh, không chờ đủ dữ liệu | AI phân loại quyết định đảo ngược được hay không |
+| Data informs, judgment decides | Dữ liệu cho thông tin, người quyết định | AI đưa bằng chứng, nói rõ chỗ thiếu dữ liệu, không tự chốt; chỗ chưa có nguồn thì ghi "chưa có nguồn" |
+| High quality bar | Có mức chất lượng tối thiểu rõ ràng | Dùng làm tiêu chí để kiểm bản AI soạn; chưa đạt thì đánh dấu, không đưa vào hub |
+
+Giới hạn của hai bảng: các theme lấy từ trang công bố công khai, chưa kiểm xem công ty còn dùng hôm nay không. Google dùng bộ "Ten things we know to be true" bản cũ. Apple lấy từ bài tổng hợp, và từ iOS 26 Apple dùng Hierarchy, Harmony, Consistency. Cột "Với AI" là suy luận của khoá, chưa được đo.
+
 ### 2.2 Product UX principles
 
 | | |
