@@ -4,7 +4,7 @@ Khoá AI Design Workflow của Winnie: lesson, slide outline, practice (trong `l
 
 ## Viết và sửa tiếng Việt
 
-Mọi chữ tiếng Việt trong repo này (lesson, slide outline, practice, và chữ trên slide hoặc speaker notes trong deck) đi qua skill **`vi-edit`** của plugin `vietnamese-writing@winnie-skills`. Plugin được khai báo trong `.claude/settings.json`, nên Winnie không cần gửi folder skill.
+Mọi chữ tiếng Việt trong repo này (lesson, slide outline, practice, và chữ trên slide hoặc speaker notes trong deck) đi qua skill **`vi-edit`** của plugin `vietnamese-writing@skills`. Plugin được khai báo trong `.claude/settings.json`, nên Winnie không cần gửi folder skill.
 
 - Khi được nhờ viết, sửa, "chỉnh văn phong", "nghe kỳ", "nghe như dịch" bằng tiếng Việt: gọi `vi-edit` trước khi sửa bất cứ gì. Không tự chọn vài skill rời.
 - Không dùng `vietnamese-copy-polish` cho nội dung dạy học. Skill đó chỉ dành cho copy marketing và bài đăng mạng xã hội.
