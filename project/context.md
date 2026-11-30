@@ -1,5 +1,5 @@
 ---
-title: "Tài liệu nền: Chia tiền nhóm đi chơi"
+title: "Project context: Chia tiền nhóm đi chơi"
 description: Những điều bạn nên biết về đề tài trước khi bắt đầu phỏng vấn và thiết kế
 ---
 
