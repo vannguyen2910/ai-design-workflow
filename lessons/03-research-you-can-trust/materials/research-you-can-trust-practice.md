@@ -33,7 +33,7 @@ Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi 
 
 Cách làm và cách sắp xếp file là do bạn chọn.
 
-### 1. Evidence notes và insight notes (Homework)
+### 1. Synthesis (Homework)
 
 - Viết evidence note từ transcript sạch. Mỗi note có ID và quote nguyên văn.
 - Kiểm quote của từng note bằng chương trình.

@@ -1787,10 +1787,8 @@ last_synced: 2026-11-28
 - Kicker: Practice
 - Title: Từ transcript *đến design challenge*
 - On-slide:
-  - Card 1, Evidence notes và insight notes (Homework):
-    - Viết evidence notes từ transcript sạch
-    - Kiểm quote của từng note bằng chương trình
-    - Viết insight notes từ evidence notes đã kiểm
+  - Card 1, Synthesis (Homework):
+    - Synthesis các insight thành insight notes
   - Card 2, Persona, journey map, opportunity map (In class):
     - Build persona
     - Build journey map
@@ -1804,7 +1802,7 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Hôm nay chúng ta đã đi từ transcript đến insight, rồi đến ba đầu ra. Bạn chạy đúng chuỗi đó trên transcript của project của bạn. Practice có ba phần: phần A làm ở nhà, phần B và C làm trên lớp.
-    - Phần A, evidence notes và insight notes: đầu vào là transcript sạch từ Practice 2 và bộ nguyên tắc. Bạn viết evidence notes có note ID, kiểm quote bằng chương trình, rồi viết insight notes từ những note đã kiểm. Blind synthesis và Decision, Insight, Challenge là cách bạn đi từ evidence notes đến insight.
+    - Phần A, synthesis: đầu vào là transcript sạch từ Practice 2 và bộ nguyên tắc. Bạn synthesis các insight thành insight notes, mỗi insight note dẫn về evidence note ID. Đây là đầu vào cho journey map và opportunity map ở phần B.
     - Phần B: dựng persona, journey map và opportunity từ insight đã kiểm tra, rồi viết design challenge và ghi trạng thái đồng ý với Product và Business. Mỗi dòng dẫn về insight ID.
     - Phần C: dựng insight hub cho cả team, một trang chứa các insight và opportunity, mở lên là tìm và lọc được.
   - Kết quả là evidence pack và bản đầu problem brief, có design challenge: một trang cho lead, cùng một insight hub cho cả team. Output của các buổi trước là input của chuỗi này: scope và research question cho Decision, giả định để insight xác nhận hoặc bác, UX audit và competitor analysis làm giả thuyết.
