@@ -20,8 +20,8 @@ Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi 
 |---|---|
 | 1. Break the brief | Homework |
 | 2. Chuẩn bị interview | Homework |
-| 3. User interview | In class, khoảng 35 phút |
-| 4. Ingest data | In class, khoảng 20 phút |
+| 3. User interview | In class |
+| 4. Ingest data | In class |
 | Review và tự kiểm | In class |
 
 ## Trước khi bắt đầu
