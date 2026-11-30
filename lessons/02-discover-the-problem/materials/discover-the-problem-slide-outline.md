@@ -1467,15 +1467,11 @@ last_synced: 2026-11-29
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Practice 2 chia thành hai nơi làm: Break the brief và chuẩn bị interview làm ở nhà, phỏng vấn và ingest data làm trên lớp.
-  - Ở nhà, bạn làm hai việc:
-    - Break the brief: bạn bổ sung tài liệu vào context library, thiết lập nguyên tắc, viết scope, liệt kê assumptions và research question, rồi đưa các file lên hub. Bạn có thể chạy bốn cách dùng AI: brief thành vấn đề, phản biện scope, challenge assumption từ tài liệu, và kiểm tra evidence trong hub.
-    - Chuẩn bị interview: bạn nhờ AI soạn research plan và interview script rồi sửa lại. Phỏng vấn cần hẹn lịch và xin consent, vì vậy bạn nên bắt đầu hẹn người ngay hôm nay.
-  - Trên lớp, bạn làm hai việc:
-    - User interview: bạn nào chưa phỏng vấn được thì hai bạn vào một breakout room phỏng vấn lẫn nhau; còn thời gian thì swap sang bạn khác. Bạn cùng lớp chưa chắc là user thật, nên bạn ghi rõ đó là buổi tập và coi insight từ đó là assumption. Bạn nhớ lấy raw transcript.
-    - Ingest data: bạn ẩn danh transcript trước khi đưa cho AI, còn dữ liệu gốc ở lại ngoài vùng AI đọc. Sau đó bạn nhờ AI làm sạch, chạy chương trình kiểm tra bản sạch, sửa lượt không đạt, và đọc lại để tìm thông tin định danh gián tiếp. Cuối cùng, bạn nhờ công cụ AI đóng gói prompt đã chạy đúng thành skill, để dùng cho transcript khác.
-  - Ở buổi practice trên lớp, chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
-  - Phần đi từ transcript sạch đến evidence notes và insight (synthesis) học ở Lesson 3, kể cả viết note, kiểm tra quote và blind synthesis.
+  - Practice 2 có hai chỗ làm. Hai việc đầu bạn làm ở nhà, hai việc sau bạn làm trên lớp.
+  - Ở nhà, bạn làm Break the brief trước: bổ sung tài liệu, đặt nguyên tắc, chốt business question và scope, rồi liệt kê assumption và research question. Sau đó bạn nhờ AI soạn research plan và interview script, rồi sửa lại. Phỏng vấn cần hẹn lịch và xin consent, nên bạn hẹn người ngay hôm nay.
+  - Trên lớp, bạn phỏng vấn trước. Chưa hẹn được user thật thì hai bạn vào breakout room phỏng vấn nhau. Bạn cùng lớp chưa chắc là user thật, nên bạn ghi rõ đó là buổi tập. Nhớ lấy raw transcript.
+  - Rồi đến Ingest data. Bạn ẩn danh transcript trước khi đưa cho AI, nhờ AI làm sạch, chạy chương trình kiểm tra, rồi đóng gói cách làm thành skill.
+  - Từ transcript sạch đến insight là việc của Lesson 3.
 
   > Chúng ta sẽ hẹn phỏng vấn ai, và có hẹn được trong tuần này không?
 - 🎨 Visual hint: FOUR CARDS. Bốn card viền ink cùng cấp, mỗi card một nhãn pill: Homework (viền ink, nền trắng) hoặc In class (nền purple, chữ trắng), gạch đầu dòng chấm purple.
