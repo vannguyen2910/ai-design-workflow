@@ -1,0 +1,58 @@
+{
+  "v": 4,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-11-28T09:00:00Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/AKUoXfs39EcJxMicbz77gd",
+      "copiedAt": "2026-11-28T09:00:00Z",
+      "namespace": "winnie-s-teaching-deck-system",
+      "title": "Winnie's Teaching Deck System",
+      "version": "1795613007-44fb"
+    }
+  ],
+  "faces": {
+    "be-vietnam-pro": {
+      "family": "Be Vietnam Pro",
+      "href": "https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap"
+    },
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+    },
+    "jetbrains-mono": {
+      "family": "JetBrains Mono",
+      "href": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+    },
+    "syne": {
+      "family": "Syne",
+      "src": "project/ds/winnie-s-teaching-deck-system/fonts/Syne-VariableFont_wght.ttf"
+    }
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "output",
+    "agenda",
+    "do-1",
+    "divider-01",
+    "do-2",
+    "divider-03",
+    "review",
+    "divider-04",
+    "self-check",
+    "submit",
+    "end"
+  ],
+  "sections": {
+    "s1": {
+      "description": "Practice session: homework recap, class work, review, self-check and submit",
+      "start": "cover"
+    }
+  },
+  "title": "Practice 1 - Your Design Process with AI"
+}
