@@ -1348,7 +1348,7 @@ last_synced: 2026-11-27
 - Title: Prototype đã audit,\n*test và sửa*
 - On-slide:
   - Card 1, Audit prototype (Homework):
-    - Audit prototype với bốn bộ tiêu chí
+    - Audit prototype với các principles
     - Chạy checklist accessibility cùng AI
   - Card 2, Test, synthesis và report (In class):
     - Test theo cặp trong breakout room
@@ -1356,9 +1356,8 @@ last_synced: 2026-11-27
     - Gộp vào một audit report và chốt severity
   - Card 3, Lưu vào project (In class):
     - Audit report và test plan dưới dạng markdown
-    - Ticket cho dev theo severity
     - Prototype đã sửa đúng layer
-    - Trang Findings và gói handoff lên hub
+    - Review và update Insight Hub
 - Ví dụ: Không cần. Slide giao việc.
 - Câu hỏi hay gặp: None.
 - Speaker notes:

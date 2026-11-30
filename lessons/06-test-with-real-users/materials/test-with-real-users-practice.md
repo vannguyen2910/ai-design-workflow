@@ -37,7 +37,7 @@ Cách làm và format báo cáo là do bạn chọn.
 
 ### 1. Audit prototype (Homework)
 
-- Tự rà prototype trước, rồi audit với bốn bộ tiêu chí.
+- Tự rà prototype trước, rồi audit với các principles của project.
 - Chạy checklist accessibility cùng AI. Phần nào cần người kiểm thì bạn tự làm.
 
 ### 2. Test, synthesis và report (In class)
@@ -50,9 +50,8 @@ Cách làm và format báo cáo là do bạn chọn.
 ### 3. Lưu vào project (In class)
 
 - Lưu audit report và test plan dưới dạng markdown.
-- Viết ticket cho dev theo severity.
 - Sửa prototype ở layer rộng nhất mà lỗi còn đúng.
-- Đưa trang Findings và gói handoff lên hub.
+- Review và update Insight Hub.
 
 ## Ví dụ tham khảo
 

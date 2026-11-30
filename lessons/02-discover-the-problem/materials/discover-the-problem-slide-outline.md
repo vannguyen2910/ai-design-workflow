@@ -1463,7 +1463,7 @@ last_synced: 2026-11-29
   - Break the brief (Homework): bổ sung tài liệu vào context library; thiết lập principles; quyết định business question và scope; liệt kê assumptions và research questions
   - Chuẩn bị interview (Homework): dùng AI chuẩn bị research plan và interview script; interview user
   - User interview (In class): tiếp tục interview user; capture raw transcripts
-  - Ingest data (In class): làm sạch transcript với AI; đóng gói kỹ năng thành skill
+  - Ingest data (In class): làm sạch transcript với AI; đóng gói các kỹ năng tiềm năng thành skill
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:

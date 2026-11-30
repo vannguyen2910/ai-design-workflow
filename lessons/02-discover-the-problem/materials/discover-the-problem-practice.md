@@ -59,7 +59,7 @@ Cách làm và cách sắp xếp file là do bạn chọn.
 ### 4. Ingest data (In class)
 
 - Làm sạch transcript với AI, rồi bạn so với bản gốc đã ẩn danh. Giữ mã transcript và số lượt, vì Lesson 3 trích quote theo số lượt.
-- Khi cách làm đã chạy ổn, đóng gói nó thành skill.
+- Khi cách làm đã chạy ổn, đóng gói các kỹ năng tiềm năng thành skill.
 
 ## Ví dụ tham khảo
 

@@ -38,17 +38,17 @@ Cách dựng và cách làm việc với AI là do bạn chọn.
 
 - Có một bộ design system trong Figma.
 - Chọn một flow muốn develop, vừa đủ để một người đi hết trong một lượt.
-- Design flow đó bằng Figma, với nội dung thật.
+- Dựng concept design cho flow đó bằng Figma hoặc AI-generated, tối đa 5 màn, với nội dung thật.
 
-### 2. Rules, design system và template (Homework)
+### 2. Build one view (Homework)
 
-- Build design system, rồi dựng shell và template.
+- Build design system bằng code, rồi dựng shell và template.
 - Experience pattern là phần tuỳ chọn.
-- Viết rules file từ bản mẫu, bằng lời của bạn.
+- Viết rules file từ bản mẫu, bằng lời của bạn. Phần này tuỳ chọn.
 
 Design system sai thì mọi màn sau sai theo, nên bạn kiểm trên browser trước khi dựng tiếp.
 
-### 3. Prototype (In class)
+### 3. Build prototype (In class)
 
 - Dựng journey prototype và tự bấm thử từng màn, ở hai độ rộng và bằng bàn phím.
 - Lỗi lặp ở nhiều màn thì sửa ở token, component, shell hoặc template.

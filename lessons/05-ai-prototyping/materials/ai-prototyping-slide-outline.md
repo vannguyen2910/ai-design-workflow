@@ -1198,13 +1198,13 @@ last_synced: 2026-11-27
   - Chuẩn bị (Homework)
   - Có một bộ design system trong Figma
   - Chọn một flow muốn develop
-  - Design flow bằng Figma
-  - Rules, design system và template (Homework)
-  - Build design system
+  - Dựng concept design bằng Figma hoặc AI-generated (tối đa 5 màn)
+  - Build one view (Homework)
+  - Build design system bằng code
   - Dựng shell và template
   - Experience pattern (tuỳ chọn)
-  - Viết rules file từ bản mẫu
-  - Prototype (In class)
+  - Viết rules file (tuỳ chọn)
+  - Build prototype (In class)
   - Dựng journey prototype
   - Đóng gói skill và quy trình tiềm năng
   - Publish prototype lên GitHub
