@@ -755,6 +755,7 @@ last_synced: 2026-11-29
 ---
 
 ### NUMBERED · Cách dùng AI 2: challenge the scope
+- Trạng thái deck: slide này đang bị ẩn trong deck (ghi nhận 2026-11-30). Giữ trong outline cho tới khi xác nhận ẩn tạm hay bỏ hẳn `[to confirm]`
 - Kicker: Cách dùng AI 2
 - Title: Phản biện\n*scope*
 - On-slide:
