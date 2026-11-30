@@ -39,7 +39,7 @@ Cách làm và cách sắp xếp file là do bạn chọn.
 - Làm blind synthesis trên note của bạn: một lần không nêu hypothesis, một lần có nêu, rồi so.
 - Chạy **Decision, Insight, Challenge**. Quyết định do bạn viết. Giữ ý kiến trái chiều cùng trang với insight, và ghi điều dữ liệu không cho biết.
 
-### 2. Persona, journey map, opportunity (In class)
+### 2. Persona, journey map, opportunity map (In class)
 
 - Cùng AI dựng persona, journey map và opportunity từ insight đã kiểm tra.
 - Opportunity là khó khăn hoặc nhu cầu của người dùng, chưa phải tính năng.

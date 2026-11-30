@@ -1791,9 +1791,10 @@ last_synced: 2026-11-28
     - Viết evidence notes từ transcript sạch
     - Blind synthesis trên note của bạn
     - Chạy Decision, Insight, Challenge
-  - Card 2, Persona, journey map, opportunity (In class):
-    - Cùng AI dựng từ insight đã kiểm tra
-    - Mỗi dòng dẫn về insight ID
+  - Card 2, Persona, journey map, opportunity map (In class):
+    - Build persona
+    - Build journey map
+    - Build opportunity map
     - Viết design challenge, ghi trạng thái đồng ý
   - Card 3, Build Insight Hub (In class):
     - Một hub cho cả team: insight và opportunity
