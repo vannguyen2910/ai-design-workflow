@@ -10,7 +10,7 @@ duration: "90 min"
 date: 2026-10-28
 draft: true
 slides: "https://claude.ai/artifact/XeNWGZiasHHRgF1Sai5bak"
-practice_slides: "https://claude.ai/artifact/9qm8965u1eBUnNNr435bBF"
+practice_slides: "https://claude.ai/artifact/WXz6yTMvjSHV3pT8jx3WLW"
 previous-session: "Explore Ideas (Lesson 4 và Practice 4)"
 next-session: "Practice 5: Build prototype main flow"
 ---

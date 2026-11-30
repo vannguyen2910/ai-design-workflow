@@ -4,7 +4,7 @@ type: practice
 program: ai-design-workflow
 duration: "about 3 hours at home, then an in-class session"
 date: 2026-11-04
-slides: "https://claude.ai/artifact/6kBJYDnTNxFaUuiro1wbjq"
+slides: "https://claude.ai/artifact/2zoZFXBkwpb1DKTnGJvWnU"
 draft: true
 lesson_file: "explore-ideas-lesson.md"
 ---

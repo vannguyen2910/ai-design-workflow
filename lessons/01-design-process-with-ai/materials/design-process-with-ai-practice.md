@@ -5,7 +5,7 @@ type: practice
 program: ai-design-workflow
 lesson: design-process-with-ai
 duration: "Khoảng 4 giờ (ước lượng, chưa đo)"
-slides: "https://claude.ai/artifact/5SC1E1L3s1UUdxaYhzT5Lk"
+slides: "https://claude.ai/artifact/AdnDHENVQKxefsyHDLbjus"
 draft: true
 ---
 

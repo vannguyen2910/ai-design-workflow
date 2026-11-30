@@ -10,7 +10,7 @@ duration: "100 min"
 date: 2026-11-04
 draft: true
 slides: "https://claude.ai/artifact/4w6AdUVyfeuq8A3RJeMV18"
-practice_slides: "https://claude.ai/artifact/6kBJYDnTNxFaUuiro1wbjq"
+practice_slides: "https://claude.ai/artifact/2zoZFXBkwpb1DKTnGJvWnU"
 previous-session: "Turn Research into Insights You Can Trust"
 next-session: "AI Prototyping"
 ---

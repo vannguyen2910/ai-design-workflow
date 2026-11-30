@@ -5,7 +5,7 @@ type: practice
 program: ai-design-workflow
 lesson: test-with-real-users
 duration: "Một ngày, làm ở nhà rồi tiếp tục trên lớp"
-slides: "https://claude.ai/artifact/EuUQ9DySEAhnyPpvh3js7Y"
+slides: "https://claude.ai/artifact/JP7ZHchipQZvPpbCJ5ASdz"
 draft: true
 ---
 

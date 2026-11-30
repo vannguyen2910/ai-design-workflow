@@ -10,7 +10,7 @@ duration: "90 min"
 date: 2026-10-30
 draft: true
 slides: "https://claude.ai/artifact/4AFDgey1QNAkFuXdiRGvvu"
-practice_slides: "https://claude.ai/artifact/Xwdn4JPo2SAuuwqtcXcVJV"
+practice_slides: "https://claude.ai/artifact/1YqHKZFxW2hzqxwhzRPap1"
 previous-session: "Discover the Problem"
 next-session: "Frame the Problem Worth Solving"
 ---

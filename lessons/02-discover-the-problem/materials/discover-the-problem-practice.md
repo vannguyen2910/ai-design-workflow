@@ -4,7 +4,7 @@ summary: "Break the brief, phỏng vấn user và làm sạch transcript với A
 type: practice
 program: ai-design-workflow
 lesson: discover-the-problem
-slides: "https://claude.ai/artifact/CCrmo6w5h3njaKtmN3Vzhh"
+slides: "https://claude.ai/artifact/JTUcHD6X2rccouLmAYjZ1Z"
 draft: true
 ---
 
