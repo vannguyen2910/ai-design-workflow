@@ -42,9 +42,9 @@ Cách dựng và cách làm việc với AI là do bạn chọn.
 
 ### 2. Rules, design system và template (Homework)
 
-- Viết rules file từ bản mẫu, bằng lời của bạn.
 - Build design system, rồi dựng shell và template.
 - Experience pattern là phần tuỳ chọn.
+- Viết rules file từ bản mẫu, bằng lời của bạn.
 
 Design system sai thì mọi màn sau sai theo, nên bạn kiểm trên browser trước khi dựng tiếp.
 

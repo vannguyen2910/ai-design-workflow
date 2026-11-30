@@ -1200,10 +1200,10 @@ last_synced: 2026-11-27
   - Chọn một flow muốn develop
   - Design flow bằng Figma
   - Rules, design system và template (Homework)
-  - Viết rules file từ bản mẫu
   - Build design system
   - Dựng shell và template
   - Experience pattern (tuỳ chọn)
+  - Viết rules file từ bản mẫu
   - Prototype (In class)
   - Dựng journey prototype
   - Package rules và skills (tuỳ chọn)
