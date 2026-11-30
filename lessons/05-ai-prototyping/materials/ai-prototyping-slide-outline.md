@@ -1195,25 +1195,25 @@ last_synced: 2026-11-27
 - Kicker: Practice
 - Title: Build the prototype
 - On-slide:
-  - Chuẩn bị
+  - Chuẩn bị (Homework)
   - Có một bộ design system trong Figma
   - Chọn một flow muốn develop
-  - Design flow bằng Figma
-  - Rules, design system và template
-  - Viết rules file từ bản mẫu
-  - Build design system
+  - Dựng concept design bằng Figma hoặc AI-generated (tối đa 5 màn)
+  - Build one view (Homework)
+  - Build design system bằng code
   - Dựng shell và template
   - Experience pattern (tuỳ chọn)
-  - Prototype
+  - Viết rules file (tuỳ chọn)
+  - Build prototype (In class)
   - Dựng journey prototype
-  - Package rules và skills (tuỳ chọn)
+  - Đóng gói skill và quy trình tiềm năng
   - Publish prototype lên GitHub
 - Ví dụ: Không cần.
 - Speaker notes:
 
   > Hôm nay bạn đã có bốn layer và mười quy tắc của rules file. Ở Practice 5, bạn dùng đúng chúng trên flow của chính bạn.
 
-  - Bài không giới hạn một buổi: làm phần đầu ở nhà, tiếp tục trên lớp; mỗi bước có một file lưu lại.
+  - Chuẩn bị, rules, design system và template làm ở nhà; prototype làm trên lớp. Mỗi bước có một file lưu lại.
   - Mang theo: - design system trong Figma (token, component kèm trạng thái) - hướng đã chọn và flow từ tuần 4 - nội dung thật - một AI coding tool đã được công ty cho phép
   - Design system của công ty có thể là tài liệu mật; không chắc thì dùng bản của giảng viên.
   - Hai làn: Figma (bạn tự làm) và AI coding tool (AI dựng, bạn kiểm tra). Check A ở Step 3, Check B ở Step 4, Check C ở Screen plan của Step 6, Check D ở Step 7, Check E ở Step 8; số step của skill prototype khớp với bài này.

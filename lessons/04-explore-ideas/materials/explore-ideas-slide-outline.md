@@ -823,16 +823,15 @@ last_synced: 2026-11-27
 - Kicker: Practice
 - Title: Map có solution,\n*hướng đã chọn*
 - On-slide:
-  - Card 1, Dựng hướng giải pháp:
-    - Thêm solution dưới mỗi opportunity
-    - Vẽ concept sketch cho solution bạn chọn
-    - Dựng user flow từ bảng đã kiểm tra
-    - Thêm process map nếu friction nằm sau màn hình
-  - Card 2, Lưu vào project:
-    - Map có solution vào options.md
-    - Hướng đã chọn và lý do vào direction.md
-    - Bảng và diagram vào user-flow.md
-    - Skill vào Knowledge Hub khi đã chạy hai lần
+  - Card 1, Dựng hướng giải pháp (Homework):
+    - Thêm solution dưới mỗi opportunity map
+    - Vẽ concept sketch cho 2 solution (paper)
+  - Card 2, User flow, process map (In class):
+    - Chọn hướng từ hai concept sketch
+    - Dựng user flow hoặc process map theo solutions đã liệt kê
+  - Card 3, Đóng gói và đưa lên hub (In class):
+    - Package quy trình hay skill nếu cần thiết
+    - Add những outcome của bạn vào Hub
 - Ví dụ: Không cần. Slide giao việc.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -840,12 +839,12 @@ last_synced: 2026-11-27
   > Ở buổi practice, bạn làm trên project của mình: từ map có solution đến một hướng đã chọn và flow của hướng đó.
 
   - Chi tiết từng bước nằm trong practice sheet
-  - Thời lượng khoảng ba giờ ở nhà `[to confirm]`. Ở buổi practice trên lớp, bạn làm tiếp phần chưa xong, chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
+  - Ở nhà: thêm solution dưới mỗi opportunity và vẽ concept sketch cho hai solution trên giấy
+  - Trên lớp: chọn hướng, dựng user flow hoặc process map, rồi đóng gói và đưa outcome lên Hub. Chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
   - Output là đầu vào của buổi 5: hướng đã chọn và flow
-  - Từng bước được bấm giờ để tự đo thời gian
 
   > **Hướng đã chọn và flow của nó là đầu vào của buổi prototype.**
-- 🎨 Visual hint: TWO CARDS. Practice layout cố định: hai card có icon outline, tiêu đề và đúng bốn bullet mỗi card; card 1 là việc cần dựng, card 2 là nơi lưu kết quả.
+- 🎨 Visual hint: THREE CARDS. Ba card có icon outline, nhãn pill Homework hoặc In class, tiêu đề và hai bullet mỗi card.
 
 ---
 

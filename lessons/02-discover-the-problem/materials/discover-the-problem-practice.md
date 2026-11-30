@@ -16,6 +16,14 @@ draft: true
 
 Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi làm tiếp và sửa trên lớp.
 
+| Phần | Làm ở đâu |
+|---|---|
+| 1. Break the brief | Homework |
+| 2. Chuẩn bị interview | Homework |
+| 3. User interview | In class |
+| 4. Ingest data | In class |
+| Review và tự kiểm | In class |
+
 ## Trước khi bắt đầu
 
 - Mang theo project folder và product context từ Practice 1.
@@ -27,26 +35,31 @@ Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi 
 
 Cách làm và cách sắp xếp file là do bạn chọn.
 
-### 1. Break the brief
+### 1. Break the brief (Homework)
 
 - Bổ sung tài liệu vào context library: PRD, research cũ, review, ticket. Chưa có gì thêm thì product context là đủ.
 - Thiết lập principles cho project.
 - Quyết định business question và scope. Câu hỏi không nhắc sẵn một giải pháp.
 - Liệt kê assumption và research question, rồi đưa lên hub. Điều chưa có nguồn thì ghi "chưa có nguồn".
 
-### 2. User interview
+### 2. Chuẩn bị interview (Homework)
 
 - Nhờ AI chuẩn bị research plan và interview script, rồi bạn sửa lại.
-- Phỏng vấn user thật nếu hẹn được. Chưa phỏng vấn thì trên lớp hai bạn vào breakout room, phỏng vấn lẫn nhau. Còn thời gian thì swap sang bạn khác.
+- Interview user thật: hẹn người sớm và bắt đầu phỏng vấn ở nhà, trước buổi practice.
+
+### 3. User interview (In class)
+
+- Tiếp tục interview user và capture raw transcript.
+- Chưa phỏng vấn user thật thì hai bạn vào breakout room, phỏng vấn lẫn nhau. Còn thời gian thì swap sang bạn khác.
 - Xin phép trước khi ghi âm, nói rõ có dùng AI để xử lý transcript.
 - Giữ raw transcript.
 
 > Bạn cùng lớp chưa chắc là user thật. Ghi rõ đó là buổi tập, và coi insight từ đó là assumption.
 
-### 3. Ingest data
+### 4. Ingest data (In class)
 
 - Làm sạch transcript với AI, rồi bạn so với bản gốc đã ẩn danh. Giữ mã transcript và số lượt, vì Lesson 3 trích quote theo số lượt.
-- Khi cách làm đã chạy ổn, đóng gói nó thành skill.
+- Khi cách làm đã chạy ổn, đóng gói các kỹ năng tiềm năng thành skill.
 
 ## Ví dụ tham khảo
 
@@ -73,7 +86,7 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, một phần dữ li�
 - [ ] AI chỉ thấy bản transcript đã ẩn danh.
 - [ ] Skill làm sạch chạy được trên một transcript khác.
 
-## Khi bị kẹt
+## Troubleshooting
 
 - **Không gặp được business:** ghi outcome và metric là "assumed", kèm người cần xác nhận.
 - **Chưa có transcript:** làm thử với [transcript mẫu](../../../assets/starter-files/course-case/transcript-before-clean/I01-before-clean.txt) và ghi rõ đó là dữ liệu mẫu.

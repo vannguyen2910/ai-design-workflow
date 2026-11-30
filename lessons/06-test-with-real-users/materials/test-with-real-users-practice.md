@@ -1,6 +1,6 @@
 ---
 title: "Audit, Test and Fix"
-summary: "Audit prototype cùng AI, test với 3 đến 5 người, sửa đúng layer rồi đưa lên hub."
+summary: "Audit prototype cùng AI, test theo cặp, sửa đúng layer rồi đưa lên hub."
 type: practice
 program: ai-design-workflow
 lesson: test-with-real-users
@@ -17,10 +17,17 @@ draft: true
 
 Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi làm tiếp và sửa trên lớp.
 
+| Phần | Làm ở đâu |
+|---|---|
+| 1. Audit prototype | Homework |
+| 2. Test, synthesis và report | In class |
+| 3. Lưu vào project | In class |
+| Review và tự kiểm | In class |
+
 ## Trước khi bắt đầu
 
 - Mang theo prototype và rules file từ Practice 5, cùng principles từ Practice 2.
-- Mời người test sớm: 3 đến 5 người đúng nhóm người dùng.
+- Mời người đúng nhóm người dùng test sớm nếu hẹn được. Trên lớp bạn test theo cặp với bạn cùng lớp.
 - **Xin phép trước khi ghi hình, và ẩn danh trước khi đưa cho AI.**
 - AI soạn nháp, bạn chốt severity. AI không đóng vai người dùng.
 
@@ -28,19 +35,23 @@ Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi 
 
 Cách làm và format báo cáo là do bạn chọn.
 
-### 1. Kiểm chứng prototype
+### 1. Audit prototype (Homework)
 
-- Tự rà prototype trước, rồi audit với bốn bộ tiêu chí.
+- Tự rà prototype trước, rồi audit với các principles của project.
 - Chạy checklist accessibility cùng AI. Phần nào cần người kiểm thì bạn tự làm.
-- Test với 3 đến 5 người bạn tự tìm. Đưa task, rồi quan sát và không giúp giữa chừng.
+
+### 2. Test, synthesis và report (In class)
+
+- Hai bạn vào breakout room, test prototype của nhau rồi đổi vai: một bạn làm task, một bạn quan sát và không giúp giữa chừng.
+- Xin phép trước khi ghi âm, và ghi rõ trong transcript đây là buổi tập, vì bạn cùng lớp chưa chắc là user thật.
+- Ẩn danh transcript rồi nhờ AI synthesis. Có người đúng nhóm người dùng test ngoài lớp thì gộp thêm vào.
 - Gộp vào một audit report và chốt severity.
 
-### 2. Lưu vào project
+### 3. Lưu vào project (In class)
 
 - Lưu audit report và test plan dưới dạng markdown.
-- Viết ticket cho dev theo severity.
 - Sửa prototype ở layer rộng nhất mà lỗi còn đúng.
-- Đưa trang Findings và gói handoff lên hub.
+- Review và update Insight Hub.
 
 ## Ví dụ tham khảo
 
@@ -64,7 +75,7 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, kết quả test củ
 - [ ] Chỉ có một audit report.
 - [ ] Lỗi được sửa ở layer rộng nhất còn đúng.
 
-## Khi bị kẹt
+## Troubleshooting
 
 - **Không tìm được người đúng nhóm:** mời người quen có thói quen gần giống, và ghi rõ đây là giới hạn của test.
 - **AI audit trả nhiều finding chung chung:** bỏ finding nào không chỉ được màn hình, tiêu chí và evidence.

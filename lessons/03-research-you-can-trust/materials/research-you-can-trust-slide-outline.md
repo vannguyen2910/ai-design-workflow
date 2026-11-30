@@ -1787,30 +1787,29 @@ last_synced: 2026-11-28
 - Kicker: Practice
 - Title: Từ transcript *đến design challenge*
 - On-slide:
-  - Card 1, Synthesis từ evidence notes:
-    - Viết evidence notes từ transcript sạch
-    - Blind synthesis trên note của bạn
-    - Chạy Decision, Insight, Challenge
-  - Card 2, Persona, journey map, opportunity:
-    - Cùng AI dựng từ insight đã kiểm tra
-    - Mỗi dòng dẫn về insight ID
-    - Viết design challenge, ghi trạng thái đồng ý
-  - Card 3, Build Insight Hub:
+  - Card 1, Synthesis (Homework):
+    - Synthesis các insight thành insight notes
+  - Card 2, Persona, journey map, opportunity map (In class):
+    - Build persona
+    - Build journey map
+    - Build opportunity map
+    - Viết design challenge
+  - Card 3, Build Insight Hub (In class):
     - Một hub cho cả team: insight và opportunity
     - Tìm và lọc được
     - Người trong team tự tìm được
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Hôm nay chúng ta đã đi từ transcript đến insight, rồi đến ba đầu ra. Ở nhà, bạn chạy đúng chuỗi đó trên transcript của project của bạn. Practice có ba phần.
-    - Phần A, synthesis: đầu vào là transcript sạch từ Practice 2 và bộ nguyên tắc. Bạn viết evidence notes có note ID, kiểm quote bằng chương trình, chạy blind synthesis, rồi Decision, Insight, Challenge.
+  - Hôm nay chúng ta đã đi từ transcript đến insight, rồi đến ba đầu ra. Bạn chạy đúng chuỗi đó trên transcript của project của bạn. Practice có ba phần: phần A làm ở nhà, phần B và C làm trên lớp.
+    - Phần A, synthesis: đầu vào là transcript sạch từ Practice 2 và bộ nguyên tắc. Bạn synthesis các insight thành insight notes, mỗi insight note dẫn về evidence note ID. Đây là đầu vào cho journey map và opportunity map ở phần B.
     - Phần B: dựng persona, journey map và opportunity từ insight đã kiểm tra, rồi viết design challenge và ghi trạng thái đồng ý với Product và Business. Mỗi dòng dẫn về insight ID.
     - Phần C: dựng insight hub cho cả team, một trang chứa các insight và opportunity, mở lên là tìm và lọc được.
   - Kết quả là evidence pack và bản đầu problem brief, có design challenge: một trang cho lead, cùng một insight hub cho cả team. Output của các buổi trước là input của chuỗi này: scope và research question cho Decision, giả định để insight xác nhận hoặc bác, UX audit và competitor analysis làm giả thuyết.
   - Bạn bấm giờ từng bước; đây là cách designer tự trả lời câu hỏi AI tiết kiệm bao nhiêu thời gian. Ở buổi practice trên lớp, bạn làm tiếp phần chưa xong, chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
 
   > Bạn nào chưa có transcript sạch từ Practice 2?
-- 🎨 Visual hint: THREE CARDS. Ba card cùng cấp viền ink, mỗi card một phần của practice (A, B, C) với các gạch đầu dòng chấm purple.
+- 🎨 Visual hint: THREE CARDS. Ba card cùng cấp viền ink, mỗi card một phần của practice (A, B, C), có nhãn pill Homework hoặc In class và các gạch đầu dòng chấm purple.
 
 ---
 

@@ -16,6 +16,13 @@ draft: true
 
 Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi làm tiếp và sửa trên lớp.
 
+| Phần | Làm ở đâu |
+|---|---|
+| 1. Synthesis từ evidence notes | Homework |
+| 2. Persona, journey map, opportunity | In class |
+| 3. Build Insight Hub | In class |
+| Review và tự kiểm | In class |
+
 ## Trước khi bắt đầu
 
 - Mang theo transcript sạch, scope và research question từ Practice 2.
@@ -26,19 +33,19 @@ Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi 
 
 Cách làm và cách sắp xếp file là do bạn chọn.
 
-### 1. Synthesis từ evidence notes
+### 1. Synthesis (Homework)
 
 - Viết evidence note từ transcript sạch. Mỗi note có ID và quote nguyên văn.
-- Làm blind synthesis trên note của bạn: một lần không nêu hypothesis, một lần có nêu, rồi so.
-- Chạy **Decision, Insight, Challenge**. Quyết định do bạn viết. Giữ ý kiến trái chiều cùng trang với insight, và ghi điều dữ liệu không cho biết.
+- Kiểm quote của từng note bằng chương trình.
+- Viết insight note từ evidence note đã kiểm. Đi từ note đến insight bằng blind synthesis (một lần không nêu hypothesis, một lần có nêu, rồi so) và **Decision, Insight, Challenge**. Quyết định do bạn viết. Giữ ý kiến trái chiều cùng trang với insight, và ghi điều dữ liệu không cho biết.
 
-### 2. Persona, journey map, opportunity
+### 2. Persona, journey map, opportunity map (In class)
 
 - Cùng AI dựng persona, journey map và opportunity từ insight đã kiểm tra.
 - Opportunity là khó khăn hoặc nhu cầu của người dùng, chưa phải tính năng.
 - Viết design challenge và ghi trạng thái đồng ý: "agreed" hoặc "pending".
 
-### 3. Build Insight Hub
+### 3. Build Insight Hub (In class)
 
 - Đưa insight và opportunity vào một hub cho cả team.
 - Hub tìm và lọc được, người trong team tự tìm mà không cần hỏi bạn.
@@ -69,7 +76,7 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, một phần dữ li�
 - [ ] Design challenge không quá rộng, không quá hẹp, không giấu giải pháp, có measure và có trạng thái.
 - [ ] Tắt AI đi, bạn vẫn giải thích được insight.
 
-## Khi bị kẹt
+## Troubleshooting
 
 - **Chưa có transcript:** làm thử với [transcript mẫu](../../../assets/starter-files/course-case/raw/I01.txt) và [bộ insight mẫu](../../../assets/starter-files/course-case/insight-set.md), rồi làm lại với dữ liệu của bạn.
 - **AI trích note ID không tồn tại:** đó là nguồn bịa, bạn bỏ dòng đó.

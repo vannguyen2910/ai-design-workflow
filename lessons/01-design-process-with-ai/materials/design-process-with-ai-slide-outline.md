@@ -1730,11 +1730,11 @@ last_synced: 2026-11-28
 - Kicker: Practice
 - Title: Folder,\n*hub đầu tiên*
 - On-slide:
-  - Dựng project folder
+  - Dựng project folder (Homework)
   - Thiết lập local project folder
   - Thêm product context liên quan
   - Để AI soạn README và AGENTS.md
-  - Push lên Git và bật trang live
+  - Push lên Git và bật trang live (In class)
   - Tạo repository trên Git cho folder
   - Push folder lên repository
   - Set repository live với sharable link
@@ -1742,13 +1742,13 @@ last_synced: 2026-11-28
 - Ví dụ: Sáu bước làm ở nhà: thiết lập local project folder, viết data rules, viết product context, để AI soạn README và AGENTS.md, chạy một instruction, push lên Git và share link trang live.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Practice 1 có hai phần, làm ở nhà, khoảng bốn giờ (ước lượng, chưa đo). Slide này khoảng ba phút rưỡi.
+  - Practice 1 có hai phần: dựng project folder làm ở nhà, push lên Git và bật trang live làm trên lớp.
   - Sáu bước nằm trong practice sheet: thiết lập local project folder, viết data rules, viết product context, để AI soạn README và AGENTS.md, chạy một instruction với file đã lưu, rồi push lên Git, bật trang live và share link cho mentor.
-  - Chúng ta nên làm xong trước buổi practice trên lớp, vì các buổi sau làm trên chính folder này. Đầu ra là một folder đã có context và một link trang live đã gửi cho mentor. Chỉ push và bật trang live khi folder toàn dữ liệu giả; bạn nào làm project thật và không muốn công khai thì báo mentor.
+  - Bạn dựng folder trước buổi practice, vì các buổi sau làm trên chính folder này. Đầu ra ở nhà là một folder đã có context. Trên lớp, bạn push lên Git, bật trang live và gửi link cho mentor. Chỉ push và bật trang live khi folder toàn dữ liệu giả; bạn nào làm project thật và không muốn công khai thì báo mentor.
   - Chưa dán tài liệu thật của project vào công cụ AI trước khi viết data rules. Ai chưa viết xong Activity thì dùng project mẫu để thử.
   - Ở buổi practice trên lớp, bạn làm tiếp phần chưa xong, chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
   - Đây là folder dự án của chúng ta, không phải bài nộp. Nhắc mọi người tạo tài khoản GitHub và cài GitHub Desktop trước nếu chưa có.
-- 🎨 Visual hint: Hai card cạnh nhau, mỗi card có icon, tiêu đề lớn và các dòng bắt đầu bằng chấm tím: "Dựng project folder" và "Push lên Git và bật trang live".
+- 🎨 Visual hint: Hai card cạnh nhau, mỗi card có icon, nhãn pill Homework hoặc In class, tiêu đề lớn và các dòng bắt đầu bằng chấm tím: "Dựng project folder" và "Push lên Git và bật trang live".
 
 ---
 
