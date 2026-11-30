@@ -1462,7 +1462,7 @@ last_synced: 2026-11-29
   - Bốn card, mỗi card có nhãn Homework hoặc In class:
   - Break the brief (Homework): bổ sung tài liệu vào context library; thiết lập principles; quyết định business question và scope; liệt kê assumptions và research questions
   - Chuẩn bị interview (Homework): nhờ AI chuẩn bị research plan và interview script; hẹn user thật nếu hẹn được
-  - User interview (In class): tiếp tục phỏng vấn user; chưa có user thật? vào breakout room, 2 bạn phỏng vấn lẫn nhau; capture raw transcripts
+  - User interview (In class): tiếp tục phỏng vấn user; capture raw transcripts
   - Ingest data (In class): làm sạch transcript với AI; đóng gói kỹ năng thành skill
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
