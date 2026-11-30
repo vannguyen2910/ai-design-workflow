@@ -5,6 +5,7 @@ type: practice
 program: ai-design-workflow
 lesson: ai-prototyping
 duration: "Làm ở nhà, tiếp tục trên lớp"
+slides: "https://claude.ai/artifact/9qm8965u1eBUnNNr435bBF"
 draft: true
 ---
 

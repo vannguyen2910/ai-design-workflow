@@ -4,6 +4,7 @@ summary: "Đi từ evidence notes đến insight, design challenge và Insight H
 type: practice
 program: ai-design-workflow
 lesson: research-you-can-trust
+slides: "https://claude.ai/artifact/Xwdn4JPo2SAuuwqtcXcVJV"
 draft: true
 ---
 
