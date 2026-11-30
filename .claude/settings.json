@@ -1,14 +1,14 @@
 {
   "extraKnownMarketplaces": {
-    "winnie-skills": {
+    "skills": {
       "source": {
         "source": "github",
-        "repo": "vannguyen2910/winnie-skills"
+        "repo": "vannguyen2910/skills"
       }
     }
   },
   "enabledPlugins": {
-    "teaching@winnie-skills": true,
-    "vietnamese-writing@winnie-skills": true
+    "teaching@skills": true,
+    "vietnamese-writing@skills": true
   }
 }

@@ -43,7 +43,7 @@ site/            website Astro dựng từ nội dung lesson
 landing/         trang đăng ký của khoá
 classes/         thông tin từng đợt học (batch-1: about, mentees, playback)
 _archive/        bản nháp, plan và spec đã thay thế
-.claude/         settings của project (plugin teaching và vietnamese-writing từ winnie-skills)
+.claude/         settings của project (plugin teaching và vietnamese-writing từ repo skills)
 
 lessons/<NN>-<slug>/
   materials/     <slug>-lesson.md, <slug>-slide-outline.md, <slug>-practice.md, <slug>-reference.md,
