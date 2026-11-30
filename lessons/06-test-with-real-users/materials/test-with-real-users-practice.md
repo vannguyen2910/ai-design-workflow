@@ -1,6 +1,6 @@
 ---
 title: "Audit, Test and Fix"
-summary: "Audit prototype cùng AI, test với 3 đến 5 người, sửa đúng layer rồi đưa lên hub."
+summary: "Audit prototype cùng AI, test theo cặp, sửa đúng layer rồi đưa lên hub."
 type: practice
 program: ai-design-workflow
 lesson: test-with-real-users
@@ -27,7 +27,7 @@ Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi 
 ## Trước khi bắt đầu
 
 - Mang theo prototype và rules file từ Practice 5, cùng principles từ Practice 2.
-- Mời người test sớm: 3 đến 5 người đúng nhóm người dùng.
+- Mời người đúng nhóm người dùng test sớm nếu hẹn được. Trên lớp bạn test theo cặp với bạn cùng lớp.
 - **Xin phép trước khi ghi hình, và ẩn danh trước khi đưa cho AI.**
 - AI soạn nháp, bạn chốt severity. AI không đóng vai người dùng.
 
@@ -42,7 +42,9 @@ Cách làm và format báo cáo là do bạn chọn.
 
 ### 2. Test, synthesis và report (In class)
 
-- Test với 3 đến 5 người bạn tự tìm. Đưa task, rồi quan sát và không giúp giữa chừng.
+- Hai bạn vào breakout room, test prototype của nhau rồi đổi vai: một bạn làm task, một bạn quan sát và không giúp giữa chừng.
+- Xin phép trước khi ghi âm, và ghi rõ trong transcript đây là buổi tập, vì bạn cùng lớp chưa chắc là user thật.
+- Ẩn danh transcript rồi nhờ AI synthesis. Có người đúng nhóm người dùng test ngoài lớp thì gộp thêm vào.
 - Gộp vào một audit report và chốt severity.
 
 ### 3. Lưu vào project (In class)
