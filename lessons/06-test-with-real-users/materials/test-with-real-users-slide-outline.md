@@ -1347,12 +1347,14 @@ last_synced: 2026-11-27
 - Kicker: Practice
 - Title: Prototype đã audit,\n*test và sửa*
 - On-slide:
-  - Card 1, Kiểm chứng prototype:
+  - Card 1, Audit prototype (Homework):
     - Audit prototype với bốn bộ tiêu chí
     - Chạy checklist accessibility cùng AI
-    - Test với 3 đến 5 người bạn tự tìm
+  - Card 2, Test, synthesis và report (In class):
+    - Test theo cặp trong breakout room
+    - Synthesis transcript cùng AI
     - Gộp vào một audit report và chốt severity
-  - Card 2, Lưu vào project:
+  - Card 3, Lưu vào project (In class):
     - Audit report và test plan dưới dạng markdown
     - Ticket cho dev theo severity
     - Prototype đã sửa đúng layer
@@ -1361,16 +1363,17 @@ last_synced: 2026-11-27
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Ở buổi practice, bạn làm trên chính prototype của mình: audit cùng AI, kiểm accessibility, test với những người bạn tự tìm, rồi gộp thành một báo cáo và đưa lên hub.
+  > Ở buổi practice, bạn làm trên chính prototype của mình: audit cùng AI, kiểm accessibility, test, rồi gộp thành một báo cáo và đưa lên hub.
 
+  - Audit prototype và checklist accessibility làm ở nhà. Test theo cặp, synthesis và lưu vào project làm trên lớp.
   - Chi tiết từng bước nằm trong practice sheet.
   - Mọi thứ bạn làm đều là file markdown, để AI đọc lại được ở bước sau.
-  - Thời lượng là một ngày. Ở buổi practice trên lớp, bạn làm tiếp phần chưa xong, chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
-  - Ba participant là mức tối thiểu, năm participant là mức lý tưởng.
+  - Ở buổi practice trên lớp, chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
+  - Test theo cặp với bạn cùng lớp chưa chắc là user thật; nếu có người đúng nhóm người dùng test ngoài lớp thì gộp thêm. Ba participant là mức tối thiểu, năm participant là mức lý tưởng.
   - Bài tập về nhà dưới 20 phút: liệt kê 3 đến 5 người bạn có thể mời, viết hai câu lọc, ghi một câu hypothesis cần test, và xem project đã có file principle-checks.md và accessibility-rules.md chưa.
 
   > **Tìm participant trước buổi practice.**
-- 🎨 Visual hint: TWO CARDS. Practice layout cố định: hai card có icon outline, tiêu đề và đúng bốn bullet mỗi card; card 1 là việc cần dựng, card 2 là nơi lưu kết quả.
+- 🎨 Visual hint: THREE CARDS. Ba card có icon outline, nhãn pill Homework hoặc In class, tiêu đề và các bullet.
 
 ---
 

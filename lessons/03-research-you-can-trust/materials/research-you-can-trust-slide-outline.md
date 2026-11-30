@@ -1787,22 +1787,22 @@ last_synced: 2026-11-28
 - Kicker: Practice
 - Title: Từ transcript *đến design challenge*
 - On-slide:
-  - Card 1, Synthesis từ evidence notes:
+  - Card 1, Synthesis từ evidence notes (Homework):
     - Viết evidence notes từ transcript sạch
     - Blind synthesis trên note của bạn
     - Chạy Decision, Insight, Challenge
-  - Card 2, Persona, journey map, opportunity:
+  - Card 2, Persona, journey map, opportunity (In class):
     - Cùng AI dựng từ insight đã kiểm tra
     - Mỗi dòng dẫn về insight ID
     - Viết design challenge, ghi trạng thái đồng ý
-  - Card 3, Build Insight Hub:
+  - Card 3, Build Insight Hub (In class):
     - Một hub cho cả team: insight và opportunity
     - Tìm và lọc được
     - Người trong team tự tìm được
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Hôm nay chúng ta đã đi từ transcript đến insight, rồi đến ba đầu ra. Ở nhà, bạn chạy đúng chuỗi đó trên transcript của project của bạn. Practice có ba phần.
+  - Hôm nay chúng ta đã đi từ transcript đến insight, rồi đến ba đầu ra. Bạn chạy đúng chuỗi đó trên transcript của project của bạn. Practice có ba phần: phần A làm ở nhà, phần B và C làm trên lớp.
     - Phần A, synthesis: đầu vào là transcript sạch từ Practice 2 và bộ nguyên tắc. Bạn viết evidence notes có note ID, kiểm quote bằng chương trình, chạy blind synthesis, rồi Decision, Insight, Challenge.
     - Phần B: dựng persona, journey map và opportunity từ insight đã kiểm tra, rồi viết design challenge và ghi trạng thái đồng ý với Product và Business. Mỗi dòng dẫn về insight ID.
     - Phần C: dựng insight hub cho cả team, một trang chứa các insight và opportunity, mở lên là tìm và lọc được.
@@ -1810,7 +1810,7 @@ last_synced: 2026-11-28
   - Bạn bấm giờ từng bước; đây là cách designer tự trả lời câu hỏi AI tiết kiệm bao nhiêu thời gian. Ở buổi practice trên lớp, bạn làm tiếp phần chưa xong, chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
 
   > Bạn nào chưa có transcript sạch từ Practice 2?
-- 🎨 Visual hint: THREE CARDS. Ba card cùng cấp viền ink, mỗi card một phần của practice (A, B, C) với các gạch đầu dòng chấm purple.
+- 🎨 Visual hint: THREE CARDS. Ba card cùng cấp viền ink, mỗi card một phần của practice (A, B, C), có nhãn pill Homework hoặc In class và các gạch đầu dòng chấm purple.
 
 ---
 
