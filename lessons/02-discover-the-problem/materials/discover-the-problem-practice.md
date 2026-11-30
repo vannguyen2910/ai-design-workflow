@@ -45,10 +45,11 @@ Cách làm và cách sắp xếp file là do bạn chọn.
 ### 2. Chuẩn bị interview (Homework)
 
 - Nhờ AI chuẩn bị research plan và interview script, rồi bạn sửa lại.
-- Hẹn user thật nếu hẹn được. Phỏng vấn user thật có thể làm ở nhà, trước buổi practice.
+- Interview user thật: hẹn người sớm và bắt đầu phỏng vấn ở nhà, trước buổi practice.
 
 ### 3. User interview (In class)
 
+- Tiếp tục interview user và capture raw transcript.
 - Chưa phỏng vấn user thật thì hai bạn vào breakout room, phỏng vấn lẫn nhau. Còn thời gian thì swap sang bạn khác.
 - Xin phép trước khi ghi âm, nói rõ có dùng AI để xử lý transcript.
 - Giữ raw transcript.
