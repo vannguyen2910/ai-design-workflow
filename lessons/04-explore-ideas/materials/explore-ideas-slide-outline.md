@@ -680,7 +680,7 @@ last_synced: 2026-11-27
 - On-slide:
   - Bốn lane: Khách, App, Nhà hàng, Shipper
   - Chuyển giao và chờ được đánh dấu
-- Ví dụ: có (ảnh `assets/outcome-examples/user-flow-swimlane.webp` của repo; hoặc slide trên board, `[to confirm]` chọn ảnh)
+- Ví dụ: có (ảnh `examples/outcome-examples/user-flow-swimlane.webp` của repo; hoặc slide trên board, `[to confirm]` chọn ảnh)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 

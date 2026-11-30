@@ -9,10 +9,10 @@ const id = ({ entry }: { entry: string }) =>
 		? 'index'
 		: entry === 'landing/landing-page.md'
 		? 'landing'
-			: entry === 'assets/starter-files/practice-project/project-brief.md'
+			: entry === 'project/brief.md'
 			? 'project/brief'
-			: entry === 'assets/starter-files/practice-project/topic-primer.md'
-			? 'project/topic-primer'
+			: entry === 'project/context.md'
+			? 'project/context'
 		: entry
 				.replace(/^lessons\/\d+-([^/]+)\/materials\/.*-(lesson|practice|reference|overview)\.mdx?$/, 'lessons/$1/$2')
 				.replace(/^classes\/([^/]+)\/playback\/\d+-(.+)\.md$/, 'classes/$1/playback/$2')
@@ -23,7 +23,7 @@ export const collections = {
 	docs: defineCollection({
 		loader: glob({
 			base: '..',
-			pattern: ['introduction.md', 'landing/landing-page.md', 'assets/starter-files/practice-project/project-brief.md', 'assets/starter-files/practice-project/topic-primer.md', 'lessons/*/materials/*-lesson.md', 'lessons/*/materials/*-practice.md', 'lessons/*/materials/*-overview.mdx', 'lessons/*/materials/*-reference.md', 'classes/*/playback/*.md', 'classes/*/generated/**/*.mdx'],
+			pattern: ['introduction.md', 'landing/landing-page.md', 'project/brief.md', 'project/context.md', 'lessons/*/materials/*-lesson.md', 'lessons/*/materials/*-practice.md', 'lessons/*/materials/*-overview.mdx', 'lessons/*/materials/*-reference.md', 'classes/*/playback/*.md', 'classes/*/generated/**/*.mdx'],
 			generateId: id,
 		}),
 		// lessons use `draft: true` to mean work in progress; the site still publishes them

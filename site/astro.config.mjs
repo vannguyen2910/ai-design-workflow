@@ -12,6 +12,8 @@ const classes = listBatches().map((b) => ({ label: b.label, slug: `classes/${b.s
 export default defineConfig({
 	site: 'https://vannguyen2910.github.io',
 	base: '/ai-design-workflow',
+	// the Project context page used to live at /project/topic-primer/
+	redirects: { '/project/topic-primer': '/ai-design-workflow/project/context' },
 	markdown: { remarkPlugins: [remarkLinks] },
 	integrations: [
 		starlight({
@@ -22,8 +24,13 @@ export default defineConfig({
 			sidebar: [
 				{ label: 'Giới thiệu chương trình', slug: 'index' },
 				{ label: 'Lessons', items: lessons },
-					{ label: 'Project brief', slug: 'project/brief' },
-					{ label: 'Tài liệu nền', slug: 'project/topic-primer' },
+				{
+					label: 'Project',
+					items: [
+						{ label: '1. Project brief', slug: 'project/brief' },
+						{ label: '2. Project context', slug: 'project/context' },
+					],
+				},
 				{ label: 'Classes', items: classes },
 			],
 		}),

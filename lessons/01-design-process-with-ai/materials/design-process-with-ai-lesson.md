@@ -402,7 +402,7 @@ Với một số công cụ, bấm like hoặc dislike có thể gửi cả cu�
 
 ## Practice: đề tài chung của khoá
 
-Cả khoá làm practice trên một đề tài chung. Bạn tự chọn người dùng, tình huống và giải pháp, miễn là giải thích được vì sao chọn. Đọc [project brief](../../../assets/starter-files/practice-project/project-brief.md) trước, rồi đến [tài liệu nền](../../../assets/starter-files/practice-project/topic-primer.md). Cần khung folder để tham khảo thì xem [repo template](https://github.com/vannguyen2910/ai-design-workflow-template). Bạn muốn làm trên project thật của mình cũng được; đề tài chung chỉ dùng dữ liệu giả.
+Cả khoá làm practice trên một đề tài chung. Bạn tự chọn người dùng, tình huống và giải pháp, miễn là giải thích được vì sao chọn. Đọc [project brief](../../../project/brief.md) trước, rồi đến [project context](../../../project/context.md). Cần khung folder để tham khảo thì xem [repo template](https://github.com/vannguyen2910/ai-design-workflow-template). Bạn muốn làm trên project thật của mình cũng được; đề tài chung chỉ dùng dữ liệu giả.
 
 ---
 

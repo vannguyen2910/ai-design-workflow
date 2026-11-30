@@ -1805,7 +1805,7 @@ last_synced: 2026-11-28
 - Speaker notes:
   - Bốn tình huống này lấy từ project brief.
   - Bạn không cần giải cả bốn. Chọn một tình huống làm bạn tò mò, và nhớ là phải có người để hỏi.
-  - Trong tài liệu nền còn có những tình huống khó hơn, như có người đến muộn hoặc nợ chéo nhiều vòng.
+  - Trong project context còn có những tình huống khó hơn, như có người đến muộn hoặc nợ chéo nhiều vòng.
   - Chọn rồi vẫn đổi được. Phỏng vấn người thật ở Lesson 2 xong, bạn xem lại.
   - Câu hỏi cho lớp: Trong bốn tình huống, bạn đã từng gặp tình huống nào?
 - 🎨 Visual hint: Bốn card trắng ngang hàng, mỗi card một line-art (taxi dưới trăng, hai đĩa ăn, hai người chuyển tiền, ổ khoá). Mỗi click hiện một card.
@@ -1819,7 +1819,7 @@ last_synced: 2026-11-28
 - On-slide:
   - [Project brief](https://vannguyen2910.github.io/ai-design-workflow/project/brief/)
   - Đọc đề bài và xem mỗi tuần làm gì
-  - [Topic primer](https://vannguyen2910.github.io/ai-design-workflow/project/topic-primer/)
+  - [Project context](https://vannguyen2910.github.io/ai-design-workflow/project/context/)
   - Hiểu bối cảnh và lấy câu hỏi để đi research
   - [Project folder template](https://github.com/vannguyen2910/ai-design-workflow-template)
   - Dùng luôn hoặc sửa theo cách của bạn
@@ -1828,7 +1828,7 @@ last_synced: 2026-11-28
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Bạn mở project brief trước, rồi đọc tài liệu nền.
+  - Bạn mở project brief trước, rồi đọc project context.
   - Tên trên slide là link, bạn bấm vào là mở.
   - Tuần nào cũng vậy: thứ Năm học lý thuyết, rồi làm practice ở nhà và nộp vào Chủ nhật. Mentor sửa bài và chọn bài để showcase.
   - Tuần này bạn dựng project folder, viết data rules và viết bản nháp đầu tiên về sản phẩm, người dùng, job chính.

@@ -15,7 +15,7 @@ Khi cả nhóm đi chơi chung, mỗi người ứng tiền một ít cho ăn u�
 
 Bạn tự chọn nhóm người dùng và giải pháp. Người dùng có thể là bạn bè, đồng nghiệp hoặc gia đình. Giải pháp có thể là một app, một tính năng, một quy trình hoặc một cách làm khác. Điều bạn cần làm được là giải thích vì sao mình chọn cách đó.
 
-Muốn hiểu thêm về đề tài? Đọc [Tài liệu nền](topic-primer.md): bối cảnh, cách mọi người đang làm, các tình huống khó và câu hỏi nên khám phá.
+Muốn hiểu thêm về đề tài? Đọc [Project context](context.md): bối cảnh, cách mọi người đang làm, các tình huống khó và câu hỏi nên khám phá.
 
 ## Practice flow
 

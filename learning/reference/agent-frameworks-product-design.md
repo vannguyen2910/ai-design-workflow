@@ -10,7 +10,7 @@
 
 ### 1.1 LacAIDes (arXiv v1, 2025)
 
-**Đã đọc toàn văn bản v1** (31 trang, `assets/2510.08326v1.pdf`, ngày 2026-10-23). Bản này **đã bị rút (v2, 2025-12-28, "Withdrawn for further revisions")** và chưa bình duyệt, nên số liệu có thể đổi khi tác giả sửa lại.
+**Đã đọc toàn văn bản v1** (31 trang, `assets/references/2510.08326v1.pdf`, ngày 2026-10-23). Bản này **đã bị rút (v2, 2025-12-28, "Withdrawn for further revisions")** và chưa bình duyệt, nên số liệu có thể đổi khi tác giả sửa lại.
 
 | Mục | Nội dung |
 |---|---|

@@ -8,7 +8,7 @@
 
 **Tech Stack:** Markdown lesson files; Python 3 standard library for the reference script and its `unittest` tests; Slides artifacts edited through the Artifact tool; Vietnamese editing skills (`vi-voice`, `translationese-cleaner-vi`, `style-guide-vi`, `grammar-checker-vi`).
 
-**Spec:** `docs/superpowers/specs/2026-11-16-hub-first-lessons-1-2-design.md` (approved). Read it first; the "Calls made by the author" section settles formats.
+**Spec:** `_archive/docs-superpowers-2026-11-16/specs/2026-11-16-hub-first-lessons-1-2-design.md` (approved). Read it first; the "Calls made by the author" section settles formats.
 
 ## Global Constraints
 
