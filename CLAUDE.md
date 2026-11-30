@@ -18,6 +18,8 @@ Mọi chữ tiếng Việt trong repo này (lesson, slide outline, practice, và
 
 Deck, slide outline và lesson của cùng một buổi phải khớp nhau. Sửa một bên thì sửa hai bên còn lại trong cùng lượt.
 
+Deck practice và file practice `.md` của cùng một buổi cũng phải khớp nhau, nhất là phần nào làm ở nhà và phần nào làm trên lớp. Mỗi mục trong "Việc cần làm" ghi "(ở nhà)" hoặc "(trên lớp)" đúng như deck. Đổi cách chia trên deck thì đổi nhãn trong file practice trong cùng lượt.
+
 ## Git
 
 Chỉ commit hoặc push khi Winnie yêu cầu. Không đưa các file đang sửa dở của Winnie vào commit nếu chưa được nói.
