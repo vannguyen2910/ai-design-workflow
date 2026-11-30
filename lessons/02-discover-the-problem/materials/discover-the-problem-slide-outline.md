@@ -1462,14 +1462,14 @@ last_synced: 2026-11-29
   - Bốn card, mỗi card có nhãn Homework hoặc In class:
   - Break the brief (Homework): bổ sung tài liệu vào context library; thiết lập principles; quyết định business question và scope; liệt kê assumptions và research questions
   - Chuẩn bị interview (Homework): nhờ AI chuẩn bị research plan và interview script; hẹn user thật nếu hẹn được
-  - User interview (In class): chưa interview? vào breakout room, 2 bạn phỏng vấn lẫn nhau; còn thời gian thì swap sang bạn khác, phòng khác; (nhớ lấy raw transcripts)
+  - User interview (In class): tiếp tục phỏng vấn user; chưa có user thật? vào breakout room, 2 bạn phỏng vấn lẫn nhau; capture raw transcripts
   - Ingest data (In class): làm sạch transcript với AI; đóng gói kỹ năng thành skill
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Practice 2 có hai chỗ làm. Hai việc đầu bạn làm ở nhà, hai việc sau bạn làm trên lớp.
   - Ở nhà, bạn làm Break the brief trước: bổ sung tài liệu, đặt nguyên tắc, chốt business question và scope, rồi liệt kê assumption và research question. Sau đó bạn nhờ AI soạn research plan và interview script, rồi sửa lại. Phỏng vấn cần hẹn lịch và xin consent, nên bạn hẹn người ngay hôm nay.
-  - Trên lớp, bạn phỏng vấn trước. Chưa hẹn được user thật thì hai bạn vào breakout room phỏng vấn nhau. Bạn cùng lớp chưa chắc là user thật, nên bạn ghi rõ đó là buổi tập. Nhớ lấy raw transcript.
+  - Trên lớp, bạn tiếp tục phỏng vấn user. Chưa có user thật thì hai bạn vào breakout room phỏng vấn nhau, còn thời gian thì swap sang bạn khác. Bạn cùng lớp chưa chắc là user thật, nên bạn ghi rõ đó là buổi tập. Nhớ capture raw transcript.
   - Rồi đến Ingest data. Bạn ẩn danh transcript trước khi đưa cho AI, nhờ AI làm sạch, chạy chương trình kiểm tra, rồi đóng gói cách làm thành skill.
   - Từ transcript sạch đến insight là việc của Lesson 3.
 
