@@ -33,11 +33,11 @@ Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi 
 
 Cách làm và cách sắp xếp file là do bạn chọn.
 
-### 1. Synthesis từ evidence notes (Homework)
+### 1. Evidence notes và insight notes (Homework)
 
 - Viết evidence note từ transcript sạch. Mỗi note có ID và quote nguyên văn.
-- Làm blind synthesis trên note của bạn: một lần không nêu hypothesis, một lần có nêu, rồi so.
-- Chạy **Decision, Insight, Challenge**. Quyết định do bạn viết. Giữ ý kiến trái chiều cùng trang với insight, và ghi điều dữ liệu không cho biết.
+- Kiểm quote của từng note bằng chương trình.
+- Viết insight note từ evidence note đã kiểm. Đi từ note đến insight bằng blind synthesis (một lần không nêu hypothesis, một lần có nêu, rồi so) và **Decision, Insight, Challenge**. Quyết định do bạn viết. Giữ ý kiến trái chiều cùng trang với insight, và ghi điều dữ liệu không cho biết.
 
 ### 2. Persona, journey map, opportunity map (In class)
 
