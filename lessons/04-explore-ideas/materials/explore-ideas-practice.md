@@ -73,7 +73,7 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, một phần dữ li�
 - [ ] User flow hoặc process map khớp với solution đã liệt kê.
 - [ ] Outcome nằm trong hub, không rải rác trong chat.
 
-## Khi bị kẹt
+## Troubleshooting
 
 - **Chưa có opportunity map:** làm thử với [project Delivery App](../../../assets/starter-files/course-case/case-card.md).
 - **Bí ý tưởng:** nhờ AI chỉ ra assumption chung của các solution, rồi đề xuất hướng đi ngược lại.

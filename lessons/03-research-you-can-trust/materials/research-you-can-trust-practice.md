@@ -76,7 +76,7 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, một phần dữ li�
 - [ ] Design challenge không quá rộng, không quá hẹp, không giấu giải pháp, có measure và có trạng thái.
 - [ ] Tắt AI đi, bạn vẫn giải thích được insight.
 
-## Khi bị kẹt
+## Troubleshooting
 
 - **Chưa có transcript:** làm thử với [transcript mẫu](../../../assets/starter-files/course-case/raw/I01.txt) và [bộ insight mẫu](../../../assets/starter-files/course-case/insight-set.md), rồi làm lại với dữ liệu của bạn.
 - **AI trích note ID không tồn tại:** đó là nguồn bịa, bạn bỏ dòng đó.

@@ -73,7 +73,7 @@ Cách sắp xếp folder và cách làm việc với AI là do bạn chọn.
 - [ ] Trang live mở được trên browser và chỉ có dữ liệu giả.
 - [ ] Mở chat mới, đưa folder vào, AI nói đúng về project.
 
-## Khi bị kẹt
+## Troubleshooting
 
 - **Chưa biết viết gì ở product context:** viết điều bạn đang biết và đánh dấu chỗ đang đoán. Lesson 2 sẽ giúp bạn kiểm lại.
 - **Trang live báo 404:** đợi vài phút, rồi kiểm lại **Settings → Pages**.

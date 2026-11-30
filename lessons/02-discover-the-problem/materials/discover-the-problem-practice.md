@@ -86,7 +86,7 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, một phần dữ li�
 - [ ] AI chỉ thấy bản transcript đã ẩn danh.
 - [ ] Skill làm sạch chạy được trên một transcript khác.
 
-## Khi bị kẹt
+## Troubleshooting
 
 - **Không gặp được business:** ghi outcome và metric là "assumed", kèm người cần xác nhận.
 - **Chưa có transcript:** làm thử với [transcript mẫu](../../../assets/starter-files/course-case/transcript-before-clean/I01-before-clean.txt) và ghi rõ đó là dữ liệu mẫu.

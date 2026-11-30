@@ -75,7 +75,7 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, kết quả test củ
 - [ ] Chỉ có một audit report.
 - [ ] Lỗi được sửa ở layer rộng nhất còn đúng.
 
-## Khi bị kẹt
+## Troubleshooting
 
 - **Không tìm được người đúng nhóm:** mời người quen có thói quen gần giống, và ghi rõ đây là giới hạn của test.
 - **AI audit trả nhiều finding chung chung:** bỏ finding nào không chỉ được màn hình, tiêu chí và evidence.

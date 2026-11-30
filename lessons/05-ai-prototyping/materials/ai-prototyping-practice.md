@@ -79,7 +79,7 @@ Dùng, đổi hoặc bỏ.
 - [ ] Bạn đã dùng từng màn ở hai độ rộng và bằng bàn phím.
 - [ ] Prototype trên GitHub chỉ có dữ liệu giả.
 
-## Khi bị kẹt
+## Troubleshooting
 
 - **Design system trong Figma còn thiếu component:** bổ sung trong Figma trước, đừng để AI tự bịa.
 - **AI tự thêm điều hướng hoặc màu mới:** đưa lại rules file và chỉ đúng quy tắc bị phá.
