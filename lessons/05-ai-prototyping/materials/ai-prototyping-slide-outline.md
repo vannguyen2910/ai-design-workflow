@@ -1206,7 +1206,7 @@ last_synced: 2026-11-27
   - Viết rules file từ bản mẫu
   - Prototype (In class)
   - Dựng journey prototype
-  - Package rules và skills (tuỳ chọn)
+  - Đóng gói skill và quy trình tiềm năng
   - Publish prototype lên GitHub
 - Ví dụ: Không cần.
 - Speaker notes:

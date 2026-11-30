@@ -52,7 +52,7 @@ Design system sai thì mọi màn sau sai theo, nên bạn kiểm trên browser 
 
 - Dựng journey prototype và tự bấm thử từng màn, ở hai độ rộng và bằng bàn phím.
 - Lỗi lặp ở nhiều màn thì sửa ở token, component, shell hoặc template.
-- Đóng gói rules và skill là phần tuỳ chọn.
+- Đóng gói skill và quy trình tiềm năng.
 - Publish prototype lên GitHub, rồi share link trong chat.
 
 > Trang public thì ai có link cũng mở được. Trước khi push, bạn đọc lại danh sách file.
