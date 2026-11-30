@@ -16,13 +16,13 @@ draft: true
 
 Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi làm tiếp và sửa trên lớp.
 
-| Phần | Khi nào làm |
+| Phần | Làm ở đâu |
 |---|---|
-| 1. Break the brief | Ở nhà |
-| 2. Chuẩn bị interview | Ở nhà |
-| 3. User interview | Trên lớp, khoảng 35 phút |
-| 4. Ingest data | Trên lớp, khoảng 20 phút |
-| Review và tự kiểm | Trên lớp |
+| 1. Break the brief | Homework |
+| 2. Chuẩn bị interview | Homework |
+| 3. User interview | In class, khoảng 35 phút |
+| 4. Ingest data | In class, khoảng 20 phút |
+| Review và tự kiểm | In class |
 
 ## Trước khi bắt đầu
 
@@ -35,19 +35,19 @@ Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi 
 
 Cách làm và cách sắp xếp file là do bạn chọn.
 
-### 1. Break the brief (ở nhà)
+### 1. Break the brief (Homework)
 
 - Bổ sung tài liệu vào context library: PRD, research cũ, review, ticket. Chưa có gì thêm thì product context là đủ.
 - Thiết lập principles cho project.
 - Quyết định business question và scope. Câu hỏi không nhắc sẵn một giải pháp.
 - Liệt kê assumption và research question, rồi đưa lên hub. Điều chưa có nguồn thì ghi "chưa có nguồn".
 
-### 2. Chuẩn bị interview (ở nhà)
+### 2. Chuẩn bị interview (Homework)
 
 - Nhờ AI chuẩn bị research plan và interview script, rồi bạn sửa lại.
 - Hẹn user thật nếu hẹn được. Phỏng vấn user thật có thể làm ở nhà, trước buổi practice.
 
-### 3. User interview (trên lớp)
+### 3. User interview (In class)
 
 - Chưa phỏng vấn user thật thì hai bạn vào breakout room, phỏng vấn lẫn nhau. Còn thời gian thì swap sang bạn khác.
 - Xin phép trước khi ghi âm, nói rõ có dùng AI để xử lý transcript.
@@ -55,7 +55,7 @@ Cách làm và cách sắp xếp file là do bạn chọn.
 
 > Bạn cùng lớp chưa chắc là user thật. Ghi rõ đó là buổi tập, và coi insight từ đó là assumption.
 
-### 4. Ingest data (trên lớp)
+### 4. Ingest data (In class)
 
 - Làm sạch transcript với AI, rồi bạn so với bản gốc đã ẩn danh. Giữ mã transcript và số lượt, vì Lesson 3 trích quote theo số lượt.
 - Khi cách làm đã chạy ổn, đóng gói nó thành skill.
