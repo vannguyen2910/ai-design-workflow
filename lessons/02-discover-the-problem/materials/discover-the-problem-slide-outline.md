@@ -1459,24 +1459,26 @@ last_synced: 2026-11-29
 - Kicker: Practice
 - Title: Understand your users
 - On-slide:
-  - Break the brief: bổ sung tài liệu vào context library; thiết lập principles; quyết định business question và scope; liệt kê assumptions và research questions
-  - User interview: nhờ AI chuẩn bị research plan và interview script; chưa interview? vào breakout room, 2 bạn phỏng vấn lẫn nhau; còn thời gian thì swap sang bạn khác, phòng khác; (nhớ lấy raw transcripts từ user interview)
-  - Ingest data: làm sạch transcript với AI; đóng gói kỹ năng thành skill
+  - Bốn card, mỗi card có nhãn Homework hoặc In class:
+  - Break the brief (Homework): bổ sung tài liệu vào context library; thiết lập principles; quyết định business question và scope; liệt kê assumptions và research questions
+  - Chuẩn bị interview (Homework): nhờ AI chuẩn bị research plan và interview script; hẹn user thật nếu hẹn được
+  - User interview (In class): chưa interview? vào breakout room, 2 bạn phỏng vấn lẫn nhau; còn thời gian thì swap sang bạn khác, phòng khác; (nhớ lấy raw transcripts)
+  - Ingest data (In class): làm sạch transcript với AI; đóng gói kỹ năng thành skill
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Chuỗi việc ở nhà có mười step, từ Step 0 đến Step 9, chia thành ba phần, và mỗi step để lại một output:
-    - Break the brief: ở Step 0, chúng ta bổ sung tài liệu vào context library. Sau đó chúng ta thiết lập nguyên tắc, viết scope, liệt kê assumptions và research question, rồi đưa các file lên hub. Ở Step 2 và 3, chúng ta chạy bốn cách dùng AI: brief thành vấn đề, phản biện scope, challenge assumption từ tài liệu, và kiểm tra evidence trong hub.
-    - Phỏng vấn user thật: chúng ta chuẩn bị research plan và script, phỏng vấn, rồi lấy raw transcript và ẩn danh.
-    - Ingest data (Step 9): chúng ta nhờ AI làm sạch transcript đã ẩn danh, chạy chương trình kiểm tra bản sạch, sửa lượt không đạt, và đọc lại để tìm thông tin định danh gián tiếp. Cuối cùng, chúng ta nhờ công cụ AI đóng gói prompt đã chạy đúng thành skill, để dùng cho transcript khác.
-  - Phỏng vấn cần hẹn lịch và xin consent, vì vậy chúng ta nên bắt đầu hẹn người ngay hôm nay.
-  - Bạn nào chưa phỏng vấn được thì ở buổi practice, hai bạn vào một breakout room phỏng vấn lẫn nhau; còn thời gian thì swap sang bạn khác. Bạn cùng lớp chưa chắc là user thật, nên bạn ghi rõ đó là buổi tập và coi insight từ đó là assumption.
-  - Chúng ta ẩn danh transcript trước khi đưa cho AI, còn dữ liệu gốc ở lại ngoài vùng AI đọc.
-  - Ở buổi practice trên lớp, bạn làm tiếp phần chưa xong, chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
+  - Practice 2 chia thành hai nơi làm: Break the brief và chuẩn bị interview làm ở nhà, phỏng vấn và ingest data làm trên lớp.
+  - Ở nhà, bạn làm hai việc:
+    - Break the brief: bạn bổ sung tài liệu vào context library, thiết lập nguyên tắc, viết scope, liệt kê assumptions và research question, rồi đưa các file lên hub. Bạn có thể chạy bốn cách dùng AI: brief thành vấn đề, phản biện scope, challenge assumption từ tài liệu, và kiểm tra evidence trong hub.
+    - Chuẩn bị interview: bạn nhờ AI soạn research plan và interview script rồi sửa lại. Phỏng vấn cần hẹn lịch và xin consent, vì vậy bạn nên bắt đầu hẹn người ngay hôm nay.
+  - Trên lớp, bạn làm hai việc:
+    - User interview: bạn nào chưa phỏng vấn được thì hai bạn vào một breakout room phỏng vấn lẫn nhau; còn thời gian thì swap sang bạn khác. Bạn cùng lớp chưa chắc là user thật, nên bạn ghi rõ đó là buổi tập và coi insight từ đó là assumption. Bạn nhớ lấy raw transcript.
+    - Ingest data: bạn ẩn danh transcript trước khi đưa cho AI, còn dữ liệu gốc ở lại ngoài vùng AI đọc. Sau đó bạn nhờ AI làm sạch, chạy chương trình kiểm tra bản sạch, sửa lượt không đạt, và đọc lại để tìm thông tin định danh gián tiếp. Cuối cùng, bạn nhờ công cụ AI đóng gói prompt đã chạy đúng thành skill, để dùng cho transcript khác.
+  - Ở buổi practice trên lớp, chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
   - Phần đi từ transcript sạch đến evidence notes và insight (synthesis) học ở Lesson 3, kể cả viết note, kiểm tra quote và blind synthesis.
 
   > Chúng ta sẽ hẹn phỏng vấn ai, và có hẹn được trong tuần này không?
-- 🎨 Visual hint: THREE CARDS. Ba card viền ink cùng cấp, mỗi card một phần của chuỗi việc ở nhà, gạch đầu dòng chấm purple.
+- 🎨 Visual hint: FOUR CARDS. Bốn card viền ink cùng cấp, mỗi card một nhãn pill: Homework (viền ink, nền trắng) hoặc In class (nền purple, chữ trắng), gạch đầu dòng chấm purple.
 
 ---
 
