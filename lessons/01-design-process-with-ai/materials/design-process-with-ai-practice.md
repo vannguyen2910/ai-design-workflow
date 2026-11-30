@@ -17,6 +17,12 @@ draft: true
 
 Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi làm tiếp và sửa trên lớp.
 
+| Phần | Làm ở đâu |
+|---|---|
+| 1. Dựng project folder | Homework |
+| 2. Push lên Git và bật trang live | In class |
+| Review và tự kiểm | In class |
+
 ## Trước khi bắt đầu
 
 - Đọc [project brief](../../../project/brief.md) và [project context](../../../project/context.md).
@@ -27,14 +33,14 @@ Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi 
 
 Cách sắp xếp folder và cách làm việc với AI là do bạn chọn.
 
-### 1. Dựng project folder
+### 1. Dựng project folder (Homework)
 
 - Tạo folder trên máy. Tránh folder đang đồng bộ cloud, vì file dễ hỏng khi AI đang ghi.
 - Viết **data rules** trước tiên: được đưa gì cho AI, không đưa gì.
 - Viết **product context**: ai dùng, trong tình huống nào, bạn muốn giải điều gì. Chỗ chưa biết thì ghi "chưa biết".
 - Cùng AI soạn **README** và **rules cho AI** (ví dụ `AGENTS.md`), thêm skill nếu cần. Bạn đọc lại và sửa trước khi giữ.
 
-### 2. Push lên Git và bật trang live
+### 2. Push lên Git và bật trang live (In class)
 
 - Tạo repository, rồi push folder lên.
 - Bật GitHub Pages và mở link trong cửa sổ ẩn danh.

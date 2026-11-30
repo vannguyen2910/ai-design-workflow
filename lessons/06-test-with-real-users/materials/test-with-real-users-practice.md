@@ -17,6 +17,13 @@ draft: true
 
 Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi làm tiếp và sửa trên lớp.
 
+| Phần | Làm ở đâu |
+|---|---|
+| 1. Audit prototype | Homework |
+| 2. Test, synthesis và report | In class |
+| 3. Lưu vào project | In class |
+| Review và tự kiểm | In class |
+
 ## Trước khi bắt đầu
 
 - Mang theo prototype và rules file từ Practice 5, cùng principles từ Practice 2.
@@ -28,14 +35,17 @@ Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi 
 
 Cách làm và format báo cáo là do bạn chọn.
 
-### 1. Kiểm chứng prototype
+### 1. Audit prototype (Homework)
 
 - Tự rà prototype trước, rồi audit với bốn bộ tiêu chí.
 - Chạy checklist accessibility cùng AI. Phần nào cần người kiểm thì bạn tự làm.
+
+### 2. Test, synthesis và report (In class)
+
 - Test với 3 đến 5 người bạn tự tìm. Đưa task, rồi quan sát và không giúp giữa chừng.
 - Gộp vào một audit report và chốt severity.
 
-### 2. Lưu vào project
+### 3. Lưu vào project (In class)
 
 - Lưu audit report và test plan dưới dạng markdown.
 - Viết ticket cho dev theo severity.

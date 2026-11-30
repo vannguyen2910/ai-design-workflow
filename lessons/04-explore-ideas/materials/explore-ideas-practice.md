@@ -19,6 +19,13 @@ lesson_file: "explore-ideas-lesson.md"
 
 Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi làm tiếp và sửa trên lớp.
 
+| Phần | Làm ở đâu |
+|---|---|
+| 1. Dựng hướng giải pháp | Homework |
+| 2. User flow hoặc process map | In class |
+| 3. Đóng gói và đưa lên hub | In class |
+| Review và tự kiểm | In class |
+
 ## Trước khi bắt đầu
 
 - Mang theo opportunity map và design challenge từ Practice 3.
@@ -29,14 +36,17 @@ Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi 
 
 Cách làm và công cụ là do bạn chọn.
 
-### 1. Dựng hướng giải pháp
+### 1. Dựng hướng giải pháp (Homework)
 
 - Thêm solution dưới mỗi opportunity. Solution không dẫn về opportunity thì ghi là hypothesis.
 - Vẽ concept sketch cho hai solution trên giấy. Hai concept nên khác nhau về assumption.
+
+### 2. User flow hoặc process map (In class)
+
 - Chọn hướng và ghi lý do.
 - Dựng user flow hoặc process map theo solution đã liệt kê. Chỗ chưa biết thì ghi "unknown".
 
-### 2. Đóng gói và đưa lên hub
+### 3. Đóng gói và đưa lên hub (In class)
 
 - Đóng gói quy trình hay skill nếu bạn thấy sẽ dùng lại.
 - Đưa các outcome của bạn vào hub và mở thử từng link.
