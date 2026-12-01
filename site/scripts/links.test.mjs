@@ -1,0 +1,109 @@
+// node --test "site/scripts/*.test.mjs"   (after `npm run build` in site/; skipped when there is no build)
+// Every internal link to a page must resolve under the /ai-design-workflow base.
+import assert from 'node:assert/strict';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
+import { join, relative } from 'node:path';
+import test from 'node:test';
+import { lessonPages, listLessons, ROOT } from './lessons.mjs';
+
+const DIST = join(ROOT, 'site/dist');
+const BASE = '/ai-design-workflow/';
+const skip = existsSync(DIST) ? false : 'no build in site/dist';
+
+const exists = (path) => {
+	const file = join(DIST, path);
+	return existsSync(file) && (statSync(file).isFile() || existsSync(join(file, 'index.html')));
+};
+
+test('lesson routes exist, old and new', { skip }, () => {
+	for (const l of listLessons())
+		for (const [page] of lessonPages(l))
+			assert.ok(exists(`lessons/${l.slug}/${page}/`), `lessons/${l.slug}/${page}/ is missing`);
+	assert.ok(exists('project/topic-primer/'), 'the topic-primer redirect is missing');
+});
+
+test('no broken internal page links', { skip }, () => {
+	// landing pages and brand explorations are hand-written files copied from public/, not part of the learning site
+	const pages = readdirSync(DIST, { recursive: true }).filter((f) => f.endsWith('.html') && !/^(landing-|brand|decks)/.test(f));
+	const broken = new Set();
+	for (const page of pages) {
+		const from = new URL(relative(DIST, join(DIST, page)).replace(/index\.html$/, ''), `https://site.test${BASE}`);
+		for (const [, href] of readFileSync(join(DIST, page), 'utf8').matchAll(/<a\b[^>]*?\shref="([^"]*)"/g)) {
+			const url = new URL(href.replace(/&amp;/g, '&'), from);
+			// shortcut: links to files (lesson assets, starter files) are not checked, the site does not publish them yet;
+			// drop the `.endsWith('/')` filter once it does
+			if (url.host !== 'site.test' || !url.pathname.endsWith('/')) continue;
+			if (!url.pathname.startsWith(BASE) || !exists(decodeURIComponent(url.pathname.slice(BASE.length)))) broken.add(`${page} -> ${href}`);
+		}
+	}
+	assert.deepEqual([...broken], []);
+});
+
+// every page of a lesson shows the lesson's name as its heading, so search needs the page's own name
+test('search results name the lesson page, not only the lesson', { skip }, () => {
+	const html = readFileSync(join(DIST, 'lessons/research-you-can-trust/practice/index.html'), 'utf8');
+	assert.match(html, /data-pagefind-meta="title:Thực hành · Lesson 3"/);
+});
+
+test('the week card starts with learning the theory in class', { skip }, () => {
+	const html = readFileSync(join(DIST, 'lessons/research-you-can-trust/overview/index.html'), 'utf8');
+	assert.match(html, /Học lý thuyết<\/span>\s*<span class="chip inclass[ "]/);
+	assert.doesNotMatch(html, /Trước buổi học/);
+});
+
+test('the preparation page is published and in the sidebar', { skip }, () => {
+	const html = readFileSync(join(DIST, 'preparation/index.html'), 'utf8');
+	for (const name of ['Figma', 'GitHub', 'Claude', 'Codex', 'Cursor']) assert.match(html, new RegExp(name));
+	assert.match(readFileSync(join(DIST, 'index.html'), 'utf8'), /href="\/ai-design-workflow\/preparation\/"/);
+});
+
+test('the intro page shows the program intro deck in the page, without speaker notes, with a button to open it', { skip }, () => {
+	const page = readFileSync(join(DIST, 'index.html'), 'utf8');
+	assert.match(page, /<iframe class="hub-slides" src="\/ai-design-workflow\/decks\/program-intro\/index\.html"/);
+	assert.match(page, /<a href="\/ai-design-workflow\/decks\/program-intro\/index\.html"[^>]*target="_blank"/);
+	assert.doesNotMatch(readFileSync(join(DIST, 'decks/program-intro/index.html'), 'utf8'), /<aside/);
+});
+
+test('lesson 1 theory shows the lesson; the program intro is lesson 0 with theory and slides', { skip }, () => {
+	const lessonPage = readFileSync(join(DIST, 'lessons/design-process-with-ai/lesson/index.html'), 'utf8');
+	assert.match(lessonPage, /<h2 id="1-working-with-ai-core-concepts"/);
+	assert.doesNotMatch(lessonPage, /<h2 id="2-career-directions"/);
+	assert.match(lessonPage, /href="\/ai-design-workflow\/lessons\/program-intro\/lesson\/"[^>]*>(?:\s*<svg[\s\S]*?<\/svg>)?\s*Lesson 0/);
+	const theory = readFileSync(join(DIST, 'lessons/program-intro/lesson/index.html'), 'utf8');
+	assert.match(theory, /<h2 id="2-career-directions"/);
+	assert.equal((theory.match(/<nav class="tabs[^"]*"[\s\S]*?<\/nav>/)[0].match(/<a /g) || []).length, 2);
+	assert.match(readFileSync(join(DIST, 'lessons/program-intro/slides/index.html'), 'utf8'), /<iframe class="hub-slides" src="..\/..\/..\/decks\/program-intro\/index.html"/);
+	assert.ok(!exists('lessons/program-intro/overview/'));
+});
+
+test('lessons have no video tab; a playback has overview, video, slides and notes tabs', { skip }, () => {
+	assert.ok(!exists('lessons/design-process-with-ai/video/'));
+	const playback = 'classes/batch-1/playback/design-process-with-ai';
+	for (const page of ['', 'video/', 'slides/', 'notes/']) {
+		const html = readFileSync(join(DIST, playback, page, 'index.html'), 'utf8');
+		const tabs = html.match(/<nav class="tabs[^"]*"[\s\S]*?<\/nav>/)[0];
+		assert.equal((tabs.match(/<a /g) || []).length, 4, page);
+		assert.match(tabs, new RegExp(`href="/ai-design-workflow/${playback}/${page}" aria-current="page"`), page);
+	}
+});
+
+test('the batch page shows the class facts', { skip }, () => {
+	const html = readFileSync(join(DIST, 'classes/batch-1/index.html'), 'utf8').replace(/<[^>]+>/g, '');
+	for (const fact of ['10/12/2026', 'Thứ Năm, 19:30 đến 21:00', 'Chủ nhật, 14:00 đến 15:30', 'Winnie Nguyễn và Daphne', 'Số học viên: 5']) assert.ok(html.includes(fact), fact);
+	assert.equal(html.match(/Số học viên/g).length, 1);
+});
+
+test('every lesson Slides tab shows its deck in the page, and the deck files carry no speaker notes', { skip }, () => {
+	for (const l of listLessons()) {
+		const page = readFileSync(join(DIST, `lessons/${l.slug}/slides/index.html`), 'utf8');
+		assert.match(page, new RegExp(`<iframe class="hub-slides" src="../../../decks/${l.slug}/index.html"`), l.slug);
+		const deck = readFileSync(join(DIST, `decks/${l.slug}/index.html`), 'utf8');
+		assert.doesNotMatch(deck, /<aside|\/_blob\/|src="project\//, l.slug);
+		for (const [, file] of deck.matchAll(/<img [^>]*?src="([^"]+)"/g)) assert.ok(exists(`decks/${l.slug}/${file}`), `${l.slug}: ${file}`);
+	}
+});
+
+test('the home page has one title, "AI Design Workflow"', { skip }, () => {
+	const titles = [...readFileSync(join(DIST, 'index.html'), 'utf8').matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map((m) => m[1].replace(/<[^>]+>/g, '').trim());
+	assert.deepEqual(titles, ['AI Design Workflow']);
+});

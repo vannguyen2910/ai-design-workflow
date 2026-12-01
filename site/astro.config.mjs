@@ -1,12 +1,12 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
-import { listBatches, listLessons } from './scripts/lessons.mjs';
+import { lessonPages, listBatches, listLessons } from './scripts/lessons.mjs';
 import remarkLinks from './scripts/remark-links.mjs';
 
-// one sidebar entry per lesson folder: lessons/NN-slug/ -> "Lesson N" -> its overview page
-const lessons = listLessons().map((l) => ({ label: `Lesson ${l.num}`, slug: `lessons/${l.slug}/overview` }));
-// one link per batch, newest first; playback and mentees are sections of the batch page, not sidebar entries
+// one entry per lesson (its first page), used for page order; src/components/Sidebar.astro draws the sidebar
+const lessons = listLessons().map((l) => ({ label: `Lesson ${l.num}`, slug: `lessons/${l.slug}/${lessonPages(l)[0][0]}` }));
+// one link per batch, newest first; playback and mentees are sections of the batch page
 const classes = listBatches().map((b) => ({ label: b.label, slug: `classes/${b.slug}` }));
 
 export default defineConfig({
@@ -18,11 +18,18 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'AI Design Workflow',
-			customCss: ['./src/styles/custom.css'],
-				components: { PageTitle: './src/components/PageTitle.astro' },
+			customCss: ['./src/styles/tokens/brand.css', './src/styles/tokens/roles.css', './src/styles/tokens/starlight.css', './src/styles/shell.css', './src/styles/custom.css'],
+				components: {
+					PageTitle: './src/components/PageTitle.astro',
+					Sidebar: './src/components/Sidebar.astro',
+					Header: './src/components/Header.astro',
+					ThemeProvider: './src/components/ThemeProvider.astro',
+					ThemeSelect: './src/components/ThemeSelect.astro',
+				},
 				routeMiddleware: './src/routeData.ts',
 			sidebar: [
 				{ label: 'Giới thiệu chương trình', slug: 'index' },
+				{ label: 'Hướng dẫn chuẩn bị', slug: 'preparation' },
 				{ label: 'Lessons', items: lessons },
 				{
 					label: 'Project',

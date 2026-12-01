@@ -1,0 +1,1461 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lesson 4 - Explore Ideas and Pick a Direction</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+@font-face { font-family: 'Syne'; src: url('Syne-VariableFont_wght.ttf'); }
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; overflow: hidden; background: #F3F3F6; }
+#stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: 0 0; background: #fff; cursor: pointer; font-family: Inter, Arial, sans-serif; }
+.slide[hidden] { display: none; }
+section { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 96px; font-weight: 600; }
+h2 { font-size: 64px; font-weight: 600; }
+h3 { font-size: 44px; font-weight: 600; }
+p, ul, ol, table { font-size: 32px; }
+ul, ol { margin: 0; padding-left: 1.4em; }
+img { display: block; }
+nav { position: fixed; right: 8px; bottom: 8px; display: flex; align-items: center; gap: 4px; padding: 3px; border-radius: 9px; background: #14123Ad9; color: #fff; font: 600 13px/1 system-ui, sans-serif; }
+button { width: 44px; height: 36px; border: 0; border-radius: 7px; background: transparent; color: inherit; font-size: 18px; cursor: pointer; }
+button:disabled { opacity: .35; cursor: default; }
+button:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+</style>
+</head>
+<body>
+<main id="stage">
+<div class="slide">
+<section id="cover" style="background:#FFFFFF;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:0;display:grid;grid-template-columns:1fr 1.1fr">
+<div style="padding:96px;display:flex;flex-direction:column;justify-content:space-between">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.12em;color:#1A1325">2026 · UX Level Up</p>
+<div style="display:flex;flex-direction:column;gap:24px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#3D3552">Develop</p>
+<h1 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:104px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325">Khám phá<br>solution<br><span style="color:#6B3FEE">cùng AI</span></h1>
+<p style="font-size:28px;line-height:1.4;color:#3D3552;width:700px">Từ opportunity đến một hướng giải pháp có căn cứ</p>
+</div>
+<div style="height:1px"></div>
+</div>
+<img src="3733b7ec5614fa2a2fd887026a82aacd.jpg" alt="Product brief, user goals và sơ đồ user flow vẽ tay trên bảng" style="width:1006px;height:1080px;object-fit:cover">
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="agenda" style="background:#FFFFFF;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:grid;grid-template-columns:0.8fr 1fr;gap:96px">
+<div style="display:flex;flex-direction:column;justify-content:center;gap:24px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#1A1325">Agenda</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:72px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325">Nội dung<br><span style="color:#6B3FEE">buổi học</span></h2>
+</div>
+<div style="box-sizing:border-box; position:absolute; left:917px; top:96px; width:907px; height:222px; display:flex;flex-direction:row;align-items:center;gap:40px;border-bottom:2px solid #DDD7E6" data-build-in="rise 1">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:54px;font-weight:700;color:#6B3FEE;width:110px">01</p>
+<p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:44px;font-weight:600;line-height:1.2;color:#1A1325">Từ opportunity đến solution</p>
+</div>
+<div style="box-sizing:border-box; position:absolute; left:917px; top:318px; width:907px; height:222px; display:flex;flex-direction:row;align-items:center;gap:40px;border-bottom:2px solid #DDD7E6" data-build-in="rise 2">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:54px;font-weight:700;color:#6B3FEE;width:110px">02</p>
+<p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:44px;font-weight:600;line-height:1.2;color:#1A1325">Concept sketching</p>
+</div>
+<div style="box-sizing:border-box; position:absolute; left:917px; top:540px; width:907px; height:222px; display:flex;flex-direction:row;align-items:center;gap:40px;border-bottom:2px solid #DDD7E6" data-build-in="rise 3">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:54px;font-weight:700;color:#6B3FEE;width:110px">03</p>
+<p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:44px;font-weight:600;line-height:1.2;color:#1A1325">User flow và process map</p>
+</div>
+<div style="box-sizing:border-box; position:absolute; left:917px; top:762px; width:907px; height:222px; display:flex;flex-direction:row;align-items:center;gap:40px;" data-build-in="rise 4">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:54px;font-weight:700;color:#6B3FEE;width:110px">04</p>
+<p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:44px;font-weight:600;line-height:1.2;color:#1A1325">Package thành skill và agent</p>
+</div>
+
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="ice-breaker" style="display:flex; flex-direction:column; gap:24px; align-items:center; justify-content:center; padding:96px; background:#4a24c4">
+  <svg viewBox="0 0 200 140" width="440" height="308" role="img" aria-label="Hai người đang trò chuyện: một bong bóng có tia sáng, một bong bóng có đường rối" style="width:440px; height:308px" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="50" cy="84" r="16"/><path d="M22 132C22 112 34 104 50 104S78 112 78 132"/>
+    <circle cx="150" cy="84" r="16"/><path d="M122 132C122 112 134 104 150 104S178 112 178 132"/>
+    <path d="M38 8H76A12 12 0 0 1 88 20V40A12 12 0 0 1 76 52H64L52 62V52H38A12 12 0 0 1 26 40V20A12 12 0 0 1 38 8Z"/>
+    <path d="M124 8H162A12 12 0 0 1 174 20V40A12 12 0 0 1 162 52H148V62L136 52H124A12 12 0 0 1 112 40V20A12 12 0 0 1 124 8Z"/>
+    <path stroke="#d9ccff" d="M57 17C58.5 26 61 28.5 70 30C61 31.5 58.5 34 57 43C55.5 34 53 31.5 44 30C53 28.5 55.5 26 57 17Z"/>
+    <path stroke="#d9ccff" d="M124 32L131 24L139 36L147 24L154 36L162 28"/>
+  </svg>
+  <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:119px; font-weight:600; line-height:1.2; letter-spacing:-2.4px; text-align:center; color:#ffffff">Ice Breaker</h2>
+  <p style="width:1300px; font-family:Inter, Arial, sans-serif; font-size:34px; line-height:1.4; text-align:center; color:#ffffff">Kể một lần bạn có sẵn giải pháp trong đầu trước khi hiểu rõ vấn đề.</p>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="divider-01" style="display:flex; flex-direction:column; gap:36px; align-items:center; justify-content:center; padding:96px; background:#f5d028">
+  <p style="position:absolute; top:52px; left:72px; width:700px; font-family:Syne, Arial, sans-serif; font-size:255px; font-weight:800; line-height:1; letter-spacing:-10.2px; color:#1a1325">01</p>
+  <h2 style="max-width:1500px; font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:88px; font-weight:600; line-height:1.2; letter-spacing:-1.8px; text-align:center; color:#1a1325">Từ opportunity<br><span style="color:#4a24c4">đến solution</span></h2>
+  <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1.9px; text-align:center; color:#3d3552">Bạn nghĩ trước, AI mở rộng sau.</p>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="map-extension" style="display:grid; gap:72px; grid-template-columns:0.8fr 1.2fr; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column; gap:40px; justify-content:center">
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Tiếp tục phần bạn đang làm dở</p>
+      <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">Map thêm một tầng <span style="color:#6b3fee">solution</span> cho <span style="color:#6b3fee">Opportunity Map</span></h2>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:16px">
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Chúng ta đã có Goal hoặc Problem và Opportnity</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Lần này sẽ thêm Solution dưới mỗi Opportunity</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Mỗi opportunity vẫn dẫn về insight đã làm</p>
+      </div>
+    </div>
+  </div>
+  <div style="display:flex; flex-direction:column; align-items:center; justify-content:center">
+    <div style="position:relative; width:960px; height:400px; display:flex; flex-direction:column">
+      <div style="position:absolute; top:0; left:100px; width:560px; height:80px; display:flex; flex-direction:row; align-items:center; justify-content:center; background:#1a1325; border:2px solid #1a1325; border-radius:22px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:28px; font-weight:600; line-height:1.2; text-align:center; color:#ffffff">Goal hoặc Problem</p>
+      </div>
+      <div style="position:absolute; top:80px; left:379px; width:2px; height:30px; display:flex; flex-direction:column; background:#1a1325">
+      </div>
+      <div style="position:absolute; top:110px; left:100px; width:560px; height:90px; display:flex; flex-direction:row; align-items:center; justify-content:center; background:#ffffff; border:2px solid #1a1325; border-radius:22px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:28px; font-weight:600; line-height:1.2; text-align:center; color:#1a1325">Opportunity</p>
+      </div>
+      <div style="position:absolute; top:154px; left:660px; width:60px; height:2px; display:flex; flex-direction:column; background:#1a1325">
+      </div>
+      <div style="position:absolute; top:125px; left:720px; width:240px; height:60px; display:flex; flex-direction:row; align-items:center; justify-content:center; background:#ffffff; border:2px dashed #1a1325; border-radius:22px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:24px; font-weight:600; line-height:1.2; text-align:center; color:#1a1325">IN-01 · IN-02</p>
+      </div>
+      <div style="position:absolute; top:200px; left:379px; width:2px; height:45px; display:flex; flex-direction:column; background:#1a1325">
+      </div>
+      <div style="position:absolute; top:245px; left:115px; width:531px; height:2px; display:flex; flex-direction:column; background:#1a1325">
+      </div>
+      <div style="position:absolute; top:245px; left:115px; width:2px; height:45px; display:flex; flex-direction:column; background:#1a1325">
+      </div>
+      <div style="position:absolute; top:245px; left:379px; width:2px; height:45px; display:flex; flex-direction:column; background:#1a1325">
+      </div>
+      <div style="position:absolute; top:245px; left:644px; width:2px; height:45px; display:flex; flex-direction:column; background:#1a1325">
+      </div>
+      <div style="position:absolute; top:290px; left:0; width:230px; height:100px; display:flex; flex-direction:row; align-items:center; justify-content:center; background:#eae0ff; border:2px solid #1a1325; border-radius:22px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:28px; font-weight:600; line-height:1.2; text-align:center; color:#1a1325">Solution</p>
+      </div>
+      <div style="position:absolute; top:290px; left:265px; width:230px; height:100px; display:flex; flex-direction:row; align-items:center; justify-content:center; background:#eae0ff; border:2px solid #1a1325; border-radius:22px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:28px; font-weight:600; line-height:1.2; text-align:center; color:#1a1325">Solution</p>
+      </div>
+      <div style="position:absolute; top:290px; left:530px; width:230px; height:100px; display:flex; flex-direction:row; align-items:center; justify-content:center; background:#eae0ff; border:2px solid #1a1325; border-radius:22px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:28px; font-weight:600; line-height:1.2; text-align:center; color:#1a1325">Solution</p>
+      </div>
+    </div>
+  </div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="friction-statement" style="background:#1a1325;color:#ffffff;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;justify-content:center">
+<div style="display:flex;flex-direction:column;gap:28px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#ffffff">Nối với flow</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:104px;font-weight:600;line-height:1.15;letter-spacing:-0.03em;color:#ffffff">Mỗi friction point là một<br><span style="color:#d9ccff">opportunity tiềm năng</span></h2>
+<p style="font-size:28px;line-height:1.4;color:#ffffff;width:1300px">Mỗi opportunity nên gắn với một bước thật trong flow</p>
+</div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="opp-vs-solution" style="background:#FFFFFF;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#1A1325">So sánh</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:72px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325">Nhu cầu <span style="color:#6B3FEE">hay giải pháp?</span></h2>
+</div>
+<div style="box-sizing:border-box; position:absolute; left:96px; top:330px; width:848px; height:420px; display:flex;flex-direction:column;gap:24px;padding:44px 48px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 1">
+<svg viewBox="0 -960 960 960" width="56" height="56" aria-hidden="true" style="width:56px;height:56px;flex:none"><path d="M353.06-377.31q-93.65 0-159.2-65.37-65.55-65.37-65.55-158.76 0-16.84 2.42-31.78 2.42-14.93 8.12-30.47 2.61-7.62 8.03-11.62 5.43-4 11.85-5.8 6.43-1.81 13.23 0 6.81 1.8 12.42 7.42l112.24 111.46 100.46-96-114.93-115.31q-5.76-5.54-7.5-12.26-1.73-6.73.08-13.27 1.81-6.54 6-11.41 4.19-4.87 11.42-7.98 15.54-5.69 30.04-8.62 14.5-2.92 30.95-2.92 95.36 0 162.11 66.6Q582-696.79 582-601.65q0 26.34-5.58 49.92-5.57 23.58-15.11 46.37l231.38 231.21q23.54 22.82 23.23 55.95-.31 33.12-24.76 56.05-22.84 21.3-54.39 21-31.54-.31-54.46-23.23L449.45-398q-23.53 9.15-47.11 14.92-23.59 5.77-49.28 5.77Zm.17-45.38q25.64 0 53.32-7.81T456-454.31l258.54 258.54q9.54 9.54 23.27 9.54t22.88-9.15q9.54-9.54 9.54-23.27t-9.54-22.89L505-497.23q15.62-21.77 23.62-49.69 8-27.93 8-54.7 0-77.3-60.12-133.92-60.12-56.61-143.04-49.92l107.39 108.61q8.61 8.58 8.11 20.52-.5 11.95-9.11 20.56l-123 117.31q-8.86 8-20.66 8-11.81 0-19.81-8L172.23-622q-4.31 91.62 52.52 145.46 56.83 53.85 128.48 53.85Zm116.23-65.69Z" fill="#1A1325"/></svg>
+<p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:44px;font-weight:600;line-height:1.2;color:#1A1325">Viết nhầm</p>
+<div style="display:flex;flex-direction:row;gap:16px;align-items:flex-start"><div style="height:39px;display:flex;flex-direction:column;justify-content:center"><svg viewBox="0 -960 960 960" width="28" height="28" aria-hidden="true" style="width:28px;height:28px;flex:none"><path d="M480-448 266.92-234.92q-6.69 6.69-15.8 6.88-9.12.19-16.2-6.88-7.07-7.08-7.07-16 0-8.93 7.07-16L448-480 234.92-693.08q-6.69-6.69-6.88-15.8-.19-9.12 6.88-16.2 7.08-7.07 16-7.07 8.93 0 16 7.07L480-512l213.08-213.08q6.69-6.69 15.8-6.88 9.12-.19 16.2 6.88 7.07 7.08 7.07 16 0 8.93-7.07 16L512-480l213.08 213.08q6.69 6.69 6.88 15.8.19 9.12-6.88 16.2-7.08 7.07-16 7.07-8.93 0-16-7.07L480-448Z" fill="#1A1325"/></svg></div><p style="font-size:28px;line-height:1.4;color:#1A1325">Opportunity: thêm banner cảnh báo cut-off</p></div>
+</div>
+<div style="box-sizing:border-box; position:absolute; left:976px; top:330px; width:848px; height:420px; display:flex;flex-direction:column;gap:24px;padding:44px 48px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 2">
+<svg viewBox="0 -960 960 960" width="56" height="56" aria-hidden="true" style="width:56px;height:56px;flex:none"><path d="M506.58-269.97q9.27-9.52 9.27-22.58 0-13.07-9.32-22.53t-22.58-9.46q-13.26 0-22.72 9.51-9.46 9.51-9.46 22.58 0 13.06 9.51 22.53 9.51 9.46 22.77 9.46t22.53-9.51ZM480.33-100q-78.95 0-147.89-29.92-68.95-29.92-120.76-81.71-51.81-51.79-81.75-120.78Q100-401.39 100-480.43q0-78.66 29.92-147.87 29.92-69.21 81.71-120.52 51.79-51.31 120.78-81.25Q401.39-860 480.43-860q78.66 0 147.87 29.92 69.21 29.92 120.52 81.21 51.31 51.29 81.25 120.63Q860-558.9 860-480.33q0 78.95-29.92 147.89-29.92 68.95-81.21 120.57-51.29 51.63-120.63 81.75Q558.9-100 480.33-100Zm.17-45.39q139.19 0 236.65-97.76 97.46-97.77 97.46-237.35 0-139.19-97.27-236.65-97.27-97.46-237.34-97.46-139.08 0-236.85 97.27-97.76 97.27-97.76 237.34 0 139.08 97.76 236.85 97.77 97.76 237.35 97.76ZM480-480Zm2.39-176.92q31.38 0 54.96 19.16 23.57 19.16 23.57 48.84 0 25.15-14.49 44.2-14.49 19.04-33.04 35.8-21.78 18.7-38.05 41.27-16.26 22.57-17.42 50.65-.38 8.69 6.17 13.85 6.56 5.15 15.29 5.15 9.31 0 15.46-6.08 6.14-6.07 7.62-15.38 3.39-20.23 15.62-36.85 12.23-16.61 28.67-30.31 23.25-20.3 39.06-46.08 15.8-25.79 15.8-56.38 0-46.92-34.42-78.3-34.42-31.39-82.03-31.39-33.62 0-64.31 15-30.7 15-50.54 42.46-5.46 7.7-4.74 16.56.73 8.86 7.3 14.19 9.51 6.1 19.05 3.68 9.54-2.43 15.77-11.12 13.52-17.9 32.84-28.41 19.32-10.51 41.86-10.51Z" fill="#1A1325"/></svg>
+<p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:44px;font-weight:600;line-height:1.2;color:#1A1325">Viết đúng</p>
+<div style="display:flex;flex-direction:row;gap:16px;align-items:flex-start"><div style="height:39px;display:flex;flex-direction:column;justify-content:center"><svg viewBox="0 -960 960 960" width="28" height="28" aria-hidden="true" style="width:28px;height:28px;flex:none"><path d="m379.15-323.15 363-363.39q6.7-6.31 16.12-6.5 9.42-.19 16.5 6.69 7.08 6.89 7.08 16.31 0 9.42-7.08 16.12L399.38-278.54q-8.61 8.62-20.23 8.62-11.61 0-20.23-8.62l-174.3-174.31q-6.7-6.69-6.58-16.11.11-9.42 7.19-16.31 7.08-6.88 16.31-6.88 9.23 0 16.31 6.69l161.3 162.31Z" fill="#1A1325"/></svg></div><p style="font-size:28px;line-height:1.4;color:#3D3552">Opportunity: khách chọn ngày giao mà không thấy cut-off đã qua</p></div><div style="display:flex;flex-direction:row;gap:16px;align-items:flex-start"><div style="height:39px;display:flex;flex-direction:column;justify-content:center"><svg viewBox="0 -960 960 960" width="28" height="28" aria-hidden="true" style="width:28px;height:28px;flex:none"><path d="m379.15-323.15 363-363.39q6.7-6.31 16.12-6.5 9.42-.19 16.5 6.69 7.08 6.89 7.08 16.31 0 9.42-7.08 16.12L399.38-278.54q-8.61 8.62-20.23 8.62-11.61 0-20.23-8.62l-174.3-174.31q-6.7-6.69-6.58-16.11.11-9.42 7.19-16.31 7.08-6.88 16.31-6.88 9.23 0 16.31 6.69l161.3 162.31Z" fill="#1A1325"/></svg></div><p style="font-size:28px;line-height:1.4;color:#3D3552">Banner, tooltip hay tin nhắn nhắc là các solution cho opportunity này</p></div>
+</div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="solution-what" style="background:#FFFFFF;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;justify-content:space-between;gap:32px">
+<div style="display:flex;flex-direction:row;justify-content:space-between;align-items:flex-start;gap:48px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#1A1325">Định nghĩa</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:72px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325">Solution<br><span style="color:#6B3FEE">là gì?</span></h2>
+</div>
+<div style="width:460px;height:230px;border:5px solid #1A1325;border-radius:20px;display:flex;flex-direction:row;align-items:center;justify-content:center"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="Bóng đèn" style="width:240px; height:168px; flex:0 0 auto"><g stroke="#1a1325" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M100 14a38 38 0 0 0-22 69c6 5 8 10 8 17h28c0-7 2-12 8-17A38 38 0 0 0 100 14z"/><path d="M86 108h28M90 120h20"/></g></svg></div>
+</div>
+
+
+
+  <div style="box-sizing:border-box; position:absolute; left:96px; top:520px; width:528px; height:420px; border-top:4px solid #1a1325; padding-top:32px; display:flex; flex-direction:column" data-build-in="rise 1">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4; margin-bottom:24px">WHAT</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325; margin-bottom:32px">Một cách trả lời cho một opportunity trên map. Một opportunity có thể có nhiều solution.</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325"><b style="font-weight:600">Gồm:</b> nêu rõ trả lời opportunity nào, chưa cần chi tiết màn hình.</p>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:696px; top:520px; width:528px; height:420px; border-top:4px solid #1a1325; padding-top:32px; display:flex; flex-direction:column" data-build-in="rise 2">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4; margin-bottom:24px">WHY</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325; margin-bottom:32px">Không nhảy thẳng từ mục tiêu xuống màn hình, và thấy nhánh nào đã có nhiều ý, nhánh nào còn trống.</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325"><b style="font-weight:600">Thời đại AI:</b> AI đề xuất solution rất nhanh, nên việc của chúng ta là chọn đúng opportunity và kiểm tra solution dẫn về đâu.</p>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:1296px; top:520px; width:528px; height:420px; border-top:4px solid #1a1325; padding-top:32px; display:flex; flex-direction:column" data-build-in="rise 3">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4; margin-bottom:24px">WHEN</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325; margin-bottom:32px">Sau khi opportunity dẫn về insight ID, trước khi sketch.</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325"><b style="font-weight:600">Không cần khi:</b> opportunity chưa rõ, nên quay lại sửa opportunity trước.</p>
+  </div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="add-process" style="background:#FFFFFF;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#1A1325">Cách làm</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:72px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325">Cách thêm <span style="color:#6B3FEE">solution</span></h2>
+</div>
+<div style="box-sizing:border-box; position:absolute; left:96px; top:380px; width:372px; height:300px; display:flex;flex-direction:column;gap:20px;padding:40px 32px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 1">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1;color:#6B3FEE">01</p>
+<p style="font-size:28px;line-height:1.4;color:#1A1325">Chọn nhánh có ít solution nhất, hoặc nhánh bạn thấy vướng nhất</p>
+</div>
+<div style="box-sizing:border-box; position:absolute; left:484px; top:500px; width:48px; height:60px; display:flex;flex-direction:column;justify-content:center" data-build-in="rise 2"><svg viewBox="0 -960 960 960" width="48" height="48" aria-hidden="true" style="width:48px;height:48px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div>
+<div style="box-sizing:border-box; position:absolute; left:548px; top:380px; width:372px; height:300px; display:flex;flex-direction:column;gap:20px;padding:40px 32px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 3">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1;color:#6B3FEE">02</p>
+<p style="font-size:28px;line-height:1.4;color:#1A1325">Viết solution của bạn trước, chưa hỏi AI</p>
+</div>
+<div style="box-sizing:border-box; position:absolute; left:936px; top:500px; width:48px; height:60px; display:flex;flex-direction:column;justify-content:center" data-build-in="rise 4"><svg viewBox="0 -960 960 960" width="48" height="48" aria-hidden="true" style="width:48px;height:48px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div>
+<div style="box-sizing:border-box; position:absolute; left:1000px; top:380px; width:372px; height:300px; display:flex;flex-direction:column;gap:20px;padding:40px 32px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 5">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1;color:#6B3FEE">03</p>
+<p style="font-size:28px;line-height:1.4;color:#1A1325">Hỏi AI về giả định chung, rồi đọc ba ý đi ngược giả định đó</p>
+</div>
+<div style="box-sizing:border-box; position:absolute; left:1388px; top:500px; width:48px; height:60px; display:flex;flex-direction:column;justify-content:center" data-build-in="rise 6"><svg viewBox="0 -960 960 960" width="48" height="48" aria-hidden="true" style="width:48px;height:48px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div>
+<div style="box-sizing:border-box; position:absolute; left:1452px; top:380px; width:372px; height:300px; display:flex;flex-direction:column;gap:20px;padding:40px 32px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 7">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1;color:#6B3FEE">04</p>
+<p style="font-size:28px;line-height:1.4;color:#3D3552">Đọc lại cả cây: nhánh nào dày, nhánh nào còn trống</p>
+</div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="ask-order" style="background:#FFFFFF;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#1A1325">So sánh</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:72px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325">Hỏi AI <span style="color:#6B3FEE">trước hay sau?</span></h2>
+</div>
+<div style="box-sizing:border-box; position:absolute; left:96px; top:330px; width:848px; height:400px; display:flex;flex-direction:column;gap:24px;padding:44px 48px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 1">
+<svg viewBox="0 -960 960 960" width="56" height="56" aria-hidden="true" style="width:56px;height:56px;flex:none"><path d="M170.46-391.77q-38.07 0-64.27-26.4Q80-444.57 80-482.23q0-37.66 26.4-64.06 26.4-26.4 64.06-26.4v-119.15q0-23.05 17.33-40.37 17.32-17.33 40.37-17.33h161.38q0-38.07 26.19-64.27Q441.92-840 480-840t64.27 26.4q26.19 26.4 26.19 64.06h161.38q23.05 0 40.37 17.33 17.33 17.32 17.33 40.37v119.15q38.07 0 64.27 26.4Q880-519.89 880-482.23q0 37.66-26.4 64.06-26.4 26.4-64.06 26.4v194.08q0 23.04-17.33 40.37Q754.89-140 731.84-140H228.16q-23.05 0-40.37-17.32-17.33-17.33-17.33-40.37v-194.08Zm202.39-95Q383-497.16 383-512q0-14.85-10.39-25t-25.23-10.15q-14.84 0-24.99 10.39-10.16 10.38-10.16 25.23 0 14.84 10.39 24.99 10.39 10.16 25.23 10.16t25-10.39Zm264.76 0q10.16-10.39 10.16-25.23 0-14.85-10.39-25t-25.23-10.15q-14.84 0-25 10.39Q577-526.38 577-511.53q0 14.84 10.39 24.99 10.39 10.16 25.23 10.16t24.99-10.39ZM347-293.85h266q9.64 0 16.17-6.5 6.52-6.5 6.52-16.11 0-9.62-6.52-16.19-6.53-6.58-16.17-6.58H347q-9.64 0-16.17 6.77-6.52 6.76-6.52 16.37 0 9.62 6.52 15.93 6.53 6.31 16.17 6.31ZM228.16-185.39h503.68q5 0 8.66-3.46 3.65-3.46 3.65-8.84v-494.15q0-5-3.65-8.66-3.66-3.65-8.66-3.65H228.16q-5 0-8.66 3.65-3.65 3.66-3.65 8.66v494.15q0 5.38 3.65 8.84 3.66 3.46 8.66 3.46ZM480-445.08Z" fill="#1A1325"/></svg>
+<p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:44px;font-weight:600;line-height:1.2;color:#1A1325">Hỏi trước</p>
+<div style="display:flex;flex-direction:row;gap:16px;align-items:flex-start"><div style="height:39px;display:flex;flex-direction:column;justify-content:center"><svg viewBox="0 -960 960 960" width="28" height="28" aria-hidden="true" style="width:28px;height:28px;flex:none"><path d="M480-448 266.92-234.92q-6.69 6.69-15.8 6.88-9.12.19-16.2-6.88-7.07-7.08-7.07-16 0-8.93 7.07-16L448-480 234.92-693.08q-6.69-6.69-6.88-15.8-.19-9.12 6.88-16.2 7.08-7.07 16-7.07 8.93 0 16 7.07L480-512l213.08-213.08q6.69-6.69 15.8-6.88 9.12-.19 16.2 6.88 7.07 7.08 7.07 16 0 8.93-7.07 16L512-480l213.08 213.08q6.69 6.69 6.88 15.8.19 9.12-6.88 16.2-7.08 7.07-16 7.07-8.93 0-16-7.07L480-448Z" fill="#1A1325"/></svg></div><p style="font-size:28px;line-height:1.4;color:#1A1325">Câu trả lời của AI trở thành ý số một</p></div>
+</div>
+<div style="box-sizing:border-box; position:absolute; left:976px; top:330px; width:848px; height:400px; display:flex;flex-direction:column;gap:24px;padding:44px 48px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 2">
+<svg viewBox="0 -960 960 960" width="56" height="56" aria-hidden="true" style="width:56px;height:56px;flex:none"><path d="M185.39-185.39h40.92l468.54-467.92-40.93-40.92-468.53 467.92v40.92ZM168.85-140q-12.52 0-20.69-8.16-8.16-8.17-8.16-20.69v-51.84q0-11.79 4.81-22.82 4.81-11.03 12.81-18.64l544.3-544.46q6.23-5.63 14.66-9.2 8.42-3.57 17.6-3.57 8.57 0 16.81 3.34 8.24 3.35 15.32 9.43l40.92 40.92q6.69 6.69 9.73 15.16 3.04 8.46 3.04 16.93 0 8.6-3.51 17.33-3.5 8.73-9.26 14.96L262.15-157.62q-7.61 8-18.64 12.81-11.03 4.81-22.82 4.81h-51.84Zm605.53-594.31-39.46-39.07 39.46 39.07Zm-99.75 60.68-20.71-20.6 40.93 40.92-20.22-20.32Z" fill="#1A1325"/></svg>
+<p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:44px;font-weight:600;line-height:1.2;color:#1A1325">Hỏi sau</p>
+<div style="display:flex;flex-direction:row;gap:16px;align-items:flex-start"><div style="height:39px;display:flex;flex-direction:column;justify-content:center"><svg viewBox="0 -960 960 960" width="28" height="28" aria-hidden="true" style="width:28px;height:28px;flex:none"><path d="m379.15-323.15 363-363.39q6.7-6.31 16.12-6.5 9.42-.19 16.5 6.69 7.08 6.89 7.08 16.31 0 9.42-7.08 16.12L399.38-278.54q-8.61 8.62-20.23 8.62-11.61 0-20.23-8.62l-174.3-174.31q-6.7-6.69-6.58-16.11.11-9.42 7.19-16.31 7.08-6.88 16.31-6.88 9.23 0 16.31 6.69l161.3 162.31Z" fill="#1A1325"/></svg></div><p style="font-size:28px;line-height:1.4;color:#3D3552">AI thách thức và mở rộng ý của bạn</p></div>
+</div>
+<p data-build-in="rise 3" style="position:absolute; left:96px; top:760px; width:1728px; font-size:28px;line-height:1.4;color:#3D3552;">Nghiên cứu cho thấy ý tưởng kém đa dạng khi AI dẫn đầu</p>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="ai-diversity" style="display:flex; flex-direction:column; gap:32px; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column; gap:20px">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Bằng chứng</p>
+    <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">AI giúp ý hay hơn,<br><span style="color:#6b3fee">nhưng nhóm giống nhau hơn</span></h2>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:96px; top:352px; width:560px; height:556px; display:flex; flex-direction:column; justify-content:space-between; gap:24px; padding:36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px" data-build-in="rise 1">
+    <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; flex:1">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="Bóng đèn" style="width:340px; height:238px; flex:0 0 auto"><g stroke="#1a1325" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M100 14a38 38 0 0 0-22 69c6 5 8 10 8 17h28c0-7 2-12 8-17A38 38 0 0 0 100 14z"/><path d="M86 108h28M90 120h20"/></g></svg>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:12px">
+      <h3 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1.2; color:#1a1325">Ý riêng lẻ tốt hơn</h3>
+      <p style="min-height:160px; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Brainstorm có ChatGPT có thể nâng mức sáng tạo của từng ý.</p>
+    </div>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:680px; top:352px; width:560px; height:556px; display:flex; flex-direction:column; justify-content:space-between; gap:24px; padding:36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px" data-build-in="rise 2">
+    <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; flex:1">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="Ba người giống nhau" style="width:340px; height:238px; flex:0 0 auto"><g stroke="#1a1325" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="46" r="14"/><path d="M16 112a24 24 0 0 1 48 0z"/><circle cx="100" cy="46" r="14"/><path d="M76 112a24 24 0 0 1 48 0z"/><circle cx="160" cy="46" r="14"/><path d="M136 112a24 24 0 0 1 48 0z"/></g></svg>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:12px">
+      <h3 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1.2; color:#1a1325">Nhóm giống nhau hơn</h3>
+      <p style="min-height:160px; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Năm thí nghiệm: nhóm có AI ra tập ý hẹp hơn. 37 trên 45 phép so sánh cho thấy độ đa dạng giảm.</p>
+    </div>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:1264px; top:352px; width:560px; height:556px; display:flex; flex-direction:column; justify-content:space-between; gap:24px; padding:36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px" data-build-in="rise 3">
+    <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; flex:1">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="Ghi chú rồi đến AI" style="width:340px; height:238px; flex:0 0 auto"><g stroke="#1a1325" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M30 20h100v80l-20 20H30z"/><path d="M110 120v-20h20"/><path d="M46 46h68M46 64h68M46 82h40"/><path d="M142 70h38M168 60l12 10-12 10"/></g></svg>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:12px">
+      <h3 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1.2; color:#1a1325">Vì vậy nghĩ trước</h3>
+      <p style="min-height:160px; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Mỗi người nghĩ ý của mình trước, AI đến sau để thách thức giả định (suy luận của chương trình).</p>
+    </div>
+  </div>
+  <p data-build-in="rise 4" style="position:absolute; left:96px; top:934px; width:1728px; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.5; color:#1a1325">Nguồn: Meincke, Nave, Terwiesch, Nature Human Behaviour 2025. Thẻ cuối là suy luận, không phải kết quả của bài.</p>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="ai-explore-limits" style="display:flex; flex-direction:column; gap:32px; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column; gap:20px">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Cân nhắc</p>
+    <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">Các cân nhắc<br><span style="color:#6b3fee">trước khi mở AI</span></h2>
+  </div>
+  <div data-build-in="rise 1" style="position:absolute; top:352px; left:96px; width:560px; height:556px; display:flex; flex-direction:column; gap:24px; justify-content:space-between; padding:36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px">
+    <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; flex:1">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="Trang trống" style="width:340px; height:238px; flex:0 0 auto"><g stroke="#1a1325" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="48" y="18" width="104" height="104" rx="10" stroke-dasharray="6 6"/><path d="M90 62a10 10 0 1 1 16 8c-5 3-6 6-6 12"/><circle cx="100" cy="98" r="1.6"/></g></svg>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:12px">
+      <h3 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1.2; color:#1a1325">Chưa có ý của mình</h3>
+      <p style="min-height:160px; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Dễ bám vào hình hoặc ý đầu tiên AI đưa ra, như thí nghiệm ở slide sketch.</p>
+    </div>
+  </div>
+  <div data-build-in="rise 2" style="position:absolute; top:352px; left:680px; width:560px; height:556px; display:flex; flex-direction:column; gap:24px; justify-content:space-between; padding:36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px">
+    <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; flex:1">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="Ba hình tròn giống nhau và một hình khác" style="width:340px; height:238px; flex:0 0 auto"><g stroke="#1a1325" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="30" cy="70" r="18"/><circle cx="76" cy="70" r="18"/><circle cx="122" cy="70" r="18"/><path d="M150 90l20-40 20 40z"/></g></svg>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:12px">
+      <h3 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1.2; color:#1a1325">Cần ý khác số đông</h3>
+      <p style="min-height:160px; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Thử nghiệm design sprint của thoughtbot: ý của AI nhanh nhưng nông, theo khuôn quen thuộc.</p>
+    </div>
+  </div>
+  <div data-build-in="rise 3" style="position:absolute; top:352px; left:1264px; width:560px; height:556px; display:flex; flex-direction:column; gap:24px; justify-content:space-between; padding:36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px">
+    <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; flex:1">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="Tạ tay" style="width:340px; height:238px; flex:0 0 auto"><g stroke="#1a1325" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M62 70h76"/><rect x="40" y="44" width="16" height="52" rx="4"/><rect x="144" y="44" width="16" height="52" rx="4"/><rect x="24" y="56" width="12" height="28" rx="3"/><rect x="164" y="56" width="12" height="28" rx="3"/></g></svg>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:12px">
+      <h3 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1.2; color:#1a1325">Cần giữ kỹ năng</h3>
+      <p style="min-height:160px; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Phỏng vấn 22 người làm sản phẩm: lo ngại mất kỹ năng và không rõ ai sở hữu kết quả.</p>
+    </div>
+  </div>
+  <p data-build-in="rise 4" style="position:absolute; top:934px; left:96px; width:1728px; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.5; color:#1a1325">Dùng AI sau khi chúng ta đã có ý của mình, ở chỗ nó làm tốt: mở rộng, phản biện, viết lại.</p>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="activity-add" style="display:flex; flex-direction:column; padding:0 96px; background:#6b3fee">
+  <div style="flex:1"></div>
+  <div style="display:flex; flex-direction:column; gap:32px; align-items:start; max-width:1100px; padding:120px 0 0">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1.9px; color:#ffffff">Activity</p>
+    <h2 style="max-width:1500px; font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:104px; font-weight:600; line-height:1.1; letter-spacing:-3.1px; color:#ffffff">Thêm solution<br><span style="color:#f5d028">vào map</span></h2>
+    <p style="max-width:1000px; font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.4; color:#ffffff">Bạn nghĩ solution trước, AI hỗ trợ sau.</p>
+  </div>
+  <div style="flex:1"></div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="divider-03" style="background:#F5D028;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:36px">
+<p style="position:absolute;left:72px;top:52px;width:700px;font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:255px;font-weight:800;line-height:1;letter-spacing:-0.04em;color:#1A1325">02</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:88px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325;text-align:center;max-width:1500px">Concept<br><span style="color:#4A24C4">sketching</span></h2>
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.08em;color:#3D3552;text-align:center">Một ý tưởng, vẽ thô, người khác đọc được trong 30 giây.</p>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="sketch-what" style="display:flex; flex-direction:column; gap:32px; justify-content:space-between; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:row; gap:48px; align-items:start; justify-content:space-between">
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4">Định nghĩa</p>
+      <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">Concept sketching<br><span style="color:#6b3fee">là gì?</span></h2>
+    </div>
+    <div style="width:460px; height:230px; display:flex; flex-direction:row; align-items:center; justify-content:center; border:5px solid #1a1325; border-radius:20px">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="Bàn tay đang phác một bản vẽ" style="width:240px; height:168px; flex:0 0 auto"><g stroke="#1a1325" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M36 112l8-26L128 16l28 28-84 70z"/><path d="M114 30l28 28M36 112l26-8"/><path d="M110 120h54"/></g></svg>
+    </div>
+  </div>
+  
+
+
+    <div style="box-sizing:border-box; position:absolute; left:96px; top:520px; width:528px; height:420px; border-top:4px solid #1a1325; padding-top:32px; display:flex; flex-direction:column" data-build-in="rise 1">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4; margin-bottom:24px">WHAT</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325; margin-bottom:32px">Bản phác thô của một ý tưởng, vẽ nhanh để nghĩ và để người khác đọc được.</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325">Gồm khoảnh khắc chính, nhãn thành phần, ghi chú ý đồ và một câu "This works because...".</p>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:696px; top:520px; width:528px; height:420px; border-top:4px solid #1a1325; padding-top:32px; display:flex; flex-direction:column" data-build-in="rise 2">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4; margin-bottom:24px">WHY</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325; margin-bottom:32px">Ý tưởng ra khỏi đầu để cả nhóm cùng nhìn, hỏi và sửa trong vài phút, trước khi tốn công làm màn hình.</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325"><b>Thời đại AI:</b> mockup ra trong vài giây nên dễ chốt sớm. Sketch giữ ý tưởng còn sửa được, và là suy nghĩ của bạn.</p>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:1296px; top:520px; width:528px; height:420px; border-top:4px solid #1a1325; padding-top:32px; display:flex; flex-direction:column" data-build-in="rise 3">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4; margin-bottom:24px">WHEN</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325; margin-bottom:32px">Sau khi chọn solution từ map, trước user flow và prototype.</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325"><b>Không cần khi:</b> ý tưởng đã rõ và chỉ còn tinh chỉnh chi tiết.</p>
+  </div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="sketch-why-ai" style="display:flex; flex-direction:column; gap:32px; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column; gap:20px">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Vì sao vẫn sketch</p>
+    <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">AI dựng mockup trong vài giây.<br><span style="color:#6b3fee">Sketch còn giá trị gì?</span></h2>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:96px; top:352px; width:560px; height:556px; display:flex; flex-direction:column; justify-content:space-between; gap:24px; padding:36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px" data-build-in="rise 1">
+    <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; flex:1">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="Mỏ neo" style="width:340px; height:238px; flex:0 0 auto"><g stroke="#1a1325" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="100" cy="28" r="10"/><path d="M100 38V112M76 58h48M56 84a44 44 0 0 0 88 0M56 84l-8-8M144 84l8-8"/></g></svg>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:12px">
+      <h3 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1.2; color:#1a1325">Dễ bám vào hình AI</h3>
+      <p style="min-height:160px; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Thí nghiệm 60 người: nhóm dùng AI tạo ảnh bám vào ví dụ đầu nhiều hơn, ra ít ý hơn, ít đa dạng và ít gốc hơn nhóm đối chứng.</p>
+    </div>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:680px; top:352px; width:560px; height:556px; display:flex; flex-direction:column; justify-content:space-between; gap:24px; padding:36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px" data-build-in="rise 2">
+    <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; flex:1">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="Màn hình hoàn chỉnh bị khoá" style="width:340px; height:238px; flex:0 0 auto"><g stroke="#1a1325" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="40" y="18" width="120" height="86" rx="10"/><path d="M40 40h120"/><rect x="112" y="84" width="44" height="34" rx="6"/><path d="M122 84v-8a12 12 0 0 1 24 0v8"/></g></svg>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:12px">
+      <h3 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1.2; color:#1a1325">Hình đẹp khó sửa</h3>
+      <p style="min-height:160px; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Khảo sát 55 sinh viên: AI vẽ lại rất nhanh, nhưng họ thấy ít kiểm soát và khó chỉnh tiếp từng bước.</p>
+    </div>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:1264px; top:352px; width:560px; height:556px; display:flex; flex-direction:column; justify-content:space-between; gap:24px; padding:36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px" data-build-in="rise 3">
+    <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; flex:1">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="Cây bút phác" style="width:340px; height:238px; flex:0 0 auto"><g stroke="#1a1325" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M36 112l8-26L128 16l28 28-84 70z"/><path d="M114 30l28 28M36 112l26-8"/><path d="M110 120h54"/></g></svg>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:12px">
+      <h3 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1.2; color:#1a1325">Sketch thô còn mở</h3>
+      <p style="min-height:160px; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Nhanh, nhiều, mơ hồ, ít chi tiết. Ai cũng dám sửa hoặc bỏ một bản phác thô.</p>
+    </div>
+  </div>
+  <p data-build-in="rise 4" style="position:absolute; left:96px; top:934px; width:1728px; font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.5; color:#1a1325">Bằng chứng còn sơ bộ: vài nghiên cứu nhỏ, chưa phải kết luận chung. Nguồn ở phần notes.</p>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="thinking-tool" style="background:#4a24c4;color:#ffffff;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;justify-content:center">
+<div style="display:flex;flex-direction:column;gap:28px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#ffffff">Phân biệt</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:104px;font-weight:600;line-height:1.15;letter-spacing:-0.03em;color:#ffffff">A thinking tool,<br>not a <span style="color:#d9ccff">wireframe</span></h2>
+<p style="font-size:28px;line-height:1.4;color:#ffffff;width:1300px">Một sketch, ghi nhãn rõ, đủ để người khác đọc và góp ý</p>
+</div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="sketch-how" style="background:#FFFFFF;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#1A1325">Cách làm</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:72px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325">Cách vẽ <span style="color:#6B3FEE">concept sketch</span></h2>
+</div>
+  <div style="box-sizing:border-box; position:absolute; left:96px; top:380px; width:372px; height:300px; display:flex;flex-direction:column;gap:20px;padding:40px 32px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 1">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1;color:#6B3FEE">01</p>
+<p style="font-size:28px;line-height:1.4;color:#1A1325">Chọn ý bạn thấy thú vị nhất trên map</p>
+</div>
+  <div style="box-sizing:border-box; position:absolute; left:484px; top:500px; width:48px; height:60px; display:flex;flex-direction:column;justify-content:center" data-build-in="rise 2"><svg viewBox="0 -960 960 960" width="48" height="48" aria-hidden="true" style="width:48px;height:48px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div>
+  <div style="box-sizing:border-box; position:absolute; left:548px; top:380px; width:372px; height:300px; display:flex;flex-direction:column;gap:20px;padding:40px 32px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 3">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1;color:#6B3FEE">02</p>
+<p style="font-size:28px;line-height:1.4;color:#1A1325">Vẽ khoảnh khắc làm concept dễ hiểu nhất</p>
+</div>
+  <div style="box-sizing:border-box; position:absolute; left:936px; top:500px; width:48px; height:60px; display:flex;flex-direction:column;justify-content:center" data-build-in="rise 4"><svg viewBox="0 -960 960 960" width="48" height="48" aria-hidden="true" style="width:48px;height:48px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div>
+  <div style="box-sizing:border-box; position:absolute; left:1000px; top:380px; width:372px; height:300px; display:flex;flex-direction:column;gap:20px;padding:40px 32px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 5">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1;color:#6B3FEE">03</p>
+<p style="font-size:28px;line-height:1.4;color:#1A1325">Ghi nhãn, không làm đẹp</p>
+</div>
+  <div style="box-sizing:border-box; position:absolute; left:1388px; top:500px; width:48px; height:60px; display:flex;flex-direction:column;justify-content:center" data-build-in="rise 6"><svg viewBox="0 -960 960 960" width="48" height="48" aria-hidden="true" style="width:48px;height:48px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div>
+  <div style="box-sizing:border-box; position:absolute; left:1452px; top:380px; width:372px; height:300px; display:flex;flex-direction:column;gap:20px;padding:40px 32px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 7">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1;color:#6B3FEE">04</p>
+<p style="font-size:28px;line-height:1.4;color:#3D3552">Viết "This works because..." không kèm điều kiện</p>
+</div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="sketch-ai-reads" style="display:grid; gap:96px; grid-template-columns:0.8fr 1fr; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column; gap:28px; justify-content:center">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Đưa sketch cho AI</p>
+    <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:64px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">AI đọc sketch<br><span style="color:#6b3fee">chưa chắc đúng</span></h2>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Bằng chứng còn sơ bộ, từ một benchmark.</p>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:917px; top:96px; width:907px; height:296px; display:flex; flex-direction:row; gap:40px; align-items:center; border-bottom:2px solid #ddd7e6;" data-build-in="rise 1">
+    <div style="display:flex; flex-direction:column; gap:10px; width:860px">
+      <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; line-height:1.2; color:#1a1325">Mô hình khó đọc sketch thô</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Benchmark Sketch2Code thử 10 mô hình: ngay cả mô hình mạnh vẫn đọc sketch chưa chính xác.</p>
+    </div>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:917px; top:392px; width:907px; height:296px; display:flex; flex-direction:row; gap:40px; align-items:center; border-bottom:2px solid #ddd7e6;" data-build-in="rise 2">
+    <div style="display:flex; flex-direction:column; gap:10px; width:860px">
+      <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; line-height:1.2; color:#1a1325">Chuyên gia UX thích AI hỏi lại</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Chuyên gia UI/UX ưa mô hình chủ động hỏi lại hơn là chờ phản hồi.</p>
+    </div>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:917px; top:688px; width:907px; height:296px; display:flex; flex-direction:row; gap:40px; align-items:center;" data-build-in="rise 3">
+    <div style="display:flex; flex-direction:column; gap:10px; width:860px">
+      <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; line-height:1.2; color:#1a1325">Sketch cần nhãn và ghi chú ý đồ</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Suy ra: ghi nhãn, ý đồ và câu “This works because...”, rồi bảo AI hỏi lại trước khi dựng.</p>
+    </div>
+  </div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="sketch-examples" style="background:#ffffff">
+  <div id="p3760087fd559r0-d7039986" style="position:absolute; top:96px; left:96px; width:1728px; display:flex; flex-direction:column; gap:20px">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Ví dụ&nbsp;</p>
+    <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">QR seat-unlock</h2>
+  </div>
+  <div id="p3760087fd559r1-d7039986" style="position:absolute; top:264px; left:96px; width:1728px; height:659px; display:flex; flex-direction:row; align-items:center; justify-content:center">
+    <img src="4c2013e1c9002afdff03dfef980e3bc7.png" alt="Concept sketch QR seat-unlock vẽ tay: hai hành trình cạnh nhau, có nhãn viết tay và khung Pros/Cons" style="width:1728px; height:640px; border:2px solid #1a1325; border-radius:22px; object-fit:contain">
+  </div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="sketch-examples-2" style="display:flex; flex-direction:column; gap:28px; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column; gap:20px">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Ví dụ</p>
+    <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">Urban Farming</h2>
+  </div>
+  <div style="display:flex; flex-direction:row; align-items:center; justify-content:center; flex:1">
+    <img src="f94e4717469aa5db2bfbde060e34d8fb.png" alt="Concept sketch Urban farming: ba hàng concept The Seasonal Pack, farm partner flow và Phygital Grocery Shopping" style="width:1728px; height:640px; border:2px solid #1a1325; border-radius:22px; object-fit:contain">
+  </div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="adobe-case" style="background:#ffffff">
+  <div id="e1-1yt7k3v" data-build-in="rise 1" style="position:absolute; top:96px; left:917px; width:907px; height:296px; display:flex; flex-direction:row; gap:40px; align-items:center; border-bottom:2px solid #ddd7e6">
+    <div style="width:860px; display:flex; flex-direction:column; gap:10px">
+      <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; line-height:1.2; color:#1a1325">Sketch vài màn chính</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Khoảng 20 phút đến 1 giờ, rồi dựng phần còn lại trực tiếp.</p>
+    </div>
+  </div>
+  <div id="e2-1yt7k3v" data-build-in="rise 2" style="position:absolute; top:392px; left:917px; width:907px; height:296px; display:flex; flex-direction:row; gap:40px; align-items:center; border-bottom:2px solid #ddd7e6">
+    <div style="width:860px; display:flex; flex-direction:column; gap:10px">
+      <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; line-height:1.2; color:#1a1325">Dựng và xin feedback liên tục</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Nhóm 5 người dựng trong codebase thật. Hai tính năng lên bản production trong 8 ngày làm việc.</p>
+    </div>
+  </div>
+  <div id="e3-1yt7k3v" data-build-in="rise 3" style="position:absolute; top:688px; left:917px; width:907px; height:296px; display:flex; flex-direction:row; gap:40px; align-items:center">
+    <div style="width:860px; display:flex; flex-direction:column; gap:10px">
+      <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; line-height:1.2; color:#1a1325">Lộ ra điều mockup tĩnh không thấy</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Thời gian, chuyển động, trạng thái. Cộng tác với engineer tăng lên, không giảm.</p>
+    </div>
+  </div>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64.57 35" role="img" aria-label="Logo Adobe" id="p4b650c3127dec0-896a4476" style="position:absolute; top:378px; left:96px; width:259.61px; height:121.42px"><path fill="#eb1000" d="M6.27,10.22h4.39l6.2,14.94h-4.64l-3.92-9.92-2.59,6.51h3.08l1.23,3.41H0l6.27-14.94ZM22.03,13.32c.45,0,.94.04,1.43.16v-3.7h3.88v14.72c-.89.4-2.81.89-4.73.89-3.48,0-6.47-1.98-6.47-5.93s2.88-6.13,5.89-6.13ZM22.52,22.19c.36,0,.65-.07.94-.16v-5.42c-.29-.11-.58-.16-.96-.16-1.27,0-2.45.94-2.45,2.92s1.2,2.81,2.47,2.81ZM34.25,13.32c3.23,0,5.98,2.18,5.98,6.02s-2.74,6.02-5.98,6.02-6-2.18-6-6.02,2.72-6.02,6-6.02ZM34.25,22.13c1.11,0,2.14-.89,2.14-2.79s-1.03-2.79-2.14-2.79-2.12.89-2.12,2.79.96,2.79,2.12,2.79ZM41.16,9.78h3.9v3.7c.47-.09.96-.16,1.45-.16,3.03,0,5.84,1.98,5.84,5.86,0,4.1-2.99,6.18-6.53,6.18-1.52,0-3.46-.31-4.66-.87v-14.72ZM45.91,22.17c1.34,0,2.56-.96,2.56-2.94,0-1.85-1.2-2.72-2.5-2.72-.36,0-.65.04-.91.16v5.35c.22.09.51.16.85.16ZM58.97,13.32c2.92,0,5.6,1.87,5.6,5.64,0,.51-.02,1-.09,1.49h-7.27c.4,1.32,1.56,1.94,3.01,1.94,1.18,0,2.27-.29,3.5-.82v2.97c-1.14.58-2.5.82-3.9.82-3.7,0-6.58-2.23-6.58-6.02s2.61-6.02,5.73-6.02ZM60.93,18.02c-.2-1.27-1.05-1.78-1.92-1.78s-1.58.54-1.87,1.78h3.79Z"/></svg>
+  <h2 id="p4b650c3127dec2-896a4476" style="position:absolute; top:547px; left:96px; width:726px; font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:64px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">Một team Adobe<br><span style="color:#6b3fee">dựng ngay trong code</span></h2>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="quiz-opener" style="display:flex; flex-direction:column; gap:24px; align-items:center; justify-content:center; padding:96px; background:#4a24c4">
+  <svg viewBox="0 0 200 140" width="440" height="308" role="img" aria-label="Hai người đang trò chuyện: một bong bóng có tia sáng, một bong bóng có đường rối" style="width:440px; height:308px" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="50" cy="84" r="16"/><path d="M22 132C22 112 34 104 50 104S78 112 78 132"/>
+    <circle cx="150" cy="84" r="16"/><path d="M122 132C122 112 134 104 150 104S178 112 178 132"/>
+    <path d="M38 8H76A12 12 0 0 1 88 20V40A12 12 0 0 1 76 52H64L52 62V52H38A12 12 0 0 1 26 40V20A12 12 0 0 1 38 8Z"/>
+    <path d="M124 8H162A12 12 0 0 1 174 20V40A12 12 0 0 1 162 52H148V62L136 52H124A12 12 0 0 1 112 40V20A12 12 0 0 1 124 8Z"/>
+    <path stroke="#d9ccff" d="M57 17C58.5 26 61 28.5 70 30C61 31.5 58.5 34 57 43C55.5 34 53 31.5 44 30C53 28.5 55.5 26 57 17Z"/>
+    <path stroke="#d9ccff" d="M124 32L131 24L139 36L147 24L154 36L162 28"/>
+  </svg>
+  <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:119px; font-weight:600; line-height:1.2; letter-spacing:-2.4px; text-align:center; color:#ffffff">Quick check</h2>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="quiz-1" style="display:flex; flex-direction:column; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Quick check</p>
+    <div style="flex:0 100 20px"></div>
+    <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:60px; font-weight:600; line-height:1.15; letter-spacing:-1.5px; color:#1a1325">Vì sao nên tự nghĩ ý trước <span style="color:#6b3fee">rồi mới hỏi AI?</span></h2>
+  </div>
+  <div style="flex:0 100 40px"></div>
+  <div style="display:flex; flex-direction:column">
+    <div style="height:92px; display:flex; flex-direction:row; gap:32px; align-items:center; border-top:2px solid #e4e0ee">
+      <p style="width:56px; font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; color:#4a24c4">A</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:32px; line-height:1.3; color:#1a1325">AI không sinh được solution dùng được</p>
+    </div>
+    <div style="height:92px; display:flex; flex-direction:row; gap:32px; align-items:center; border-top:2px solid #e4e0ee">
+      <p style="width:56px; font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; color:#4a24c4">B</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:32px; line-height:1.3; color:#1a1325">Từng ý của AI luôn kém sáng tạo hơn ý của bạn</p>
+    </div>
+    <div style="height:92px; display:flex; flex-direction:row; gap:32px; align-items:center; border-top:2px solid #e4e0ee">
+      <p style="width:56px; font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; color:#4a24c4">C</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:32px; line-height:1.3; color:#1a1325">Bạn dễ bám theo ý đầu tiên AI đưa ra</p>
+    </div>
+    <div style="height:92px; display:flex; flex-direction:row; gap:32px; align-items:center; border-top:2px solid #e4e0ee">
+      <p style="width:56px; font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; color:#4a24c4">D</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:32px; line-height:1.3; color:#1a1325">Nhóm có AI có thể ra tập ý hẹp hơn</p>
+    </div>
+    <div style="height:92px; display:flex; flex-direction:row; gap:32px; align-items:center; border-top:2px solid #e4e0ee">
+      <p style="width:56px; font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; color:#4a24c4">E</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:32px; line-height:1.3; color:#1a1325">Đã nghĩ ý trước thì không cần hỏi AI nữa</p>
+    </div>
+  </div>
+  <div data-build-in="rise 1" style="position:absolute; top:800px; left:96px; width:1728px; height:150px; display:flex; flex-direction:column; gap:8px; justify-content:center; padding:0 40px; background:#ffffff; border:2px solid #1a1325; border-radius:22px">
+    <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; color:#4a24c4">Đáp án: C, D</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Câu trả lời đầu tiên của AI dễ thành ý số một, và cả nhóm dễ nghĩ giống nhau hơn.</p>
+  </div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="divider-04" style="background:#F5D028;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:36px">
+<p style="position:absolute;left:72px;top:52px;width:700px;font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:255px;font-weight:800;line-height:1;letter-spacing:-0.04em;color:#1A1325">03</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:88px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325;text-align:center;max-width:1500px">User flow và<br><span style="color:#4A24C4">process map</span></h2>
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.08em;color:#3D3552;text-align:center">Một người dùng, rồi cả hệ thống phía sau.</p>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="userflow-what" style="display:flex; flex-direction:column; gap:32px; justify-content:space-between; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:row; gap:48px; align-items:start; justify-content:space-between">
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4">Định nghĩa</p>
+      <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">User flow<br><span style="color:#6b3fee">là gì?</span></h2>
+    </div>
+    <div style="width:460px; height:230px; display:flex; flex-direction:row; align-items:center; justify-content:center; border:5px solid #1a1325; border-radius:20px">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="Đường đi rẽ nhánh" style="width:240px; height:168px; flex:0 0 auto"><g stroke="#1a1325" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="30" cy="70" r="12"/><path d="M42 70h26"/><path d="M96 40l28 30-28 30-28-30z"/><path d="M124 70h24M148 70l12-30M148 70l12 30"/><rect x="156" y="22" width="26" height="20" rx="4"/><rect x="156" y="98" width="26" height="20" rx="4"/></g></svg>
+    </div>
+  </div>
+  
+
+
+    <div style="box-sizing:border-box; position:absolute; left:96px; top:520px; width:528px; height:420px; border-top:4px solid #1a1325; padding-top:32px; display:flex; flex-direction:column" data-build-in="rise 1">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4; margin-bottom:24px">WHAT</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325; margin-bottom:32px">Đường đi của một người dùng qua các bước để hoàn thành một task, từ điểm vào đến điểm kết.</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325">Gồm các quyết định, nhánh lỗi và điểm kết thúc, không chỉ đường đi suôn sẻ.</p>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:696px; top:520px; width:528px; height:420px; border-top:4px solid #1a1325; padding-top:32px; display:flex; flex-direction:column" data-build-in="rise 2">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4; margin-bottom:24px">WHY</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325; margin-bottom:32px">Thấy chỗ flow bị đứt, bước thừa và nhánh lỗi chưa ai nghĩ tới, trước khi vẽ màn hình.</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325"><b>Thời đại AI:</b> AI vẽ flow gọn rất nhanh nhưng dễ bịa bước. Flow đã kiểm tra với sản phẩm thật mới là nguồn đúng.</p>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:1296px; top:520px; width:528px; height:420px; border-top:4px solid #1a1325; padding-top:32px; display:flex; flex-direction:column" data-build-in="rise 3">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4; margin-bottom:24px">WHEN</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325; margin-bottom:32px">Sau khi chọn concept, trước prototype.</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325"><b>Không cần khi:</b> thay đổi chỉ nằm trong một màn hình.</p>
+  </div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="task-vs-user-flow" style="background:#FFFFFF;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#1A1325">So sánh</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:72px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325">Task flow, <span style="color:#6B3FEE">user flow</span></h2>
+</div>
+<div style="flex:1;display:flex;flex-direction:row;gap:32px;align-items:stretch">
+<div style="flex:1;display:flex;flex-direction:column;gap:24px;padding:40px 48px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px">
+<svg viewBox="0 -960 960 960" width="56" height="56" aria-hidden="true" style="width:56px;height:56px;flex:none"><path d="M683.08-293.85q-70.54 0-121.69-44.88-51.16-44.89-63.62-118.58H272.54q-7.69 28.62-32.08 49.12-24.38 20.5-58 20.5-37.92 0-65.11-27.2-27.2-27.19-27.2-65.11t27.2-65.11q27.19-27.2 65.11-27.2 33.62 0 58 20.5 24.39 20.5 32.08 49.12h225.23q12.46-73.69 63.62-118.58 51.15-44.88 121.69-44.88 77.23 0 131.69 54.84 54.46 54.85 54.46 132.08 0 76.46-54.46 130.92-54.46 54.46-131.69 54.46Zm99.88-86.27Q823.85-421 823.85-480q0-59-40.89-99.88-40.88-40.89-99.88-40.89-59 0-99.89 40.89Q542.31-539 542.31-480q0 59 40.88 99.88 40.89 40.89 99.89 40.89t99.88-40.89Z" fill="#1A1325"/></svg>
+<p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:44px;font-weight:600;line-height:1.2;color:#1A1325">Task flow</p>
+<p style="font-size:28px;line-height:1.4;color:#3D3552;">Một đường duy nhất, không có nhánh lỗi, dùng để thống nhất phạm vi</p>
+<div style="flex:1"></div>
+<div style="position:relative;width:750px;height:70px"><div style="position:absolute;left:0px;top:3px;width:150px;height:64px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Mở app</p></div><div style="position:absolute;left:200px;top:3px;width:150px;height:64px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Chọn ngày</p></div><div style="position:absolute;left:400px;top:3px;width:150px;height:64px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Đổi ngày</p></div><div style="position:absolute;left:600px;top:3px;width:150px;height:64px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Xác nhận</p></div><div style="position:absolute;left:157px;top:17px;width:36px;height:36px;"><svg viewBox="0 -960 960 960" width="36" height="36" aria-hidden="true" style="width:36px;height:36px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div><div style="position:absolute;left:357px;top:17px;width:36px;height:36px;"><svg viewBox="0 -960 960 960" width="36" height="36" aria-hidden="true" style="width:36px;height:36px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div><div style="position:absolute;left:557px;top:17px;width:36px;height:36px;"><svg viewBox="0 -960 960 960" width="36" height="36" aria-hidden="true" style="width:36px;height:36px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div></div>
+<div style="flex:1"></div>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:24px;padding:40px 48px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px">
+<svg viewBox="0 -960 960 960" width="56" height="56" aria-hidden="true" style="width:56px;height:56px;flex:none"><path d="M457.31-122.69v-151.54q0-49.15-15.62-81.5-15.61-32.35-48.61-63.81l32.61-32.61q13.39 11.77 28.85 32.11Q470-399.69 480-380.61q14.69-27.16 33.12-48.85 18.42-21.69 36.5-37 58.77-48.15 84.84-118.89 26.08-70.73 20.85-187.96l-76.69 76.69q-6.7 7.08-15.81 7.08-9.12 0-16.19-7.08-6.7-6.69-6.7-15.61 0-8.92 6.7-16l111.92-111.54q4.61-4.61 9.42-6.81 4.81-2.19 10.62-2.19 5.8 0 10.61 2.19 4.81 2.2 9.43 6.81l111.53 111.54q6.7 6.69 6.89 15.81.19 9.11-6.89 15.8-7.07 7.08-16 7.08-8.92 0-16-7.08l-77.46-77.46q5 126.39-23.15 202.54-28.16 76.16-97.16 139.54-42.07 38.46-59.88 71.46-17.81 33-17.81 86.31v151.54q0 9.92-6.38 16.3Q489.92-100 480-100q-9.92 0-16.31-6.39-6.38-6.38-6.38-16.3ZM266.46-636.38q-4.38-18.77-6.88-56.54-2.5-37.77-1.27-80.16l-76.46 76.46q-6.7 6.7-15.81 6.89-9.12.19-16.19-6.89-7.08-6.69-7.08-15.61 0-8.92 7.08-16l111.53-111.54q4.62-4.61 9.43-6.81 4.81-2.19 10.61-2.19 5.81 0 10.62 2.19 4.81 2.2 9.81 6.81L413-728.23q6.69 6.69 6.88 15.81.2 9.11-6.5 15.8-7.07 7.08-16.19 7.08-9.11 0-15.81-7.08l-76.69-76.69q-2 39.54-.42 72.08t5.96 54.69l-43.77 10.16Zm78.62 169.07q-15.85-18-34.23-46.34-18.39-28.35-27.46-56.81l44.76-11.15q7.46 21.53 21.31 44.53 13.85 23 27.62 37.77l-32 32Z" fill="#1A1325"/></svg>
+<p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:44px;font-weight:600;line-height:1.2;color:#1A1325">User flow</p>
+<p style="font-size:28px;line-height:1.4;color:#3D3552;">Đủ nhánh, lỗi và điểm kết, dùng trước khi làm prototype</p>
+<div style="flex:1"></div>
+<div style="position:relative;width:750px;height:300px"><div style="position:absolute;left:0px;top:0px;width:150px;height:64px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Mở app</p></div><div style="position:absolute;left:200px;top:0px;width:150px;height:64px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Chọn ngày</p></div><div style="position:absolute;left:400px;top:0px;width:150px;height:64px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Đổi ngày</p></div><div style="position:absolute;left:600px;top:0px;width:150px;height:64px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Xác nhận</p></div><div style="position:absolute;left:157px;top:14px;width:36px;height:36px;"><svg viewBox="0 -960 960 960" width="36" height="36" aria-hidden="true" style="width:36px;height:36px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div><div style="position:absolute;left:357px;top:14px;width:36px;height:36px;"><svg viewBox="0 -960 960 960" width="36" height="36" aria-hidden="true" style="width:36px;height:36px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div><div style="position:absolute;left:557px;top:14px;width:36px;height:36px;"><svg viewBox="0 -960 960 960" width="36" height="36" aria-hidden="true" style="width:36px;height:36px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div><div style="position:absolute;left:274px;top:64px;width:2px;height:20px;background:#1A1325"></div><div style="position:absolute;left:259px;top:82px;width:32px;height:32px;"><svg viewBox="0 -960 960 960" width="32" height="32" aria-hidden="true" style="width:32px;height:32px;flex:none"><path d="M457.31-266.31v-491q0-9.91 6.39-16.3 6.39-6.39 16.31-6.39 9.91 0 16.3 6.39 6.38 6.39 6.38 16.3v491L732-496q6.76-6.31 15.84-6.69 9.08-.39 15.99 6.69 7.25 7.08 7.25 16T764-464L500.15-200.15q-4.53 4.53-9.39 6.53t-10.81 2q-5.95 0-10.76-2t-9.34-6.53L196-464q-6.69-6.69-6.88-15.73-.2-9.04 6.88-16.27 7.23-7.08 16.08-7.08 8.84 0 15.54 7.08l229.69 229.69Z" fill="#1A1325"/></svg></div><div style="position:absolute;left:200px;top:132px;width:150px;height:64px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Qua cut-off</p></div><div style="position:absolute;left:474px;top:64px;width:2px;height:20px;background:#1A1325"></div><div style="position:absolute;left:459px;top:82px;width:32px;height:32px;"><svg viewBox="0 -960 960 960" width="32" height="32" aria-hidden="true" style="width:32px;height:32px;flex:none"><path d="M457.31-266.31v-491q0-9.91 6.39-16.3 6.39-6.39 16.31-6.39 9.91 0 16.3 6.39 6.38 6.39 6.38 16.3v491L732-496q6.76-6.31 15.84-6.69 9.08-.39 15.99 6.69 7.25 7.08 7.25 16T764-464L500.15-200.15q-4.53 4.53-9.39 6.53t-10.81 2q-5.95 0-10.76-2t-9.34-6.53L196-464q-6.69-6.69-6.88-15.73-.2-9.04 6.88-16.27 7.23-7.08 16.08-7.08 8.84 0 15.54 7.08l229.69 229.69Z" fill="#1A1325"/></svg></div><div style="position:absolute;left:400px;top:132px;width:150px;height:64px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Lỗi thanh toán</p></div><div style="position:absolute;left:274px;top:196px;width:2px;height:24px;background:#1A1325"></div><div style="position:absolute;left:474px;top:196px;width:2px;height:24px;background:#1A1325"></div><div style="position:absolute;left:200px;top:220px;width:150px;height:64px;background:#FFFFFF;border:2px dashed #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">điểm kết</p></div><div style="position:absolute;left:400px;top:220px;width:150px;height:64px;background:#FFFFFF;border:2px dashed #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">điểm kết</p></div></div>
+</div>
+</div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="flow-table" style="display:grid; gap:64px; grid-template-columns:0.8fr 1.2fr; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column; gap:40px; justify-content:center">
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Flow trong thời đại AI</p>
+      <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">Flow narrative<br><span style="color:#6b3fee">là gì?</span></h2>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:18px">
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Bản kể lại flow bằng chữ, viết thành bảng từng bước</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Mỗi hàng ghi bước, người làm, điều xảy ra và nguồn</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Chưa biết nguồn thì ghi <b>unknown</b>, không đoán</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Là input để AI vẽ diagram: AI chỉ vẽ những gì có trong đó</p>
+      </div>
+    </div>
+  </div>
+  <div style="display:flex; flex-direction:column; gap:16px; justify-content:center">
+    <div style="display:flex; flex-direction:column; border:2px solid #1a1325; border-radius:22px; overflow:hidden">
+      <div style="display:flex; flex-direction:row; background:#1a1325">
+        <div style="width:56px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:24px; font-weight:600; line-height:1.3; color:#ffffff">#</p>
+        </div>
+        <div style="width:200px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:24px; font-weight:600; line-height:1.3; color:#ffffff">Bước</p>
+        </div>
+        <div style="width:150px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:24px; font-weight:600; line-height:1.3; color:#ffffff">Người làm</p>
+        </div>
+        <div style="width:330px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:24px; font-weight:600; line-height:1.3; color:#ffffff">Điều xảy ra</p>
+        </div>
+        <div style="width:170px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:24px; font-weight:600; line-height:1.3; color:#ffffff">Nguồn</p>
+        </div>
+      </div>
+      <div style="display:flex; flex-direction:row; align-items:center; background:#ffffff; border-top:2px solid #ddd7e6">
+        <div style="width:56px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">1</p>
+        </div>
+        <div style="width:200px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">Mở app</p>
+        </div>
+        <div style="width:150px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">Khách</p>
+        </div>
+        <div style="width:330px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">Thấy lịch giao tuần sau</p>
+        </div>
+        <div style="width:170px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">Walkthrough 1</p>
+        </div>
+      </div>
+      <div style="display:flex; flex-direction:row; align-items:center; background:#f4efff; border-top:2px solid #ddd7e6">
+        <div style="width:56px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">2</p>
+        </div>
+        <div style="width:200px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">Chọn ngày mới</p>
+        </div>
+        <div style="width:150px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">Khách</p>
+        </div>
+        <div style="width:330px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">App hiện các ngày còn trống</p>
+        </div>
+        <div style="width:170px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">Walkthrough 1</p>
+        </div>
+      </div>
+      <div style="display:flex; flex-direction:row; align-items:center; background:#ffffff; border-top:2px solid #ddd7e6">
+        <div style="width:56px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">3</p>
+        </div>
+        <div style="width:200px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">Kiểm tra cut-off</p>
+        </div>
+        <div style="width:150px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">App</p>
+        </div>
+        <div style="width:330px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">Qua cut-off thì báo không đổi được</p>
+        </div>
+        <div style="width:170px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">Ghi chú team</p>
+        </div>
+      </div>
+      <div style="display:flex; flex-direction:row; align-items:center; background:#f4efff; border-top:2px solid #ddd7e6">
+        <div style="width:56px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">4</p>
+        </div>
+        <div style="width:200px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">Xác nhận</p>
+        </div>
+        <div style="width:150px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">App</p>
+        </div>
+        <div style="width:330px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.3; color:#1a1325">Gửi email xác nhận</p>
+        </div>
+        <div style="width:170px; display:flex; flex-direction:column; flex:0 0 auto; padding:16px 14px">
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; font-weight:600; line-height:1.3; color:#b3261e">unknown</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="narrative-real" style="display:flex; flex-direction:column; gap:32px; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column; gap:20px">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Ví dụ</p>
+    <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">Flow narrative <span style="color:#6b3fee">thật</span></h2>
+  </div>
+  <div style="display:flex; flex-direction:row; gap:56px; align-items:center; flex:1">
+    <div style="display:flex; flex-direction:column; gap:16px; flex:0 0 auto">
+      <img src="987a4d3a90cdf4ffe2ab8d613e6522dd.png" alt="Flow narrative của Travel Buddy: bảng bảy bước đầu của giai đoạn Before the trip, gồm các cột #, Step, Who, What happens, Planned solution, Source" style="width:880px; height:692px; border:2px solid #1a1325; border-radius:22px">
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#3d3552">Travel Buddy · Before the trip</p>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:22px; flex:1">
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Mỗi hàng một bước, có <b>Who</b>: ai làm bước đó</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Cột <b>Planned solution</b> nối bước về solution trên map</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Cột <b>Source</b> cho biết mình biết từ đâu</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Hàng 4 ghi <b>unknown</b>: chưa ai mô tả bước này</p>
+      </div>
+    </div>
+  </div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="draw-or-table" style="background:#FFFFFF;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:grid;grid-template-columns:0.75fr 1.25fr;gap:72px">
+<div style="display:flex;flex-direction:column;justify-content:center;gap:40px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#1A1325">So sánh</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:72px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325">Vẽ trước hay <span style="color:#6B3FEE">flow narrative trước?</span></h2>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px"><div style="display:flex;flex-direction:row;gap:18px;align-items:flex-start"><div style="height:39px;display:flex;flex-direction:column;justify-content:center"><div style="width:10px;height:10px;background:#6B3FEE;border-radius:5px"></div></div><p style="font-size:28px;line-height:1.4;color:#1A1325">AI vẽ ngay từ mô tả một dòng: flow gọn nhưng không có nguồn</p></div><div style="display:flex;flex-direction:row;gap:18px;align-items:flex-start"><div style="height:39px;display:flex;flex-direction:column;justify-content:center"><div style="width:10px;height:10px;background:#6B3FEE;border-radius:5px"></div></div><p style="font-size:28px;line-height:1.4;color:#1A1325">Flow narrative trước: bạn viết, kiểm tra với sản phẩm thật, rồi mới đưa cho AI vẽ</p></div><div style="display:flex;flex-direction:row;gap:18px;align-items:flex-start"><div style="height:39px;display:flex;flex-direction:column;justify-content:center"><div style="width:10px;height:10px;background:#6B3FEE;border-radius:5px"></div></div><p style="font-size:28px;line-height:1.4;color:#1A1325">Flow narrative là nguồn chuẩn, diagram chỉ là cách nhìn nó</p></div></div>
+</div>
+<div style="display:flex;flex-direction:column;justify-content:center;gap:56px">
+<div style="display:flex;flex-direction:column;gap:16px"><p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#3D3552">Đường tắt</p><div style="display:flex;flex-direction:row;align-items:center"><div style="width:230px;padding:20px 10px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Mô tả một dòng</p></div><div style="width:50px;display:flex;flex-direction:row;align-items:center;justify-content:center"><svg viewBox="0 -960 960 960" width="36" height="36" aria-hidden="true" style="width:36px;height:36px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div><div style="width:230px;padding:20px 10px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">AI vẽ diagram</p></div><div style="width:50px;display:flex;flex-direction:row;align-items:center;justify-content:center"><svg viewBox="0 -960 960 960" width="36" height="36" aria-hidden="true" style="width:36px;height:36px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div><div style="width:230px;padding:20px 10px;background:#1A1325;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#FFFFFF;text-align:center">Không có nguồn</p></div></div></div>
+<div style="display:flex;flex-direction:column;gap:16px"><p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#3D3552">Đường đúng</p><div style="display:flex;flex-direction:row;align-items:center"><div style="width:190px;padding:20px 10px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Walkthrough</p></div><div style="width:50px;display:flex;flex-direction:row;align-items:center;justify-content:center"><svg viewBox="0 -960 960 960" width="36" height="36" aria-hidden="true" style="width:36px;height:36px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div><div style="width:240px;padding:20px 10px;background:#EAE0FF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Flow narrative</p></div><div style="width:50px;display:flex;flex-direction:row;align-items:center;justify-content:center"><svg viewBox="0 -960 960 960" width="36" height="36" aria-hidden="true" style="width:36px;height:36px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div><div style="width:150px;padding:20px 10px;background:#EAE0FF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Kiểm tra</p></div><div style="width:50px;display:flex;flex-direction:row;align-items:center;justify-content:center"><svg viewBox="0 -960 960 960" width="36" height="36" aria-hidden="true" style="width:36px;height:36px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div><div style="width:150px;padding:20px 10px;background:#1A1325;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#FFFFFF;text-align:center">Diagram</p></div></div></div>
+</div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="processmap-what" style="display:flex; flex-direction:column; gap:32px; justify-content:space-between; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:row; gap:48px; align-items:start; justify-content:space-between">
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4">Định nghĩa</p>
+      <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">Process Map<br><span style="color:#6b3fee">là gì?</span></h2>
+    </div>
+    <div style="width:460px; height:230px; display:flex; flex-direction:row; align-items:center; justify-content:center; border:5px solid #1a1325; border-radius:20px">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" role="img" aria-label="Các lane với đường đi nối giữa các lane" style="width:240px; height:168px; flex:0 0 auto"><g stroke="#1a1325" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="14" width="160" height="112" rx="10"/><path d="M20 52h160M20 90h160"/><circle cx="48" cy="33" r="8"/><rect x="82" y="62" width="30" height="20" rx="4"/><rect x="128" y="100" width="30" height="20" rx="4"/><path d="M56 33h20l6 29M112 72h16l15 28"/></g></svg>
+    </div>
+  </div>
+  
+
+
+    <div style="box-sizing:border-box; position:absolute; left:96px; top:520px; width:528px; height:420px; border-top:4px solid #1a1325; padding-top:32px; display:flex; flex-direction:column" data-build-in="rise 1">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4; margin-bottom:24px">WHAT</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325; margin-bottom:32px">User flow cộng thêm các lane phía sau màn hình: ai hoặc cái gì hành động ở mỗi bước.</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325">Cho thấy chuyển giao giữa các lane và chỗ chờ, kể cả phần người dùng không nhìn thấy.</p>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:696px; top:520px; width:528px; height:420px; border-top:4px solid #1a1325; padding-top:32px; display:flex; flex-direction:column" data-build-in="rise 2">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4; margin-bottom:24px">WHY</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325; margin-bottom:32px">Friction nhiều khi nằm sau màn hình: handoff, phụ thuộc, bottleneck. Sửa màn hình không giải quyết được.</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325"><b>Thời đại AI:</b> AI đề xuất tự động hoá rất nhanh nhưng không thấy hậu trường thật. Map chỉ ra chỗ còn unknown để hỏi team.</p>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:1296px; top:520px; width:528px; height:420px; border-top:4px solid #1a1325; padding-top:32px; display:flex; flex-direction:column" data-build-in="rise 3">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4; margin-bottom:24px">WHEN</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325; margin-bottom:32px">Sau user flow, khi friction không giải thích được bằng màn hình.</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.6; color:#1a1325"><b>Không cần khi:</b> chỉ có một actor, user flow là đủ.</p>
+  </div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="flow-shapes" style="display:flex; flex-direction:column; gap:32px; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column; gap:20px">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Cấu tạo</p>
+    <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">Các <span style="color:#6b3fee">shape</span> cần biết</h2>
+  </div>
+  <div style="display:grid; gap:24px; row-gap:20px; grid-template-columns:1fr 1fr; flex:1">
+    <div style="display:flex; flex-direction:row; gap:28px; align-items:center; padding:20px 36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 56" aria-hidden="true" style="width:96px; height:56px; flex:0 0 auto"><rect x="6" y="10" width="84" height="36" rx="18" stroke="#1A1325" stroke-width="3" fill="#FFFFFF"/></svg>
+      <div style="display:flex; flex-direction:column; gap:2px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.3; color:#1a1325">Pill</p>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.35; color:#3d3552">Điểm bắt đầu và kết thúc: “Khách mở app”</p>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:row; gap:28px; align-items:center; padding:20px 36px; background:#f4efff; border:2px solid #1a1325; border-radius:22px">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 56" aria-hidden="true" style="width:96px; height:56px; flex:0 0 auto"><path d="M4 6H92M4 28H92M4 50H92" stroke="#1A1325" stroke-width="3"/></svg>
+      <div style="display:flex; flex-direction:column; gap:2px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.3; color:#1a1325">Swimlane</p>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.35; color:#3d3552">Mỗi lane một actor: Khách, App, Kho, Shipper</p>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:row; gap:28px; align-items:center; padding:20px 36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 56" aria-hidden="true" style="width:96px; height:56px; flex:0 0 auto"><rect x="6" y="8" width="84" height="40" rx="8" stroke="#1A1325" stroke-width="3" fill="#FFFFFF"/></svg>
+      <div style="display:flex; flex-direction:column; gap:2px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.3; color:#1a1325">Rectangle</p>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.35; color:#3d3552">Một màn hình hoặc hành động: “Bấm Đổi ngày”</p>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:row; gap:28px; align-items:center; padding:20px 36px; background:#f4efff; border:2px solid #1a1325; border-radius:22px">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 56" aria-hidden="true" style="width:96px; height:56px; flex:0 0 auto"><polygon points="22,8 90,8 74,48 6,48" stroke="#1A1325" stroke-width="3" fill="#FFFFFF"/></svg>
+      <div style="display:flex; flex-direction:column; gap:2px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.3; color:#1a1325">Parallelogram</p>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.35; color:#3d3552">Bước tự động của hệ thống: khoá slot, gửi email</p>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:row; gap:28px; align-items:center; padding:20px 36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 56" aria-hidden="true" style="width:96px; height:56px; flex:0 0 auto"><polygon points="48,4 90,28 48,52 6,28" stroke="#1A1325" stroke-width="3" fill="#FFFFFF"/></svg>
+      <div style="display:flex; flex-direction:column; gap:2px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.3; color:#1a1325">Diamond</p>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.35; color:#3d3552">Điểm quyết định: “Còn trước cut-off?”, nhánh Yes hoặc No</p>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:row; gap:28px; align-items:center; padding:20px 36px; background:#f4efff; border:2px solid #1a1325; border-radius:22px">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 56" aria-hidden="true" style="width:96px; height:56px; flex:0 0 auto"><defs><marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1L9 5L0 9Z" fill="#1A1325"/></marker></defs><path d="M4 6H92M4 50H92" stroke="#B9B1C7" stroke-width="3"/><path d="M14 14H48V38" stroke="#1A1325" stroke-width="3" fill="none" marker-end="url(#m2)"/></svg>
+      <div style="display:flex; flex-direction:column; gap:2px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.3; color:#1a1325">Handoff arrow</p>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.35; color:#3d3552">Mũi tên băng qua lane: công việc đổi người làm</p>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:row; gap:28px; align-items:center; padding:20px 36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 56" aria-hidden="true" style="width:96px; height:56px; flex:0 0 auto"><defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 1L9 5L0 9Z" fill="#1A1325"/></marker></defs><path d="M6 28H84" stroke="#1A1325" stroke-width="3" fill="none" marker-end="url(#m1)"/></svg>
+      <div style="display:flex; flex-direction:column; gap:2px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.3; color:#1a1325">Arrow</p>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.35; color:#3d3552">Hướng đi của flow, gắn nhãn cho nhánh</p>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:row; gap:28px; align-items:center; padding:20px 36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 56" aria-hidden="true" style="width:96px; height:56px; flex:0 0 auto"><rect x="6" y="8" width="84" height="40" rx="8" stroke="#1A1325" stroke-width="3" stroke-dasharray="7 5" fill="#EAE0FF"/></svg>
+      <div style="display:flex; flex-direction:column; gap:2px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:30px; font-weight:600; line-height:1.3; color:#1a1325">Note</p>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.35; color:#3d3552">Ngữ cảnh không nhét vừa một hình: “Friction: bấm 3 lần”</p>
+      </div>
+    </div>
+  </div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="processmap-read" style="background:#FFFFFF;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:grid;grid-template-columns:0.7fr 1.3fr;gap:48px">
+<div style="display:flex;flex-direction:column;justify-content:center;gap:40px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#1A1325">Cách đọc</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:72px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325">Đọc <span style="color:#6B3FEE">process map</span></h2>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px"><div style="display:flex;flex-direction:row;gap:18px;align-items:flex-start"><div style="height:39px;display:flex;flex-direction:column;justify-content:center"><div style="width:10px;height:10px;background:#6B3FEE;border-radius:5px"></div></div><p style="font-size:28px;line-height:1.4;color:#1A1325"><b style="font-weight:600">Lane:</b> ai hoặc cái gì hành động</p></div><div style="display:flex;flex-direction:row;gap:18px;align-items:flex-start"><div style="height:39px;display:flex;flex-direction:column;justify-content:center"><div style="width:10px;height:10px;background:#6B3FEE;border-radius:5px"></div></div><p style="font-size:28px;line-height:1.4;color:#1A1325"><b style="font-weight:600">Chuyển giao:</b> bước đi từ lane này sang lane khác</p></div><div style="display:flex;flex-direction:row;gap:18px;align-items:flex-start"><div style="height:39px;display:flex;flex-direction:column;justify-content:center"><div style="width:10px;height:10px;background:#6B3FEE;border-radius:5px"></div></div><p style="font-size:28px;line-height:1.4;color:#1A1325"><b style="font-weight:600">Chờ:</b> người dùng đợi mà không thấy gì</p></div></div>
+</div>
+<div style="display:flex;flex-direction:column;justify-content:center"><div style="position:relative;width:994px;height:500px"><div style="position:absolute;left:0px;top:0px;width:994px;height:100px;border-top:2px solid #DDD7E6"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;padding-top:38px">Khách</p></div><div style="position:absolute;left:0px;top:110px;width:994px;height:100px;border-top:2px solid #DDD7E6"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;padding-top:38px">App</p></div><div style="position:absolute;left:0px;top:220px;width:994px;height:100px;border-top:2px solid #DDD7E6"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;padding-top:38px">Kho</p></div><div style="position:absolute;left:0px;top:330px;width:994px;height:100px;border-top:2px solid #DDD7E6"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;padding-top:38px">Shipper</p></div><div style="position:absolute;left:165px;top:20px;width:150px;height:60px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Đổi ngày</p></div><div style="position:absolute;left:325px;top:130px;width:150px;height:60px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Cut-off</p></div><div style="position:absolute;left:490px;top:240px;width:190px;height:60px;background:#EAE0FF;border:2px dashed #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Chờ lịch Kho</p></div><div style="position:absolute;left:705px;top:350px;width:150px;height:60px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Giao hộp</p></div><div style="position:absolute;left:850px;top:20px;width:130px;height:60px;background:#FFFFFF;border:2px solid #1A1325;border-radius:16px;display:flex;flex-direction:row;align-items:center;justify-content:center"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:24px;font-weight:600;line-height:1.2;color:#1A1325;text-align:center">Xác nhận</p></div><div style="position:absolute;left:315px;top:49px;width:85px;height:2px;background:#1A1325"></div><div style="position:absolute;left:399px;top:49px;width:2px;height:51px;background:#1A1325"></div><div style="position:absolute;left:385px;top:100px;width:30px;height:30px;"><svg viewBox="0 -960 960 960" width="30" height="30" aria-hidden="true" style="width:30px;height:30px;flex:none"><path d="M457.31-266.31v-491q0-9.91 6.39-16.3 6.39-6.39 16.31-6.39 9.91 0 16.3 6.39 6.38 6.39 6.38 16.3v491L732-496q6.76-6.31 15.84-6.69 9.08-.39 15.99 6.69 7.25 7.08 7.25 16T764-464L500.15-200.15q-4.53 4.53-9.39 6.53t-10.81 2q-5.95 0-10.76-2t-9.34-6.53L196-464q-6.69-6.69-6.88-15.73-.2-9.04 6.88-16.27 7.23-7.08 16.08-7.08 8.84 0 15.54 7.08l229.69 229.69Z" fill="#1A1325"/></svg></div><div style="position:absolute;left:475px;top:159px;width:110px;height:2px;background:#1A1325"></div><div style="position:absolute;left:584px;top:159px;width:2px;height:51px;background:#1A1325"></div><div style="position:absolute;left:570px;top:210px;width:30px;height:30px;"><svg viewBox="0 -960 960 960" width="30" height="30" aria-hidden="true" style="width:30px;height:30px;flex:none"><path d="M457.31-266.31v-491q0-9.91 6.39-16.3 6.39-6.39 16.31-6.39 9.91 0 16.3 6.39 6.38 6.39 6.38 16.3v491L732-496q6.76-6.31 15.84-6.69 9.08-.39 15.99 6.69 7.25 7.08 7.25 16T764-464L500.15-200.15q-4.53 4.53-9.39 6.53t-10.81 2q-5.95 0-10.76-2t-9.34-6.53L196-464q-6.69-6.69-6.88-15.73-.2-9.04 6.88-16.27 7.23-7.08 16.08-7.08 8.84 0 15.54 7.08l229.69 229.69Z" fill="#1A1325"/></svg></div><div style="position:absolute;left:680px;top:269px;width:100px;height:2px;background:#1A1325"></div><div style="position:absolute;left:779px;top:269px;width:2px;height:51px;background:#1A1325"></div><div style="position:absolute;left:765px;top:320px;width:30px;height:30px;"><svg viewBox="0 -960 960 960" width="30" height="30" aria-hidden="true" style="width:30px;height:30px;flex:none"><path d="M457.31-266.31v-491q0-9.91 6.39-16.3 6.39-6.39 16.31-6.39 9.91 0 16.3 6.39 6.38 6.39 6.38 16.3v491L732-496q6.76-6.31 15.84-6.69 9.08-.39 15.99 6.69 7.25 7.08 7.25 16T764-464L500.15-200.15q-4.53 4.53-9.39 6.53t-10.81 2q-5.95 0-10.76-2t-9.34-6.53L196-464q-6.69-6.69-6.88-15.73-.2-9.04 6.88-16.27 7.23-7.08 16.08-7.08 8.84 0 15.54 7.08l229.69 229.69Z" fill="#1A1325"/></svg></div><div style="position:absolute;left:855px;top:379px;width:60px;height:2px;background:#1A1325"></div><div style="position:absolute;left:914px;top:112px;width:2px;height:268px;background:#1A1325"></div><div style="position:absolute;left:900px;top:82px;width:30px;height:30px;"><svg viewBox="0 -960 960 960" width="30" height="30" aria-hidden="true" style="width:30px;height:30px;flex:none"><path d="M457.31-693.69 228-464q-6.76 6.31-15.84 6.69-9.08.39-15.99-6.69-7.25-7.08-7.25-16t7.08-16l263.85-263.85q4.53-4.53 9.39-6.73 4.86-2.19 10.81-2.19t10.76 2.19q4.81 2.2 9.34 6.73L764-496q6.69 6.69 6.88 15.73.2 9.04-6.88 16.27-7.23 7.08-16.08 7.08-8.84 0-15.54-7.08L502.69-693.69v491q0 9.91-6.39 16.3-6.39 6.39-16.31 6.39-9.91 0-16.3-6.39-6.38-6.39-6.38-16.3v-491Z" fill="#1A1325"/></svg></div><div style="position:absolute;left:0px;top:462px;width:994px;height:36px;"><div style="display:flex;flex-direction:row;gap:48px;align-items:center"><div style="display:flex;flex-direction:row;gap:12px;align-items:center"><div style="width:48px;height:2px;background:#1A1325"></div><p style="font-size:24px;line-height:1.4;color:#1A1325">Chuyển giao</p></div><div style="display:flex;flex-direction:row;gap:12px;align-items:center"><div style="width:48px;height:28px;border:2px dashed #1A1325;border-radius:8px;background:#EAE0FF"></div><p style="font-size:24px;line-height:1.4;color:#1A1325">Chờ</p></div></div></div></div></div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="processmap-input" style="display:flex; flex-direction:column; gap:32px; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column; gap:20px">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Đầu vào</p>
+    <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">File markdown<br><span style="color:#6b3fee">là đầu vào của Process Map</span></h2>
+  </div>
+  <img data-build-in="rise 1" data-crop="1 0% 0%" src="f508116a0a0e0ba24a5c1bc2956d0742.png" alt="File markdown của process map Travel Buddy: phần How to read it, rồi bảng Before the trip với các cột #, Step, Who, What happens, Planned solution, Source; bước Signs up có Source là unknown" style="position:absolute; left:96px; top:340px; width:1000px; height:622px; border:2px solid #1a1325; border-radius:22px; object-fit:cover; object-position:left top; box-sizing:border-box">
+  <div style="box-sizing:border-box; position:absolute; left:1144px; top:360px; width:680px; height:96px; display:flex; flex-direction:row; gap:18px; align-items:start" data-build-in="rise 2">
+    <div style="height:39px; display:flex; flex-direction:column; justify-content:center"><div style="width:10px; height:10px; background:#6b3fee; border-radius:5px"></div></div>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Mỗi hàng là một bước, theo thứ tự xảy ra</p>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:1144px; top:480px; width:680px; height:96px; display:flex; flex-direction:row; gap:18px; align-items:start" data-build-in="rise 3">
+    <div style="height:39px; display:flex; flex-direction:column; justify-content:center"><div style="width:10px; height:10px; background:#6b3fee; border-radius:5px"></div></div>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Cột <b>Who</b> thành lane trên map</p>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:1144px; top:600px; width:680px; height:96px; display:flex; flex-direction:row; gap:18px; align-items:start" data-build-in="rise 4">
+    <div style="height:39px; display:flex; flex-direction:column; justify-content:center"><div style="width:10px; height:10px; background:#6b3fee; border-radius:5px"></div></div>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Cột <b>Planned solution</b> thành dòng nhỏ dưới bước</p>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:1144px; top:720px; width:680px; height:96px; display:flex; flex-direction:row; gap:18px; align-items:start" data-build-in="rise 5">
+    <div style="height:39px; display:flex; flex-direction:column; justify-content:center"><div style="width:10px; height:10px; background:#6b3fee; border-radius:5px"></div></div>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325"><b>unknown</b> nghĩa là chưa có nguồn, thành ô cam</p>
+  </div>
+  <div style="box-sizing:border-box; position:absolute; left:1144px; top:840px; width:680px; height:96px; display:flex; flex-direction:row; gap:18px; align-items:start" data-build-in="rise 6">
+    <div style="height:39px; display:flex; flex-direction:column; justify-content:center"><div style="width:10px; height:10px; background:#6b3fee; border-radius:5px"></div></div>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">AI đọc file này để vẽ Process Map HTML</p>
+  </div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="narrative-to-map" style="display:flex; flex-direction:column; gap:32px; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column; gap:20px">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Ví dụ</p>
+    <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">Process map <span style="color:#6b3fee">generate từ narrative</span></h2>
+  </div>
+  <div style="display:flex; flex-direction:row; gap:48px; align-items:center; flex:1">
+    <div style="display:flex; flex-direction:column; gap:16px; flex:0 0 auto">
+      <img src="21d4cb2741d16cc1d378945ca000752f.png" alt="Process map Travel Buddy dạng HTML, bốn lane Traveler, Travel Buddy, Local, Companion hoặc Contact; bước Signs up tô cam với nhãn no source yet" style="width:1200px; height:726px; border:2px solid #1a1325; border-radius:22px; object-fit:cover; object-position:left top">
+    </div>
+    <div style="display:flex; flex-direction:column; gap:22px; flex:1">
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Mỗi cột là một lane, lấy từ cột <b>Who</b></p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Dòng nhỏ dưới mỗi bước là <b>Planned solution</b></p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Mũi tên băng qua lane là chuyển giao</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Ô cam là hàng <b>unknown</b> trong narrative</p>
+      </div>
+    </div>
+  </div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="ai-workflow-example" style="background:#FFFFFF;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#1A1325">Ví dụ</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:72px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325">Bạn và AI <span style="color:#6B3FEE">thay phiên nhau</span></h2>
+</div>
+<div style="flex:1;display:flex;flex-direction:row;align-items:center;justify-content:center"><svg viewBox="-4 0 1736 500" width="1728" height="497" role="img" aria-labelledby="aw-title aw-desc" style="display:block;width:1728px;height:497px;flex:none"><title id="aw-title">Quy trình AI cho flow</title><desc id="aw-desc">Bạn đưa file dự án, AI tạo flow narrative dạng md, bạn chỉnh, agent vẽ diagram HTML. Muốn sửa flow thì quay lại flow narrative.</desc><defs><marker id="aw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1L9 5L0 9Z" fill="#7C7488"/></marker><marker id="aw2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1L9 5L0 9Z" fill="#6B3FEE"/></marker></defs><path d="M0 10H1728M0 250H1728M0 490H1728" stroke="#DDD7E6" stroke-width="2"/><text x="0" y="140" font-family="Be Vietnam Pro, sans-serif" font-size="30" font-weight="700" fill="#1A1325">Bạn</text><text x="0" y="380" font-family="Be Vietnam Pro, sans-serif" font-size="30" font-weight="700" fill="#1A1325">AI</text><path d="M410 130H477Q485 130 485 138V362Q485 370 493 370H558" stroke="#7C7488" stroke-width="2.5" fill="none" marker-end="url(#aw)"/><path d="M840 370H907Q915 370 915 362V138Q915 130 923 130H988" stroke="#7C7488" stroke-width="2.5" fill="none" marker-end="url(#aw)"/><path d="M1270 130H1337Q1345 130 1345 138V362Q1345 370 1353 370H1418" stroke="#7C7488" stroke-width="2.5" fill="none" marker-end="url(#aw)"/><rect x="130" y="82" width="280" height="96" rx="10" fill="#FFFFFF" stroke="#1A1325" stroke-width="2.5"/><text x="270" y="124" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="28" font-weight="600" fill="#1A1325">Files dự án</text><text x="270" y="158" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="28" font-weight="600" fill="#1A1325">đã chốt</text><rect x="560" y="322" width="280" height="96" rx="10" fill="#FFFFFF" stroke="#1A1325" stroke-width="2.5"/><text x="700" y="364" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="28" font-weight="600" fill="#1A1325">Flow narrative</text><text x="700" y="398" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="28" font-weight="600" fill="#1A1325">AI nháp (md)</text><rect x="990" y="82" width="280" height="96" rx="10" fill="#6B3FEE" stroke="#6B3FEE" stroke-width="2.5"/><text x="1130" y="124" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="28" font-weight="600" fill="#FFFFFF">Flow narrative</text><text x="1130" y="158" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="28" font-weight="600" fill="#FFFFFF">đã chỉnh (md)</text><rect x="1420" y="322" width="280" height="96" rx="10" fill="#FFFFFF" stroke="#1A1325" stroke-width="2.5"/><text x="1560" y="364" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="28" font-weight="600" fill="#1A1325">Diagram HTML</text><text x="1560" y="398" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="28" font-weight="600" fill="#1A1325">(agent)</text><path d="M1560 418V458H1130V188" stroke="#6B3FEE" stroke-width="2.5" stroke-dasharray="9 7" fill="none" marker-end="url(#aw2)"/><text x="1345" y="446" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="24" font-weight="600" fill="#4A24C4">Sửa flow? Quay lại narrative</text></svg></div>
+<p style="font-size:32px;line-height:1.4;color:#3D3552">Flow narrative là nguồn sự thật. Diagram chỉ là một cách nhìn vào nó.</p>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="one-source" style="display:grid; gap:64px; grid-template-columns:0.85fr 1.15fr; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column; gap:40px; justify-content:center">
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Quy tắc</p>
+      <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">Sửa narrative,<br><span style="color:#6b3fee">diagram đổi theo</span></h2>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325"><b>Flow narrative</b> là nguồn duy nhất. User flow và process map chỉ là cách nhìn sinh ra từ nó</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325"><b>Quy tắc cho agent:</b> không sửa HTML trực tiếp, muốn đổi thì sửa narrative rồi chạy lại</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Đổi <b>cách hiển thị</b> thì đổi yêu cầu cho agent, dữ liệu vẫn giữ nguyên</p>
+      </div>
+    </div>
+  </div>
+  <div style="display:flex; flex-direction:column; gap:32px; justify-content:center">
+    <div style="display:flex; flex-direction:row; gap:16px; align-items:center">
+      <div style="display:flex; flex-direction:column; gap:8px; padding:28px 32px; background:#6b3fee; border:2px solid #1a1325; border-radius:22px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.2; color:#ffffff">Flow narrative</p>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.4; color:#ffffff">Bạn sửa ở đây</p>
+      </div>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" aria-hidden="true" style="width:48px; height:48px; flex:0 0 auto"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg>
+      <div style="display:flex; flex-direction:column; gap:8px; padding:28px 32px; background:#FFFFFF; border:2px solid #1a1325; border-radius:22px">
+        <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.2; color:#1a1325">Agent + quy tắc</p>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.4; color:#1a1325">Chạy lại từ narrative</p>
+      </div>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" aria-hidden="true" style="width:48px; height:48px; flex:0 0 auto"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg>
+      <div style="width:290px; display:flex; flex-direction:column; gap:16px; flex:0 0 auto">
+        <div style="display:flex; flex-direction:column; gap:8px; padding:28px 32px; background:#ffffff; border:2px solid #1a1325; border-radius:22px">
+          <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.2; color:#1a1325">User flow</p>
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.4; color:#3d3552">HTML</p>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:8px; padding:28px 32px; background:#FFFFFF; border:2px solid #1a1325; border-radius:22px">
+          <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:34px; font-weight:600; line-height:1.2; color:#1a1325">Process map</p>
+          <p style="font-family:Inter, Arial, sans-serif; font-size:24px; line-height:1.4; color:#3d3552">HTML</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="divider-05" style="background:#F5D028;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:36px">
+<p style="position:absolute;left:72px;top:52px;width:700px;font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:255px;font-weight:800;line-height:1;letter-spacing:-0.04em;color:#1A1325">04</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:88px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325;text-align:center;max-width:1500px">Package thành<br><span style="color:#4A24C4">skill và agent</span></h2>
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.08em;color:#3D3552;text-align:center">Đóng gói quy trình đã chạy ổn để dùng lại.</p>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="workflow-to-skill" style="background:#FFFFFF;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#1A1325">Cách làm</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:72px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325">Từ workflow <span style="color:#6B3FEE">đến skill</span></h2>
+</div>
+  <div style="box-sizing:border-box; position:absolute; left:96px; top:380px; width:372px; height:360px; display:flex;flex-direction:column;gap:20px;padding:40px 32px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 1">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1;color:#6B3FEE">01</p>
+<p style="font-size:28px;line-height:1.4;color:#1A1325">Làm việc thật với AI trên một task, đến khi hài lòng với kết quả</p>
+</div>
+  <div style="box-sizing:border-box; position:absolute; left:484px; top:530px; width:48px; height:60px; display:flex;flex-direction:column;justify-content:center" data-build-in="rise 2"><svg viewBox="0 -960 960 960" width="48" height="48" aria-hidden="true" style="width:48px;height:48px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div>
+  <div style="box-sizing:border-box; position:absolute; left:548px; top:380px; width:372px; height:360px; display:flex;flex-direction:column;gap:20px;padding:40px 32px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 3">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1;color:#6B3FEE">02</p>
+<p style="font-size:28px;line-height:1.4;color:#1A1325">Nhờ AI viết lại quy trình vừa làm: ai làm, đầu vào, đầu ra, giữ ba gate</p>
+</div>
+  <div style="box-sizing:border-box; position:absolute; left:936px; top:530px; width:48px; height:60px; display:flex;flex-direction:column;justify-content:center" data-build-in="rise 4"><svg viewBox="0 -960 960 960" width="48" height="48" aria-hidden="true" style="width:48px;height:48px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div>
+  <div style="box-sizing:border-box; position:absolute; left:1000px; top:380px; width:372px; height:360px; display:flex;flex-direction:column;gap:20px;padding:40px 32px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 5">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1;color:#6B3FEE">03</p>
+<p style="font-size:28px;line-height:1.4;color:#1A1325">Chạy thử skill trên task thứ hai, chỉnh đến khi kết quả vẫn ổn</p>
+</div>
+  <div style="box-sizing:border-box; position:absolute; left:1388px; top:530px; width:48px; height:60px; display:flex;flex-direction:column;justify-content:center" data-build-in="rise 6"><svg viewBox="0 -960 960 960" width="48" height="48" aria-hidden="true" style="width:48px;height:48px;flex:none"><path d="M693.69-457.31h-491q-9.91 0-16.3-6.39-6.39-6.39-6.39-16.31 0-9.91 6.39-16.3 6.39-6.38 16.3-6.38h491L464-732q-6.31-6.76-6.69-15.84-.39-9.08 6.69-15.99 7.08-7.25 16-7.25t16 7.08l263.85 263.85q4.53 4.53 6.73 9.39 2.19 4.86 2.19 10.81t-2.19 10.76q-2.2 4.81-6.73 9.34L496-196q-6.69 6.69-15.73 6.88-9.04.2-16.27-6.88-7.08-7.23-7.08-16.08 0-8.84 7.08-15.54l229.69-229.69Z" fill="#1A1325"/></svg></div>
+  <div style="box-sizing:border-box; position:absolute; left:1452px; top:380px; width:372px; height:360px; display:flex;flex-direction:column;gap:20px;padding:40px 32px;background:#FFFFFF;border:2px solid #1A1325;border-radius:22px" data-build-in="rise 7">
+<p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1;color:#6B3FEE">04</p>
+<p style="font-size:28px;line-height:1.4;color:#1A1325">Cuối cùng, đặt skill và output vào Knowledge Hub</p>
+</div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="quiz-opener-end" style="display:flex; flex-direction:column; gap:24px; align-items:center; justify-content:center; padding:96px; background:#4a24c4">
+  <svg viewBox="0 0 200 140" width="440" height="308" role="img" aria-label="Hai người đang trò chuyện: một bong bóng có tia sáng, một bong bóng có đường rối" style="width:440px; height:308px" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="50" cy="84" r="16"/><path d="M22 132C22 112 34 104 50 104S78 112 78 132"/>
+    <circle cx="150" cy="84" r="16"/><path d="M122 132C122 112 134 104 150 104S178 112 178 132"/>
+    <path d="M38 8H76A12 12 0 0 1 88 20V40A12 12 0 0 1 76 52H64L52 62V52H38A12 12 0 0 1 26 40V20A12 12 0 0 1 38 8Z"/>
+    <path d="M124 8H162A12 12 0 0 1 174 20V40A12 12 0 0 1 162 52H148V62L136 52H124A12 12 0 0 1 112 40V20A12 12 0 0 1 124 8Z"/>
+    <path stroke="#d9ccff" d="M57 17C58.5 26 61 28.5 70 30C61 31.5 58.5 34 57 43C55.5 34 53 31.5 44 30C53 28.5 55.5 26 57 17Z"/>
+    <path stroke="#d9ccff" d="M124 32L131 24L139 36L147 24L154 36L162 28"/>
+  </svg>
+  <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:119px; font-weight:600; line-height:1.2; letter-spacing:-2.4px; text-align:center; color:#ffffff">Quick check</h2>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="quiz-2" style="display:flex; flex-direction:column; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Quick check</p>
+    <div style="flex:0 100 20px"></div>
+    <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:60px; font-weight:600; line-height:1.15; letter-spacing:-1.5px; color:#1a1325">AI đề xuất một solution không dẫn về opportunity nào. <span style="color:#6b3fee">Bạn làm gì?</span></h2>
+  </div>
+  <div style="flex:0 100 40px"></div>
+  <div style="display:flex; flex-direction:column">
+    <div style="height:92px; display:flex; flex-direction:row; gap:32px; align-items:center; border-top:2px solid #e4e0ee">
+      <p style="width:56px; font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; color:#4a24c4">A</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:32px; line-height:1.3; color:#1a1325">Xoá ngay vì AI đã đi lạc</p>
+    </div>
+    <div style="height:92px; display:flex; flex-direction:row; gap:32px; align-items:center; border-top:2px solid #e4e0ee">
+      <p style="width:56px; font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; color:#4a24c4">B</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:32px; line-height:1.3; color:#1a1325">Ghi nó là hypothesis</p>
+    </div>
+    <div style="height:92px; display:flex; flex-direction:row; gap:32px; align-items:center; border-top:2px solid #e4e0ee">
+      <p style="width:56px; font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; color:#4a24c4">C</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:32px; line-height:1.3; color:#1a1325">Gắn nó vào opportunity gần nghĩa nhất</p>
+    </div>
+    <div style="height:92px; display:flex; flex-direction:row; gap:32px; align-items:center; border-top:2px solid #e4e0ee">
+      <p style="width:56px; font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; color:#4a24c4">D</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:32px; line-height:1.3; color:#1a1325">Nhờ AI tìm một insight ID cho nó</p>
+    </div>
+    <div style="height:92px; display:flex; flex-direction:row; gap:32px; align-items:center; border-top:2px solid #e4e0ee">
+      <p style="width:56px; font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; color:#4a24c4">E</p>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:32px; line-height:1.3; color:#1a1325">Đưa vào prototype để xem phản ứng</p>
+    </div>
+  </div>
+  <div data-build-in="rise 1" style="position:absolute; top:800px; left:96px; width:1728px; height:150px; display:flex; flex-direction:column; gap:8px; justify-content:center; padding:0 40px; background:#ffffff; border:2px solid #1a1325; border-radius:22px">
+    <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:36px; font-weight:600; color:#4a24c4">Đáp án: B</p>
+    <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Ghi hypothesis để cả team biết solution này chưa có opportunity nào làm căn cứ.</p>
+  </div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="qa" style="background:#FFFFFF;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:0;display:grid;grid-template-columns:1fr 1fr">
+<div style="background:#4a24c4;display:flex;flex-direction:column;justify-content:center;gap:32px;padding:96px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#ffffff">Bạn muốn hỏi về</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:104px;font-weight:600;line-height:1.1;letter-spacing:-0.02em;color:#ffffff">Q&amp;A</h2>
+</div>
+<div style="padding:96px;display:flex;flex-direction:column;gap:24px"><div style="flex:1;display:flex;flex-direction:row;align-items:center;gap:36px;padding:0 48px;border:2px solid #1A1325;border-radius:22px"><p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:54px;font-weight:700;color:#6B3FEE;flex:none">01</p><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:48px;font-weight:600;line-height:1.2;color:#1A1325">Nội dung hôm nay</p></div><div style="flex:1;display:flex;flex-direction:row;align-items:center;gap:36px;padding:0 48px;border:2px solid #1A1325;border-radius:22px"><p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:54px;font-weight:700;color:#6B3FEE;flex:none">02</p><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:48px;font-weight:600;line-height:1.2;color:#1A1325">Hướng đi nghề nghiệp của design</p></div><div style="flex:1;display:flex;flex-direction:row;align-items:center;gap:36px;padding:0 48px;border:2px solid #1A1325;border-radius:22px"><p style="font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:54px;font-weight:700;color:#6B3FEE;flex:none">03</p><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:48px;font-weight:600;line-height:1.2;color:#1A1325">Khoá học</p></div></div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="practice" style="background:#ffffff">
+  <div id="p497f8831b8b9r0-68f126b8" style="position:absolute; top:96px; left:96px; width:1728px; height:140px; display:flex; flex-direction:column; gap:20px">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Practice</p>
+    <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">Map có solution, <span style="color:#6b3fee">hướng đã chọn</span></h2>
+  </div>
+    <div style="box-sizing:border-box; position:absolute; left:96px; top:330px; width:552px; height:600px; display:flex; flex-direction:column; gap:24px; padding:44px 48px; background:#ffffff; border:2px solid #1a1325; border-radius:22px" data-build-in="rise 1">
+      <div style="display:flex; flex-direction:row; align-items:center; justify-content:space-between"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke="#1a1325" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:56px; height:56px; flex:0 0 auto"><rect x="4" y="20" width="14" height="16" rx="3"/><rect x="38" y="6" width="14" height="14" rx="3"/><rect x="38" y="36" width="14" height="14" rx="3"/><path d="M18 28H28M28 13V43M28 13H38M28 43H38"/></svg><p style="padding:8px 18px; font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; line-height:1.2; border-radius:22px; color:#1a1325; background:#ffffff; border:2px solid #1a1325">Homework</p>
+      </div>
+      <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1.2; color:#1a1325">Dựng hướng giải pháp</p>
+      <div style="display:flex; flex-direction:column; gap:16px"><div style="display:flex; flex-direction:row; gap:18px; align-items:start"><div style="height:39px; display:flex; flex-direction:column; justify-content:center; flex:0 0 auto"><div style="width:10px; height:10px; background:#6b3fee; border-radius:5px"></div></div><p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Thêm solution dưới mỗi opportunity map</p></div><div style="display:flex; flex-direction:row; gap:18px; align-items:start"><div style="height:39px; display:flex; flex-direction:column; justify-content:center; flex:0 0 auto"><div style="width:10px; height:10px; background:#6b3fee; border-radius:5px"></div></div><p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Vẽ concept sketch cho 2 solution (paper)</p></div></div>
+    </div>
+<div style="box-sizing:border-box; position:absolute; left:684px; top:330px; width:552px; height:600px; display:flex; flex-direction:column; gap:24px; padding:44px 48px; background:#ffffff; border:2px solid #1a1325; border-radius:22px" data-build-in="rise 2">
+      <div style="display:flex; flex-direction:row; align-items:center; justify-content:space-between"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke="#1a1325" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:56px; height:56px; flex:0 0 auto"><rect x="4" y="20" width="14" height="16" rx="3"/><rect x="38" y="6" width="14" height="14" rx="3"/><rect x="38" y="36" width="14" height="14" rx="3"/><path d="M18 28H28M28 13V43M28 13H38M28 43H38"/></svg><p style="padding:8px 18px; font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; line-height:1.2; border-radius:22px; color:#ffffff; background:#6b3fee; border:2px solid #6b3fee">In class</p>
+      </div>
+      <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1.2; color:#1a1325">User flow, process map</p>
+      <div style="display:flex; flex-direction:column; gap:16px"><div style="display:flex; flex-direction:row; gap:18px; align-items:start"><div style="height:39px; display:flex; flex-direction:column; justify-content:center; flex:0 0 auto"><div style="width:10px; height:10px; background:#6b3fee; border-radius:5px"></div></div><p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Chọn hướng từ hai concept sketch</p></div><div style="display:flex; flex-direction:row; gap:18px; align-items:start"><div style="height:39px; display:flex; flex-direction:column; justify-content:center; flex:0 0 auto"><div style="width:10px; height:10px; background:#6b3fee; border-radius:5px"></div></div><p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Dựng user flow hoặc process map theo solutions đã liệt kê</p></div></div>
+    </div>
+<div style="box-sizing:border-box; position:absolute; left:1272px; top:330px; width:552px; height:600px; display:flex; flex-direction:column; gap:24px; padding:44px 48px; background:#ffffff; border:2px solid #1a1325; border-radius:22px" data-build-in="rise 3">
+      <div style="display:flex; flex-direction:row; align-items:center; justify-content:space-between"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke="#1a1325" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="width:56px; height:56px; flex:0 0 auto"><rect x="10" y="6" width="36" height="44" rx="4"/><path d="M18 20L22 24L29 16M18 36L22 40L29 32M34 22H40M34 38H40"/></svg><p style="padding:8px 18px; font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; line-height:1.2; border-radius:22px; color:#ffffff; background:#6b3fee; border:2px solid #6b3fee">In class</p>
+      </div>
+      <p style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:40px; font-weight:600; line-height:1.2; color:#1a1325">Đóng gói và đưa lên hub</p>
+      <div style="display:flex; flex-direction:column; gap:16px"><div style="display:flex; flex-direction:row; gap:18px; align-items:start"><div style="height:39px; display:flex; flex-direction:column; justify-content:center; flex:0 0 auto"><div style="width:10px; height:10px; background:#6b3fee; border-radius:5px"></div></div><p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Package quy trình hay skill nếu cần thiết</p></div><div style="display:flex; flex-direction:row; gap:18px; align-items:start"><div style="height:39px; display:flex; flex-direction:column; justify-content:center; flex:0 0 auto"><div style="width:10px; height:10px; background:#6b3fee; border-radius:5px"></div></div><p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Add những outcome của bạn vào Hub</p></div></div>
+    </div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="end" style="background:#6B3FEE;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;justify-content:center">
+<div style="display:flex;flex-direction:column;gap:40px">
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.04em;color:#FFFFFF">Kết thúc</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:140px;font-weight:600;line-height:1.1;letter-spacing:-0.03em;color:#FFFFFF">Từ solution<br><span style="color:#F5D028">đến flow</span></h2>
+<div style="display:flex;flex-direction:column;gap:12px"><p style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:34px;font-weight:600;color:#FFFFFF">AI Design Workflow</p><p style="font-size:28px;line-height:1.4;color:#FFFFFF">Buổi tiếp theo: practice, rồi AI Prototyping</p></div>
+</div>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="appendix-divider" style="background:#F5D028;color:#1A1325;font-family:'Inter', Arial, sans-serif;padding:96px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:36px">
+<p style="position:absolute;left:72px;top:52px;width:700px;font-family:'Syne', 'Be Vietnam Pro', Arial, sans-serif;font-size:255px;font-weight:800;line-height:1;letter-spacing:-0.04em;color:#1A1325">A</p>
+<h2 style="font-family:'Be Vietnam Pro', 'Inter', Arial, sans-serif;font-size:88px;font-weight:600;line-height:1.2;letter-spacing:-0.02em;color:#1A1325;text-align:center;max-width:1500px"><span style="color:#4A24C4">Appendix</span></h2>
+<p style="font-family:'JetBrains Mono', 'Courier New', monospace;font-size:24px;letter-spacing:0.08em;color:#3D3552;text-align:center">Nội dung tham khảo, không dạy trên lớp.</p>
+
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="ai-develop" style="display:grid; gap:72px; grid-template-columns:0.9fr 1.1fr; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column; gap:20px; justify-content:center">
+    <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">AI Capabilities</p>
+    <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:96px; font-weight:600; line-height:1.1; letter-spacing:-1.9px; color:#1a1325">Develop</h2>
+  </div>
+    <div style="box-sizing:border-box; position:absolute; left:913px; top:170px; width:911px; height:80px; display:flex; flex-direction:row; gap:20px; align-items:start" data-build-in="rise 1">
+      <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" aria-hidden="true" style="width:32px; height:32px; flex:0 0 auto"><path d="m379.15-323.15 363-363.39q6.7-6.31 16.12-6.5 9.42-.19 16.5 6.69 7.08 6.89 7.08 16.31 0 9.42-7.08 16.12L399.38-278.54q-8.61 8.62-20.23 8.62-11.61 0-20.23-8.62l-174.3-174.31q-6.7-6.69-6.58-16.11.11-9.42 7.19-16.31 7.08-6.88 16.31-6.88 9.23 0 16.31 6.69l161.3 162.31Z" fill="#6B3FEE"/></svg>
+      </div>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Tạo wireframe low-fi từ prompt</p>
+    </div>
+  <div style="box-sizing:border-box; position:absolute; left:913px; top:260px; width:911px; height:80px; display:flex; flex-direction:row; gap:20px; align-items:start" data-build-in="rise 2">
+      <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" aria-hidden="true" style="width:32px; height:32px; flex:0 0 auto"><path d="m379.15-323.15 363-363.39q6.7-6.31 16.12-6.5 9.42-.19 16.5 6.69 7.08 6.89 7.08 16.31 0 9.42-7.08 16.12L399.38-278.54q-8.61 8.62-20.23 8.62-11.61 0-20.23-8.62l-174.3-174.31q-6.7-6.69-6.58-16.11.11-9.42 7.19-16.31 7.08-6.88 16.31-6.88 9.23 0 16.31 6.69l161.3 162.31Z" fill="#6B3FEE"/></svg>
+      </div>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Tạo biến thể UI hi-fi từ prompt hoặc design system</p>
+    </div>
+  <div style="box-sizing:border-box; position:absolute; left:913px; top:350px; width:911px; height:80px; display:flex; flex-direction:row; gap:20px; align-items:start" data-build-in="rise 3">
+      <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" aria-hidden="true" style="width:32px; height:32px; flex:0 0 auto"><path d="m379.15-323.15 363-363.39q6.7-6.31 16.12-6.5 9.42-.19 16.5 6.69 7.08 6.89 7.08 16.31 0 9.42-7.08 16.12L399.38-278.54q-8.61 8.62-20.23 8.62-11.61 0-20.23-8.62l-174.3-174.31q-6.7-6.69-6.58-16.11.11-9.42 7.19-16.31 7.08-6.88 16.31-6.88 9.23 0 16.31 6.69l161.3 162.31Z" fill="#6B3FEE"/></svg>
+      </div>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Biến frame thiết kế thành prototype có thể bấm</p>
+    </div>
+  <div style="box-sizing:border-box; position:absolute; left:913px; top:440px; width:911px; height:80px; display:flex; flex-direction:row; gap:20px; align-items:start" data-build-in="rise 4">
+      <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" aria-hidden="true" style="width:32px; height:32px; flex:0 0 auto"><path d="m379.15-323.15 363-363.39q6.7-6.31 16.12-6.5 9.42-.19 16.5 6.69 7.08 6.89 7.08 16.31 0 9.42-7.08 16.12L399.38-278.54q-8.61 8.62-20.23 8.62-11.61 0-20.23-8.62l-174.3-174.31q-6.7-6.69-6.58-16.11.11-9.42 7.19-16.31 7.08-6.88 16.31-6.88 9.23 0 16.31 6.69l161.3 162.31Z" fill="#6B3FEE"/></svg>
+      </div>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Viết UX copy và microcopy nhiều biến thể</p>
+    </div>
+  <div style="box-sizing:border-box; position:absolute; left:913px; top:530px; width:911px; height:80px; display:flex; flex-direction:row; gap:20px; align-items:start" data-build-in="rise 5">
+      <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" aria-hidden="true" style="width:32px; height:32px; flex:0 0 auto"><path d="m379.15-323.15 363-363.39q6.7-6.31 16.12-6.5 9.42-.19 16.5 6.69 7.08 6.89 7.08 16.31 0 9.42-7.08 16.12L399.38-278.54q-8.61 8.62-20.23 8.62-11.61 0-20.23-8.62l-174.3-174.31q-6.7-6.69-6.58-16.11.11-9.42 7.19-16.31 7.08-6.88 16.31-6.88 9.23 0 16.31 6.69l161.3 162.31Z" fill="#6B3FEE"/></svg>
+      </div>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Viết thông báo lỗi, empty state và lời xác nhận</p>
+    </div>
+  <div style="box-sizing:border-box; position:absolute; left:913px; top:620px; width:911px; height:80px; display:flex; flex-direction:row; gap:20px; align-items:start" data-build-in="rise 6">
+      <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" aria-hidden="true" style="width:32px; height:32px; flex:0 0 auto"><path d="m379.15-323.15 363-363.39q6.7-6.31 16.12-6.5 9.42-.19 16.5 6.69 7.08 6.89 7.08 16.31 0 9.42-7.08 16.12L399.38-278.54q-8.61 8.62-20.23 8.62-11.61 0-20.23-8.62l-174.3-174.31q-6.7-6.69-6.58-16.11.11-9.42 7.19-16.31 7.08-6.88 16.31-6.88 9.23 0 16.31 6.69l161.3 162.31Z" fill="#6B3FEE"/></svg>
+      </div>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Đổi tên layer và dọn file thiết kế</p>
+    </div>
+  <div style="box-sizing:border-box; position:absolute; left:913px; top:710px; width:911px; height:80px; display:flex; flex-direction:row; gap:20px; align-items:start" data-build-in="rise 7">
+      <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" aria-hidden="true" style="width:32px; height:32px; flex:0 0 auto"><path d="m379.15-323.15 363-363.39q6.7-6.31 16.12-6.5 9.42-.19 16.5 6.69 7.08 6.89 7.08 16.31 0 9.42-7.08 16.12L399.38-278.54q-8.61 8.62-20.23 8.62-11.61 0-20.23-8.62l-174.3-174.31q-6.7-6.69-6.58-16.11.11-9.42 7.19-16.31 7.08-6.88 16.31-6.88 9.23 0 16.31 6.69l161.3 162.31Z" fill="#6B3FEE"/></svg>
+      </div>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Rà file tìm màu, spacing, style nằm ngoài hệ thống</p>
+    </div>
+  <div style="box-sizing:border-box; position:absolute; left:913px; top:800px; width:911px; height:80px; display:flex; flex-direction:row; gap:20px; align-items:start" data-build-in="rise 8">
+      <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" aria-hidden="true" style="width:32px; height:32px; flex:0 0 auto"><path d="m379.15-323.15 363-363.39q6.7-6.31 16.12-6.5 9.42-.19 16.5 6.69 7.08 6.89 7.08 16.31 0 9.42-7.08 16.12L399.38-278.54q-8.61 8.62-20.23 8.62-11.61 0-20.23-8.62l-174.3-174.31q-6.7-6.69-6.58-16.11.11-9.42 7.19-16.31 7.08-6.88 16.31-6.88 9.23 0 16.31 6.69l161.3 162.31Z" fill="#6B3FEE"/></svg>
+      </div>
+      <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Heuristic evaluation vòng đầu trên các màn hình</p>
+    </div>
+  
+</section>
+
+</div>
+<div class="slide" hidden>
+<section id="ai-reads-map" style="display:grid; gap:72px; grid-template-columns:1fr 1fr; padding:96px; background:#ffffff">
+  <div style="display:flex; flex-direction:column; gap:40px; justify-content:center">
+    <div style="display:flex; flex-direction:column; gap:20px">
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#1a1325">Cách làm</p>
+      <h2 style="font-family:'Be Vietnam Pro', Arial, sans-serif; font-size:72px; font-weight:600; line-height:1.2; letter-spacing:-1.4px; color:#1a1325">AI đọc <span style="color:#6b3fee">map của bạn</span></h2>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:16px">
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Đưa map vào AI, mỗi dòng có ID</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Yêu cầu mỗi solution kèm opportunity ID</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Câu trả lời không có ID là câu đoán</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:18px; align-items:start">
+        <div style="height:39px; display:flex; flex-direction:column; justify-content:center">
+          <div style="width:10px; height:10px; display:flex; flex-direction:column; background:#6b3fee; border-radius:5px">
+          </div>
+        </div>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Mọi thứ AI sinh ra là hypothesis cho đến khi gắn được với opportunity</p>
+      </div>
+    </div>
+  </div>
+  <div style="display:flex; flex-direction:column; gap:24px; justify-content:center">
+    <div style="display:flex; flex-direction:column; gap:14px; padding:28px 36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px">
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4">Map đưa cho AI</p>
+      <div style="display:flex; flex-direction:row; gap:20px; align-items:baseline">
+        <p style="width:170px; flex:0 0 auto; font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; font-weight:500; line-height:1.4; color:#4a24c4">OPP-01</p>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">Khách mới khó đổi hoặc tạm dừng vì không thấy cut-off</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:20px; align-items:baseline">
+        <p style="width:170px; flex:0 0 auto; font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; font-weight:500; line-height:1.4; color:#4a24c4">Căn cứ</p>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#1a1325">IN-01, IN-02</p>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:14px; padding:28px 36px; background:#ffffff; border:2px solid #1a1325; border-radius:22px">
+      <p style="font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; letter-spacing:1px; color:#4a24c4">AI trả lời</p>
+      <div style="display:flex; flex-direction:row; gap:20px; align-items:baseline">
+        <p style="width:170px; flex:0 0 auto; font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; font-weight:500; line-height:1.4; color:#4a24c4">OPP-01</p>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Nhắc cut-off 24 giờ trước</p>
+      </div>
+      <div style="display:flex; flex-direction:row; gap:20px; align-items:baseline">
+        <p style="width:170px; flex:0 0 auto; font-family:'JetBrains Mono', 'Courier New', monospace; font-size:24px; font-weight:500; line-height:1.4; color:#4a24c4">Không có ID</p>
+        <p style="font-family:Inter, Arial, sans-serif; font-size:28px; line-height:1.4; color:#3d3552">Giảm giá hộp đầu: ghi là hypothesis</p>
+      </div>
+    </div>
+  </div>
+  
+</section>
+
+</div>
+</main>
+<nav aria-label="Slides">
+<button type="button" id="prev" aria-label="Slide trước">‹</button>
+<span id="count" aria-live="polite"></span>
+<button type="button" id="next" aria-label="Slide sau">›</button>
+</nav>
+<script>
+const stage = document.getElementById('stage');
+const slides = [...stage.children];
+let at = 0;
+function show(i) {
+	slides[at].hidden = true;
+	at = Math.max(0, Math.min(slides.length - 1, i));
+	slides[at].hidden = false;
+	document.getElementById('count').textContent = (at + 1) + ' / ' + slides.length;
+	document.getElementById('prev').disabled = at === 0;
+	document.getElementById('next').disabled = at === slides.length - 1;
+}
+function fit() {
+	const s = Math.min(innerWidth / 1920, innerHeight / 1080);
+	stage.style.transform = 'scale(' + s + ') translate(-50%, -50%)';
+}
+document.getElementById('prev').onclick = () => show(at - 1);
+document.getElementById('next').onclick = () => show(at + 1);
+stage.onclick = (e) => { if (!e.target.closest('a')) show(at + 1); };
+addEventListener('keydown', (e) => {
+	if (e.target.closest('button') && (e.key === ' ' || e.key === 'Enter')) return;
+	if (['ArrowRight', 'ArrowDown', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); show(at + 1); }
+	if (['ArrowLeft', 'ArrowUp', 'PageUp'].includes(e.key)) { e.preventDefault(); show(at - 1); }
+});
+addEventListener('resize', fit);
+fit();
+show(0);
+</script>
+</body>
+</html>

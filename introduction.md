@@ -1,14 +1,16 @@
 ---
-title: "AI Design Workflow: Giới thiệu chương trình"
+title: "AI Design Workflow"
 type: program-introduction
 program: ai-design-workflow
 audience: prospective-learners
 duration: "12 buổi trong 6 tuần, mỗi buổi 90 phút"
 ---
 
-# AI Design Workflow
-
 91% designer đã dùng AI mỗi tuần, nhưng phần lớn vẫn dùng theo từng lần thử riêng lẻ. Chương trình 12 buổi này giúp bạn nối các lần thử đó thành một workflow dùng lại được, từ business question đến prototype đã test. Mỗi bước có đầu ra kiểm chứng được, và tất cả được ghi vào một Knowledge Hub.
+
+<iframe class="hub-slides" src="/ai-design-workflow/decks/program-intro/index.html" title="Slide giới thiệu chương trình" allow="fullscreen" allowfullscreen></iframe>
+
+<p class="hub-deck not-content"><a href="/ai-design-workflow/decks/program-intro/index.html" target="_blank" rel="noopener">Mở slide toàn màn hình ↗</a></p>
 
 ## Chương trình này là gì
 
@@ -26,7 +28,7 @@ Chương trình dạy cách vận hành một workflow có AI. Chương trình k
 ## Vì sao quan trọng vào lúc này
 
 - **AI đã trở thành công cụ hằng ngày.** Khảo sát hơn 900 designer (2026) cho thấy 91% dùng AI cho công việc design ít nhất mỗi tuần, tăng từ 54% một năm trước. Câu hỏi giờ là dùng AI có kỷ luật hay không. Khảo sát này do người trả lời tự khai báo và không dùng mẫu ngẫu nhiên.
-- **Áp lực không đồng đều theo level.** Nielsen Norman Group nhận định vị trí entry-level vẫn khan hiếm và cạnh tranh, còn vị trí senior phục hồi nhanh hơn. Với designer mid và senior, phần cần củng cố là judgment: chọn vấn đề đáng giải và kiểm tra những gì AI soạn nháp. Đây là suy luận từ các nguồn, chưa có nguồn nào đo trực tiếp.
+- **Áp lực không đồng đều theo level.** Nielsen Norman Group nhận định vị trí entry-level vẫn khan hiếm và cạnh tranh, còn vị trí senior phục hồi nhanh hơn. Với designer mid và senior, phần cần củng cố là judgment: xác định vấn đề cần giải quyết và kiểm tra những gì AI soạn nháp. Đây là suy luận từ các nguồn, chưa có nguồn nào đo trực tiếp.
 - **Ranh giới vai trò đang mờ đi.** Một nửa số designer được khảo sát đã đưa code do AI tạo lên production, và 40% cho biết PM và engineer làm nhiều việc design hơn.
 
 Các nguồn và giới hạn của từng con số nằm ở mục 1 của lesson buổi 1.

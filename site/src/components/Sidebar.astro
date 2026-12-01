@@ -1,0 +1,229 @@
+---
+// Week-based sidebar: every lesson, with the open one expanded to its pages.
+import { lessonPages, listBatches, listLessons } from '../../scripts/lessons.mjs';
+
+const { id, sidebar } = Astro.locals.starlightRoute;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const batches = listBatches();
+const [, openSlug, openPage] = id.match(/^lessons\/([^/]+)\/([^/]+)$/) || [];
+const project = sidebar.find((e) => e.type === 'group' && e.label === 'Project');
+const preparation = sidebar.find((e) => e.type === 'link' && e.href.endsWith('/preparation/'));
+
+const ICON = {
+	home: 'M3 11l9-7 9 7v9H3z',
+	check: 'M9 11l3 3 8-8M20 12v6a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h9',
+	lesson: 'M7 4h10a3 3 0 013 3v10a3 3 0 01-3 3H7a3 3 0 01-3-3V7a3 3 0 013-3zM8 9h8M8 13h5',
+	doc: 'M6 3h9l3 3v15H6zM9 11h6M9 15h6',
+	users: 'M9 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM3 20c0-3.3 2.7-5 6-5s6 1.7 6 5M16 4.5a3.5 3.5 0 010 6.5M18 15.5c1.9.7 3 2.2 3 4.5',
+};
+
+const lessons = listLessons().map((l) => {
+	return { num: l.num, open: l.slug === openSlug, href: `${base}/lessons/${l.slug}/`, pages: lessonPages(l) };
+});
+---
+
+<div class="sb">
+	<a class="brand" href={`${base}/`}>
+		<svg viewBox="0 0 100 100" width="32" height="32" aria-hidden="true">
+			<rect width="100" height="100" rx="26"></rect>
+			<g transform="translate(14 14) scale(.72)">
+				<path d="M10 90H30V70H50V50H70V34"></path>
+				<circle cx="70" cy="17" r="12"></circle>
+			</g>
+		</svg>
+		<span><strong>UX Level Up</strong><small>AI Design Workflow</small></span>
+	</a>
+
+	<ul>
+		<li>
+			<a class="item" href={`${base}/`} aria-current={id === '' || id === 'index' ? 'page' : undefined}>
+				<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d={ICON.home}></path></svg>Bắt đầu
+			</a>
+		</li>
+		{
+			preparation?.type === 'link' && (
+				<li>
+					<a class="item" href={preparation.href} aria-current={preparation.isCurrent ? 'page' : undefined}>
+						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+							<path d={ICON.check} />
+						</svg>
+						{preparation.label}
+					</a>
+				</li>
+			)
+		}
+	</ul>
+
+	<p class="group" id="sb-lessons">Lessons</p>
+	<ul aria-labelledby="sb-lessons">
+		{
+			lessons.map((l) => (
+				<li>
+					<a class:list={['item', { open: l.open }]} href={`${l.href}${l.pages[0][0]}/`}>
+						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+							<path d={ICON.lesson} />
+						</svg>
+						Lesson {l.num}
+					</a>
+					{l.open && (
+						<ul class="sub">
+							{l.pages.map(([page, label]) => (
+								<li>
+									<a href={`${l.href}${page}/`} aria-current={page === openPage ? 'page' : undefined}>
+										{label}
+									</a>
+								</li>
+							))}
+						</ul>
+					)}
+				</li>
+			))
+		}
+	</ul>
+
+	{
+		project?.type === 'group' && (
+			<>
+				<p class="group" id="sb-project">Project</p>
+				<ul aria-labelledby="sb-project">
+					{project.entries.map(
+						(e) =>
+							e.type === 'link' && (
+								<li>
+									<a class="item" href={e.href} aria-current={e.isCurrent ? 'page' : undefined}>
+										<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+											<path d={ICON.doc} />
+										</svg>
+										{e.label.replace(/^\d+\.\s*/, '')}
+									</a>
+								</li>
+							),
+					)}
+				</ul>
+			</>
+		)
+	}
+
+	<p class="group" id="sb-classes">Classes</p>
+	<ul aria-labelledby="sb-classes">
+		{
+			batches.map((b) => (
+				<li>
+					<a class="item" href={`${base}/classes/${b.slug}/`} aria-current={id === `classes/${b.slug}` ? 'page' : id.startsWith(`classes/${b.slug}/`) ? 'true' : undefined}>
+						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+							<path d={ICON.users} />
+						</svg>
+						{b.label}
+					</a>
+				</li>
+			))
+		}
+	</ul>
+</div>
+
+<style>
+	.sb {
+		display: flex;
+		flex-direction: column;
+		padding-bottom: 1rem;
+		font-size: var(--sl-text-sm);
+		font-weight: var(--w-medium);
+		line-height: 1.4;
+	}
+	ul {
+		display: grid;
+		gap: 1px;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	a {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		min-height: 36px;
+		padding: 6px 10px;
+		border-radius: var(--radius-control);
+		color: var(--text);
+		text-decoration: none;
+	}
+	a:hover {
+		background: var(--surface-hover);
+	}
+	.brand {
+		margin-bottom: 14px;
+	}
+	.brand rect {
+		fill: var(--logo-bg);
+	}
+	.brand path {
+		fill: none;
+		stroke: var(--logo-line);
+		stroke-width: 11;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+	.brand circle {
+		fill: var(--logo-dot);
+	}
+	.brand strong {
+		display: block;
+		font-weight: var(--w-head);
+	}
+	.brand small {
+		display: block;
+		font-size: var(--sl-text-2xs);
+		font-weight: var(--w-body);
+		color: var(--text-faint);
+	}
+	.group {
+		margin: 18px 0 6px;
+		padding: 0 10px;
+		font-size: var(--sl-text-2xs);
+		color: var(--text-faint);
+	}
+	.icon {
+		flex: none;
+		width: 16px;
+		height: 16px;
+		fill: none;
+		stroke: var(--text-muted);
+		stroke-width: 1.6;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+	.item[aria-current],
+	.item.open {
+		background: var(--surface);
+		box-shadow: var(--shadow-control);
+	}
+	.item[aria-current] .icon,
+	.item.open .icon {
+		stroke: var(--accent);
+	}
+	.sub {
+		margin: 2px 0 6px 17px;
+		padding-inline-start: 9px;
+		border-inline-start: 1px solid var(--line-strong);
+	}
+	.sub a {
+		min-height: 32px;
+		color: var(--text-muted);
+		font-weight: var(--w-body);
+	}
+	.sub a[aria-current] {
+		background: var(--surface-hover);
+		color: var(--text);
+		font-weight: var(--w-strong);
+	}
+	@media (max-width: 49.999rem) {
+		a,
+		.sub a {
+			min-height: 44px;
+		}
+		.item[aria-current],
+		.item.open {
+			background: var(--surface-hover);
+		}
+	}
+</style>

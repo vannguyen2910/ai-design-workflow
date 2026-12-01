@@ -1,30 +1,30 @@
 // @ts-nocheck
-// Lesson pages (overview, lesson, practice) share one lesson: keep the sidebar and the tab title consistent with the page title.
+// Pages of one lesson, or of one class playback: name the browser tab and search result after the page and the lesson.
 import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
-import { listLessons } from '../scripts/lessons.mjs';
+import { LESSON_ROUTE, PLAYBACK_PAGES, PLAYBACK_ROUTE, listBatches, listLessons } from '../scripts/lessons.mjs';
 
-const CARD = { lesson: 'Lý thuyết', practice: 'Thực hành', reference: 'Tài liệu tham khảo' };
+const CARD = { lesson: 'Lý thuyết', practice: 'Thực hành', reference: 'Tài liệu tham khảo', slides: 'Slides' };
 
-// mark the "Lesson N" sidebar link as current while on any page of that lesson
-function markCurrent(entries, href) {
-	for (const e of entries) {
-		if (e.type === 'group') markCurrent(e.entries, href);
-		else if (e.href.endsWith(href)) e.isCurrent = true;
+function pageTitle(id) {
+	const m = id.match(LESSON_ROUTE);
+	if (m) {
+		const lesson = listLessons().find((l) => l.slug === m[1]);
+		if (!lesson) return;
+		return m[2] === 'overview' ? `Lesson ${lesson.num}: ${lesson.lesson.title}` : `${CARD[m[2]]} · Lesson ${lesson.num}`;
+	}
+	const p = id.match(PLAYBACK_ROUTE);
+	if (p) {
+		const lesson = listLessons().find((l) => l.slug === p[2]);
+		const batch = listBatches().find((b) => b.slug === p[1]);
+		const label = PLAYBACK_PAGES.find(([page]) => page === (p[3] || ''))[1];
+		return lesson && batch && `${label} · Lesson ${lesson.num} · ${batch.label}`;
 	}
 }
 
 export const onRequest = defineRouteMiddleware((context) => {
 	const route = context.locals.starlightRoute;
-	// a mentee page or a lesson's playback page lights up its batch in the sidebar
-	const c = route.id.match(/^classes\/([^/]+)\/(playback|mentees)\//);
-	if (c) return markCurrent(route.sidebar, `/classes/${c[1]}/`);
-	const m = route.id.match(/^lessons\/([^/]+)\/(lesson|practice|reference|overview)$/);
-	const lesson = m && listLessons().find((l) => l.slug === m[1]);
-	if (!lesson) return;
-
-	markCurrent(route.sidebar, `/lessons/${lesson.slug}/overview/`);
-	const title =
-		m[2] === 'overview' ? `Lesson ${lesson.num}: ${lesson.lesson.title}` : `${CARD[m[2]]} · Lesson ${lesson.num}`;
+	const title = pageTitle(route.id);
+	if (!title) return;
 	route.entry.data.title = title;
 	// the head is built before this runs, so update the tab title and share title there too
 	for (const h of route.head) {

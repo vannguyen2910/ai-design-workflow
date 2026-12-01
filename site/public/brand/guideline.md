@@ -81,3 +81,19 @@ Chưa chốt ảnh (đang làm nội dung trước). Hướng đã thử: ảnh 
 ## 8. Đã bỏ khỏi hướng này
 
 Nền kem hoặc xám lạnh (đã thử ở Round 2), bảng màu periwinkle H, tiêu đề dùng font serif, hiệu ứng "tape" dán giấy, bóng đổ mềm kiểu SaaS.
+
+Hai quy định bỏ nền xám và bỏ bóng đổ mềm áp dụng cho trang marketing. Site học dùng nền xám và bóng rất nhạt, xem mục 9.
+
+## 9. Site học (giao diện app)
+
+Site học là nơi học viên đọc bài và theo dõi việc trong tuần, nên giao diện đơn sắc và gọn giống một app.
+
+- **Bố cục:** nền xám rất nhạt, sidebar nằm trên nền xám, nội dung nằm trong một panel trắng có viền mảnh và bóng rất nhạt.
+- **Điều hướng:** lesson đang mở hiện các trang con trong sidebar, và mọi trang của lesson có cùng một hàng tab: Tổng quan, Lý thuyết, Slides, Thực hành, Tài liệu.
+- **Màu chính:** chữ ink, các mức xám pha từ ink và nền trắng. Nút chính màu đen ink.
+- **Màu brand chỉ xuất hiện ở chỗ nhỏ:** ô logo indigo có chấm chartreuse, chấm indigo cho In class, chấm hồng cho Homework, icon đang chọn và link màu indigo.
+- **Không dùng:** mảng màu lớn, ô bento, thẻ nghiêng hay thanh nav tô màu.
+- **Font và hình khối:** Manrope, tiêu đề trang 24px đậm 800, bo góc 14px cho panel, 12px cho thẻ và 9px cho nút.
+- **Giao diện sáng:** site học không có chế độ tối.
+- **Khi đổi concept:** sửa giá trị brand trong `tokens.css` trước, rồi mới đến lớp vai trò trong `site/src/styles/tokens/roles.css`. Component không ghi mã màu hay tên font.
+

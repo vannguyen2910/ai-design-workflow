@@ -1,0 +1,34 @@
+/* Layer 3: roles mapped onto Starlight's variables. Light theme only.
+   Starlight's light scale runs dark to light: "white" is the strongest text, "black" is the page. */
+:root,
+:root[data-theme='light'],
+[data-theme='light'] ::backdrop {
+	--sl-font: var(--font-sans);
+
+	--sl-color-white: var(--text);
+	--sl-color-gray-1: var(--text);
+	--sl-color-gray-2: var(--text-muted);
+	--sl-color-gray-3: var(--text-muted);
+	--sl-color-gray-4: var(--text-faint);
+	--sl-color-gray-5: var(--line-strong);
+	--sl-color-gray-6: var(--canvas);
+	--sl-color-gray-7: var(--canvas);
+	--sl-color-black: var(--surface);
+
+	--sl-color-accent-low: var(--accent-soft);
+	--sl-color-accent: var(--accent);
+	--sl-color-accent-high: var(--accent);
+
+	--sl-color-text: var(--text);
+	--sl-color-text-accent: var(--accent);
+	--sl-color-text-invert: var(--surface);
+	--sl-color-bg: var(--surface);
+	--sl-color-bg-nav: var(--surface);
+	--sl-color-bg-sidebar: var(--canvas);
+	--sl-color-bg-inline-code: var(--canvas);
+	--sl-color-bg-accent: var(--accent);
+	--sl-color-hairline-light: var(--line);
+	--sl-color-hairline: var(--line);
+	--sl-color-hairline-shade: var(--line);
+	--sl-color-backdrop-overlay: var(--overlay);
+}

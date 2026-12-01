@@ -1,0 +1,53 @@
+/* The app shell: sidebar on a grey canvas, content in a white panel with its top bar.
+   Restyles Starlight's PageFrame (its own rules sit in a CSS layer, so these win). */
+:root { --shell-gap: 0px; }
+body { background: var(--canvas); }
+
+.page > .header { background: var(--surface); border-bottom: 1px solid var(--line); }
+.main-frame { flex: 1; background: var(--surface); }
+.sidebar-pane { background: var(--surface); }
+
+/* the title block and the body read as one page */
+.content-panel + .content-panel { border-top: 0; padding-top: 0; }
+
+/* every tab starts at the same spot, so switching tabs never makes the page jump:
+   keep the scrollbar's room on short pages, */
+html { scrollbar-gutter: stable; }
+/* align left with or without a table of contents (Starlight centres pages that have none), */
+[data-has-sidebar] .main-pane { --sl-content-margin-inline: 0; }
+/* and on narrow screens keep the height of the contents bar on lesson tabs that have none */
+@media (max-width: 71.999rem) {
+	:root:not([data-has-toc]) .main-frame:has(nav.tabs) { padding-top: calc(var(--sl-nav-height) + 3rem); }
+}
+
+/* search drawn as a quiet field */
+.topbar site-search > button { width: 13rem; height: 34px; border: 0; border-radius: var(--radius-control); background: var(--canvas); color: var(--text-faint); font-size: var(--sl-text-sm); }
+
+@media (max-width: 49.999rem) {
+	.topbar site-search > button { width: 44px; height: 44px; background: transparent; justify-content: center; }
+}
+
+@media (min-width: 50rem) {
+	:root { --shell-gap: 10px; --sl-sidebar-width: 15rem; }
+
+	.page > .header {
+		inset-inline-start: var(--sl-content-inline-start, 0rem);
+		width: calc(100% - var(--sl-content-inline-start, 0rem));
+		padding: var(--shell-gap) var(--shell-gap) 0 0;
+		border: 0;
+		background: var(--canvas);
+	}
+	:root:not([data-has-sidebar]) .page > .header { padding-inline-start: var(--shell-gap); }
+	.page > .header > .topbar { padding: 0 20px; border-radius: var(--radius-panel) var(--radius-panel) 0 0; border-bottom: 1px solid var(--line); background: var(--surface); box-shadow: 0 0 0 1px var(--line); }
+
+	.page > .main-frame {
+		margin: 0 var(--shell-gap) var(--shell-gap) var(--sl-content-inline-start, var(--shell-gap));
+		padding-inline-start: 0;
+		border-radius: 0 0 var(--radius-panel) var(--radius-panel);
+		box-shadow: var(--shadow-panel);
+	}
+
+	.sidebar-pane { inset-block-start: 0; border: 0; background: var(--canvas); }
+	.right-sidebar { padding-inline-end: var(--shell-gap); }
+	mobile-starlight-toc > nav { inset-inline-end: var(--shell-gap); }
+}
