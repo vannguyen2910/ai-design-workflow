@@ -35,11 +35,6 @@ const lessons = listLessons().map((l) => {
 	</a>
 
 	<ul>
-		<li>
-			<a class="item" href={`${base}/`} aria-current={id === '' || id === 'index' ? 'page' : undefined}>
-				<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d={ICON.home}></path></svg>Bắt đầu
-			</a>
-		</li>
 		{
 			preparation?.type === 'link' && (
 				<li>
@@ -52,6 +47,11 @@ const lessons = listLessons().map((l) => {
 				</li>
 			)
 		}
+		<li>
+			<a class="item" href={`${base}/`} aria-current={id === '' || id === 'index' ? 'page' : undefined}>
+				<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d={ICON.home}></path></svg>Giới thiệu chương trình
+			</a>
+		</li>
 	</ul>
 
 	<p class="group" id="sb-lessons">Lessons</p>
