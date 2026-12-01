@@ -55,3 +55,77 @@ starlight-toc a[aria-current='true'], mobile-starlight-toc a[aria-current='true'
 /* a slide deck shown in a page (home), and the button that opens a deck */
 .hub-slides { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--radius-card); box-shadow: var(--shadow-panel); background: var(--canvas); }
 .hub-deck a { display: inline-block; padding: 10px 16px; border-radius: var(--radius-control); background: var(--primary-bg); color: var(--primary-text); font-weight: var(--w-strong); text-decoration: none; }
+
+/* pinned callout (📌): plain bordered box for key facts, e.g. start date on the preparation page */
+.callout-pin { border-radius: var(--radius-card); padding: 16px; background: var(--accent-soft); box-shadow: inset 0 0 0 1.5px var(--accent); }
+.callout-pin > :first-child { margin-top: 0; font-weight: var(--w-strong); color: var(--accent); }
+.callout-pin > * + * { margin-top: .25rem; }
+.callout-pin ul { padding-inline-start: 1.25rem; }
+
+/* ---- preparation page ---- */
+/* support contact, above the first section */
+.prep-contact { display: inline-block; padding: 6px 12px; border-radius: var(--radius-control); background: var(--canvas); font-size: 14px; color: var(--text-muted); }
+
+/* info cards: start date (highlighted, a one-off event) and the weekly schedule */
+.prep-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.prep-card { display: flex; flex-direction: column; padding: 16px; border-radius: var(--radius-card); box-shadow: var(--shadow-panel); background: var(--surface); }
+.sl-markdown-content .prep-card > * { margin: 0; }
+.prep-card__kicker { font-size: 13px; color: var(--text-faint); }
+.sl-markdown-content .prep-card__title { margin-top: 4px; font-size: 17px; line-height: 1.3; font-weight: var(--w-strong); color: var(--text); }
+.sl-markdown-content .prep-card__text { margin-top: 6px; font-size: 14px; line-height: 1.5; color: var(--text-muted); }
+.sl-markdown-content .prep-btn { margin-top: auto; padding-top: 12px; align-self: flex-start; }
+.prep-btn { display: inline-block; text-decoration: none; font-weight: var(--w-strong); font-size: 14px; }
+.prep-card--start { background: var(--accent-soft); box-shadow: inset 0 0 0 1.5px var(--accent); }
+.sl-markdown-content .prep-card--start .prep-card__kicker { color: var(--accent); font-weight: var(--w-strong); }
+.sl-markdown-content .prep-card--start .prep-card__title { font-size: 22px; }
+.sl-markdown-content .prep-card--start .prep-card__text { color: var(--text); }
+
+/* join-Discord link card: same card language as the tiles (icon circle, white card), with an arrow */
+.sl-markdown-content .prep-link-card { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: var(--radius-card); box-shadow: var(--shadow-panel); background: var(--surface); color: inherit; text-decoration: none; }
+.sl-markdown-content .prep-link-card { transition: background .15s, box-shadow .15s, transform .15s; }
+.sl-markdown-content .prep-link-card:hover, .sl-markdown-content .prep-link-card:focus-visible { background: var(--accent-soft); box-shadow: inset 0 0 0 1.5px var(--accent), 0 6px 16px var(--ink-12); transform: translateY(-1px); }
+.prep-link-card__arrow { transition: transform .15s; }
+.prep-link-card:hover .prep-link-card__arrow { transform: translateX(4px); }
+.prep-link-card__icon { transition: background .15s; }
+.prep-link-card:hover .prep-link-card__icon { background: var(--surface); }
+.prep-link-card:hover .prep-link-card__body strong { text-decoration: underline; text-underline-offset: 3px; }
+/* checklist cards are clickable too: same hover cue, lighter */
+.prep-check { transition: box-shadow .15s; }
+.prep-check:hover { box-shadow: inset 0 0 0 1.5px var(--accent); }
+.prep-link-card__icon { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--accent-soft); font-size: 22px; line-height: 1; }
+.prep-link-card__body { display: flex; flex-direction: column; flex: 1; }
+.prep-link-card__body strong { color: var(--accent); font-weight: var(--w-strong); }
+.prep-link-card__body span { margin-top: 2px; font-size: 14px; color: var(--text-muted); }
+.prep-link-card__body b { color: var(--text); font-weight: var(--w-strong); }
+.prep-link-card__arrow { font-size: 20px; color: var(--accent); }
+
+
+/* numbered steps: text left, screenshot right (stacked on narrow screens) */
+.prep-step { display: grid; grid-template-columns: 1fr 1.25fr; gap: 20px; align-items: start; padding: 16px 0; border-top: 1px solid var(--line); }
+.sl-markdown-content .prep-step > * { margin-top: 0; }
+.prep-step__num { display: inline-grid; place-items: center; width: 26px; height: 26px; margin-right: 8px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 14px; font-weight: var(--w-strong); }
+.prep-step__img img { display: block; width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: var(--radius-card); }
+@media (max-width: 50rem) { .prep-step { grid-template-columns: 1fr; } }
+
+/* tickable checklist; the page script remembers ticks in the browser */
+.prep-checklist { display: grid; gap: 8px; }
+.prep-check { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: var(--radius-card); box-shadow: var(--shadow-panel); background: var(--surface); cursor: pointer; }
+.prep-check input { flex: none; width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--accent); }
+.prep-check strong { display: block; color: var(--text); }
+.prep-check span { color: var(--text-muted); font-size: 15px; line-height: 1.5; }
+.prep-check:has(input:checked) { background: var(--accent-soft); }
+.prep-check:has(input:checked) strong { text-decoration: line-through; }
+
+/* "in class" tiles: icon left, text right; the long one spans the full width */
+.prep-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.prep-tile { display: grid; grid-template-columns: 44px 1fr; column-gap: 14px; align-items: start; padding: 16px; border-radius: var(--radius-card); box-shadow: var(--shadow-panel); background: var(--surface); }
+.sl-markdown-content .prep-tile > * { margin: 0; grid-column: 2; }
+.sl-markdown-content .prep-tile > .prep-tile__icon { grid-column: 1; grid-row: 1 / span 3; }
+.prep-tile__icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--accent-soft); font-size: 22px; line-height: 1; }
+.sl-markdown-content .prep-tile__title { font-weight: var(--w-strong); color: var(--text); }
+.sl-markdown-content .prep-tile__text { margin-top: 4px; font-size: 14px; line-height: 1.5; color: var(--text-muted); }
+.sl-markdown-content .prep-tile__body > * { margin: 0; }
+.sl-markdown-content .prep-tile__body > .prep-tile__text { margin-top: 6px; }
+.prep-tile--wide { grid-column: 1 / -1; }
+@media (max-width: 40rem) { .prep-tiles { grid-template-columns: 1fr; } }
+.sl-markdown-content :is(.prep-cards, .prep-tiles, .prep-checklist) > * { margin-top: 0; }
