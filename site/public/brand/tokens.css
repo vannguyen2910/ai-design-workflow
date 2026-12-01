@@ -21,11 +21,22 @@
   --muted: #5B5880;        /* chữ phụ trên nền trắng, tương phản khoảng 6.7:1 */
   --line: #14123A1F;       /* viền mảnh */
 
+  /* Xám pha từ ink, dùng cho site học (guideline mục 9) */
+  --canvas-grey: #F3F3F6;  /* nền ngoài panel */
+  --ink-55: #6B688C;       /* chữ mờ, 4.5:1 trên nền canvas */
+  --ink-60a: #14123A99;    /* lớp phủ sau menu và hộp tìm kiếm */
+  --ink-20: #14123A33;     /* viền ô tick */
+  --ink-12: #14123A1F;     /* viền đậm hơn */
+  --ink-07: #14123A12;     /* viền mảnh */
+  --ink-05: #14123A0D;     /* nền hover */
+  --ink-04: #14123A0A;     /* bóng rất nhạt */
+
   /* Font */
   --font: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
   --w-body: 500;
   --w-strong: 700;
   --w-head: 800;
+  --w-medium: 600;
 
   /* Bo góc */
   --r-sm: 12px;

@@ -5,10 +5,11 @@
 //   both sides changed      -> conflict: nothing is overwritten, the file is listed and the run exits with code 2
 //   missing on one side     -> never deleted or re-created, only reported
 // Synced: lessons/NN-*/materials and assets (with _archive), and learning/lesson-*-details.md.
-// Generated overview pages are skipped. Set DRIVE_PROGRAM to point at another copy of the program folder.
+// Generated lesson pages are skipped. Set DRIVE_PROGRAM to point at another copy of the program folder.
 import { createHash } from 'node:crypto';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+import { isGenerated } from './lesson-pages.mjs';
 import { ROOT } from './lessons.mjs';
 
 const DRIVE =
@@ -21,7 +22,7 @@ if (!existsSync(DRIVE)) {
 	process.exit(1);
 }
 
-const skip = (name) => name === '.DS_Store' || name.endsWith('-overview.mdx');
+const skip = (name) => name === '.DS_Store' || isGenerated(name);
 
 function walk(base, rel, out) {
 	const dir = join(base, rel);

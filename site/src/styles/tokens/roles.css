@@ -1,0 +1,34 @@
+/* Layer 2, roles: what a value is for. Components use only these names. */
+:root {
+	--canvas: var(--canvas-grey);
+	--surface: var(--paper);
+	--surface-hover: var(--ink-05);
+	--text: var(--ink);
+	--text-muted: var(--muted);
+	--text-faint: var(--ink-55);
+	--line: var(--ink-07);
+	--line-strong: var(--ink-12);
+	--control-border: var(--ink-20);
+	--overlay: var(--ink-60a);
+
+	--accent: var(--indigo);
+	--accent-soft: var(--soft);
+	--status-inclass: var(--indigo);
+	--status-homework: var(--pink);
+	--status-neutral: var(--ink-55);
+	--primary-bg: var(--ink);
+	--primary-text: var(--paper);
+	--logo-bg: var(--indigo);
+	--logo-line: var(--paper);
+	--logo-dot: var(--chartreuse);
+
+	--radius-panel: 14px;
+	--radius-card: 12px;
+	--radius-control: 9px;
+	--radius-round: var(--r-pill);
+	--shadow-panel: 0 0 0 1px var(--ink-07), 0 1px 3px var(--ink-04);
+	--shadow-control: 0 1px 2px var(--ink-12);
+
+	--font-sans: var(--font);
+	--focus-ring: 3px solid var(--ink);
+}

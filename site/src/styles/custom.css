@@ -1,65 +1,29 @@
-/* Minimal design system (green, Public Sans), mapped onto Starlight's tokens.
-   Source of the values: _system/scripts/minimal.css in the Mentoring repo. */
-@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&display=swap');
+/* Page content styles. Role tokens only (see tokens/roles.css). */
+body { font-weight: var(--w-body); }
+h1, h2, h3, h4 { letter-spacing: -.01em; }
+h1, h2 { font-weight: var(--w-head); }
+h3, h4, strong { font-weight: var(--w-strong); }
 
-:root {
-	--sl-font: 'Public Sans', system-ui, sans-serif;
-	--sl-content-width: 50rem;
-	--minimal-border: rgba(145, 158, 171, .28);
-	--minimal-card-shadow: 0 0 2px 0 rgba(145, 158, 171, .2), 0 12px 24px -4px rgba(145, 158, 171, .12);
-}
+:focus-visible { outline: var(--focus-ring); outline-offset: 3px; }
 
-/* light: green accent, cool grey scale (Starlight's light scale runs dark to light) */
-:root[data-theme='light'] {
-	--sl-color-accent-low: #d3f5e4;
-	--sl-color-accent: #00a76f;
-	--sl-color-accent-high: #007867;
-	--sl-color-white: #1c252e;
-	--sl-color-gray-1: #212b36;
-	--sl-color-gray-2: #454f5b;
-	--sl-color-gray-3: #637381;
-	--sl-color-gray-4: #919eab;
-	--sl-color-gray-5: #c4cdd5;
-	--sl-color-gray-6: #f4f6f8;
-	--sl-color-gray-7: #f9fafb;
-	--sl-color-black: #fff;
-}
+.card, .sl-link-card { border: 0; border-radius: var(--radius-card); box-shadow: var(--shadow-panel); }
 
-:root[data-theme='dark'] {
-	--sl-color-accent-low: #063d2e;
-	--sl-color-accent: #00a76f;
-	--sl-color-accent-high: #5be49b;
-}
-
-h1, h2, h3 { letter-spacing: -.01em; }
-h1 { font-weight: 800; }
-
-/* top bar: translucent, dashed rule */
-header.header { border-bottom: 1px dashed var(--minimal-border); backdrop-filter: blur(6px); }
-.sidebar-pane { border-inline-end: 1px dashed var(--minimal-border); }
-
-/* soft cards, no outline */
-.card, .sl-link-card { border: 0 !important; border-radius: 16px; box-shadow: var(--minimal-card-shadow); }
-
-/* tables: grey header band, dashed rows */
 .sl-markdown-content table { border-collapse: separate; border-spacing: 0; }
-.sl-markdown-content th { background: var(--sl-color-gray-6); border: 0; font-weight: 600; }
-.sl-markdown-content td { border: 0; border-bottom: 1px dashed var(--minimal-border); }
+.sl-markdown-content th { background: var(--canvas); border: 0; font-weight: var(--w-strong); }
+.sl-markdown-content td { border: 0; border-bottom: 1px solid var(--line); }
 
-
-/* lesson overview: two cards, Lý thuyết and Thực hành */
-.lesson-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); grid-auto-rows: 1fr; gap: 16px; margin: 1.5rem 0; }
-.lesson-card { display: flex; flex-direction: column; gap: 6px; padding: 20px; border-radius: 16px; box-shadow: var(--minimal-card-shadow); text-decoration: none; color: inherit; }
-.lesson-card:hover { box-shadow: 0 0 2px 0 rgba(0, 167, 111, .4), 0 12px 24px -4px rgba(0, 167, 111, .18); }
-.lesson-card__kicker { font-size: 13px; color: var(--sl-color-gray-3); }
-.lesson-card__title { font-size: 20px; line-height: 1.3; font-weight: 700; color: var(--sl-color-accent-high); }
-.lesson-card__text { font-size: 15px; line-height: 1.5; color: var(--sl-color-gray-2); }
+/* link cards on batch pages (playback list, mentees) */
+.lesson-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); grid-auto-rows: 1fr; gap: 12px; margin: 1.5rem 0; }
+.lesson-card { display: flex; flex-direction: column; gap: 6px; padding: 16px; border-radius: var(--radius-card); box-shadow: var(--shadow-panel); text-decoration: none; color: inherit; }
+.lesson-card:hover { background: var(--surface-hover); }
+.lesson-card__kicker { font-size: 13px; color: var(--text-faint); }
+.lesson-card__title { font-size: 17px; line-height: 1.3; font-weight: var(--w-strong); color: var(--text); }
+.lesson-card__text { font-size: 14px; line-height: 1.5; color: var(--text-muted); }
 
 /* landing page preview: a live, scaled-down iframe that opens the full page on click */
-.lp-preview { --s: .55; display: block; position: relative; height: calc(900px * var(--s)); margin: 1.5rem 0 .75rem; overflow: hidden; border-radius: 16px; box-shadow: var(--minimal-card-shadow); text-decoration: none; }
-.lp-preview iframe { width: 1440px; max-width: none; height: 900px; border: 0; transform: scale(var(--s)); transform-origin: 0 0; pointer-events: none; background: #fff; }
-.lp-preview-cta { position: absolute; right: 12px; bottom: 12px; padding: 0 12px; line-height: 32px; border-radius: 8px; background: var(--sl-color-accent); color: #fff; font-weight: 700; font-size: 14px; }
-.lp-preview:hover .lp-preview-cta { background: var(--sl-color-accent-high); }
+.lp-preview { --s: .55; display: block; position: relative; height: calc(900px * var(--s)); margin: 1.5rem 0 .75rem; overflow: hidden; border-radius: var(--radius-card); box-shadow: var(--shadow-panel); text-decoration: none; }
+.lp-preview iframe { width: 1440px; max-width: none; height: 900px; border: 0; transform: scale(var(--s)); transform-origin: 0 0; pointer-events: none; background: var(--surface); }
+.lp-preview-cta { position: absolute; right: 12px; bottom: 12px; padding: 0 12px; line-height: 32px; border-radius: var(--radius-control); background: var(--primary-bg); color: var(--primary-text); font-weight: var(--w-strong); font-size: 14px; }
 
 /* right nav: sections only; the sub-sections open for the section being read */
 starlight-toc ul ul, mobile-starlight-toc ul ul { display: none; }
@@ -67,12 +31,27 @@ starlight-toc li:has(> a[aria-current='true']) > ul,
 starlight-toc li:has(ul a[aria-current='true']) > ul,
 mobile-starlight-toc li:has(> a[aria-current='true']) > ul,
 mobile-starlight-toc li:has(ul a[aria-current='true']) > ul { display: block; }
-starlight-toc a[aria-current='true'], mobile-starlight-toc a[aria-current='true'] { font-weight: 600; background: var(--sl-color-accent-low); }
+starlight-toc a[aria-current='true'], mobile-starlight-toc a[aria-current='true'] { color: var(--text); font-weight: var(--w-strong); background: var(--surface-hover); border-radius: var(--radius-control); }
 
-/* classes: the playback line on a lesson, and the embedded workspace */
-.lesson-playback { color: var(--sl-color-gray-3); }
+/* classes: the embedded workspace */
 .workspace-nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 15px; }
 .workspace-nav a:last-child { margin-left: auto; }
-.workspace { width: 100%; height: 80vh; margin-top: 1rem; border: 1px solid var(--sl-color-gray-5); border-radius: 16px; background: #fff; }
+.workspace { width: 100%; height: 80vh; margin-top: 1rem; border: 1px solid var(--line-strong); border-radius: var(--radius-card); background: var(--surface); }
 /* a mentee page is mostly the workspace, so let it use the full width */
 .main-pane:has(.workspace) { --sl-content-width: 90rem; }
+:root { --sl-content-width: 50rem; }
+
+/* lesson overview and class video */
+.hub { max-width: 34rem; margin-top: 1.5rem; }
+.hub-video { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--radius-card); }
+
+/* previous / next lesson: quieter than Starlight's default */
+.pagination-links a { border: 0; border-radius: var(--radius-card); box-shadow: var(--shadow-panel); font-size: var(--sl-text-sm); }
+.pagination-links .link-title { font-size: var(--sl-text-base); }
+
+/* headings in the body stay below the 24px page title */
+:root { --sl-text-h1: var(--sl-text-2xl); --sl-text-h2: var(--sl-text-xl); --sl-text-h3: var(--sl-text-lg); --sl-text-h4: var(--sl-text-base); --sl-text-h5: var(--sl-text-base); }
+
+/* a slide deck shown in a page (home), and the button that opens a deck */
+.hub-slides { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--radius-card); box-shadow: var(--shadow-panel); background: var(--canvas); }
+.hub-deck a { display: inline-block; padding: 10px 16px; border-radius: var(--radius-control); background: var(--primary-bg); color: var(--primary-text); font-weight: var(--w-strong); text-decoration: none; }

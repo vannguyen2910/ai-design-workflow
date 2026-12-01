@@ -1,0 +1,178 @@
+---
+// Top bar of the content panel: back, breadcrumb, search, and the slide deck of the lesson or class.
+import Search from 'virtual:starlight/components/Search';
+import { LESSON_ROUTE, PLAYBACK_ROUTE, lessonPages, listBatches, listLessons } from '../../scripts/lessons.mjs';
+
+const { id, entry } = Astro.locals.starlightRoute;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const home = id === '' || id === 'index';
+const m = id.match(LESSON_ROUTE);
+const lesson = m && listLessons().find((l) => l.slug === m[1]);
+const c = id.match(/^classes\/([^/]+)(\/.+)?$/);
+const batch = c && listBatches().find((b) => b.slug === c[1]);
+const p = id.match(PLAYBACK_ROUTE);
+const playback = p && batch?.playbacks.find((x) => x.slug === p[2]);
+
+// each crumb is [label, href]; no href means the current page
+let crumbs: [string, string?][] = home ? [['Bắt đầu']] : [[entry.data.title]];
+if (lesson) {
+	const first = lessonPages(lesson)[0][0];
+	crumbs = [['Lessons'], [`Lesson ${lesson.num}`, m![2] === first ? undefined : `${base}/lessons/${lesson.slug}/${first}/`]];
+} else if (batch) {
+	crumbs = [['Classes'], [batch.label, c![2] ? `${base}/classes/${batch.slug}/` : undefined]];
+	if (playback) crumbs.push([`Lesson ${playback.num}`, p![3] ? `${base}/classes/${batch.slug}/playback/${playback.slug}/` : undefined]);
+	else if (c![2]) crumbs.push([entry.data.title]);
+} else if (id.startsWith('project/')) {
+	crumbs = [['Project'], [entry.data.title]];
+}
+const parent = crumbs.findLast(([, href]) => href)?.[1] || `${base}/`;
+const deck = lesson?.lesson.slides || playback?.meta.slides || '';
+const slides = /^https?:\/\//.test(deck) ? deck : '';
+---
+
+<div class="topbar">
+	{
+		!home && (
+			<a class="back" href={parent} aria-label="Quay lại">
+				<svg viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M19 12H5M11 6l-6 6 6 6" />
+				</svg>
+			</a>
+		)
+	}
+	<nav class="crumbs" aria-label="Breadcrumb">
+		<ol>
+			{
+				crumbs.map(([label, href], i) => (
+					<li>{href ? <a href={href}>{label}</a> : <span aria-current={i === crumbs.length - 1 ? 'page' : undefined}>{label}</span>}</li>
+				))
+			}
+		</ol>
+	</nav>
+	<div class="search print:hidden"><Search /></div>
+	{
+		slides && (
+			<a class="primary print:hidden" href={slides} target="_blank" rel="noopener">
+				Mở slide
+			</a>
+		)
+	}
+</div>
+
+<script is:inline>
+	// go back where the reader came from; the link's own target is the fallback
+	document.querySelector('.topbar .back')?.addEventListener('click', (event) => {
+		if (document.referrer.startsWith(location.origin + '/') && history.length > 1) {
+			event.preventDefault();
+			history.back();
+		}
+	});
+</script>
+
+<style>
+	.topbar {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+		height: 100%;
+		font-size: var(--sl-text-sm);
+		font-weight: var(--w-medium);
+	}
+	.back {
+		display: grid;
+		flex: none;
+		place-items: center;
+		width: 32px;
+		height: 32px;
+		border-radius: var(--radius-control);
+		color: var(--text-muted);
+	}
+	.back:hover {
+		background: var(--surface-hover);
+	}
+	.back svg {
+		width: 16px;
+		height: 16px;
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 1.6;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+	.crumbs {
+		flex: 1;
+		min-width: 0;
+	}
+	ol {
+		display: flex;
+		gap: 8px;
+		margin: 0;
+		padding: 0;
+		overflow: hidden;
+		list-style: none;
+		white-space: nowrap;
+	}
+	li {
+		color: var(--text-muted);
+	}
+	li + li::before {
+		content: '›';
+		margin-inline-end: 8px;
+		color: var(--text-faint);
+	}
+	li:last-child {
+		min-width: 0;
+		overflow: hidden;
+		text-overflow: ellipsis;
+		color: var(--text);
+	}
+	.crumbs a {
+		color: inherit;
+		text-decoration: none;
+	}
+	/* inside, because the crumb row clips anything drawn outside a link */
+	.crumbs a:focus-visible {
+		outline-offset: -3px;
+	}
+	.crumbs a:hover {
+		text-decoration: underline;
+	}
+	.primary {
+		flex: none;
+		padding: 7px 14px;
+		border-radius: var(--radius-control);
+		background: var(--primary-bg);
+		color: var(--primary-text);
+		font-weight: var(--w-strong);
+		text-decoration: none;
+		white-space: nowrap;
+	}
+	@media (max-width: 49.999rem) {
+		.back,
+		.primary {
+			min-height: 44px;
+		}
+		.back {
+			width: 44px;
+			margin-inline-start: -8px;
+		}
+		.primary {
+			display: grid;
+			align-items: center;
+		}
+		.topbar {
+			gap: 8px;
+		}
+		li:not(:last-child) {
+			display: none;
+		}
+		li:last-child::before {
+			content: none;
+		}
+		.crumbs a {
+			display: block;
+			padding-inline: 6px;
+			line-height: 44px;
+		}
+	}
+</style>

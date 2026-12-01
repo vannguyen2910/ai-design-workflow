@@ -27,27 +27,65 @@ export function frontmatter(file) {
 }
 
 export function listLessons() {
-	return readdirSync(LESSONS, { withFileTypes: true })
+	const lessons = readdirSync(LESSONS, { withFileTypes: true })
 		.filter((d) => d.isDirectory() && /^\d+-/.test(d.name))
-		.map((d) => {
+		.flatMap((d) => {
 			const num = Number(d.name.match(/^\d+/)[0]);
 			const slug = d.name.replace(/^\d+-/, '');
 			const materials = join(LESSONS, d.name, 'materials');
-			const lessonFile = join(materials, `${slug}-lesson.md`);
-			const practiceFile = join(materials, `${slug}-practice.md`);
-			const referenceFile = join(materials, `${slug}-reference.md`);
-			if (!existsSync(lessonFile)) return null;
-			return {
-				num,
-				slug,
-				materials,
-				lesson: frontmatter(lessonFile),
-				practice: existsSync(practiceFile) ? frontmatter(practiceFile) : null,
-				reference: existsSync(referenceFile),
+			const read = (id, kind) => {
+				const file = join(materials, `${id}-${kind}.md`);
+				return existsSync(file) ? file : null;
 			};
+			// the intro talk shares lesson 1's folder and is listed as lesson 0
+			return [[num, slug], [0, 'program-intro']].map(([num, slug]) => {
+				const lessonFile = read(slug, 'lesson');
+				const practiceFile = read(slug, 'practice');
+				return lessonFile && {
+					num,
+					slug,
+					materials,
+					lesson: frontmatter(lessonFile),
+					practice: practiceFile ? frontmatter(practiceFile) : null,
+					practiceText: practiceFile ? readFileSync(practiceFile, 'utf8') : null,
+					reference: !!read(slug, 'reference'),
+					// a copy of the deck made with import-deck.mjs, shown inside the Slides tab
+					deckCopy: existsSync(join(ROOT, 'site/public/decks', slug, 'index.html')),
+				};
+			});
 		})
-		.filter(Boolean)
-		.sort((a, b) => a.num - b.num);
+		.filter(Boolean);
+	// every folder was asked for the intro; only the one that has it answers
+	return lessons.sort((a, b) => a.num - b.num);
+}
+
+// The "### 1. Title (Homework|In class)" headings under "## Việc cần làm" in a practice file.
+export function parseWeekTasks(text) {
+	const section = (text || '').replace(/\r\n/g, '\n').split(/^## Việc cần làm[ \t]*$/m)[1]?.split(/^## /m)[0] || '';
+	return [...section.matchAll(/^###[ \t]+\d+\.[ \t]+(.+?)[ \t]*$/gm)].map(([, heading]) => {
+		const tag = heading.match(/^(.*?)\s*\((homework|in class)\)$/i);
+		if (!tag) console.warn(`week tasks: "${heading}" has no (Homework) or (In class) tag`);
+		return tag ? { title: tag[1], kind: tag[2].toLowerCase() === 'homework' ? 'homework' : 'inclass' } : { title: heading, kind: null };
+	});
+}
+
+// route ids of the pages of one lesson
+export const LESSON_ROUTE = /^lessons\/([^/]+)\/(overview|lesson|slides|practice|reference)$/;
+
+// one class of a batch: classes/<batch>/playback/<lesson>, plus its tabs as [page, label]
+export const PLAYBACK_ROUTE = /^classes\/([^/]+)\/playback\/([^/]+?)(?:\/(video|slides|notes))?$/;
+export const PLAYBACK_PAGES = [['', 'Tổng quan'], ['video', 'Video'], ['slides', 'Slides'], ['notes', 'Ghi chú sau buổi học']];
+
+// the tabs of a lesson, in order, as [page, label]; a page without a source is left out
+export function lessonPages(l) {
+	return [
+		// lesson 0 has nothing to sum up: it opens on its theory
+		l.num !== 0 && ['overview', 'Tổng quan'],
+		['lesson', 'Lý thuyết'],
+		l.lesson.slides && ['slides', 'Slides'],
+		l.practice && ['practice', 'Thực hành'],
+		l.reference && ['reference', 'Tài liệu'],
+	].filter(Boolean);
 }
 
 // A YouTube link in any common form -> its embed URL. Anything else (Drive, Vimeo) returns null and is shown as a plain link.

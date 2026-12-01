@@ -1,0 +1,115 @@
+---
+// "Tuần này bạn cần": learning the theory in class, then the tasks from the practice file headings.
+interface Props {
+	lesson: string;
+	tasks: { title: string; kind: 'homework' | 'inclass' | null }[];
+}
+const { lesson, tasks } = Astro.props;
+const KIND = { homework: 'Homework', inclass: 'In class' };
+const rows = [
+	{ title: 'Học lý thuyết', kind: 'inclass', label: KIND.inclass },
+	...tasks.map((t) => ({ title: t.title, kind: t.kind, label: t.kind && KIND[t.kind] })),
+];
+---
+
+<section class="week" data-lesson={lesson} aria-labelledby="week-title">
+	<h2 id="week-title">Tuần này bạn cần</h2>
+	<ul>
+		{
+			rows.map((row) => (
+				<li>
+					<label>
+						<input type="checkbox" data-task={row.title} />
+						<span class="title">{row.title}</span>
+						{row.label && <span class:list={['chip', row.kind]}>{row.label}</span>}
+					</label>
+				</li>
+			))
+		}
+	</ul>
+</section>
+
+<script>
+	import { readTick, storageKey, writeTick } from '../scripts/week-storage.mjs';
+
+	// reading window.localStorage itself throws when site data is blocked
+	let storage: Storage | null = null;
+	try {
+		storage = window.localStorage;
+	} catch {}
+
+	for (const card of document.querySelectorAll<HTMLElement>('.week')) {
+		for (const box of card.querySelectorAll<HTMLInputElement>('input[data-task]')) {
+			const key = storageKey(card.dataset.lesson, box.dataset.task);
+			box.checked = readTick(storage, key);
+			box.addEventListener('change', () => writeTick(storage, key, box.checked));
+		}
+	}
+</script>
+
+<style>
+	.week {
+		padding: 16px;
+		border-radius: var(--radius-card);
+		box-shadow: var(--shadow-panel);
+	}
+	h2 {
+		margin: 0 0 4px;
+		font-size: var(--sl-text-sm);
+		font-weight: var(--w-strong);
+		color: var(--text);
+	}
+	ul {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	li + li {
+		border-top: 1px solid var(--line);
+	}
+	label {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 4px 10px;
+		min-height: 44px;
+		padding: 8px 0;
+		font-size: var(--sl-text-sm);
+		font-weight: var(--w-medium);
+		cursor: pointer;
+	}
+	input {
+		width: 16px;
+		height: 16px;
+		margin: 0;
+		accent-color: var(--primary-bg);
+	}
+	.title {
+		flex: 1;
+		min-width: 10rem;
+	}
+	input:checked + .title {
+		color: var(--text-faint);
+		text-decoration: line-through;
+	}
+	.chip {
+		display: inline-flex;
+		align-items: center;
+		gap: 6px;
+		font-size: var(--sl-text-xs);
+		color: var(--text-muted);
+	}
+	.chip::before {
+		content: '';
+		width: 7px;
+		height: 7px;
+		border-radius: 50%;
+		background: var(--status-neutral);
+	}
+	.chip.inclass::before {
+		background: var(--status-inclass);
+	}
+	.chip.homework::before {
+		background: var(--status-homework);
+	}
+</style>
