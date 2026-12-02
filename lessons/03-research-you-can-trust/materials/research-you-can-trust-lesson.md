@@ -206,7 +206,7 @@ Cùng với file là assumption map đã cập nhật: mỗi assumption hàng đ
 
 ## 2. Insight hub
 
-Insight hub là một phần của Knowledge Hub của project (thư mục `insights/`), không phải một công cụ repository riêng.
+Insight hub là một phần của One shared brain của project (thư mục `insights/`), không phải một công cụ repository riêng.
 
 | | |
 |---|---|
@@ -519,7 +519,7 @@ Ngoài 90 phút của buổi học. Khi một quy trình đã chạy ít nhất 
 
 1. Viết quy trình thành skill: ai làm (bạn hay AI), input, output, check nào phải qua.
 2. Biến skill thành một agent: một bộ instruction dùng lại được, gắn với bộ principles làm chuẩn.
-3. Đóng góp agent và file output vào Knowledge Hub của project, cùng insight đã kiểm tra, để buổi sau dùng lại.
+3. Đóng góp agent và file output vào One shared brain của project, cùng insight đã kiểm tra, để buổi sau dùng lại.
 
 Package sớm quá thì package cả lỗi. Agent không thay bước Challenge và bước kiểm tra insight.
 

@@ -33,15 +33,12 @@ Tuần 6 còn một buổi test trong một ngày và buổi 12 reflection và w
 ## Layout
 
 ```
-README.md  CLAUDE.md  SUMMARY.md  introduction.md
-learning/        kế hoạch, research, method, brief từng lesson, voice sample, workflow-design-log
+README.md  CLAUDE.md
+course/          phần chung của khoá: introduction, preparation, project/, landing/ (trang đăng ký), classes/ (từng đợt học)
+learning/        kế hoạch, research, method, brief từng lesson, voice sample, workflow-design-log; examples/ (ví dụ làm sẵn), plans/, tooling/ (có hub_quote_check)
 lessons/         các lesson (xem bên dưới); hub/ giải thích cách hub hoạt động
 assets/          starter-files, method-cards, templates, diagrams, ảnh, tài liệu tham khảo dùng từ hai lesson trở lên
-examples/        ví dụ làm sẵn (competitor analysis, user flow, user voice synthesis, outcome)
-tests/           script tham chiếu và test cho các phép kiểm tra bằng chương trình
 site/            website Astro dựng từ nội dung lesson
-landing/         trang đăng ký của khoá
-classes/         thông tin từng đợt học (batch-1: about, mentees, playback)
 _archive/        bản nháp, plan và spec đã thay thế
 .claude/         settings của project (plugin teaching và vietnamese-writing từ repo skills)
 
@@ -56,17 +53,17 @@ lessons/<NN>-<slug>/
 Quy ước:
 - **File chỉ dùng cho một lesson** để trong `assets/` của lesson. **File dùng từ hai lesson trở lên** để trong `assets/` của chương trình.
 - File chính phải là `<slug>-lesson.md`. Lesson, slide outline và deck của cùng một buổi luôn khớp nhau: sửa một bên thì sửa hai bên còn lại trong cùng lượt.
-- `SUMMARY.md` quyết định trang nào hiện trên site và theo thứ tự nào. Muốn hiện một trang, chuyển dòng của nó từ khối "Not shown" lên một nhóm `##`.
+- Trang nào hiện trên site do `site/src/content.config.ts` quyết định, thứ tự menu nằm trong `site/astro.config.mjs`.
 - Slug và URL của site không có số (`discover-the-problem`) vì build bỏ tiền tố số.
 
 ## Course case và test
 
 Project mẫu của khoá là **Delivery App** (app giao đồ ăn, hư cấu), nằm ở [`assets/starter-files/course-case/`](assets/starter-files/course-case/README.md): brief, transcript, evidence note, insight, persona, journey map và các instruction kiểm tra. Bộ này là dữ liệu hư cấu, không đại diện cho dữ liệu thật.
 
-Các phép kiểm tra bằng chương trình có script tham chiếu và test trong `tests/hub_quote_check/`:
+Các phép kiểm tra bằng chương trình có script tham chiếu và test trong `learning/tooling/hub_quote_check/`:
 
 ```bash
-cd tests/hub_quote_check && python3 -m unittest discover
+cd learning/tooling/hub_quote_check && python3 -m unittest discover
 ```
 
 Các script này chỉ để chứng minh instruction đủ chính xác cho một công cụ AI coding làm theo, không dùng trong lớp.
@@ -83,7 +80,7 @@ Deck của mỗi lesson là một Artifact Slides (link ở bảng Lessons). S�
 
 1. Tạo `lessons/<NN>-<slug>/{materials,assets,_archive}` (NN là số lesson, hai chữ số). Chỉ tạo thư mục khi bắt đầu lesson: build site liệt kê mọi thư mục tìm thấy, nên thư mục rỗng sẽ hiện thành lesson trống.
 2. Tạo `<slug>-lesson.md` và `<slug>-slide-outline.md` trong `materials/`, đặt `program: ai-design-workflow` và `draft: true` trong front matter.
-3. Cập nhật bảng Lessons ở trên và `SUMMARY.md`.
+3. Cập nhật bảng Lessons ở trên.
 4. Tạo deck Artifact Slides và ghi link vào trường `slides:` trong front matter của lesson.
 
 ## Workspace cho học viên

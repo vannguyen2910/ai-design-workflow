@@ -19,4 +19,4 @@ lesson: discover-the-problem
 
 ## Examples
 
-- [Example: Competitor Analysis](../../../examples/competitor-analysis/README.md)
+- [Example: Competitor Analysis](../../../learning/examples/competitor-analysis/README.md)

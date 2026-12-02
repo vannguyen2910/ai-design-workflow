@@ -422,7 +422,7 @@ last_synced: 2026-11-27
   - Choose delivery time
   - Today
   - Tomorrow
-  - 12:30 – 13:00
+  - 12:30-13:00
   - Giao không tiếp xúc
   - Continue
   - Prompt kèm rules file
@@ -431,8 +431,8 @@ last_synced: 2026-11-27
   - Hôm nay
   - Ngày mai
   - Khung giờ
-  - 12:00 – 12:30
-  - 12:30 – 13:00
+  - 12:00-12:30
+  - 12:30-13:00
   - Tiếp tục
   - Trang chủ
   - Đơn hàng
@@ -594,6 +594,7 @@ last_synced: 2026-11-27
 
   > Lỗi nào bạn từng sửa đi sửa lại ở nhiều màn?
 - 🎨 Visual hint: Có diagram SVG line-art
+
 ---
 
 ### 22 · DIAGRAM · Requirement gắn vào element
@@ -654,7 +655,6 @@ last_synced: 2026-11-27
 
   > Câu hỏi 30 giây: nút màu cam xuất hiện ở cả bốn màn. Sửa ở đâu trước? A: từng màn. B: ở layer rộng nhất mà lỗi còn đúng, ví dụ token. Gõ A hoặc B.
 - 🎨 Visual hint: Typographic / layout chữ
----
 
 ### 24 · MILESTONE · Quick check
 - Title: Quick check
@@ -665,8 +665,6 @@ last_synced: 2026-11-27
   - Chúng ta dừng một chút để xem còn nhớ gì từ phần vừa học. Quiz không chấm điểm, chọn sai cũng không sao.
   - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
-
----
 
 ### 25 · NUMBERED · Quick check 1
 - Kicker: Quick check
@@ -717,7 +715,7 @@ last_synced: 2026-11-27
   - 02
   - Skill
   - Trong lúc dựng
-  - Các bước và prompt mà AI tool làm theo
+  - Các bước và prompt mà công cụ AI làm theo
   - 03
   - Hook
   - Nâng cao
@@ -727,7 +725,7 @@ last_synced: 2026-11-27
 
   > Atlassian cài bộ skill vào repo và thêm một chỉ dẫn ngắn trong AGENTS.md để mọi agent dùng chung. Uber dùng các skill riêng cho từng loại spec, ví dụ spec screen reader (nguồn [3] và [9]).
 
-  - Ba thứ này nằm ở ba thời điểm khác nhau. Rules là rules file; AI đọc nó trước mỗi lần dựng. Skill là các bước và prompt mà AI tool làm theo, để quy trình lặp lại được. Hook là bước kiểm tra máy tự chạy mỗi khi AI làm xong một việc; đây là phần nâng cao, nói ngắn ở cuối phần này.
+  - Ba thứ này nằm ở ba thời điểm khác nhau. Rules là rules file; AI đọc nó trước mỗi lần dựng. Skill là các bước và prompt mà công cụ AI làm theo, để lần nào cũng chạy cùng một quy trình. Hook là bước kiểm tra máy tự chạy mỗi khi AI làm xong một việc; đây là phần nâng cao, nói ngắn ở cuối phần này.
   - Phân biệt nhanh: rules và skill là thứ AI đọc và làm theo, hook là việc máy làm. Việc cần phán đoán, như màn này có dễ dùng không, vẫn là của bạn.
   - Cả ba cùng một mục đích: quy trình không nằm trong trí nhớ của một người. Chúng chạy xuyên cả One View và The Second View, và được đặt trước khi dựng.
 
@@ -886,7 +884,7 @@ last_synced: 2026-11-27
 - Kicker: Định nghĩa
 - Title: *Skill* là gì?
 - On-slide:
-  - Các bước và prompt mà AI tool làm theo
+  - Các bước và prompt mà công cụ AI làm theo
   - Gói thành một quy trình dùng lại được
   - Khác rules: rules là quy tắc cố định, skill là các bước
   - Skill prototype · toolkit
@@ -898,7 +896,7 @@ last_synced: 2026-11-27
 - Ví dụ: Skill prototype của toolkit; bạn dùng ở Practice 5.
 - Speaker notes:
 
-  > Skill là các bước và prompt mà AI tool làm theo, gói lại thành một quy trình dùng lại được. Bạn không phải gõ lại từ đầu mỗi lần, và người khác trong team chạy cũng ra cùng một quy trình.
+  > Skill là các bước và prompt mà công cụ AI làm theo, gói lại thành một quy trình dùng lại được. Bạn không phải gõ lại từ đầu mỗi lần, và người khác trong team chạy cũng ra cùng một quy trình.
 
   - Ví dụ skill prototype của toolkit: đi từ design system, shell, Screen plan và journey, đến review và Known gaps. Mỗi bước có prompt riêng và một chỗ để bạn kiểm tra trước khi đi tiếp; trong toolkit, các chỗ kiểm tra này được đặt tên Check A đến E. Bạn có thể dùng skill này ở Practice 5 (tuỳ chọn).
   - Rules là quy tắc cố định; skill là các bước của một quy trình. Atlassian cài bộ skill vào repo kèm một chỉ dẫn ngắn trong AGENTS.md; Uber dùng các skill riêng cho từng loại spec, ví dụ spec screen reader (nguồn [3] và [9]).
@@ -931,11 +929,12 @@ last_synced: 2026-11-27
   - Hook chỉ bắt được lỗi có đúng sai rõ: thiếu state, token sai, nhãn lệch. Việc cần phán đoán, như màn này có dễ dùng không, vẫn cần designer và người dùng thật ở Lesson 6.
   - Hook phổ biến chia theo thời điểm chạy: trước khi AI làm (chặn, ví dụ chặn sửa file token), sau mỗi lần AI sửa (kiểm: tìm mã màu viết tay ngoài token, kiểm tra component nằm trong inventory, tương phản, vùng chạm 44 px, một h1), và khi AI xong lượt việc (báo: nhắc ghi điều chưa làm, gửi thông báo cho team). Đây là phần nâng cao: designer không cần cài hook, chỉ cần nói được mình muốn kiểm gì ở thời điểm nào.
   - Hook tự chạy lệnh trên máy bạn, nên nhóm security thường xem rất kỹ. Bạn nhờ developer cài, và cho security xem lệnh của hook trước khi dùng
-  - Tên gọi và cách cài hook khác nhau theo từng tool; lớp này chỉ dạy khái niệm. Mức cơ sở: một số AI tool dạng agent có tính năng hook; cách ghép với design system là đề xuất của khoá, chưa phải cách làm do khoá đo.
+  - Tên gọi và cách cài hook khác nhau theo từng tool; lớp này chỉ dạy khái niệm. Mức cơ sở: một số công cụ AI dạng agent có tính năng hook; cách ghép với design system là đề xuất của khoá, chưa phải cách làm do khoá đo.
   - Slide kế là tuỳ chọn, nói về package trong toolkit. Nếu bỏ qua thì sang phần năm: Share prototype.
 
   > Trong mười quy tắc, quy tắc nào bạn muốn máy tự kiểm tra thay vì nhờ AI nhớ?
 - 🎨 Visual hint: SCHEMATIC. Trái: tiêu đề và ba dòng; phải: ba thẻ dọc nối bằng mũi tên.
+
 ---
 
 ### 35 · DIAGRAM · Package trong toolkit
@@ -955,23 +954,54 @@ last_synced: 2026-11-27
   - Nâng cao
   - Kiểm tra tự chạy; chưa có file mẫu, nhờ developer cài
   - Thư mục toolkit/skills/prototype. Dùng ở Practice 5, không bắt buộc.
-- Ví dụ: Copy thư mục starter thành work/prototype, đặt mười quy tắc vào AGENTS.md hoặc đưa project-rules.md cho AI tool ở mỗi lần dựng.
+- Ví dụ: Copy thư mục starter thành work/prototype, đặt mười quy tắc vào AGENTS.md hoặc đưa project-rules.md cho công cụ AI ở mỗi lần dựng.
 - Speaker notes:
 
   > Slide tuỳ chọn: bỏ nếu trễ giờ.
 
   - Toolkit của khoá có sẵn hai thứ trong thư mục skill prototype. Các công ty lớn để rules trong repo, thường là file AGENTS.md mà nhiều tool tự đọc. Toolkit có sẵn bản khởi đầu là project-rules.md trong thư mục starter: mười quy tắc để bạn copy vào AGENTS.md (hoặc file rules mà tool của bạn đọc) rồi viết lại. Skill là file SKILL.md: các bước và prompt từ design system đến Known gaps.
-  - Cách dùng: copy thư mục starter thành work/prototype, đặt mười quy tắc vào AGENTS.md hoặc đưa project-rules.md cho AI tool ở mỗi lần dựng, và chạy các bước của skill theo thứ tự. Bạn dùng đúng bộ này ở Practice 5, và không bắt buộc: bạn có thể tự viết rules của mình.
-  - Hook thì toolkit chưa có bản mẫu. Hook là phần nâng cao ở slide trước: khi cần, nhờ developer cài. Skill prototype đang ở trạng thái draft, chưa thử với lớp thật.
+  - Cách dùng: copy thư mục starter thành work/prototype, đặt mười quy tắc vào AGENTS.md hoặc đưa project-rules.md cho công cụ AI ở mỗi lần dựng, và chạy các bước của skill theo thứ tự. Bạn dùng đúng bộ này ở Practice 5, và không bắt buộc: bạn có thể tự viết rules của mình.
+  - Hook thì toolkit chưa có bản mẫu. Hook là phần nâng cao ở slide trước: khi cần, nhờ developer cài. Skill prototype vẫn là bản nháp, chưa thử với lớp thật.
   - Khi cần cập nhật skill, bạn đọc phần thay đổi, thử trên project mẫu rồi mới đưa vào project thật. Với skill hoặc plugin lấy từ nguồn bên ngoài, bạn không nên bật cập nhật tự động. Hãy chọn một phiên bản đã đọc và giữ nguyên cho đến khi bạn đọc xong bản mới
   - Bộ này là cách khoá xếp lại các thực hành có thật, không phải một package có sẵn của các công ty lớn. Các công ty không đóng gói thành một bộ: skill và MCP được phát hành qua npm hoặc registry, rules nằm trong repo, và việc kiểm tra chạy bằng lint, CI hoặc hook. Mình chưa tìm thấy case study công khai nào dùng đủ cả bộ.
   - Giờ bạn có rules và skill để AI dựng đúng, và biết hook là bước tiếp theo khi cần. Phần năm là Share prototype: đưa prototype đến tay team, qua HTML, live site hoặc hub.
 
   > Bạn muốn dùng bộ có sẵn hay tự viết rules của mình?
 - 🎨 Visual hint: SCHEMATIC. Ba thẻ ngang Rules, Skill, Hook; thẻ Hook nền tối.
+
+### 36 · MILESTONE · Quick check
+- Title: Quick check
+- On-slide: Không có câu phụ.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta dừng một chút để xem còn nhớ gì từ phần vừa học. Quiz không chấm điểm, chọn sai cũng không sao.
+  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
+- 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
+
+### 37 · NUMBERED · Quick check 2
+- Kicker: Quick check
+- Title: Việc nào hợp để *giao cho hook?*
+- On-slide:
+  - A · Bắt mã màu viết tay nằm ngoài token
+  - B · Đánh giá màn hình có dễ dùng không
+  - C · Chọn flow nào dựng trước
+  - D · Quyết định có thêm component mới không
+  - E · Giải thích rationale cho stakeholder
+  - Hiện sau một click: Đáp án A. Hook hợp với lỗi có đúng sai rõ. Chuyện dễ dùng hay không vẫn cần bạn đánh giá.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đáp án là A, hiện sau một click.
+  - A kiểm tra được bằng máy mỗi khi AI làm xong một việc.
+  - Bốn việc còn lại cần phán đoán của chúng ta.
+
+  > Việc nào hợp để giao cho hook? Mỗi người gõ một chữ cái vào chat.
+- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
+
 ---
 
-### 36 · SECTION DIVIDER · Share prototype
+### 38 · SECTION DIVIDER · Share prototype
 - Kicker: 05
 - Title: Share *prototype*
 - On-slide:
@@ -985,7 +1015,7 @@ last_synced: 2026-11-27
 - 🎨 Visual hint: TYPOGRAPHIC. Section divider nền vàng, số 05 lớn.
 ---
 
-### 37 · COMPARE · Prototype code khác Figma
+### 39 · COMPARE · Prototype code khác Figma
 - Kicker: Vì sao cần
 - Title: Prototype code *khác Figma*
 - On-slide:
@@ -1014,7 +1044,7 @@ last_synced: 2026-11-27
 - 🎨 Visual hint: TWO CARDS. So sánh Figma và Prototype code.
 ---
 
-### 38 · COMPARE · Ba cách share prototype
+### 40 · COMPARE · Ba cách share prototype
 - Kicker: So sánh
 - Title: Ba cách *share prototype*
 - On-slide:
@@ -1045,7 +1075,7 @@ last_synced: 2026-11-27
 - 🎨 Visual hint: SCHEMATIC. Ba cách xếp từ đơn giản đến đầy đủ. Nền đen, chữ trắng, card trắng.
 ---
 
-### 39 · DIAGRAM · Share file HTML
+### 41 · DIAGRAM · Share file HTML
 - Kicker: Cách 1
 - Title: Share *file HTML*
 - On-slide:
@@ -1073,7 +1103,7 @@ last_synced: 2026-11-27
 - 🎨 Visual hint: SCHEMATIC. Trái: ba dòng; phải: file prototype.html và các bản v1, v2, v3_final.
 ---
 
-### 40 · PROCESS · Live site trên GitHub
+### 42 · PROCESS · Live site trên GitHub
 - Kicker: Cách 2
 - Title: Live site *trên GitHub*
 - On-slide:
@@ -1107,7 +1137,7 @@ last_synced: 2026-11-27
 - 🎨 Visual hint: SCHEMATIC. Bốn bước nối nhau từ Push đến Stakeholder mở link.
 ---
 
-### 41 · DIAGRAM · Prototype hub
+### 43 · DIAGRAM · Prototype hub
 - Kicker: Cách 3
 - Title: Prototype *hub*
 - On-slide:
@@ -1129,45 +1159,12 @@ last_synced: 2026-11-27
 
   > Hub là một trang chung liệt kê mọi prototype của product, giúp team khỏi hỏi "link ở đâu".
 
-  - Đây là tuỳ chọn. Nếu product chỉ có vài prototype thì live site là đủ. Hub có thể là một trang mở rộng của Knowledge Hub hoặc một hub riêng [to confirm].
+  - Đây là tuỳ chọn. Nếu product chỉ có vài prototype thì live site là đủ. Hub có thể là một trang mở rộng của One shared brain hoặc một hub riêng [to confirm].
   - Cần hub khi bạn mất thời gian tìm link hoặc phải trả lời "đây có phải bản mới nhất không?".
   - Đó là ba cách chia sẻ prototype, và cũng là hết phần nội dung. Giờ mình dừng lại để hỏi đáp trước khi kết thúc buổi.
 
   > Product của bạn hiện có bao nhiêu prototype?
 - 🎨 Visual hint: SCHEMATIC. Một thẻ hub liệt kê các prototype.
----
-
-### 42 · MILESTONE · Quick check
-- Title: Quick check
-- On-slide: Không có câu phụ.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Trước phần Q&A, chúng ta ôn thêm một câu. Quiz không chấm điểm.
-  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
-- 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
-
----
-
-### 43 · NUMBERED · Quick check 2
-- Kicker: Quick check
-- Title: Việc nào hợp để *giao cho hook?*
-- On-slide:
-  - A · Bắt mã màu viết tay nằm ngoài token
-  - B · Đánh giá màn hình có dễ dùng không
-  - C · Chọn flow nào dựng trước
-  - D · Quyết định có thêm component mới không
-  - E · Giải thích rationale cho stakeholder
-  - Hiện sau một click: Đáp án A. Hook hợp với lỗi có đúng sai rõ. Chuyện dễ dùng hay không vẫn cần bạn đánh giá.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đáp án là A, hiện sau một click.
-  - A kiểm tra được bằng máy mỗi khi AI làm xong một việc.
-  - Bốn việc còn lại cần phán đoán của chúng ta.
-
-  > Việc nào hợp để giao cho hook? Mỗi người gõ một chữ cái vào chat.
-- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
 
 ---
 
@@ -1217,7 +1214,7 @@ last_synced: 2026-11-27
   - Mang theo: - design system trong Figma (token, component kèm trạng thái) - hướng đã chọn và flow từ tuần 4 - nội dung thật - một AI coding tool đã được công ty cho phép
   - Design system của công ty có thể là tài liệu mật; không chắc thì dùng bản của giảng viên.
   - Hai làn: Figma (bạn tự làm) và AI coding tool (AI dựng, bạn kiểm tra). Check A ở Step 3, Check B ở Step 4, Check C ở Screen plan của Step 6, Check D ở Step 7, Check E ở Step 8; số step của skill prototype khớp với bài này.
-  - Gợi ý chia việc (chưa thử với lớp thật): Step 1 đến 3 ở nhà, Step 4 đến 9 trên lớp. Nếu đến lớp mà Step 3 chưa đúng, dừng ở Step 3: một design system lệch sẽ lan sang mọi màn sau.
+  - Gợi ý chia việc (chưa thử với lớp thật): Step 1 đến 3 ở nhà, Step 4 đến 9 trên lớp. Nếu đến lớp mà Step 3 chưa đúng, dừng ở Step 3: một design system lệch sẽ làm lệch mọi màn sau.
   - Output: tokens.css, components.css, components.html, project-rules.md, file shell và template, file màn hình, work/prototype/index.md, _personal/learning-log.md, link GitHub Pages của prototype.
   - Shell và template của product là phần bạn tự định nghĩa; AI không làm thay.
   - Về rules: ở Step 3, bạn bắt đầu từ mười quy tắc mẫu, viết lại quy tắc mơ hồ và thêm content voice. Về skill: skill prototype của toolkit là tuỳ chọn; nên làm tay một lần trước, rồi mới dùng skill nếu tool của bạn hỗ trợ.

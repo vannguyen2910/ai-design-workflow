@@ -29,7 +29,7 @@ export function frontmatter(file) {
 export function listLessons() {
 	const lessons = readdirSync(LESSONS, { withFileTypes: true })
 		.filter((d) => d.isDirectory() && /^\d+-/.test(d.name))
-		.flatMap((d) => {
+		.map((d) => {
 			const num = Number(d.name.match(/^\d+/)[0]);
 			const slug = d.name.replace(/^\d+-/, '');
 			const materials = join(LESSONS, d.name, 'materials');
@@ -37,25 +37,21 @@ export function listLessons() {
 				const file = join(materials, `${id}-${kind}.md`);
 				return existsSync(file) ? file : null;
 			};
-			// the intro talk shares lesson 1's folder and is listed as lesson 0
-			return [[num, slug], [0, 'program-intro']].map(([num, slug]) => {
-				const lessonFile = read(slug, 'lesson');
-				const practiceFile = read(slug, 'practice');
-				return lessonFile && {
-					num,
-					slug,
-					materials,
-					lesson: frontmatter(lessonFile),
-					practice: practiceFile ? frontmatter(practiceFile) : null,
-					practiceText: practiceFile ? readFileSync(practiceFile, 'utf8') : null,
-					reference: !!read(slug, 'reference'),
-					// a copy of the deck made with import-deck.mjs, shown inside the Slides tab
-					deckCopy: existsSync(join(ROOT, 'site/public/decks', slug, 'index.html')),
-				};
-			});
+			const lessonFile = read(slug, 'lesson');
+			const practiceFile = read(slug, 'practice');
+			return lessonFile && {
+				num,
+				slug,
+				materials,
+				lesson: frontmatter(lessonFile),
+				practice: practiceFile ? frontmatter(practiceFile) : null,
+				practiceText: practiceFile ? readFileSync(practiceFile, 'utf8') : null,
+				reference: !!read(slug, 'reference'),
+				// a copy of the deck made with import-deck.mjs, shown inside the Slides tab
+				deckCopy: existsSync(join(ROOT, 'site/public/decks', slug, 'index.html')),
+			};
 		})
 		.filter(Boolean);
-	// every folder was asked for the intro; only the one that has it answers
 	return lessons.sort((a, b) => a.num - b.num);
 }
 
@@ -106,9 +102,9 @@ export function parseMentees(text) {
 	});
 }
 
-// classes/<batch>/ holds mentees.md and playback/NN-<lesson-slug>.md (one per taught lesson)
+// course/classes/<batch>/ holds mentees.md and playback/NN-<lesson-slug>.md (one per taught lesson)
 export function listBatches() {
-	const CLASSES = join(ROOT, 'classes');
+	const CLASSES = join(ROOT, 'course/classes');
 	if (!existsSync(CLASSES)) return [];
 	return readdirSync(CLASSES, { withFileTypes: true })
 		.filter((d) => d.isDirectory())

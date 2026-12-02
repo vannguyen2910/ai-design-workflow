@@ -15,5 +15,5 @@ function rewrite(url) {
 
 test('only <slug>-lesson.md is the lesson page; the program intro has its own page', () => {
 	assert.equal(rewrite('design-process-with-ai-lesson.md'), '../lesson/');
-	assert.equal(rewrite('program-intro-lesson.md#x'), '../../program-intro/lesson/#x');
+	assert.equal(rewrite('../../00-program-intro/materials/program-intro-lesson.md#x'), '../../program-intro/lesson/#x');
 });

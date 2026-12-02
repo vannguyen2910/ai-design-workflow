@@ -8,9 +8,9 @@ last_updated: 2026-10-23
 
 # AI Design Workflow: Program brief
 
-Nguồn chuẩn cho câu hỏi "chương trình này là gì". Mọi lesson, pitch và trang giới thiệu lấy định vị từ đây. Trang công khai rút gọn nằm ở [`introduction.md`](../../introduction.md); khi hai bên lệch, file này thắng.
+Nguồn chuẩn cho câu hỏi "chương trình này là gì". Mọi lesson, pitch và trang giới thiệu lấy định vị từ đây. Trang công khai rút gọn nằm ở [`introduction.md`](../../course/introduction.md); khi hai bên lệch, file này thắng.
 
-Lịch, số buổi và vị trí Check point: theo [`plan.md`](../plan.md) (Notion là nguồn chuẩn). Cách viết lộ trình hướng tới người học (cột "Cuối buổi, bạn nhận được", không nêu tên method) nằm ở [`introduction.md`](../../introduction.md) và ở bảng lộ trình trên trang Notion "AI Design Workflow cho Product Designer"; hai nơi này giữ cùng một cách viết. Bằng chứng: [`research.md`](../research.md) Part 5.
+Lịch, số buổi và vị trí Check point: theo [`plan.md`](../plan.md) (Notion là nguồn chuẩn). Cách viết lộ trình hướng tới người học (cột "Cuối buổi, bạn nhận được", không nêu tên method) nằm ở [`introduction.md`](../../course/introduction.md) và ở bảng lộ trình trên trang Notion "AI Design Workflow cho Product Designer"; hai nơi này giữ cùng một cách viết. Bằng chứng: [`research.md`](../research.md) Part 5.
 
 ## 1. Chương trình là gì
 

@@ -327,4 +327,4 @@ Ba bước: push prototype lên repo GitHub, bật GitHub Pages để repo thàn
 
 ### 5.5 Cách 3: prototype hub
 
-Hub là một trang chung liệt kê mọi prototype của product, mỗi prototype có link, ngày cập nhật và người phụ trách. Là tuỳ chọn: product chỉ có vài prototype thì live site là đủ; cần hub khi bạn mất thời gian tìm link hoặc phải trả lời "đây có phải bản mới nhất không?". Hub có thể là một trang mở rộng của Knowledge Hub hoặc một hub riêng `[to confirm]`.
+Hub là một trang chung liệt kê mọi prototype của product, mỗi prototype có link, ngày cập nhật và người phụ trách. Là tuỳ chọn: product chỉ có vài prototype thì live site là đủ; cần hub khi bạn mất thời gian tìm link hoặc phải trả lời "đây có phải bản mới nhất không?". Hub có thể là một trang mở rộng của One shared brain hoặc một hub riêng `[to confirm]`.

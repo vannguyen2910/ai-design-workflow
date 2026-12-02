@@ -30,7 +30,7 @@ for (const l of lessons) {
 
 console.log(`lesson pages: ${lessons.length} lessons`);
 
-// Per batch, generated into classes/<batch>/generated/: the batch overview (about.md, then Playback and Mentees), the tabs of
+// Per batch, generated into course/classes/<batch>/generated/: the batch overview (about.md, then Playback and Mentees), the tabs of
 // each class playback and one page per mentee.
 // Mentees are not in the sidebar; the overview is the way in, and each mentee page links to the previous and next one.
 const page = (title, description, body, toc = false) => `---

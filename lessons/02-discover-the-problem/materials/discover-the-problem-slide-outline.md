@@ -18,7 +18,7 @@ last_synced: 2026-11-29
 | Stage           | Discover                                                                                                                                 |
 | Prior session   | Buổi 1: Your Design Process, with AI                                                                                                     |
 | Next session    | Practice 2                                                                                                                               |
-| Timing note      | Ingest data (bốn bước, kiểm bản sạch) thêm khoảng 8 phút, năm slide cách dùng AI của Break the brief (một sơ đồ chuỗi, ba cách dùng và một slide ví dụ assumption) thêm khoảng 8 phút. Đã bớt khoảng 16 phút ở Understand our users: sáu slide nền tảng phỏng vấn (User interview, Research plan, một trang research plan, Interview fundamentals, Avoid and probe, Pilot with a colleague) và ba slide method recap của Break the brief chuyển sang Appendix, không xoá. Lớp cần ôn thì mở lại từ Appendix. Hai câu Quick check (sau Break the brief và trước Q&A) thêm khoảng 5 phút, chưa bớt phần nào để bù. Evidence notes và blind synthesis đã chuyển sang Lesson 3 |
+| Timing note      | Ingest data (bốn bước, kiểm bản sạch) thêm khoảng 8 phút, năm slide cách dùng AI của Break the brief (một sơ đồ chuỗi, ba cách dùng và một slide ví dụ assumption) thêm khoảng 8 phút. Đã bớt khoảng 16 phút ở Understand our users: sáu slide nền tảng phỏng vấn (User interview, Research plan, một trang research plan, Interview fundamentals, Avoid and probe, Pilot with a colleague) và ba slide method recap của Break the brief chuyển sang Appendix, không xoá. Lớp cần ôn thì mở lại từ Appendix. Hai câu Quick check (sau Principles for AI và trước Q&A) thêm khoảng 5 phút, chưa bớt phần nào để bù. Evidence notes và blind synthesis đã chuyển sang Lesson 3 |
 | Running example | App giao đồ ăn                                                                                                                           |
 
 ---
@@ -485,8 +485,42 @@ last_synced: 2026-11-29
   > Bộ principles của chúng ta nên là rules luôn được nạp, hay là skill chỉ nạp khi cần đối chiếu?
 - 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
 
+### MILESTONE · Quick check
+- Title: Quick check
+- On-slide: Không có câu phụ.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta dừng lại một chút để xem còn nhớ gì từ phần Principles. Quiz này không chấm điểm, nên chọn sai cũng không sao.
+  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
+- 🎨 Visual hint: Nền tím; line-art trắng hai người đang trò chuyện (một bong bóng có tia sáng, một bong bóng có đường rối) phía trên tiêu đề.
+
 ---
 
+### NUMBERED · Quick check principles
+- Kicker: Quick check
+- Title: Set principles cho product *giúp bạn điều gì?*
+- On-slide:
+  - A · AI và team đối chiếu output theo cùng một chuẩn
+  - B · Bạn có cơ sở để chọn khi nhiều direction đều hợp lý
+  - C · Bạn không cần design system nữa vì principles đã lo phần giao diện
+  - D · AI sẽ không còn đưa ra finding sai
+  - E · Khi hai principle mâu thuẫn, AI quyết thay team
+  - Hiện sau một click: Đáp án A, B. Principles giúp bạn chọn direction, còn component và quy tắc hình thức vẫn nằm ở design system.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đáp án hiện ở lần click kế tiếp, đó là A và B.
+    - A đúng vì AI và cả team cùng đối chiếu output theo một chuẩn.
+    - B đúng vì khi nhiều direction đều ổn, principles cho chúng ta lý do để chọn.
+    - C sai vì design system mới là nơi lo component và quy tắc hình thức, còn principles là cách chọn khi hai hướng đều hợp lệ.
+    - D sai vì AI vẫn dễ gán sai principle, nên chúng ta vẫn kiểm tra lại.
+    - E sai vì chỗ xung đột do designer quyết, AI chỉ nêu nó ra.
+
+  > Set principles cho product giúp chúng ta điều gì? Câu này có hơn một đáp án đúng, nên mỗi người gõ các chữ cái vào chat.
+- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
+
+---
 
 ## 4. Break the brief
 
@@ -1003,45 +1037,8 @@ last_synced: 2026-11-29
   > Trong research question nháp của chúng ta, câu nào thuộc một trong bốn kiểu chưa tốt này?
 - 🎨 Visual hint: TABLE. Bốn hàng, ba cột, hiện từng hàng theo click; cột Chưa tốt chữ xám, cột Viết lại chữ đậm hơn.
 
----
-
-### MILESTONE · Quick check
-- Title: Quick check
-- On-slide: Không có câu phụ.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Chúng ta dừng lại một chút để xem còn nhớ gì từ phần Principles và Break the brief. Quiz này không chấm điểm, nên chọn sai cũng không sao.
-  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
-- 🎨 Visual hint: Nền tím; line-art trắng hai người đang trò chuyện (một bong bóng có tia sáng, một bong bóng có đường rối) phía trên tiêu đề.
 
 ---
-
-### NUMBERED · Quick check principles
-- Kicker: Quick check
-- Title: Set principles cho product *giúp bạn điều gì?*
-- On-slide:
-  - A · AI và team đối chiếu output theo cùng một chuẩn
-  - B · Bạn có cơ sở để chọn khi nhiều direction đều hợp lý
-  - C · Bạn không cần design system nữa vì principles đã lo phần giao diện
-  - D · AI sẽ không còn đưa ra finding sai
-  - E · Khi hai principle mâu thuẫn, AI quyết thay team
-  - Hiện sau một click: Đáp án A, B. Principles giúp bạn chọn direction, còn component và quy tắc hình thức vẫn nằm ở design system.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đáp án hiện ở lần click kế tiếp, đó là A và B.
-    - A đúng vì AI và cả team cùng đối chiếu output theo một chuẩn.
-    - B đúng vì khi nhiều direction đều ổn, principles cho chúng ta lý do để chọn.
-    - C sai vì design system mới là nơi lo component và quy tắc hình thức, còn principles là cách chọn khi hai hướng đều hợp lệ.
-    - D sai vì AI vẫn dễ gán sai principle, nên chúng ta vẫn kiểm tra lại.
-    - E sai vì chỗ xung đột do designer quyết, AI chỉ nêu nó ra.
-
-  > Set principles cho product giúp chúng ta điều gì? Câu này có hơn một đáp án đúng, nên mỗi người gõ các chữ cái vào chat.
-- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
-
----
-
 
 ## 5. Understand our users
 

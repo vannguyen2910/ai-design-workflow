@@ -225,7 +225,7 @@ Thứ tự là làm thật trước, viết quy trình sau, đưa lên hub cuố
 1. Làm việc thật với AI trên một task, đến khi bạn hài lòng.
 2. Nhờ AI viết lại quy trình vừa làm thành skill: ai làm, đầu vào, đầu ra, và check nào phải qua, giữ nguyên ba gate ở 3.1.
 3. Chạy thử skill trên một task thứ hai, chỉnh đến khi kết quả vẫn ổn. Có thể gắn skill cho một agent để chạy đúng quy trình mỗi lần.
-4. Đặt skill và file output vào Knowledge Hub của project để buổi sau dùng lại.
+4. Đặt skill và file output vào One shared brain của project để buổi sau dùng lại.
 
 Điều kiện để package: quy trình đã chạy ít nhất hai lần trên hai task khác nhau, và phần bạn kiểm tra đã được ghi rõ. Đóng gói quá sớm là đóng gói luôn cả lỗi, và skill không thay được bước kiểm tra flow narrative và bước quyết định fix. *Ví dụ trong Delivery App:* skill "user flow và process map" chạy với task đổi khung giờ giao, rồi task huỷ đơn, rồi mới được đóng gói.
 
