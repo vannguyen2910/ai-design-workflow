@@ -398,7 +398,7 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
 ### LIST · Tuần 1
 - Slide: `week-1`
 - Kicker: Tuần 1
-- Title: Your design process,\n*with AI*
+- Title: Set Up Your\n*AI Workspace*
 - On-slide:
   - Vai trò của designer khi AI tham gia vào quy trình
   - Cách AI hiểu bối cảnh, và vì sao nó vẫn có thể trả lời sai

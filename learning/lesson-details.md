@@ -58,7 +58,7 @@ Khoá `rel: "strains"` trong file dữ liệu của hub được giữ nguyên; 
 
 ---
 
-## Lesson 1: Your Design Process, with AI
+## Lesson 1: Set Up Your AI Workspace
 
 *Slug:* `design-process-with-ai` (folder cũ: `ai-workflow-for-ux-designers`). Là **buổi 1 (tuần 1)** theo Notion, một buổi 90 phút. Đã gộp từ hai buổi (dạy và thực hành) thành một buổi, 2026-10-22. File nguồn: `programs/ai-design-workflow/lessons/01-design-process-with-ai/materials/design-process-with-ai-lesson.md`. Khi nội dung ở đây lệch với lesson file, lesson file thắng.
 

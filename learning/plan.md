@@ -39,7 +39,7 @@ Làm theo thứ tự.
 
 | Tuần | Theory | Practice | Output |
 |---|---|---|---|
-| 1 | **Your Design Process, with AI**: nghề đang đi đâu, AI trong Double Diamond, data safety | Dựng project folder, data rules, hub | Project folder, hub |
+| 1 | **Set Up Your AI Workspace**: nghề đang đi đâu, AI trong Double Diamond, data safety | Dựng project folder, data rules, hub | Project folder, hub |
 | 2 | **Discover the Problem**: principles, break the brief, hiểu người dùng | `principles.md` rồi Break the brief theo thứ tự scope, challenge assumptions, research questions, competitor; lên lịch phỏng vấn | `research-questions` (scope và câu hỏi), `assumption`, `competitor-analysis`, transcript sạch của ít nhất hai buổi phỏng vấn |
 | 3 | **Insights You Can Trust**: synthesis, persona, journey map, opportunity (mỗi dòng dẫn về quote có ID) | Bốn bước trên quote peer: `personas.md`, `journey-map.md`, `frame-opportunity.md`, một trang cho lead, entry insight hub | Evidence pack, **problem brief** |
 | 4 | **Explore Ideas**: từ opportunity đến solution, concept sketching, user flow và process map, package thành skill | Hypothesis, ý tưởng, chọn hướng bằng principle check | Hướng đã chọn, flow |

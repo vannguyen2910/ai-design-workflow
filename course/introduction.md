@@ -65,7 +65,7 @@ Khoá này chưa phù hợp nếu bạn:
 
 | Tuần | Buổi theory, rồi practice | Giai đoạn | Cuối tuần, bạn nhận được |
 |---|---|---|---|
-| 1 | Your Design Process, with AI | Nền tảng | Project folder sẵn sàng để làm việc với AI, quy tắc dữ liệu của riêng bạn và hướng đi nghề nghiệp bạn chọn |
+| 1 | Set Up Your AI Workspace | Nền tảng | Project folder sẵn sàng để làm việc với AI, quy tắc dữ liệu của riêng bạn và hướng đi nghề nghiệp bạn chọn |
 | 2 | Discover the Problem | Discover | Bộ nguyên tắc để AI đối chiếu. Thêm các file bóc tách brief: câu hỏi nghiên cứu, đánh giá trải nghiệm, những điều đang tin và đối thủ |
 | 3 | Insights You Can Trust | Discover, Define | Insight, persona, journey map và opportunity mà dòng nào cũng chỉ ra được nguồn. Thêm một design challenge và bản problem brief đầu tiên |
 | 4 | Explore Ideas | Define, Develop | Giả thuyết kiểm chứng được, ba hướng khác nhau thật sự, và một hướng đã chọn kèm lý do và luồng trải nghiệm |
