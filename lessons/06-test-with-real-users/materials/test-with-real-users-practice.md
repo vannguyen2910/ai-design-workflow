@@ -59,12 +59,12 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, kết quả test củ
 
 | Bạn đang cần | Xem |
 |---|---|
-| Kết quả audit trông ra sao | [UX issues viewer](https://vannguyen2910.github.io/ai-design-workflow-template/travel-app/work/heuristic-evaluation/ux-issues-viewer.html), [whiteboard heuristic evaluation](https://vannguyen2910.github.io/ai-design-workflow-template/food-deliver-app-public/work/heuristic-evaluation/heuristic-whiteboard.html) |
-| Bộ tiêu chí | [Principle checks](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/standards/principle-checks.md), [accessibility rules](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/context/accessibility-rules.md) |
-| Thang severity | [Severity levels](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/standards/severity-levels.md) |
-| Test plan | [Test plan](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/work/test-plan.md) |
-| Findings và handoff | [Findings](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/work/findings.md), [handoff](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/work/handoff.md) |
-| Skill | [User testing](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/skills/user-testing/SKILL.md), [Handoff](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/skills/handoff/SKILL.md) |
+| Kết quả audit trông ra sao | [UX issues viewer](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/heuristic-evaluation/ux-issues-viewer.html), [whiteboard heuristic evaluation](https://vannguyen2910.github.io/ai-design-workflow-template/project/food-deliver-app-public/work/heuristic-evaluation/heuristic-whiteboard.html) |
+| Bộ tiêu chí | [Principle checks](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/standards/principle-checks.md), [accessibility rules](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/context/accessibility-rules.md) |
+| Thang severity | [Severity levels](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/standards/severity-levels.md) |
+| Test plan | [Test plan](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/test-plan.md) |
+| Findings và handoff | [Findings](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/findings.md), [handoff](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/handoff.md) |
+| Skill | [User testing](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/skills/user-testing/SKILL.md), [Handoff](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/skills/handoff/SKILL.md) |
 
 ## Tự kiểm trước khi nộp
 

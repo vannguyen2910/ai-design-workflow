@@ -55,14 +55,14 @@ Cách sắp xếp folder và cách làm việc với AI là do bạn chọn.
 | Bạn đang cần | Xem |
 |---|---|
 | Folder trống để bắt đầu | [Project template](https://github.com/vannguyen2910/ai-design-workflow-template/tree/main/toolkit/project-template) |
-| Một project folder đã làm | [Delivery App](https://github.com/vannguyen2910/ai-design-workflow-template/tree/main/food-deliver-app-public) |
-| Data rules | [data-rules.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/food-deliver-app-public/context/data-rules.md) |
-| Product context | [product-and-users.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/food-deliver-app-public/context/product-and-users.md) |
-| README | [README.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/food-deliver-app-public/README.md) |
-| Rules cho AI (bản đầy đủ, bản của bạn có thể ngắn hơn nhiều) | [AGENTS.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/food-deliver-app-public/AGENTS.md) |
-| Trang live | [Hub của Delivery App](https://vannguyen2910.github.io/ai-design-workflow-template/food-deliver-app-public/) |
+| Một project folder đã làm | [Delivery App](https://github.com/vannguyen2910/ai-design-workflow-template/tree/main/project/food-deliver-app-public) |
+| Data rules | [data-rules.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/food-deliver-app-public/context/data-rules.md) |
+| Product context | [product-and-users.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/food-deliver-app-public/context/product-and-users.md) |
+| README | [README.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/food-deliver-app-public/README.md) |
+| Rules cho AI (bản đầy đủ, bản của bạn có thể ngắn hơn nhiều) | [AGENTS.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/food-deliver-app-public/AGENTS.md) |
+| Trang live | [Hub của Delivery App](https://vannguyen2910.github.io/ai-design-workflow-template/project/food-deliver-app-public/) |
 | Cách dùng GitHub | [Getting started](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/guides/01-getting-started.md), [GitHub và cách share](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/guides/02-github-sharing-and-obsidian.md) |
-| Output có thể trông ra sao | [Whiteboard heuristic evaluation](https://vannguyen2910.github.io/ai-design-workflow-template/food-deliver-app-public/work/heuristic-evaluation/heuristic-whiteboard.html), [prototype Travel Buddy](https://vannguyen2910.github.io/ai-design-workflow-template/travel-app/work/final-prototype/travel-buddy-final-prototype.html) |
+| Output có thể trông ra sao | [Whiteboard heuristic evaluation](https://vannguyen2910.github.io/ai-design-workflow-template/project/food-deliver-app-public/work/heuristic-evaluation/heuristic-whiteboard.html), [prototype Travel Buddy](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/final-prototype/travel-buddy-final-prototype.html) |
 
 ## Tự kiểm trước khi nộp
 

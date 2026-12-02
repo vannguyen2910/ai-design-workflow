@@ -9,12 +9,12 @@ File làm việc riêng, không lên site. Các phần dưới đây được d�
 **Agent đầu tiên** được dựng theo năm bước (phương pháp của chương trình, không phải kết quả nghiên cứu):
 
 1. Mở AI coding tool trên project folder.
-2. Giao một vai và một kết quả cụ thể. Ví dụ agent Competitor Analysis (skill `toolkit/skills/competitor-analysis/SKILL.md`) đọc nguồn đã ẩn danh trong `work/sources/anonymised/` và điền từng mục của `work/competitor-analysis.md`; mục AI soạn không được sửa, bản đã đối chiếu do designer ghi riêng.
+2. Giao một vai và một kết quả cụ thể. Ví dụ agent Competitor Analysis (skill `skills/competitor-analysis/SKILL.md`) đọc nguồn đã ẩn danh trong `work/sources/anonymised/` và điền từng mục của `work/competitor-analysis.md`; mục AI soạn không được sửa, bản đã đối chiếu do designer ghi riêng.
 3. Chạy thử, mở file kết quả, đối chiếu với nguồn rồi chỉnh chỉ dẫn. Đây là bước không bỏ được.
 4. Ghi kết quả ra file Markdown trong `work/`; chỉ nối sang Excel hoặc email qua connector sau khi file Markdown đã ổn.
 5. Khi một lần chạy đã ổn, nhờ tool ghi lại cách làm thành skill để dùng lại.
 
-**Điều kiện để đội chạy được.** Bốn thứ nằm trong project folder: context pack (file đã lưu thay vì mô tả từ trí nhớ), skill trong `toolkit/skills/` (mỗi bước ai làm, đọc file nào, ghi vào đâu), gate (checklist ngắn trước khi đi tiếp) và reusable instructions (`AGENTS.md`). Thêm vai khi chưa có bốn thứ này không làm đội tốt hơn; theo 3.5, workflow chưa ổn chạy nhanh hơn thì lỗi cũng đến nhanh hơn.
+**Điều kiện để đội chạy được.** Bốn thứ nằm trong project folder: context pack (file đã lưu thay vì mô tả từ trí nhớ), skill trong `skills/` (mỗi bước ai làm, đọc file nào, ghi vào đâu), gate (checklist ngắn trước khi đi tiếp) và reusable instructions (`AGENTS.md`). Thêm vai khi chưa có bốn thứ này không làm đội tốt hơn; theo 3.5, workflow chưa ổn chạy nhanh hơn thì lỗi cũng đến nhanh hơn.
 
 **Cách setup.** Một AI coding tool mở cả project folder; `AGENTS.md` ở gốc là quy tắc chung (gồm quy tắc propose first và không đọc `_personal/`, `work/sources/_raw-private/`); mỗi agent là một skill; output ghi vào file trong `work/` và `insights/`; gate là tiêu chí trong `standards/`. Một bước chạy theo thứ tự: designer ra lệnh, tool đọc skill và context, tool đề xuất, designer duyệt, tool ghi file, designer kiểm tra theo gate, rồi mới sang bước tiếp.
 
@@ -52,7 +52,7 @@ Layout này phục vụ làm việc với AI vì:
 
 - Mỗi folder một vai: `context/` đưa vào đầu tiên ở mọi bước, `work/` chứa những gì làm ra, `insights/` chứa những gì học được và quyết định. File Markdown ngắn dễ cung cấp có chọn lọc.
 - `AGENTS.md` là một reusable instruction: tool tự đọc khi mở folder, nên quy tắc không phụ thuộc việc designer nhớ dán lại. Tool đọc tên khác thì copy nội dung sang tên đó.
-- Skill trong `toolkit/skills/` (ở gốc workspace, dùng chung cho mọi project) lưu quy trình thành file thay vì nằm trong trí nhớ.
+- Skill trong `skills/` (ở gốc workspace, dùng chung cho mọi project) lưu quy trình thành file thay vì nằm trong trí nhớ.
 - `_raw-private/` tách khỏi `anonymised/`, và `_personal/` nằm ngoài context pack vì ghi chú nghề nghiệp không phải context của project.
 
 **Giới hạn:** `AGENTS.md` là quy tắc, không phải rào chắn kỹ thuật; tool không tuân theo vẫn đọc được `_raw-private/` và `_personal/`. Rào chắn thật là `.gitignore` và việc để file thật sự confidential ngoài folder.
@@ -71,7 +71,7 @@ Mỗi activity điền vào một file Markdown, từng section một. Năm quy 
 
 Mọi output đi vào **Knowledge Hub**: một folder Markdown trong project folder, gồm các page theo tuần và mỗi item một file riêng trong `insights/` (O1, H1, M1, D1, T1…; chữ cái đầu cho biết loại). Các file liên kết qua properties, nên người đọc có thể bắt đầu từ một design decision và lần ra user need, hypothesis, principle và test đứng sau nó. Hub hoàn chỉnh là báo cáo cuối của chương trình. Giá trị với tổ chức: giữ lại lý do đằng sau mỗi decision khi người làm đổi dự án, cho phép kiểm chứng lập luận từ decision ngược về evidence, và chỉ ra chỗ yếu trước khi đầu tư xây. Ví dụ minh hoạ (bản nháp, chưa lấy từ project thật): decision chọn địa chỉ giao ở màn hình đầu của app giao đồ ăn nối tới một user need về nỗi lo đặt dư đồ ăn, một evidence từ phỏng vấn và một test xác nhận.
 
-Mỗi tài liệu làm ra trong dự án (phân tích đối thủ, persona, khảo sát, user flow, prototype) là một **artifact** có trang riêng, nối với các item nó hỗ trợ. Bảng alignment, warnings và trạng thái gate do AI dựng lại bằng `toolkit/skills/refresh-hub/SKILL.md`; bước này chưa thử với lớp thật, nên sau mỗi lần dựng designer đối chiếu vài dòng với file item. Ở buổi 1, hub được giới thiệu trong khoảng 5 phút bằng ba ảnh kết quả ([Outcome Examples](examples/outcome-examples/README.md)).
+Mỗi tài liệu làm ra trong dự án (phân tích đối thủ, persona, khảo sát, user flow, prototype) là một **artifact** có trang riêng, nối với các item nó hỗ trợ. Bảng alignment, warnings và trạng thái gate do AI dựng lại bằng `skills/refresh-hub/SKILL.md`; bước này chưa thử với lớp thật, nên sau mỗi lần dựng designer đối chiếu vài dòng với file item. Ở buổi 1, hub được giới thiệu trong khoảng 5 phút bằng ba ảnh kết quả ([Outcome Examples](examples/outcome-examples/README.md)).
 
 **Hub mặc định là private.** Bốn cách cho người khác xem, từ ít rủi ro nhất:
 

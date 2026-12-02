@@ -103,7 +103,7 @@ starlight-toc a[aria-current='true'], mobile-starlight-toc a[aria-current='true'
 /* numbered steps: text left, screenshot right (stacked on narrow screens) */
 .prep-step { display: grid; grid-template-columns: 1fr 1.25fr; gap: 20px; align-items: start; padding: 16px 0; border-top: 1px solid var(--line); }
 .sl-markdown-content .prep-step > * { margin-top: 0; }
-.prep-step__num { display: inline-grid; place-items: center; width: 26px; height: 26px; margin-right: 8px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 14px; font-weight: var(--w-strong); }
+.prep-step__num { display: inline-grid; place-items: center; width: 26px; height: 26px; margin-right: 8px; border-radius: 50%; background: var(--accent); color: var(--primary-text); font-size: 14px; font-weight: var(--w-strong); }
 .prep-step__img img { display: block; width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: var(--radius-card); }
 @media (max-width: 50rem) { .prep-step { grid-template-columns: 1fr; } }
 

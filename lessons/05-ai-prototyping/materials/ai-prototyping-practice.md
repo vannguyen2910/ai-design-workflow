@@ -63,12 +63,12 @@ Dùng, đổi hoặc bỏ.
 
 | Bạn đang cần | Xem |
 |---|---|
-| Bộ khởi đầu có sẵn | [Prototype starter](../../../assets/starter-files/prototype-starter/README.md), [trang chạy thử](https://vannguyen2910.github.io/ai-design-workflow-template/toolkit/skills/prototype/starter/index.html) |
-| Rules file | [Mười quy tắc mẫu](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/skills/prototype/starter/project-rules.md) |
-| Ghi chú design system cho AI đọc | [Design system notes](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/context/design-system-notes.md) |
-| Prototype đã hoàn thiện | [Prototype Travel Buddy](https://vannguyen2910.github.io/ai-design-workflow-template/travel-app/work/final-prototype/travel-buddy-final-prototype.html) |
+| Bộ khởi đầu có sẵn | [Prototype starter](../../../assets/starter-files/prototype-starter/README.md), [trang chạy thử](https://vannguyen2910.github.io/ai-design-workflow-template/skills/prototype/starter/index.html) |
+| Rules file | [Mười quy tắc mẫu](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/skills/prototype/starter/project-rules.md) |
+| Ghi chú design system cho AI đọc | [Design system notes](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/context/design-system-notes.md) |
+| Prototype đã hoàn thiện | [Prototype Travel Buddy](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/final-prototype/travel-buddy-final-prototype.html) |
 | Publish và share | [GitHub và cách share](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/guides/02-github-sharing-and-obsidian.md) |
-| Skill | [Prototype skill](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/skills/prototype/SKILL.md) |
+| Skill | [Prototype skill](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/skills/prototype/SKILL.md) |
 
 ## Tự kiểm trước khi nộp
 

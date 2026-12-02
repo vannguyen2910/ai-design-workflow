@@ -210,7 +210,7 @@ Các nguồn thống nhất theo hướng **duyệt theo mức rủi ro, không 
 
 ### 11.4 Điều này có nghĩa gì cho lớp (đề xuất, chưa viết vào lesson)
 
-1. **Thiết kế khoá học đừng giả định agent và skill tự cập nhật.** Toolkit hiện để skill dưới `toolkit/skills/` nên học viên copy vào project là đã ghim theo bản copy. Nên nói rõ điều này là *tính năng*, không phải thiếu sót, và ghi số phiên bản hoặc ngày vào `SKILL.md`.
+1. **Thiết kế khoá học đừng giả định agent và skill tự cập nhật.** Toolkit hiện để skill dưới `skills/` nên học viên copy vào project là đã ghim theo bản copy. Nên nói rõ điều này là *tính năng*, không phải thiếu sót, và ghi số phiên bản hoặc ngày vào `SKILL.md`.
 2. **Một đoạn cho người ở công ty siết chặt:** cách gọi agent tay (gọi tên skill hoặc subagent khi cần), cách update tay có kiểm soát (đọc changelog, thử trên project mẫu, rồi mới cập nhật), và ba câu hỏi cho IT: kênh nào (stable hay latest), ghim phiên bản không, skill và MCP lấy từ đâu.
 3. **Quy tắc Lesson 5** (dòng "Skill prototype đang ở draft"): thêm dòng "skill là file bạn kiểm soát, không tự đổi khi bạn không biết".
 4. **Hook** (đang là mục nâng cao ở Lesson 5) liên quan trực tiếp: hook là một chỗ chạy lệnh tự động, nên nhóm security rất để ý. Đáng nhắc một câu: nhờ developer cài và cho security xem.
