@@ -7,7 +7,7 @@ import { ROOT } from './lessons.mjs';
 
 const REPO = 'https://github.com/vannguyen2910/ai-design-workflow/blob/main/';
 const LESSON_PAGE = /^lessons\/\d+-([^/]+)\/materials\/\1-(lesson|practice|reference)\.md$/;
-const PAGE_ID = { 'introduction.md': '', 'preparation.md': 'preparation', 'landing/landing-page.md': 'landing', 'lessons/01-design-process-with-ai/materials/program-intro-lesson.md': 'lessons/program-intro/lesson' };
+const PAGE_ID = { 'course/introduction.md': '', 'course/preparation.md': 'preparation', 'course/landing/landing-page.md': 'landing' };
 
 // id of the page a file becomes: lessons/<slug>/<kind>, or '' for the home page
 function pageId(repoPath) {

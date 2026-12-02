@@ -1,8 +1,10 @@
 # Thành phần giao diện
 
-Các thành phần dưới đây có bản chạy được trong `landing-v2/index.html`. Dùng token trong `tokens.css`. Khi thêm trang mới, copy class từ đó thay vì viết lại.
+Các thành phần dưới đây có bản chạy được trong `landing-page/index.html`. Dùng token trong `tokens.css`. Khi thêm trang mới, copy class từ đó thay vì viết lại.
 
-| Thành phần | Mô tả | Class trong landing-v2 |
+Trang hiện tại không có các class `.btn--ghost`, `.card`, `.card--tilt`, `.level`, `.price`, `.faq` và `.draft`. Mô tả của chúng trong bảng được giữ để tham khảo.
+
+| Thành phần | Mô tả | Class trong landing page |
 |---|---|---|
 | **Nav** | Thanh pill nền chartreuse. Logo bên trái, liên kết giữa, nút ink bên phải. Dính trên đầu khi cuộn. | `.nav` |
 | **Nút chính** | Nền ink, chữ trắng, pill. Trên nền indigo hoặc ink thì nền chartreuse, chữ ink. | `.btn`, `.btn--lime` |

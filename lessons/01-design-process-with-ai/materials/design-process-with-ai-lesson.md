@@ -1,6 +1,6 @@
 ---
 title: "Your Design Process, with AI"
-summary: "Nền file, folder và rules, skill và connector, agent, Knowledge Hub, GitHub và publish hub thành live site, data safety."
+summary: "Nền file, folder và rules, skill và connector, agent, One shared brain, GitHub và publish hub thành live site, data safety."
 subtitle: "The files, folders and rules AI works from, skills and connectors, agents, the hub every later lesson builds on, and how to publish it with GitHub"
 type: lesson
 program: ai-design-workflow
@@ -24,7 +24,7 @@ Buổi này đi theo thứ tự phụ thuộc, mỗi phần dùng thứ đã h�
 2. Files, folders and rules: markdown, HTML, project folder, rules
 3. Skills and connectors: skill, cách tạo, connector (MCP)
 4. Agents and an AI team: agent, skill và tool, khi nào nên automate, đội AI
-5. The hub: ba lớp, ba quy tắc và schema file
+5. One shared brain: ba lớp, ba quy tắc và schema file
 6. One hub or many: nhiều hub nối nhau bằng ID chung
 7. GitHub and publishing: từ vựng, repo, publish hub thành live site
 8. Data safety: ba nhóm tài liệu
@@ -114,7 +114,7 @@ Markdown là nguồn sự thật, dễ đọc và dễ sửa; HTML là bản xu�
 
 ### 2.2 The project folder
 
-Project folder là một thư mục bình thường trên máy bạn, gom mọi thứ AI cần: tài liệu research, brief, file hướng dẫn, và chỗ để AI ghi kết quả. Khi mở AI coding tool trong folder này, AI đọc được cả folder thay vì một đoạn bạn dán vào chat. Thường có bốn nhóm: tài liệu nền, file đang làm, thư mục `learnings/` ghi điều đã học, và `README.md`. AI không tự nhớ phiên trước; thứ cần giữ chắc thì ghi vào file.
+Project folder (root folder) là một thư mục bình thường trên máy bạn, gom mọi thứ AI cần: tài liệu research, brief, file hướng dẫn, và chỗ để AI ghi kết quả. Khi mở AI coding tool trong folder này, AI đọc được cả folder thay vì một đoạn bạn dán vào chat. Thường có bốn nhóm: tài liệu nền, file đang làm, thư mục `learnings/` ghi điều đã học, và `README.md`. AI không tự nhớ phiên trước; thứ cần giữ chắc thì ghi vào file.
 
 - Project nằm trong một folder local, không đặt trong Google Drive, iCloud, OneDrive hay Dropbox, vì thư mục đồng bộ có thể làm hỏng file khi AI ghi.
 - Bạn tự sắp xếp folder, miễn là mỗi nhóm có chỗ riêng và rules ghi rõ chỗ đó.
@@ -162,6 +162,8 @@ Rules là luật chung của project. Mục này thêm hai thứ: **skill** là 
 | Ví dụ | Message, custom instructions | `AGENTS.md`, `CLAUDE.md`, Cursor rules | Agent Skills, custom GPT |
 | Khi nào load | Có hiệu lực trong hội thoại đó | Load ở đầu mỗi session | Full nội dung load khi cần |
 
+Rule cũng đốt nhiều token, nên chỉ đặt rule khi thật sự cần.
+
 Rules file load ở đầu mỗi session nên viết ngắn. Với skill, ban đầu AI chỉ thấy tên và mô tả; phần còn lại chỉ load khi việc bạn nhờ khớp với skill.
 
 ### 3.2 A skill is a folder
@@ -170,7 +172,7 @@ Một skill là một folder. File bắt buộc là `SKILL.md`, mở đầu bằ
 
 ### 3.3 Creating, calling and finding skills
 
-**Ba bước tạo.** (1) Làm tay ba lần với agent, ghi lại bước nào chạy tốt, bước nào phải sửa. (2) Viết thành `SKILL.md`: tên, mô tả nói rõ khi nào dùng, các bước, tiêu chí và một ví dụ đầu ra. (3) Chạy trên một việc mới và so với kết quả làm tay. Vị trí đặt skill khác nhau theo công cụ.
+**Ba bước tạo.** (1) Làm tay ba lần với agent, ghi lại bước nào chạy tốt, bước nào phải sửa. (2) Viết thành `SKILL.md`: tên, mô tả nói rõ khi nào dùng, các bước, tiêu chí và một ví dụ đầu ra. (3) Chạy trên một việc mới và so với kết quả làm tay. Vị trí đặt skill khác nhau theo công cụ. Nhiều công cụ AI có sẵn hoặc cho cài thêm một skill giúp viết skill: bạn mô tả việc vừa làm tay, nó soạn `SKILL.md` nháp, rồi bạn đọc lại và thử như bước (3).
 
 **Hai cách gọi.** Tự động: agent dùng skill khi việc bạn nhờ khớp mô tả. Thủ công: bạn nêu đúng tên skill, hoặc gõ `/tên-skill` ở công cụ cho phép; gọi tay khi cần chắc chắn skill được dùng.
 
@@ -205,7 +207,7 @@ Mục này giới thiệu ở mức khái niệm; bạn chưa dựng đội tron
 
 **Skill hay agent?** Skill là cách làm một loại việc, AI làm theo ngay trong cuộc chat đang mở. Agent giống một nhân viên nhận cả một việc, làm trong phiên riêng rồi gửi kết quả về, và vẫn dùng được skill. Agent đáng tạo khi việc lặp lại, phải đọc nhiều hoặc cần giới hạn quyền. Một hai buổi user interview thì skill là đủ; vài chục buổi thì tạo agent. Agent chạy thêm một phiên nên tốn thêm hạn mức, nên bạn thử bằng skill trước.
 
-**Agent đầu tiên, năm bước** (ví dụ agent tổng hợp vài chục buổi user interview). (1) Chọn một việc lặp lại đã làm tay ổn. (2) Giao vai và kết quả cụ thể, ví dụ bản tóm tắt theo chủ đề kèm quote. (3) Liệt kê skill và tài liệu cần, ví dụ `summarize-interview`, `extract-quotes`, cộng với thư mục transcript đã ẩn danh. (4) Viết thành một file markdown cho mỗi agent: tên và mô tả ở đầu, thân file ghi vai, skill, tài liệu đọc, các bước và nơi ghi kết quả; nhờ công cụ AI viết rồi bạn đọc lại. (5) Chạy thử, đối chiếu kết quả với nguồn (quote phải nguyên văn so với transcript) rồi chỉnh. Cấu trúc này theo tài liệu subagents của Claude Code; định dạng và chỗ đặt file khác nhau theo công cụ, và tên skill trong ví dụ là tên minh hoạ.
+**Agent đầu tiên, năm bước** (ví dụ agent UI/UX designer, đi từ research đến validation). (1) Chọn vai và một việc lặp lại đã làm tay ổn. (2) Liệt kê các skill cần dùng, ví dụ user research, user flow, prototype, validation. (3) Nhờ công cụ AI viết thành một file markdown, ví dụ `agents/ui-ux-designer.md`: tên và mô tả ở đầu, thân file ghi vai, skill, các bước và nơi ghi kết quả; rồi bạn đọc lại. (4) Mở session mới và gọi agent theo tên; cả session đóng vai đó. (5) Chạy thử trên project, ghi kết quả vào file `.md`, đối chiếu với nguồn rồi chỉnh file agent. Mỗi session giống một bàn làm việc: agent mở folder, dùng skill, ghi kết quả ra file; đóng session thì nó không nhớ gì. Agent không tự chạy, chỉ vào việc khi bạn gọi. Cấu trúc này theo tài liệu subagents của Claude Code; định dạng, cách gọi và chỗ đặt file khác nhau theo công cụ, và tên skill trong ví dụ là tên minh hoạ.
 
 
 **Before automating a workflow.** Trước khi giao một workflow cho agent, hỏi nó có đáng được tăng tốc hay không. Báo cáo DORA 2025 (khảo sát gần 5.000 người làm công nghệ) mô tả AI như một bộ khuếch đại: AI phóng đại cả điểm mạnh lẫn điểm yếu của team. Số liệu đến từ phát triển phần mềm; với designer, đây là suy luận: AI làm output rẻ đi thì chi phí chuyển sang bước kiểm tra, và workflow thiếu gate (bước kiểm tra trước khi công việc đi tiếp) chuyển lỗi sang bước sau nhanh hơn.
@@ -228,13 +230,29 @@ Trả lời "không" ở câu 1 hoặc 2: sửa hoặc bỏ workflow trước. T
 
 *Cấu trúc đội, tên và scope agent là mô hình của chương trình.* Hai vai không giao cho AI: người dùng thật và người phía product và business. Không agent nào duyệt thay bạn. Hiệu quả của đội tám agent này chưa được kiểm chứng.
 
+**Plugin.** Plugin giống một hộp đồ nghề: gom skill, agent, connector (MCP) và hook (việc tự chạy theo mốc) vào một gói, cài vào là dùng được ở nhiều repo. Có bản mới thì bạn cập nhật, không phải copy từng file. Đóng kèm rules được hay không là tuỳ công cụ AI, nên luật riêng của từng project vẫn nằm trong `AGENTS.md` của repo đó.
+
+Cách set up: gom đồ nghề vào một folder, rồi nhờ AI đóng gói folder đó thành plugin dùng được ở nhiều repo. Bạn kiểm lại kết quả: folder có `plugin.json` cùng `skills/` và `agents/`, nằm trên một repo Git kèm file danh mục (marketplace). Sau đó thêm repo đó vào công cụ AI và cài. Tên file và cách cài khác nhau theo công cụ.
+
+Ví dụ: một kho skills để công khai trên GitHub. Hãy hình dung nó như một tủ đồ nghề, mỗi ngăn là một gói cho một nhóm việc. Một gói không chỉ có skill, mà còn có thể chứa agent, connector và hook. Bạn set up một lần: kết nối công cụ AI với kho này rồi chọn gói bạn cần. Nếu cài ở scope user thì mọi repo trên máy đều dùng được. Khi đọc tài liệu, bạn sẽ gặp ba từ: repo là kho chứa một dự án (kho skills này cũng là một repo), plugin là từng gói (trong folder `plugins`), còn marketplace là danh sách các gói (trong folder `.claude-plugin`).
+
+Trong khoá này bạn chưa cần tạo plugin. Khi phải copy cùng một bộ skill sang repo thứ hai, thứ ba, hoặc muốn cả team dùng chung, hãy nghĩ tới plugin. Plugin từ nguồn lạ cũng rủi ro như skill lạ: đọc bên trong trước khi cài.
+
 ---
 
-## 5. The hub
+## 5. One shared brain
 
-Mục này nói hub là gì và theo quy tắc nào.
+Mục này nói One shared brain là gì và theo quy tắc nào. Trong bài, “hub” là cách gọi ngắn của nó.
 
 ### 5.1 Why a hub
+
+**Thử nhớ lại.** Lần nào làm việc với AI, bạn nhận ra cả bạn lẫn nó đều thiếu context? Chuyện gì đã xảy ra?
+
+**Vấn đề.** Thiếu context thì solution chỉ là đoán. AI chỉ biết những gì bạn đưa cho nó, nên câu trả lời nghe hợp lý nhưng dễ trật.
+
+**One shared brain là gì.** Một folder chung chứa context của product và outcome của cả quá trình làm việc, gồm luật làm việc chung và kiến thức tích luỹ dần. Người và AI cùng đọc, cùng ghi. Nhờ vậy AI có đủ context hơn để đề xuất solution, việc sau dùng tiếp được kết quả của việc trước và cả team dựa vào cùng một nguồn.
+
+**Khi nào dùng và cập nhật.** Bắt đầu từ ngày đầu làm quen với product. Đầu session, AI đọc luật và mục lục, cần gì mới mở thêm. Làm xong thì ghi lại outcome và điều học được, kèm nguồn và mức đã kiểm chứng. Điều đã cũ thì xoá hoặc sửa trước khi viết thêm, và người kiểm tra lại trước khi lưu. Không đưa mật khẩu và dữ liệu cá nhân vào folder. Luật trong file chỉ là lời dặn, AI vẫn có thể làm sai. Các gợi ý này theo kinh nghiệm của một tác giả và tài liệu công cụ, chưa phải nghiên cứu trong công việc design.
 
 Mỗi cuộc hội thoại AI mới bắt đầu từ trống. Insight kẹt trong một khung chat, không đi sang bước sau, và khi ai hỏi "vì sao quyết định này?" thì lý do nằm rải rác. Andrej Karpathy (04/2026) mô tả một cách khác: để AI duy trì một wiki bền vững thay vì tìm lại tài liệu gốc ở mỗi câu hỏi, vì người ta bỏ wiki do công bảo trì lớn hơn lợi ích, còn AI không ngại cập nhật liên kết. Ông gọi đây là ý tưởng để thử, và AI viết toàn bộ wiki. Hub của chương trình dùng cùng ý này, thêm bước bạn kiểm tra.
 
@@ -387,7 +405,7 @@ Với một số công cụ, bấm like hoặc dislike có thể gửi cả cu�
 
 ## Practice: đề tài chung của khoá
 
-Cả khoá làm practice trên một đề tài chung. Bạn tự chọn người dùng, tình huống và giải pháp, miễn là giải thích được vì sao chọn. Đọc [project brief](../../../project/brief.md) trước, rồi [project context](../../../project/context.md). Khung folder tham khảo ở [repo template](https://github.com/vannguyen2910/ai-design-workflow-template). Bạn làm trên project thật của mình cũng được; đề tài chung chỉ dùng dữ liệu giả.
+Cả khoá làm practice trên một đề tài chung. Bạn tự chọn người dùng, tình huống và giải pháp, miễn là giải thích được vì sao chọn. Đọc [project brief](../../../course/project/brief.md) trước, rồi [project context](../../../course/project/context.md). Khung folder tham khảo ở [repo template](https://github.com/vannguyen2910/ai-design-workflow-template). Bạn làm trên project thật của mình cũng được; đề tài chung chỉ dùng dữ liệu giả.
 
 ---
 

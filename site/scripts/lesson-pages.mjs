@@ -47,7 +47,7 @@ ${copy}${deckButton(deck, 'Mở slide deck của buổi này')}
 `;
 }
 
-// one class of one batch, from classes/<batch>/playback/NN-<lesson>.md. Its body is the notes tab.
+// one class of one batch, from course/classes/<batch>/playback/NN-<lesson>.md. Its body is the notes tab.
 export function renderPlayback(p) {
 	const url = p.meta.video || '';
 	const embed = youtubeEmbed(url);

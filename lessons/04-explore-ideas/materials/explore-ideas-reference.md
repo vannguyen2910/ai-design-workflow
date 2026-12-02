@@ -18,4 +18,4 @@ lesson: explore-ideas
 
 ## Examples
 
-- [Example: User Flow and Process Map](../../../examples/user-flow-process-map/README.md)
+- [Example: User Flow and Process Map](../../../learning/examples/user-flow-process-map/README.md)

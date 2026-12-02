@@ -8,7 +8,7 @@ lesson: design-process-with-ai
 
 ## Data safety
 
-- [Data safety khi công ty siết bảo mật](data-safety-in-restricted-companies.md): đọc thêm nếu công ty bạn hạn chế AI tool hoặc không cho tool tự cập nhật.
+- [Data safety khi công ty siết bảo mật](../references/data-safety-in-restricted-companies.md): đọc thêm nếu công ty bạn hạn chế công cụ AI hoặc không cho công cụ tự cập nhật.
 
 ## Setup GitHub
 
@@ -16,6 +16,14 @@ lesson: design-process-with-ai
 - [Getting started with GitHub Desktop](https://docs.github.com/en/desktop/overview/getting-started-with-github-desktop)
 - [Adding a repository from your local computer to GitHub Desktop](https://docs.github.com/en/desktop/adding-and-cloning-repositories/adding-a-repository-from-your-local-computer-to-github-desktop)
 - [Adding an existing project to GitHub using GitHub Desktop](https://docs.github.com/en/desktop/adding-and-cloning-repositories/adding-an-existing-project-to-github-using-github-desktop)
+
+## Publish trang live
+
+- [Quickstart for GitHub Pages](https://docs.github.com/en/pages/quickstart)
+
+## Markdown
+
+- [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 ## Setup folder
 
@@ -30,6 +38,11 @@ lesson: design-process-with-ai
 - [Setting up Claude Cowork](https://academy.claude.com/courses/introduction-to-claude-cowork/getting-set-up)
 - [Get started in Claude Cowork in three steps](https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps)
 - [Organize work with projects](https://claude.com/docs/cowork/guide/projects)
+
+**Cấu trúc folder**
+
+- [Project template](https://github.com/vannguyen2910/ai-design-workflow-template/tree/main/toolkit/project-template): folder trống để bắt đầu
+- [AGENTS.md](https://agents.md)
 
 ## Setup rules
 
@@ -50,7 +63,24 @@ lesson: design-process-with-ai
 - [How to create a skill with Claude through conversation](https://support.claude.com/en/articles/12599426-how-to-create-a-skill-with-claude-through-conversation)
 - [Extend Claude with skills (Claude Code)](https://code.claude.com/docs/en/skills)
 
+## Connectors (MCP)
+
+- [What is the Model Context Protocol (MCP)?](https://modelcontextprotocol.io/docs/getting-started/intro)
+- [Use connectors to extend Claude's capabilities](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities)
+- [Connect Claude Code to tools via MCP](https://code.claude.com/docs/en/mcp)
+
+## Agents
+
+- [Create custom subagents](https://code.claude.com/docs/en/sub-agents)
+
+## Setup plugin
+
+- [Use plugins in Claude](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
+- [Plugins overview (Claude Code)](https://code.claude.com/docs/en/plugins/overview)
+- [Install and manage plugins](https://code.claude.com/docs/en/plugins/install)
+- [Create a marketplace](https://code.claude.com/docs/en/plugins/create-marketplace)
+
 ## Examples
 
-- [Outcome Examples](../../../examples/outcome-examples/README.md)
+- [Outcome Examples](../../../learning/examples/outcome-examples/README.md)
 - [Method Cards: tổng quan](../../../assets/method-cards/README.md)

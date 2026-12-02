@@ -6,9 +6,8 @@
       "why": "no Check points any more (2026-10-26): practice sessions replaced them",
       "scope": [
         "lessons/*/materials/*.md",
-        "introduction.md",
+        "course/introduction.md",
         "README.md",
-        "SUMMARY.md",
         "learning/plan.md",
         "learning/lesson-details.md"
       ],
@@ -26,9 +25,8 @@
       "why": "renamed to \"case mẫu\" in Vietnamese content (2026-10-26)",
       "scope": [
         "lessons/*/materials/*.md",
-        "introduction.md",
+        "course/introduction.md",
         "README.md",
-        "SUMMARY.md",
         "learning/plan.md",
         "learning/lesson-details.md"
       ],
@@ -41,9 +39,8 @@
       "why": "the hand-off and measure lesson was dropped (2026-10-26)",
       "scope": [
         "lessons/*/materials/*.md",
-        "introduction.md",
+        "course/introduction.md",
         "README.md",
-        "SUMMARY.md",
         "learning/plan.md",
         "learning/lesson-details.md"
       ],
@@ -56,9 +53,8 @@
       "why": "the workflow lab was dropped (2026-10-26)",
       "scope": [
         "lessons/*/materials/*.md",
-        "introduction.md",
+        "course/introduction.md",
         "README.md",
-        "SUMMARY.md",
         "learning/plan.md",
         "learning/lesson-details.md"
       ],
@@ -71,9 +67,8 @@
       "why": "old programme shape (9 content sessions, 14 sessions, 7 weeks); now 12 sessions in 6 weeks",
       "scope": [
         "lessons/*/materials/*.md",
-        "introduction.md",
+        "course/introduction.md",
         "README.md",
-        "SUMMARY.md",
         "learning/plan.md"
       ],
       "allow": [
@@ -88,7 +83,7 @@
       "scope": [
         "lessons/02-*/materials/*.md",
         "assets/diagrams/*.swimlane.json",
-        "introduction.md",
+        "course/introduction.md",
         "learning/plan.md"
       ],
       "allow": [
@@ -102,7 +97,7 @@
       "why": "students download workspace-template: the files are context/product-and-users.md, context/data-rules.md, context/open-questions.md",
       "scope": [
         "lessons/*/materials/*.md",
-        "introduction.md"
+        "course/introduction.md"
       ],
       "allow": []
     },

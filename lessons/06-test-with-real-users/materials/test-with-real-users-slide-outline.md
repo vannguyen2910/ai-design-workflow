@@ -811,7 +811,7 @@ last_synced: 2026-11-27
   - Bao nhiêu người là đủ? Với một nhóm người dùng, ba đến năm người thường đủ để thấy phần lớn vấn đề lớn.
 - Speaker notes:
 
-  > Với năm người, việc 4 trên 5 hoàn thành không có nghĩa là 80% người dùng sẽ hoàn thành.
+  > Với năm người, việc 4 trên 5 hoàn thành chưa nói được là 80% người dùng sẽ hoàn thành.
 
   - SUS có mười câu hỏi, điểm từ 0 đến 100, và điểm 68 thường được dùng làm mức tham chiếu.
   - Với mẫu nhỏ, SUS và task success chỉ dùng để so sánh trước và sau khi sửa.
@@ -1042,6 +1042,38 @@ last_synced: 2026-11-27
 
   > Project của bạn cần dữ liệu gì sau launch để biết prototype có tác động kinh doanh hay không?
 - 🎨 Visual hint: TYPOGRAPHIC. Statement layout; accent ở "chưa phải kết quả đã đo".
+
+### MILESTONE · Quick check
+- Title: Quick check
+- On-slide: Không có câu phụ.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta dừng một chút để xem còn nhớ gì từ phần vừa học. Quiz không chấm điểm, chọn sai cũng không sao.
+  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
+- 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
+
+### NUMBERED · Quick check 2
+- Kicker: Quick check
+- Title: Vì sao không để AI đóng vai người dùng *khi test?*
+- On-slide:
+  - A · AI không đọc được prototype
+  - B · Người dùng mô phỏng thiên về câu trả lời dễ nghe
+  - C · Hành vi bị lý tưởng hoá nên che mất chỗ người thật vấp
+  - D · AI không giúp được gì trong usability test
+  - E · Người dùng mô phỏng hay fail task nên làm lệch kết quả
+  - Hiện sau một click: Đáp án B, C. Người dùng mô phỏng thường làm được mọi task, nên che mất chỗ bạn cần thấy.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đáp án là B và C, hiện sau một click.
+  - B và C là hai lý do chính.
+  - A sai vì AI đọc được màn hình, vấn đề là nó không cư xử như người thật.
+  - D sai vì AI vẫn giúp được khâu chuẩn bị và gom ghi chú.
+  - E sai vì người dùng mô phỏng thường làm được mọi task.
+
+  > Vì sao không để AI đóng vai người dùng khi test? Câu này có hơn một đáp án đúng, mỗi người gõ các chữ cái vào chat.
+- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
 
 ---
 
@@ -1284,44 +1316,8 @@ last_synced: 2026-11-27
   > Lesson nào đóng góp nhiều nhất cho business question của project bạn?
 - 🎨 Visual hint: SCHEMATIC. Bảng sáu hàng hai cột, mỗi hàng là một lesson.
 
----
-
-### MILESTONE · Quick check
-- Title: Quick check
-- On-slide: Không có câu phụ.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Trước phần Q&A, chúng ta ôn thêm một câu. Quiz không chấm điểm.
-  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
-- 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
 
 ---
-
-### NUMBERED · Quick check 2
-- Kicker: Quick check
-- Title: Vì sao không để AI đóng vai người dùng *khi test?*
-- On-slide:
-  - A · AI không đọc được prototype
-  - B · Người dùng mô phỏng thiên về câu trả lời dễ nghe
-  - C · Hành vi bị lý tưởng hoá nên che mất chỗ người thật vấp
-  - D · AI không giúp được gì trong usability test
-  - E · Người dùng mô phỏng hay fail task nên làm lệch kết quả
-  - Hiện sau một click: Đáp án B, C. Người dùng mô phỏng thường làm được mọi task, nên che mất chỗ bạn cần thấy.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đáp án là B và C, hiện sau một click.
-  - B và C là hai lý do chính.
-  - A sai vì AI đọc được màn hình, vấn đề là nó không cư xử như người thật.
-  - D sai vì AI vẫn giúp được khâu chuẩn bị và gom ghi chú.
-  - E sai vì người dùng mô phỏng thường làm được mọi task.
-
-  > Vì sao không để AI đóng vai người dùng khi test? Câu này có hơn một đáp án đúng, mỗi người gõ các chữ cái vào chat.
-- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
-
----
-
 
 ### Q&A
 - Kicker: Bạn muốn hỏi về
@@ -1337,7 +1333,7 @@ last_synced: 2026-11-27
   > Về audit, test hay handoff, bạn còn điều gì chưa chắc không?
 
   - Phần hỏi đáp dài sáu phút.
-  - Những câu hay gặp: không tìm được người test thì làm gì, AI chấm severity khác mình thì giữ bên nào, và có audit được bản developer build không.
+  - Những câu hay gặp: không tìm được người test thì phải làm sao, AI chấm severity khác mình thì giữ bên nào, và có audit được bản developer build không.
   - Câu hỏi nào mở ra một chủ đề mới thì mình ghi vào parking lot và trả lời sau buổi học.
 - 🎨 Visual hint: SPLIT. Q&A layout cố định: panel trái nền tím chữ trắng với "Q&A" cỡ lớn; panel phải có kicker và ba card (Nội dung hôm nay, Hướng đi nghề nghiệp của design, Khoá học).
 

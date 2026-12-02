@@ -18,7 +18,7 @@ last_synced: 2026-11-27
 | Stage | Develop |
 | Prior session | Buổi 3: Turn Research into Insights You Can Trust |
 | Next session | Buổi practice, rồi buổi 5: AI Prototyping |
-| Running example | project Delivery App hư cấu: IN-01 và IN-02 cùng trỏ về bước chọn và đổi khung giờ giao; opportunity "khách mới gặp khó khi muốn đổi hoặc huỷ đơn vì không thấy cut-off" |
+| Running example | project Delivery App hư cấu: IN-01 và IN-02 cùng dẫn về bước chọn và đổi khung giờ giao; opportunity "khách mới gặp khó khi muốn đổi hoặc huỷ đơn vì không thấy cut-off" |
 | Chia giờ `[to confirm]` | ice breaker 6, mở lại map 8, solution 6, activity 10, AI sinh solution 10, concept sketching 17, user flow 12, process map 10, package 8, hỏi đáp và close 13 (tổng 100; đã quyết định giữ 100 phút, gồm 11 phút cho năm slide thêm ngày 2026-11-23) |
 
 ---
@@ -283,6 +283,58 @@ last_synced: 2026-11-27
   > Trong ba tình huống này, bạn hay rơi vào tình huống nào nhất?
 - 🎨 Visual hint: CARDS. Ba line-art feature card cùng cấp, không số; hiện dần theo click, dòng chốt hiện cuối.
 
+### MILESTONE · Quick check
+- Title: Quick check
+- On-slide: Không có câu phụ.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta dừng một chút để xem còn nhớ gì từ phần vừa học. Quiz không chấm điểm, chọn sai cũng không sao.
+  - Mỗi người gõ đáp án vào chat. Slide này và hai câu hỏi kế tiếp mất khoảng 4 đến 6 phút.
+- 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
+
+### NUMBERED · Quick check 2
+- Kicker: Quick check
+- Title: AI đề xuất một solution không dẫn về opportunity nào. *Bạn làm gì?*
+- On-slide:
+  - A · Xoá ngay vì AI đã đi lạc
+  - B · Ghi nó là hypothesis
+  - C · Gắn nó vào opportunity gần nghĩa nhất
+  - D · Nhờ AI tìm một insight ID cho nó
+  - E · Đưa vào prototype để xem phản ứng
+  - Hiện sau một click: Đáp án B. Ghi hypothesis để cả team biết solution này chưa có opportunity nào làm căn cứ.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đáp án là B, hiện sau một click.
+  - B giữ được ý mà không giả vờ nó đã có evidence.
+  - C và D dễ tạo ra một đường dẫn nghe hợp lý nhưng không có thật.
+  - E tốn công cho một ý chưa rõ giải khó khăn nào.
+
+  > AI đề xuất một solution không dẫn về opportunity nào. Bạn làm gì? Mỗi người gõ một chữ cái vào chat.
+- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
+
+### NUMBERED · Quick check 1
+- Kicker: Quick check
+- Title: Vì sao nên tự nghĩ ý trước *rồi mới hỏi AI?*
+- On-slide:
+  - A · AI không sinh được solution dùng được
+  - B · Từng ý của AI luôn kém sáng tạo hơn ý của bạn
+  - C · Bạn dễ bám theo ý đầu tiên AI đưa ra
+  - D · Nhóm có AI có thể ra tập ý hẹp hơn
+  - E · Đã nghĩ ý trước thì không cần hỏi AI nữa
+  - Hiện sau một click: Đáp án C, D. Câu trả lời đầu tiên của AI dễ thành ý số một, và cả nhóm dễ nghĩ giống nhau hơn.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đáp án là C và D, hiện sau một click.
+  - C và D là hai lý do để chúng ta nghĩ trước.
+  - A và B sai: AI có thể nâng mức sáng tạo của từng ý.
+  - E sai vì sau khi có ý của mình, chúng ta vẫn hỏi AI để mở rộng và phản biện.
+
+  > Vì sao nên tự nghĩ ý trước rồi mới hỏi AI? Câu này có hơn một đáp án đúng, mỗi người gõ các chữ cái vào chat.
+- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
+
 ---
 
 ### MILESTONE · Activity: Add solutions to a branch
@@ -497,43 +549,8 @@ last_synced: 2026-11-27
   > Nếu AI dựng được phần còn lại, sketch của bạn cần chứa những gì?
 - 🎨 Visual hint: STEPS. Trái: logo Adobe đỏ và tiêu đề căn giữa theo chiều dọc; phải: ba dòng, không số, đường kẻ mảnh giữa các dòng; hiện dần theo click.
 
----
-
-### MILESTONE · Quick check
-- Title: Quick check
-- On-slide: Không có câu phụ.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Chúng ta dừng một chút để xem còn nhớ gì từ phần vừa học. Quiz không chấm điểm, chọn sai cũng không sao.
-  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
-- 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
 
 ---
-
-### NUMBERED · Quick check 1
-- Kicker: Quick check
-- Title: Vì sao nên tự nghĩ ý trước *rồi mới hỏi AI?*
-- On-slide:
-  - A · AI không sinh được solution dùng được
-  - B · Từng ý của AI luôn kém sáng tạo hơn ý của bạn
-  - C · Bạn dễ bám theo ý đầu tiên AI đưa ra
-  - D · Nhóm có AI có thể ra tập ý hẹp hơn
-  - E · Đã nghĩ ý trước thì không cần hỏi AI nữa
-  - Hiện sau một click: Đáp án C, D. Câu trả lời đầu tiên của AI dễ thành ý số một, và cả nhóm dễ nghĩ giống nhau hơn.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đáp án là C và D, hiện sau một click.
-  - C và D là hai lý do để chúng ta nghĩ trước.
-  - A và B sai: AI có thể nâng mức sáng tạo của từng ý.
-  - E sai vì sau khi có ý của mình, chúng ta vẫn hỏi AI để mở rộng và phản biện.
-
-  > Vì sao nên tự nghĩ ý trước rồi mới hỏi AI? Câu này có hơn một đáp án đúng, mỗi người gõ các chữ cái vào chat.
-- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
-
----
-
 
 ### SECTION DIVIDER · User flow and process map
 - Num: 03
@@ -637,7 +654,7 @@ last_synced: 2026-11-27
 
   > Mình gom workflow tám bước thành bốn bước: thu thập, bảng, phân tích, diagram.
 
-  - Bản nháp của workflow nằm ở `examples/user-flow-process-map/`, chưa chạy với lớp thật `[to confirm]`
+  - Bản nháp của workflow nằm ở `learning/examples/user-flow-process-map/`, chưa chạy với lớp thật `[to confirm]`
   - Ở mỗi bước, AI chỉ trả đúng phần của mình. Bản AI soạn nháp và bản bạn đã kiểm tra được giữ riêng
   - Gate nào không đạt thì quay lại bước trước: bảng sai thì đi lại sản phẩm, fix không bảo vệ được thì hỏi AI lại, diagram không khớp thì sửa code hoặc sửa bảng
   - Khoảng 4 phút cho slide này
@@ -680,7 +697,7 @@ last_synced: 2026-11-27
 - On-slide:
   - Bốn lane: Khách, App, Nhà hàng, Shipper
   - Chuyển giao và chờ được đánh dấu
-- Ví dụ: có (ảnh `examples/outcome-examples/user-flow-swimlane.webp` của repo; hoặc slide trên board, `[to confirm]` chọn ảnh)
+- Ví dụ: có (ảnh `learning/examples/outcome-examples/user-flow-swimlane.webp` của repo; hoặc slide trên board, `[to confirm]` chọn ảnh)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
@@ -742,7 +759,7 @@ last_synced: 2026-11-27
   - 01 Làm việc thật với AI trên một task, đến khi hài lòng với kết quả
   - 02 Nhờ AI viết lại quy trình vừa làm: ai làm, đầu vào, đầu ra, giữ ba gate
   - 03 Chạy thử skill trên task thứ hai, chỉnh đến khi kết quả vẫn ổn
-  - 04 Cuối cùng, đặt skill và output vào Knowledge Hub
+  - 04 Cuối cùng, đặt skill và output vào One shared brain
 - Ví dụ: có (bản nháp, Delivery App: làm user flow và process map cho task đổi khung giờ giao đến khi ổn, nhờ AI viết lại thành skill "user flow và process map", chạy thử với task huỷ đơn, rồi mới đưa skill và output vào hub)
 - Câu hỏi hay gặp:
   - Đóng gói sau lần chạy đầu tiên được không? Không nên. Đóng gói quá sớm là đóng gói luôn cả lỗi.
@@ -753,7 +770,7 @@ last_synced: 2026-11-27
 
   - Thứ tự: làm thật trước, viết quy trình sau, đưa lên hub cuối cùng; chưa hài lòng với kết quả thì chưa đóng gói
   - Trong skill, ghi rõ phần designer vẫn tự làm: kiểm tra bảng và quyết định fix
-  - Đặt skill và output trong Knowledge Hub để buổi sau dùng lại
+  - Đặt skill và output trong One shared brain để buổi sau dùng lại
   - Khoảng 7 phút cho slide này
 
   > **Đóng gói quá sớm là đóng gói luôn cả lỗi.**
@@ -761,43 +778,8 @@ last_synced: 2026-11-27
   > Quy trình nào của bạn đã chạy đủ hai lần để đóng gói?
 - 🎨 Visual hint: SCHEMATIC. Process bốn bước ngang, bước cuối active.
 
----
-
-### MILESTONE · Quick check
-- Title: Quick check
-- On-slide: Không có câu phụ.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Trước phần Q&A, chúng ta ôn thêm một câu. Quiz không chấm điểm.
-  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
-- 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
 
 ---
-
-### NUMBERED · Quick check 2
-- Kicker: Quick check
-- Title: AI đề xuất một solution không dẫn về opportunity nào. *Bạn làm gì?*
-- On-slide:
-  - A · Xoá ngay vì AI đã đi lạc
-  - B · Ghi nó là hypothesis
-  - C · Gắn nó vào opportunity gần nghĩa nhất
-  - D · Nhờ AI tìm một insight ID cho nó
-  - E · Đưa vào prototype để xem phản ứng
-  - Hiện sau một click: Đáp án B. Ghi hypothesis để cả team biết solution này chưa có opportunity nào làm căn cứ.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đáp án là B, hiện sau một click.
-  - B giữ được ý mà không giả vờ nó đã có evidence.
-  - C và D dễ tạo ra một đường dẫn nghe hợp lý nhưng không có thật.
-  - E tốn công cho một ý chưa rõ giải khó khăn nào.
-
-  > AI đề xuất một solution không dẫn về opportunity nào. Bạn làm gì? Mỗi người gõ một chữ cái vào chat.
-- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
-
----
-
 
 ### Q&A
 - Kicker: Bạn muốn hỏi về
@@ -908,3 +890,18 @@ last_synced: 2026-11-27
 - On-slide: danh sách việc AI làm được ở giai đoạn Develop (wireframe low-fi, biến thể UI, UX copy, dọn file thiết kế)
 - Ví dụ: Không cần. Slide tham chiếu.
 - Speaker notes: `[to confirm]` chưa viết lại trong outline; xem notes trong deck.
+
+---
+
+## Appendix. Slide quick check thứ hai (không chiếu)
+
+### MILESTONE · Quick check
+- Title: Quick check
+- On-slide: Không có câu phụ.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta dừng một chút để xem còn nhớ gì từ phần vừa học. Quiz không chấm điểm, chọn sai cũng không sao.
+  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
+- 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
+

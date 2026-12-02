@@ -500,7 +500,7 @@ last_synced: 2026-11-28
 - On-slide:
   - 01
   - Insight có nói quá dữ liệu không
-  - Mấy người nói điều này, và họ là ai? Hai người nói mà insight kết luận cho mọi khách thì là nói quá.
+  - Mấy người nói điều này, và họ là ai? Hai người nói mà insight kết luận cho mọi khách là nói quá.
   - 02
   - Note ID nào có thể sai
   - Có thể bị dẫn sai chỗ hoặc hiểu sai ý.
@@ -641,7 +641,7 @@ last_synced: 2026-11-28
 - On-slide:
   - WHAT
   - Nơi lưu insight đã kiểm tra, mỗi insight có ID, evidence, ngày và tag.
-  - Là thư mục insights trong Knowledge Hub của project, không phải công cụ riêng.
+  - Là thư mục insights trong One shared brain của project, không phải công cụ riêng.
   - WHY
   - Tránh làm lại research cho cùng một câu hỏi.
   - Giữ insight khi người trong team thay đổi.
@@ -652,7 +652,7 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - WHAT
-  - Insight hub là thư mục insights trong Knowledge Hub của project, không phải một công cụ riêng. Mỗi entry có insight ID, note ID dẫn về, ngày, độ mạnh của evidence, tag và người phụ trách. Tag lấy từ một danh sách cố định, nếu không tag sẽ chồng chéo và làm hỏng bộ lọc.
+  - Insight hub là thư mục insights trong One shared brain của project, không phải một công cụ riêng. Mỗi entry có insight ID, note ID dẫn về, ngày, độ mạnh của evidence, tag và người phụ trách. Tag lấy từ một danh sách cố định, nếu không tag sẽ chồng chéo và làm hỏng bộ lọc.
   - WHY
   - Ví dụ: sáu tháng sau, một đồng nghiệp hỏi lại vì sao khách huỷ đơn rồi vẫn bị tính tiền. Hub đã có entry INS-014 với insight ID và ngày, nên câu trả lời mất hai phút thay vì hai tuần phỏng vấn.
   - Ý tưởng này đến từ atomic research, bắt đầu khi một team lặp lại nghiên cứu vì không tìm được câu trả lời cũ.
@@ -715,7 +715,7 @@ last_synced: 2026-11-28
   - Mỗi mục là một file trong thư mục insights, nên tìm lại bằng ID thay vì nhớ.
 
   > nếu hub của chúng ta có ba mươi chín mục, chúng ta sẽ tìm theo ID, theo tên hay theo loại trước?
-- 🎨 Visual hint: Chữ trái, ảnh phải có viền.
+- 🎨 Visual hint: REAL. Một ảnh kín màn hình, không tiêu đề; chữ trong ảnh giữ nguyên tiếng Anh, nguồn nói trong speaker notes.
 
 ---
 
@@ -736,7 +736,7 @@ last_synced: 2026-11-28
   - Mỗi liên kết là một ID bấm được, đó là lý do insight có ID.
 
   > nếu không có đường truy về nhu cầu, finding này còn đáng ưu tiên không?
-- 🎨 Visual hint: Chữ trái, ảnh phải có viền.
+- 🎨 Visual hint: REAL. Một ảnh kín màn hình, không tiêu đề; chữ trong ảnh giữ nguyên tiếng Anh, nguồn nói trong speaker notes.
 
 ---
 
@@ -763,8 +763,6 @@ last_synced: 2026-11-28
   - Tiếp theo chúng ta xem AI giúp được gì với hub.
 - 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
 
----
-
 ### MILESTONE · Quick check
 - Kicker: Hai người đang trò chuyện: một bong bóng có tia sáng, một bong bóng có đường rối
 - Title: Quick check
@@ -773,10 +771,8 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Chúng ta dừng một chút để xem còn nhớ gì từ phần vừa học. Quiz không chấm điểm, chọn sai cũng không sao.
-  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
+  - Mỗi người gõ đáp án vào chat. Slide này và hai câu hỏi kế tiếp mất khoảng 4 đến 6 phút.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
-
----
 
 ### NUMBERED · Quick check 1
 - Kicker: Quick check
@@ -797,6 +793,27 @@ last_synced: 2026-11-28
     - A và E bỏ qua lớp thứ hai, còn D chỉ chạy lại AI mà chưa đối chiếu với nguồn.
 
   > AI trả về insight kèm note và ID, và ID đó có thật. Bạn làm gì tiếp theo? Câu này có hơn một đáp án đúng, mỗi người gõ các chữ cái vào chat.
+- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
+
+### NUMBERED · Quick check 2
+- Kicker: Quick check
+- Title: Dấu hiệu nào cho thấy insight đang *nói quá hơn thực tế?*
+- On-slide:
+  - A · Viết “ai cũng vậy” khi chỉ vài người nói
+  - B · Kết luận rộng hơn số người và bối cảnh trong mẫu
+  - C · Có ghi ý kiến trái chiều ngay cạnh insight
+  - D · Bỏ qua những note nói ngược lại insight
+  - E · Ghi rõ nguồn này không cho biết điều gì
+  - Hiện sau một click: Đáp án A, B, D. C và E là những việc giúp insight trung thực hơn.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đáp án hiện ở lần click kế tiếp: A, B, D.
+    - A và B là nói rộng hơn dữ liệu đang có.
+    - D làm insight trông chắc hơn vì những note nói ngược lại đã biến mất.
+    - C và E giữ cho người đọc thấy giới hạn của insight.
+
+  > dấu hiệu nào cho thấy insight đang nói quá hơn thực tế? Câu này có hơn một đáp án đúng, mỗi người gõ các chữ cái vào chat.
 - 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
 
 ---
@@ -857,7 +874,7 @@ last_synced: 2026-11-28
   - Tiếp theo là cách làm để mỗi dòng của persona đều có insight phía sau.
 
   > Dòng nào trong hình này chúng ta không tin được nếu không thấy insight phía sau?
-- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
+- 🎨 Visual hint: REAL. Một ảnh kín màn hình, không tiêu đề; chữ trong ảnh giữ nguyên tiếng Anh, nguồn nói trong speaker notes.
 
 ---
 
@@ -943,7 +960,7 @@ last_synced: 2026-11-28
   - Điểm khác với persona AI tự sinh là ở đây mỗi dòng đều có thể truy về insight.
 
   > Đọc từng dòng và hỏi: dòng nào truy được về insight?
-- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
+- 🎨 Visual hint: REAL. Một ảnh kín màn hình, không tiêu đề; chữ trong ảnh giữ nguyên tiếng Anh, nguồn nói trong speaker notes.
 
 ---
 
@@ -1218,7 +1235,7 @@ last_synced: 2026-11-28
   - Đọc đường cảm xúc của bản đồ như vậy thế nào
 
   > ô nào trong bản đồ này chúng ta sẽ mở insight gốc ra kiểm trước?
-- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
+- 🎨 Visual hint: REAL. Một ảnh kín màn hình, không tiêu đề; chữ trong ảnh giữ nguyên tiếng Anh, nguồn nói trong speaker notes.
 
 ---
 
@@ -1241,7 +1258,7 @@ last_synced: 2026-11-28
   - Hình dày nên đọc cấu trúc, không đọc từng chữ. Hình minh hoạ, không phải dữ liệu của project app giao đồ ăn trong khoá.
 
   > ô nào trong hình này chúng ta cần một câu phỏng vấn để xác nhận trước?
-- 🎨 Visual hint: REAL. Một ảnh journey map, gần full bleed, có nhãn ví dụ và nguồn.
+- 🎨 Visual hint: REAL. Một ảnh kín màn hình, không tiêu đề; chữ trong ảnh giữ nguyên tiếng Anh, nguồn nói trong speaker notes.
 
 ---
 
@@ -1580,7 +1597,7 @@ last_synced: 2026-11-28
   - Đây là một opportunity map do AI dựng, từ project demo Travel Buddy. Đọc từ trên xuống: một vấn đề ở gốc, năm opportunity viết như câu hỏi How might we, rồi các design bet cần kiểm tra ở tầng cuối.
   - Opportunity được xếp từ 1 đến 5. Tầng design bet ở cuối là việc của buổi sau; hôm nay chúng ta dừng ở opportunity. Chữ trong hình giữ tiếng Anh. Đây là hình minh hoạ, không phải dữ liệu của project app giao đồ ăn.
   - Chọn xong một nhánh của cây thì đi tiếp tới design challenge.
-- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
+- 🎨 Visual hint: REAL. Một ảnh kín màn hình, không tiêu đề; chữ trong ảnh giữ nguyên tiếng Anh, nguồn nói trong speaker notes.
 
 ---
 
@@ -1717,41 +1734,6 @@ last_synced: 2026-11-28
   > Brief hiện tại của team chúng ta ghi việc sẽ giải ở đâu, và ai đã đồng ý nó?
 - 🎨 Visual hint: SPLIT. Trái: file problem-brief; phải: ba thẻ giải thích.
 
----
-
-### MILESTONE · Quick check
-- Kicker: Hai người đang trò chuyện: một bong bóng có tia sáng, một bong bóng có đường rối
-- Title: Quick check
-- On-slide: Không có câu phụ.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Trước phần Q&A, chúng ta ôn thêm một câu. Quiz không chấm điểm.
-  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
-- 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
-
----
-
-### NUMBERED · Quick check 2
-- Kicker: Quick check
-- Title: Dấu hiệu nào cho thấy insight đang *nói quá hơn thực tế?*
-- On-slide:
-  - A · Viết “ai cũng vậy” khi chỉ vài người nói
-  - B · Kết luận rộng hơn số người và bối cảnh trong mẫu
-  - C · Có ghi ý kiến trái chiều ngay cạnh insight
-  - D · Bỏ qua những note nói ngược lại insight
-  - E · Ghi rõ nguồn này không cho biết điều gì
-  - Hiện sau một click: Đáp án A, B, D. C và E là những việc giúp insight trung thực hơn.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đáp án hiện ở lần click kế tiếp: A, B, D.
-    - A và B là nói rộng hơn dữ liệu đang có.
-    - D làm insight trông chắc hơn vì những note nói ngược lại đã biến mất.
-    - C và E giữ cho người đọc thấy giới hạn của insight.
-
-  > dấu hiệu nào cho thấy insight đang nói quá hơn thực tế? Câu này có hơn một đáp án đúng, mỗi người gõ các chữ cái vào chat.
-- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
 
 ---
 
@@ -2298,7 +2280,7 @@ last_synced: 2026-11-28
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Phần 5 là insight hub, một phần của Knowledge Hub của project. Thói quen cần nhớ: tìm trong hub trước khi lên kế hoạch research mới.
+  - Phần 5 là insight hub, một phần của One shared brain của project. Thói quen cần nhớ: tìm trong hub trước khi lên kế hoạch research mới.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
 
 ---
@@ -2464,3 +2446,19 @@ last_synced: 2026-11-28
 - 🎨 Visual hint: REAL. Một ảnh, gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
 
 ---
+
+---
+
+## Appendix. Slide quick check thứ hai (không chiếu)
+
+### MILESTONE · Quick check
+- Kicker: Hai người đang trò chuyện: một bong bóng có tia sáng, một bong bóng có đường rối
+- Title: Quick check
+- On-slide: Không có câu phụ.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta dừng một chút để xem còn nhớ gì từ phần vừa học. Quiz không chấm điểm, chọn sai cũng không sao.
+  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
+- 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
+

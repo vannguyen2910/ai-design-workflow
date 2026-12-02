@@ -24,7 +24,7 @@ Ba quy tắc áp dụng cho mọi lesson của chương trình: (1) đoán trư�
 
 **Ice breaker** (5 phút, cả lớp, không có output). Mỗi người nói tên và một câu: brief gần nhất họ nhận nêu vấn đề cần giải hay chỉ nêu giải pháp cần làm. Người hướng dẫn ghi nhanh vào hai cột "vấn đề" và "giải pháp" và quay lại bảng này ở phần Discover.
 
-**Activity: viết insight, phản biện chéo** đã bỏ khỏi Lesson 2 ngày 2026-11-10 (synthesis học ở Lesson 3). Nguyên văn lưu ở `lessons/03-research-you-can-trust/materials/synthesis-from-lesson-2-holding.md`.
+**Activity: viết insight, phản biện chéo** đã bỏ khỏi Lesson 2 ngày 2026-11-10 (synthesis học ở Lesson 3). Nguyên văn lưu ở `lessons/03-research-you-can-trust/notes/synthesis-from-lesson-2-holding.md`.
 
 ### 7.4 Practice at home and in-class session
 

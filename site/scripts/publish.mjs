@@ -20,7 +20,7 @@ const site = `${ROOT}/site`;
 run('node', ['scripts/sync.mjs'], site);
 run('npm', ['run', 'build'], site);
 
-run('git', ['add', 'lessons', 'site/scripts', 'site/src', 'site/public/brand', 'site/public/decks', 'introduction.md', 'preparation.md', 'site/astro.config.mjs', 'site/package.json', 'site/package-lock.json', '.gitignore']);
+run('git', ['add', 'lessons', 'site/scripts', 'site/src', 'site/public/brand', 'site/public/decks', 'course/introduction.md', 'course/preparation.md', 'site/astro.config.mjs', 'site/package.json', 'site/package-lock.json', '.gitignore']);
 const staged = spawnSync('git', ['diff', '--cached', '--quiet'], { cwd: ROOT });
 if (staged.status === 0) {
 	console.log('publish: build passed, no changes to commit.');
