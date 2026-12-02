@@ -1,26 +1,27 @@
 ---
 title: "AI Design Workflow: Giới thiệu chương trình"
 lesson_file: "program-intro-lesson.md"
-slide_count: 26
+slide_count: 32
 duration: "[to confirm] chưa ước lại sau khi thêm các slide lộ trình và công cụ; chiếu trong buổi 1, trước Lesson 1 và ice breaker"
 status: draft
 built_deck: ""
-last_synced: 2026-11-26
+last_synced: 2026-12-01
 ---
 
 ## Cách dùng
 
-Hai mươi sáu slide, xếp đúng theo thứ tự trong deck; dòng `Slide:` ghi tên file của từng slide. Chữ trên slide và speaker notes lấy từ deck, nên sửa deck thì sửa file này theo.
+Ba mươi hai slide, xếp đúng theo thứ tự trong deck; dòng `Slide:` ghi tên file của từng slide. Chữ trên slide và speaker notes lấy từ deck, nên sửa deck thì sửa file này theo.
 
-Deck chia năm phần, mỗi phần mở bằng một section page nền vàng:
+Deck chia sáu phần, mỗi phần mở bằng một section page nền vàng:
 
+0. Trước khi bắt đầu: mentor, ground rules, logistics
 1. Nghề design đang đổi thế nào: số liệu, áp lực, ba hướng đi
 2. Chương trình giải quyết điều gì: hai câu hỏi, Mission và Vision
 3. Góc nhìn hiện tại về AI: năm theme
 4. Chi tiết nội dung giáo trình
 5. Cách chúng ta học cùng nhau: công cụ, nhịp học, theo dõi tiến bộ
 
-Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm theo brief hay cùng định hình vấn đề?”, “Dành cho ai” và “Nhìn có vẻ hoàn chỉnh”. Deck hiện 23 slide.
+Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm theo brief hay cùng định hình vấn đề?”, “Dành cho ai” và “Nhìn có vẻ hoàn chỉnh”. Deck hiện 29 slide.
 
 **Cần Winnie xác nhận:** Mission và Vision là bản nháp, soạn từ `introduction.md` vì repo chưa có câu chốt nào.
 
@@ -36,6 +37,116 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
   - Program Intro
   - Định hướng và vision của lớp học
 - 🎨 Visual hint: Trái là chữ, phải là một ảnh biển chỉ đường.
+
+---
+
+### SECTION DIVIDER · 00 Trước khi bắt đầu
+- Slide: `divider-00`
+- Num: 00
+- Title: Trước khi\n*bắt đầu*
+- Sub: Mentor, cách học trên Zoom và kênh của lớp
+- Speaker notes:
+  - Trước khi vào nội dung, chúng ta làm quen và thống nhất cách học.
+  - Có ba việc: giới thiệu mentor, vài ground rules khi học trên Zoom, rồi chỗ tìm tài liệu và đặt câu hỏi.
+- 🎨 Visual hint: Section page nền vàng, số Syne lớn ở góc trên trái, tiêu đề hai dòng căn giữa.
+
+---
+
+### CARDS · About your mentors
+- Slide: `mentors`
+- Kicker: Mentor
+- Title: About your *mentors*
+- On-slide:
+  - Winnie Nguyễn
+  - Giảng viên
+  - Senior Product Designer hơn 11 năm kinh nghiệm, từng làm ở NAB và Go1, mentor trên ADPList.
+  - Daphne Huỳnh
+  - Co-founder và vận hành
+  - Lo đăng ký, lịch học, ghi hình và hỗ trợ học viên. Co-founder của Breaking into Product Management.
+- Speaker notes:
+  - Mình là Winnie, mình dạy khoá này. Mình làm product design hơn 11 năm, từng ở NAB và Go1, và đang mentor trên ADPList.
+  - Đi cùng khoá còn có Daphne, Co-founder. Daphne lo đăng ký, lịch học, ghi hình và hỗ trợ học viên, và cũng là Co-founder của Breaking into Product Management.
+  - Chuyện bài học bạn hỏi mình, còn lịch học hay vận hành thì hỏi Daphne.
+- 🎨 Visual hint: Hai card trắng cùng cấp, mỗi card có ô tròn chân dung (đang là line-art, chờ ảnh), tên, vai trò và một đoạn ngắn. Mỗi click hiện một card.
+
+---
+
+### CARDS · Mở camera khi học
+- Slide: `rules-camera`
+- Kicker: Ground rules
+- Title: Mở camera *khi học*
+- On-slide:
+  - Dễ tập trung hơn
+  - Có mặt trên màn hình thì ít bị kéo sang việc khác.
+  - Mentor đọc được lớp
+  - Nhìn nét mặt là biết chỗ nào cần giải thích lại.
+  - Feedback sát hơn
+  - Mentor nhớ mặt và nhớ project, nên góp ý cho bài của bạn kỹ hơn.
+- Speaker notes:
+  - Chúng ta mở camera trong buổi học.
+  - Khi có mặt trên màn hình, bạn ít bị kéo sang tab khác hơn.
+  - Mình nhìn được nét mặt của lớp, nên biết chỗ nào đang khó và cần giải thích lại.
+  - Mình cũng nhớ ai đang làm project gì, nên góp ý được sát hơn.
+- 🎨 Visual hint: Ba card trắng cùng cấp, mỗi card có line-art lớn, tiêu đề và một câu. Hiện dần theo click.
+
+---
+
+### CARDS · Tương tác trên Zoom
+- Slide: `rules-zoom`
+- Kicker: Ground rules
+- Title: Tương tác *trên Zoom*
+- On-slide:
+  - React
+  - Để mentor biết bạn vẫn đang theo.
+  - Raise hand
+  - Bấm khi bạn muốn nói.
+  - Chat
+  - Gõ câu hỏi bất cứ lúc nào.
+- Speaker notes:
+  - Ba nút chúng ta dùng suốt buổi:
+    - React để mình biết bạn vẫn đang theo
+    - Raise hand khi bạn muốn nói
+    - Chat để gõ câu hỏi bất cứ lúc nào
+  - Chúng ta thử luôn: mỗi người bấm một React để chắc là đã tìm thấy nút.
+- 🎨 Visual hint: Ba card trắng cùng cấp với line-art trái tim, bàn tay và khung chat. Hiện dần theo click. Có thể thay bằng ảnh chụp thanh công cụ Zoom.
+
+---
+
+### STATEMENT · Theo luồng chính của buổi học
+- Slide: `rules-focus`
+- Kicker: Ground rules
+- Title: Theo luồng chính *của buổi học*
+- On-slide:
+  - Đừng để chat kéo bạn đi. Câu hỏi ngoài lề cứ ghi vào chat, cuối buổi chúng ta trả lời.
+- Speaker notes:
+  - Chat rất vui, nhưng đôi khi nó kéo chúng ta ra khỏi bài.
+  - Bạn nghe phần đang dạy trước. Câu hỏi ngoài lề cứ gõ vào chat, cuối buổi chúng ta quay lại trả lời.
+- 🎨 Visual hint: Nền tím, line-art trắng (đường đi thẳng tới đích giữa hai khung chat), tiêu đề và một câu căn giữa.
+
+---
+
+### CARDS · Logistics
+- Slide: `logistics`
+- Kicker: Logistics
+- Title: Học ở đâu, *hỏi ở đâu*
+- On-slide:
+  - Site khoá học
+  - Lesson, practice và project brief
+  - vannguyen2910.github.io/ai-design-workflow
+  - Discord
+  - #announcements: Lịch học, link Zoom và thay đổi giờ
+  - #q-and-a: Hỏi về bài học và công cụ
+  - #homework: Gửi link practice để được review
+  - #showcase: Bài hay được chọn mỗi Chủ nhật
+- Speaker notes:
+  - Tài liệu nằm trên site khoá học, gồm lesson, practice và project brief.
+  - Trao đổi thì chúng ta dùng Discord, mỗi kênh một việc:
+    - #announcements có lịch học, link Zoom và thay đổi giờ
+    - #q-and-a là chỗ hỏi về bài học và công cụ
+    - #homework để bạn gửi link practice và được review
+    - #showcase là bài hay được chọn mỗi Chủ nhật
+  - Sau buổi này, bạn kiểm tra xem đã mở được site và vào được Discord chưa.
+- 🎨 Visual hint: Hai card: trái là site khoá học với line-art trình duyệt và link, phải là bốn kênh Discord xếp dòng. Mỗi click hiện một card.
 
 ---
 
