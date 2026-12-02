@@ -28,8 +28,8 @@ export default defineConfig({
 				},
 				routeMiddleware: './src/routeData.ts',
 			sidebar: [
-				{ label: 'Giới thiệu chương trình', slug: 'index' },
 				{ label: 'Hướng dẫn chuẩn bị', slug: 'preparation' },
+				{ label: 'Giới thiệu chương trình', slug: 'index' },
 				{ label: 'Lessons', items: lessons },
 				{
 					label: 'Project',

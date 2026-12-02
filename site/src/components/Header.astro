@@ -14,7 +14,7 @@ const p = id.match(PLAYBACK_ROUTE);
 const playback = p && batch?.playbacks.find((x) => x.slug === p[2]);
 
 // each crumb is [label, href]; no href means the current page
-let crumbs: [string, string?][] = home ? [['Bắt đầu']] : [[entry.data.title]];
+let crumbs: [string, string?][] = home ? [['Giới thiệu chương trình']] : [[entry.data.title]];
 if (lesson) {
 	const first = lessonPages(lesson)[0][0];
 	crumbs = [['Lessons'], [`Lesson ${lesson.num}`, m![2] === first ? undefined : `${base}/lessons/${lesson.slug}/${first}/`]];
