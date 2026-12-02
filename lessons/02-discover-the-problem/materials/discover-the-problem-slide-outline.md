@@ -230,6 +230,7 @@ last_synced: 2026-11-29
 - Speaker notes:
   - Slide này cho thấy folder context trông ra sao sau khi làm xong bốn bước.
   - Context library là cả folder, nơi chứa mọi file về context của sản phẩm.
+  - Ở Lesson 1, chúng ta đã gặp grounding, tức là gắn câu trả lời của AI với tài liệu được cung cấp. Context library là nơi chứa các tài liệu đó.
 - 🎨 Visual hint: REAL. Một khung ở giữa chứa cây folder bằng chữ mono, kèm một dòng giải thích.
 
 ---

@@ -26,7 +26,7 @@ Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi 
 
 ## Trước khi bắt đầu
 
-- Mang theo hướng đã chọn và flow từ Practice 4.
+- Mang theo hướng đã chọn và user flow hoặc process map từ Practice 4. Nếu có flow narrative thì mang theo luôn.
 - Chuẩn bị Figma và một AI coding tool.
 - **Chỉ dùng dữ liệu giả hoặc đã ẩn danh.**
 
@@ -37,7 +37,7 @@ Cách dựng và cách làm việc với AI là do bạn chọn.
 ### 1. Chuẩn bị (Homework)
 
 - Có một bộ design system trong Figma.
-- Chọn một flow muốn develop, vừa đủ để một người đi hết trong một lượt.
+- Chọn một flow muốn develop từ user flow hoặc process map đó, vừa đủ để một người đi hết trong một lượt.
 - Dựng concept design cho flow đó bằng Figma hoặc AI-generated, tối đa 5 màn, với nội dung thật.
 
 ### 2. Build one view (Homework)
