@@ -390,7 +390,7 @@ last_synced: 2026-11-27
 
   - Journey là một mảnh của product. Bạn chọn đường chính, tức đường người dùng đi khi mọi thứ suôn sẻ. Rẽ nhánh và trạng thái lỗi thêm sau, khi đường chính đã chạy. Prototype này để test đường chính, không đại diện cho cả product.
   - Cách làm đi từ dưới lên, theo các layer của One View: - Token: cố định màu, chữ, spacing trước - Component: dựng các thành phần dùng lại - Shell: quyết định năm thứ, gồm header, side nav, mục điều hướng, nút chính, màn hình hẹp - Template: khung cho từng loại màn - Journey: mỗi màn kế thừa template, nằm trong shell, và mang theo flow context
-  - Flow lấy từ user flow ở tuần 4, không phải AI nghĩ ra. Bạn đưa flow và requirement cho AI, nó dựng từng màn theo đúng thứ tự đó, trên shell đã cố định.
+  - Flow lấy từ user flow hoặc process map ở tuần 4, không phải AI nghĩ ra. Nếu bạn đã viết flow narrative thì đưa kèm. Bạn đưa flow và requirement cho AI, nó dựng từng màn theo đúng thứ tự đó, trên shell đã cố định.
   - Muốn mở rộng thì thêm journey, không đổi shell. Journey thứ hai thường tốn ít công hơn vì hệ thống đã có, theo lesson Scaling the Prototype của chương trình. Đây là quan sát, chưa có số đo.
   - Một shell, một journey, chưa phải cả product.
   - Giờ bạn có One View: bốn layer, một shell, một journey. Phần ba là The Second View: dùng One View đó dựng prototype thật, từ prompt đầu tiên đến thứ tự dựng từng màn.
@@ -550,7 +550,7 @@ last_synced: 2026-11-27
   > Với delivery app: mình viết rules, dựng khung header và menu trống, đưa vào flow đặt đồ ăn năm màn đã có, để AI dựng, rồi mở từng file để review.
 
   - Thứ tự là phương pháp của chương trình: rules trước, rồi shell, rồi flow, rồi dựng, rồi review. Chưa có nghiên cứu đo hiệu quả của thứ tự này.
-  - Màn hình số 0 là shell trống; kiểm ở độ rộng điện thoại và máy tính trước khi dựng tiếp. Flow đến từ tuần 4, không phải AI nghĩ ra, vì đó là quyết định thiết kế đã có.
+  - Màn hình số 0 là shell trống; kiểm ở độ rộng điện thoại và máy tính trước khi dựng tiếp. Flow đến từ user flow hoặc process map ở tuần 4, không phải AI nghĩ ra, vì đó là quyết định thiết kế đã có.
   - Skill prototype của toolkit có các điểm kiểm tra, từ Check A đến E; bạn có thể dùng nó ở Practice 5 (tuỳ chọn). Chương trình dạy dựng cả journey sau khi có rules và shell, còn các điểm kiểm tra của skill dùng để kiểm từng bước.
   - Review là bước dài nhất, vì một lượt dựng cả journey cho ra nhiều chỗ cần sửa.
 
@@ -1211,7 +1211,7 @@ last_synced: 2026-11-27
   > Hôm nay bạn đã có bốn layer và mười quy tắc của rules file. Ở Practice 5, bạn dùng đúng chúng trên flow của chính bạn.
 
   - Chuẩn bị, rules, design system và template làm ở nhà; prototype làm trên lớp. Mỗi bước có một file lưu lại.
-  - Mang theo: - design system trong Figma (token, component kèm trạng thái) - hướng đã chọn và flow từ tuần 4 - nội dung thật - một AI coding tool đã được công ty cho phép
+  - Mang theo: - design system trong Figma (token, component kèm trạng thái) - hướng đã chọn - user flow hoặc process map từ tuần 4, kèm flow narrative nếu có - nội dung thật - một AI coding tool đã được công ty cho phép
   - Design system của công ty có thể là tài liệu mật; không chắc thì dùng bản của giảng viên.
   - Hai làn: Figma (bạn tự làm) và AI coding tool (AI dựng, bạn kiểm tra). Check A ở Step 3, Check B ở Step 4, Check C ở Screen plan của Step 6, Check D ở Step 7, Check E ở Step 8; số step của skill prototype khớp với bài này.
   - Gợi ý chia việc (chưa thử với lớp thật): Step 1 đến 3 ở nhà, Step 4 đến 9 trên lớp. Nếu đến lớp mà Step 3 chưa đúng, dừng ở Step 3: một design system lệch sẽ làm lệch mọi màn sau.

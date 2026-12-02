@@ -81,6 +81,8 @@ Bốn bước, theo thứ tự:
 
 **Context library** là cả folder này. Product context bạn viết ở Practice 1 là file đầu tiên của library.
 
+Ở Lesson 1, bạn đã gặp grounding, tức là gắn câu trả lời của AI với tài liệu được cung cấp. Context library là nơi chứa các tài liệu đó.
+
 ### 1.4 Project mới, chưa có gì
 
 Project mới hoàn toàn thì chưa có gì để gom. Ba việc, theo thứ tự:

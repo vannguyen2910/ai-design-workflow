@@ -161,7 +161,7 @@ Rules, shell, flow, dựng, review:
 
 1. **Rules:** viết hoặc nhận rules file trước, vì nó quyết định mọi thứ được dựng.
 2. **Shell:** dựng màn hình số 0 là shell trống (header, điều hướng, vùng nội dung trống), kiểm ở độ rộng điện thoại và máy tính.
-3. **Flow:** đưa flow đã có từ buổi 4 vào, không để AI tự nghĩ ra flow.
+3. **Flow:** đưa user flow hoặc process map từ Practice 4 vào, không để AI tự nghĩ ra flow. Nếu bạn đã viết flow narrative thì đưa kèm.
 4. **Dựng:** AI dựng cả journey trong shell, dùng template đã chọn.
 5. **Review:** bạn mở các file đã đổi và mở trang ra dùng, đối chiếu với rules file.
 
