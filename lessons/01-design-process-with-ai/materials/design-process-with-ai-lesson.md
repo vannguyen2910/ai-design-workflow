@@ -98,11 +98,11 @@ Khi mở một file `.md`, bạn gặp sáu thứ. Bạn chỉ cần nhìn ra fi
 
 ![Trang web whiteboard heuristic evaluation: ảnh màn hình một app giao đồ ăn xếp theo journey, kèm sticky note theo mức độ nghiêm trọng](../assets/html-example-heuristic-whiteboard.webp)
 
-*Ví dụ 1: [whiteboard heuristic evaluation](https://vannguyen2910.github.io/ai-design-workflow-template/food-deliver-app-public/work/heuristic-evaluation/heuristic-whiteboard.html), một file HTML kéo và zoom được.*
+*Ví dụ 1: [whiteboard heuristic evaluation](https://vannguyen2910.github.io/ai-design-workflow-template/project/food-deliver-app-public/work/heuristic-evaluation/heuristic-whiteboard.html), một file HTML kéo và zoom được.*
 
 ![Màn hình mở đầu của prototype Travel Buddy trên trình duyệt, có nút Get started và Explore without signing up](../assets/html-example-travel-prototype.webp)
 
-*Ví dụ 2: [prototype Travel Buddy](https://vannguyen2910.github.io/ai-design-workflow-template/travel-app/work/final-prototype/travel-buddy-final-prototype.html), chạy ngay trong trình duyệt.*
+*Ví dụ 2: [prototype Travel Buddy](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/final-prototype/travel-buddy-final-prototype.html), chạy ngay trong trình duyệt.*
 
 #### Use case: markdown là nguồn, HTML là kết quả
 

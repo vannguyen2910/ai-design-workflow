@@ -58,14 +58,14 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, một phần dữ li�
 |---|---|
 | Evidence notes | [Bộ note mẫu](../../../assets/starter-files/course-case/evidence/I01.md), [bộ tag](../../../assets/starter-files/course-case/evidence/tags.md) |
 | Insight có dẫn chứng | [Insight file mẫu](../../../assets/starter-files/course-case/insight-file-example.md) |
-| Synthesis | [Interview synthesis](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/work/user-voice-synthesis.md) |
-| Persona | [Persona của Travel Buddy](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/work/personas.md) |
-| Journey map | [Trang journey map](https://vannguyen2910.github.io/ai-design-workflow-template/travel-app/work/journey-map-diagram/journey-map.html) |
-| Opportunity map | [Trang opportunity map](https://vannguyen2910.github.io/ai-design-workflow-template/travel-app/work/opportunity-mapping/opportunity-map.html) |
+| Synthesis | [Interview synthesis](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/user-voice-synthesis.md) |
+| Persona | [Persona của Travel Buddy](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/personas.md) |
+| Journey map | [Trang journey map](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/journey-map-diagram/journey-map.html) |
+| Opportunity map | [Trang opportunity map](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/opportunity-mapping/opportunity-map.html) |
 | Design challenge trong problem brief | [Problem brief mẫu](../../../assets/starter-files/course-case/problem-brief-example.md) |
-| Hub | [Hub của Travel Buddy](https://vannguyen2910.github.io/ai-design-workflow-template/travel-app/) |
+| Hub | [Hub của Travel Buddy](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/) |
 | Kiểm quote và truy vết bằng chương trình | [Kiểm quote](../../../assets/starter-files/course-case/check-evidence-instruction.md), [kiểm truy vết](../../../assets/starter-files/course-case/check-trace-instruction.md) |
-| Skill | [User voice synthesis skill](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/skills/user-voice-synthesis/SKILL.md) |
+| Skill | [User voice synthesis skill](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/skills/user-voice-synthesis/SKILL.md) |
 
 ## Tự kiểm trước khi nộp
 

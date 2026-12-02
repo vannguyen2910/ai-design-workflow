@@ -67,15 +67,15 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, một phần dữ li�
 
 | Bạn đang cần | Xem |
 |---|---|
-| Context của một project | [Product and users](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/context/product-and-users.md) |
-| Principles | [Principle checks](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/standards/principle-checks.md) |
-| Scope | [Scope của Travel Buddy](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/work/scope.md) |
+| Context của một project | [Product and users](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/context/product-and-users.md) |
+| Principles | [Principle checks](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/standards/principle-checks.md) |
+| Scope | [Scope của Travel Buddy](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/scope.md) |
 | Assumption map | [Mẫu trống](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/project-template/work/assumptions-map.md) |
 | Research question | [Method card](../../../assets/method-cards/01-discover/research-questions.md) |
-| Interview script | [Interview guide](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/work/sources/anonymised/05_User_Interview_Guide.md), [method card](../../../assets/method-cards/01-discover/user-interviews.md) |
+| Interview script | [Interview guide](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/sources/anonymised/05_User_Interview_Guide.md), [method card](../../../assets/method-cards/01-discover/user-interviews.md) |
 | Transcript trước và sau khi làm sạch | [Trước](../../../assets/starter-files/course-case/transcript-before-clean/I01-before-clean.txt), [sau](../../../assets/starter-files/course-case/raw/I01.txt) |
 | Kiểm bản sạch bằng chương trình | [Instruction mẫu](../../../assets/starter-files/course-case/check-clean-instruction.md) |
-| Skill | [Interview skill](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/skills/interview/SKILL.md) |
+| Skill | [Interview skill](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/skills/interview/SKILL.md) |
 
 ## Tự kiểm trước khi nộp
 

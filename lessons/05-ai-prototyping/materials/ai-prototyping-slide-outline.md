@@ -953,7 +953,7 @@ last_synced: 2026-11-27
   - Hook
   - Nâng cao
   - Kiểm tra tự chạy; chưa có file mẫu, nhờ developer cài
-  - Thư mục toolkit/skills/prototype. Dùng ở Practice 5, không bắt buộc.
+  - Thư mục skills/prototype. Dùng ở Practice 5, không bắt buộc.
 - Ví dụ: Copy thư mục starter thành work/prototype, đặt mười quy tắc vào AGENTS.md hoặc đưa project-rules.md cho công cụ AI ở mỗi lần dựng.
 - Speaker notes:
 

@@ -57,12 +57,12 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, một phần dữ li�
 
 | Bạn đang cần | Xem |
 |---|---|
-| Opportunity và solution | [Opportunity map](https://vannguyen2910.github.io/ai-design-workflow-template/travel-app/work/opportunity-mapping/opportunity-map.html), [solution pool](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/work/original-docs/07_Solution_Pool.md) |
-| Vẽ concept thành màn hình (bước sau sketch) | [Wireframe](https://vannguyen2910.github.io/ai-design-workflow-template/travel-app/work/wireframes/Travel_Buddy_Wireframe.html) |
-| User flow | [User flow của Travel Buddy](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/travel-app/work/original-docs/08_E2E_User_Flow.md) |
-| Process map | [Trang process map](https://vannguyen2910.github.io/ai-design-workflow-template/travel-app/work/process-map-diagram/process-map.html), [bài làm mẫu](../../../learning/examples/user-flow-process-map/README.md) |
-| Skill | [Ideation](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/skills/ideation/SKILL.md), [Build process map](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/skills/build-process-map/SKILL.md) |
-| Hub | [Hub của Travel Buddy](https://vannguyen2910.github.io/ai-design-workflow-template/travel-app/) |
+| Opportunity và solution | [Opportunity map](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/opportunity-mapping/opportunity-map.html), [solution pool](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/original-docs/07_Solution_Pool.md) |
+| Vẽ concept thành màn hình (bước sau sketch) | [Wireframe](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/wireframes/Travel_Buddy_Wireframe.html) |
+| User flow | [User flow của Travel Buddy](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/original-docs/08_E2E_User_Flow.md) |
+| Process map | [Trang process map](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/process-map-diagram/process-map.html), [bài làm mẫu](../../../learning/examples/user-flow-process-map/README.md) |
+| Skill | [Ideation](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/skills/ideation/SKILL.md), [Build process map](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/skills/build-process-map/SKILL.md) |
+| Hub | [Hub của Travel Buddy](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/) |
 
 ## Tự kiểm trước khi nộp
 

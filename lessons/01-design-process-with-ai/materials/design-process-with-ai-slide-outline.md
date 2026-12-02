@@ -206,9 +206,9 @@ last_synced: 2026-12-02
 - Title: HTML *trông thế nào?*
 - On-slide:
   - Ảnh: `assets/html-example-heuristic-whiteboard.webp`
-  - [Whiteboard heuristic evaluation](https://vannguyen2910.github.io/ai-design-workflow-template/food-deliver-app-public/work/heuristic-evaluation/heuristic-whiteboard.html)
+  - [Whiteboard heuristic evaluation](https://vannguyen2910.github.io/ai-design-workflow-template/project/food-deliver-app-public/work/heuristic-evaluation/heuristic-whiteboard.html)
   - Ảnh: `assets/html-example-travel-prototype.webp`
-  - [Prototype](https://vannguyen2910.github.io/ai-design-workflow-template/travel-app/work/final-prototype/travel-buddy-final-prototype.html)
+  - [Prototype](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/final-prototype/travel-buddy-final-prototype.html)
 - Ví dụ: có (hai file HTML đã publish trên GitHub Pages)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
