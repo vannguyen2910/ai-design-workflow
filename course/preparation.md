@@ -44,7 +44,7 @@ Nếu chưa có tài khoản Discord, bạn điền **Display Name** và ngày s
 </div>
 <div class="prep-step__img">
 
-![Lời mời vào server UX Level Up trên Discord, có nút Accept Invite](assets/preparation/discord-accept.webp)
+![Lời mời vào server UX Level Up trên Discord, có nút Accept Invite](../assets/preparation/discord-accept.webp)
 
 </div>
 </div>
@@ -57,7 +57,7 @@ Nếu chưa có tài khoản Discord, bạn điền **Display Name** và ngày s
 </div>
 <div class="prep-step__img">
 
-![Màn hình onboarding của server: câu hỏi Bạn là học viên khoá học nào, lựa chọn AI Design Workflow Batch 1 và nút Finish](assets/preparation/discord-onboarding.webp)
+![Màn hình onboarding của server: câu hỏi Bạn là học viên khoá học nào, lựa chọn AI Design Workflow Batch 1 và nút Finish](../assets/preparation/discord-onboarding.webp)
 
 </div>
 </div>
@@ -72,7 +72,7 @@ Thả “**Giới thiệu bản thân**” trên thread trong kênh **#adw1-gene
 </div>
 <div class="prep-step__img">
 
-![Kênh adw1-general trong mục adw-batch-1, mũi tên chỉ vào thread Giới thiệu bản thân, bên phải là bài welcome của lớp](assets/preparation/discord-intro.webp)
+![Kênh adw1-general trong mục adw-batch-1, mũi tên chỉ vào thread Giới thiệu bản thân, bên phải là bài welcome của lớp](../assets/preparation/discord-intro.webp)
 
 </div>
 </div>
