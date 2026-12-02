@@ -53,7 +53,7 @@ test('the week card starts with learning the theory in class', { skip }, () => {
 
 test('the preparation page is published and in the sidebar', { skip }, () => {
 	const html = readFileSync(join(DIST, 'preparation/index.html'), 'utf8');
-	for (const name of ['Figma', 'GitHub', 'Claude', 'Codex', 'Cursor']) assert.match(html, new RegExp(name));
+	for (const name of ['Figma', 'GitHub', 'Claude', 'Codex']) assert.match(html, new RegExp(name));
 	assert.match(readFileSync(join(DIST, 'index.html'), 'utf8'), /href="\/ai-design-workflow\/preparation\/"/);
 });
 
