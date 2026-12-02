@@ -1,5 +1,5 @@
 ---
-title: "Your Design Process, with AI"
+title: "Set Up Your AI Workspace"
 type: lesson-brief
 status: đã duyệt 2026-10-23, lesson và outline đã sửa theo brief
 last_updated: 2026-10-23

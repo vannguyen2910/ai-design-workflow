@@ -233,7 +233,7 @@ Start from the hub's Evidence page (`assets/templates/hub/evidence.html`) and ke
 
 **Gate 1 was extended on 2026-10-15** from three to seven checks (1d to 1g added; 1b and 1c reworded), which makes 20 checks in total. The evidence and the reasoning are in `reference/ai-in-discover.md` section 8. The split between hard-stop checks and checks with a recorded reason is a proposal for Discover only; it has not been tried with a class.
 
-**Where each check is practised (lesson plan):** Your design process with AI 1f (data rules) · Shape the brief 1a, 1f · Research you can trust 1b, 1c, 1d, 1e, 1g · Frame the problem 2a to 2d · Explore ideas 3a · First prototype 3d (design system) · Refine and check 3d (accessibility), then the closing alignment check 3b, 3c · Test with users 4a, 4b · Hand off and measure 4c, 4d · Capstone all.
+**Where each check is practised (lesson plan):** Set Up Your AI Workspace 1f (data rules) · Shape the brief 1a, 1f · Research you can trust 1b, 1c, 1d, 1e, 1g · Frame the problem 2a to 2d · Explore ideas 3a · First prototype 3d (design system) · Refine and check 3d (accessibility), then the closing alignment check 3b, 3c · Test with users 4a, 4b · Hand off and measure 4c, 4d · Capstone all.
 
 **Working stages used earlier in this part.** The six headings above (Frame, Explore, Shape, Prototype, Validate, Hand off) are the working stages used while researching delegation. They map onto the four gates like this: Frame and Explore feed gates 1 and 2; Shape and Prototype feed gate 3; Validate and Hand off feed gate 4.
 

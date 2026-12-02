@@ -1,5 +1,5 @@
 ---
-title: "Your Design Process, with AI"
+title: "Set Up Your AI Workspace"
 lesson_file: "design-process-with-ai-lesson.md"
 level: ""
 slide_count: 80
@@ -29,7 +29,7 @@ last_synced: 2026-12-02
 - Year: 2026 · UX Level Up
 - Stage: Foundation
 - Kicker: 2026 · UX Level Up
-- Title: Quy trình\nthiết kế\n*cùng AI*
+- Title: Set Up\nYour AI\n*Workspace*
 - Subtitle: Dùng AI qua bốn giai đoạn thiết kế với đội ngũ AI và workspace do chính bạn dựng
 - Author: AI Design Workflow
 - Credentials:

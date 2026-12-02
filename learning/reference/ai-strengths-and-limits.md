@@ -141,7 +141,7 @@ Gợi ý chèn vào các lesson trong `lesson-details.md`. Đã đưa vào Lesso
 
 | Lesson | Thông điệp nên đưa vào |
 |---|---|
-| 1. Your design process, with AI | Mở đầu: vẽ design process hiện tại trước khi thêm AI. Giới thiệu ba mức L1, L2, L3 (mục 6.1) và thông điệp "đừng automate bad workflow" |
+| 1. Set Up Your AI Workspace | Mở đầu: vẽ design process hiện tại trước khi thêm AI. Giới thiệu ba mức L1, L2, L3 (mục 6.1) và thông điệp "đừng automate bad workflow" |
 | 2. Discover the problem | AI giỏi tạo transcript và đọc nhanh tài liệu, yếu ở việc chọn điều đáng hỏi |
 | 3. Turn research into insights you can trust | Synthesis chưa đạt (E6). Kết quả trông như insight |
 | 4. Frame the problem worth solving | Câu 1 trong checklist: không định nghĩa được thành công thì AI chỉ làm nhanh việc sai |

@@ -11,7 +11,7 @@ date: 2026-10-30
 draft: true
 slides: "https://claude.ai/artifact/5imC8V6rhuh6XrztMw32F6"
 practice_slides: "https://claude.ai/artifact/JTUcHD6X2rccouLmAYjZ1Z"
-previous-session: "Your Design Process, with AI"
+previous-session: "Set Up Your AI Workspace"
 next-session: "Turn Research into Insights You Can Trust"
 ---
 Buổi này mở stage Discover. Bạn gom tài liệu team đã có thành context library cho AI, đặt một bộ principles chung, phá brief (break the brief), chuẩn bị phỏng vấn người dùng thật, rồi ingest data: ẩn danh transcript trên máy, nhờ AI làm sạch và kiểm tra bản sạch bằng chương trình. Bạn làm cả chuỗi này trên project của mình ở nhà. Từ transcript sạch đến evidence note và insight học ở Lesson 3.

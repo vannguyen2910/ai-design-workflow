@@ -4,7 +4,7 @@ Every lesson has a starting point, so nobody is blocked if homework was skipped.
 
 | Lesson # | Lesson | Starter file | Where it is |
 |---|---|---|---|
-| 1 | Your design process, with AI | Project folder template, empty hub | `case-folder-template/` and `../templates/hub/` |
+| 1 | Set Up Your AI Workspace | Project folder template, empty hub | `case-folder-template/` and `../templates/hub/` |
 | 2 | Discover the problem | `scope.md`; the stand-in PO project pack if you have no PO access | `case-folder-template/learnings/discover-scope.md`, `course-case/po-case-pack.md` |
 | 3 | Research you can trust | A prepared set of 24 source notes, plus the working file | `course-case/source-notes.md`, `case-folder-template/learnings/discover-user-voice-synthesis.md` |
 | 3 (demo) | Competitor analysis | Three fictional competitor pages | `course-case/competitors/` |

@@ -1,5 +1,5 @@
 ---
-title: "Your Design Process, with AI"
+title: "Set Up Your AI Workspace"
 summary: "Nền file, folder và rules, skill và connector, agent, One shared brain, GitHub và publish hub thành live site, data safety."
 subtitle: "The files, folders and rules AI works from, skills and connectors, agents, the hub every later lesson builds on, and how to publish it with GitHub"
 type: lesson

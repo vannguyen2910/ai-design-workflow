@@ -10,7 +10,7 @@ date: 2026-11-26
 draft: true
 slides: "https://claude.ai/artifact/BYtzp6vESoihpueYu8PZEk"
 previous-session: ""
-next-session: "Your Design Process, with AI"
+next-session: "Set Up Your AI Workspace"
 ---
 Phần này mở đầu chương trình: AI đang tác động thế nào lên nghề thiết kế theo các nguồn kiểm chứng được, bạn có thể nghiêng về hướng nào, một hội nghị trong ngành nhìn sự thay đổi ra sao, và vì sao bước làm rõ vấn đề và bước kiểm tra vẫn cần bạn. Lesson 1 tiếp theo dạy cách làm việc với AI.
 

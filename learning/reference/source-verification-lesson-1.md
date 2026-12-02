@@ -1,4 +1,4 @@
-# Xác thực nguồn cho Lesson 1 (Design Process with AI)
+# Xác thực nguồn cho Lesson 1 (Set Up Your AI Workspace)
 
 Ngày kiểm tra: 2026-10-22. Phạm vi: mục 1, 3.4, 3.5 và References [1] đến [21] của `design-process-with-ai-lesson.md`. Không sửa file nào ngoài file này.
 
