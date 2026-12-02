@@ -1,7 +1,7 @@
 ---
 title: "AI Design Workflow: Giới thiệu chương trình"
 lesson_file: "program-intro-lesson.md"
-slide_count: 33
+slide_count: 35
 duration: "[to confirm] chưa ước lại sau khi thêm các slide lộ trình và công cụ; chiếu trong buổi 1, trước Lesson 1 và ice breaker"
 status: draft
 built_deck: ""
@@ -10,7 +10,7 @@ last_synced: 2026-12-02
 
 ## Cách dùng
 
-Ba mươi ba slide, xếp đúng theo thứ tự trong deck; dòng `Slide:` ghi tên file của từng slide. Chữ trên slide và speaker notes lấy từ deck, nên sửa deck thì sửa file này theo.
+Ba mươi lăm slide, xếp đúng theo thứ tự trong deck; dòng `Slide:` ghi tên file của từng slide. Chữ trên slide và speaker notes lấy từ deck, nên sửa deck thì sửa file này theo.
 
 Deck chia sáu phần, mỗi phần mở bằng một section page nền vàng:
 
@@ -52,22 +52,42 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
 
 ---
 
-### CARDS · About your mentors
-- Slide: `mentors`
+### PROFILE · Winnie Nguyễn
+- Slide: `mentor-winnie`
 - Kicker: Mentor
-- Title: About your *mentors*
+- Title: Winnie *Nguyễn*
 - On-slide:
-  - Winnie Nguyễn
-  - Giảng viên
-  - Senior Product Designer hơn 11 năm kinh nghiệm, từng làm ở NAB và Go1, mentor trên ADPList.
-  - Daphne Huỳnh
-  - Co-founder và vận hành
-  - Lo đăng ký, lịch học, ghi hình và hỗ trợ học viên. Co-founder của Breaking into Product Management.
+  - A product designer with 11+ years specialising in user-centered design, user research, product and service design.
+  - Master of UX & Service Design
+  - Top 30% mentor in 3 countries in ADPList 2025
+  - Senior Product Designer at NAB
+  - Former Senior Product Designer at Go1
+  - Former Product Design Instructor at StayLab
+  - Former UI/UX Design Instructor at Coderschool
 - Speaker notes:
-  - Mình là Winnie, mình dạy khoá này. Mình làm product design hơn 11 năm, từng ở NAB và Go1, và đang mentor trên ADPList.
-  - Đi cùng khoá còn có Daphne, Co-founder. Daphne lo đăng ký, lịch học, ghi hình và hỗ trợ học viên, và cũng là Co-founder của Breaking into Product Management.
-  - Chuyện bài học bạn hỏi mình, còn lịch học hay vận hành thì hỏi Daphne.
-- 🎨 Visual hint: Hai card trắng cùng cấp, mỗi card có ô tròn chân dung (đang là line-art, chờ ảnh), tên, vai trò và một đoạn ngắn. Mỗi click hiện một card.
+  - Mình giới thiệu kỹ hơn một chút. Mình làm product design hơn 11 năm, tập trung vào user-centered design, user research, product design và service design, và có bằng Master of UX & Service Design.
+  - Hiện mình là Senior Product Designer ở NAB, trước đó ở Go1. Mình cũng từng dạy product design ở StayLab và UI/UX design ở Coderschool.
+  - Mình đang mentor trên ADPList. Năm 2025, mình nằm trong top 30% mentor ở 3 nước.
+- 🎨 Visual hint: Bên trái là tên và danh sách dòng ngăn bằng đường kẻ mảnh, bên phải là ảnh chân dung tràn hết chiều cao.
+
+---
+
+### PROFILE · Daphne Huỳnh
+- Slide: `mentor-daphne`
+- Kicker: Mentor
+- Title: Daphne *Huỳnh*
+- On-slide:
+  - Product Marketing at Holistics
+  - Co-founder of Breaking into Product Management, mentor there since 2024
+  - Mentored 400+ people moving into product management
+  - In product since 2018, across Ops, GTM, Marketing and Product
+  - Worked at companies from startups to unicorns
+  - Runs this course’s registration, schedule, recordings and student support
+- Speaker notes:
+  - Đi cùng khoá còn có Daphne. Daphne đang làm Product Marketing ở Holistics, và vào ngành product từ năm 2018, đi qua Ops, GTM, Marketing và Product, từ startup đến unicorn.
+  - Daphne cũng là Co-founder của Breaking into Product Management, vận hành và mentor ở đó từ 2024, đã mentor hơn 400 bạn vào ngành quản lý sản phẩm.
+  - Ở khoá này, Daphne lo đăng ký, lịch học, ghi hình và hỗ trợ học viên.
+- 🎨 Visual hint: Cùng khuôn với slide của Winnie: bên trái là tên và danh sách dòng, bên phải là ảnh chân dung tràn hết chiều cao.
 
 ---
 
@@ -76,17 +96,17 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
 - Kicker: Ground rules
 - Title: Mở camera *khi học*
 - On-slide:
-  - Dễ tập trung hơn
-  - Có mặt trên màn hình thì ít bị kéo sang việc khác.
-  - Mentor đọc được lớp
-  - Nhìn nét mặt là biết chỗ nào cần giải thích lại.
-  - Feedback sát hơn
-  - Mentor nhớ mặt và nhớ project, nên góp ý cho bài của bạn kỹ hơn.
+  - Bạn đỡ phân tâm
+  - Camera đang mở thì bạn cũng ít lướt sang tab khác.
+  - Biết lớp theo tới đâu
+  - Thấy nhiều bạn nhíu mày là mentor giải thích lại.
+  - Feedback cụ thể hơn
+  - Mentor nhớ bạn đang làm gì, nên góp ý đúng vào bài của bạn.
 - Speaker notes:
-  - Chúng ta mở camera trong buổi học.
-  - Khi có mặt trên màn hình, bạn ít bị kéo sang tab khác hơn.
-  - Mình nhìn được nét mặt của lớp, nên biết chỗ nào đang khó và cần giải thích lại.
-  - Mình cũng nhớ ai đang làm project gì, nên góp ý được sát hơn.
+  - Trong buổi học, chúng ta mở camera nhé.
+  - Khi camera đang mở, bạn thường cũng ít mở tab khác ra làm việc riêng.
+  - Mình cũng nhìn được mặt mọi người. Thấy cả lớp đang ngơ ra là mình biết phải giải thích lại chỗ đó.
+  - Gặp nhau qua camera vài buổi, mình sẽ nhớ ai đang làm project gì, nên góp ý cũng cụ thể hơn.
 - 🎨 Visual hint: Ba card trắng cùng cấp, mỗi card có line-art lớn, tiêu đề và một câu. Hiện dần theo click.
 
 ---
@@ -97,30 +117,30 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
 - Title: Tương tác *trên Zoom*
 - On-slide:
   - React
-  - Để mentor biết bạn vẫn đang theo.
+  - Thả một cái để mentor biết bạn vẫn theo kịp.
   - Raise hand
-  - Bấm khi bạn muốn nói.
+  - Muốn nói gì thì bạn bấm nút này.
   - Chat
-  - Gõ câu hỏi bất cứ lúc nào.
+  - Có câu hỏi thì cứ gõ vào, lúc nào cũng được.
 - Speaker notes:
-  - Ba nút chúng ta dùng suốt buổi:
-    - React để mình biết bạn vẫn đang theo
-    - Raise hand khi bạn muốn nói
-    - Chat để gõ câu hỏi bất cứ lúc nào
-  - Chúng ta thử luôn: mỗi người bấm một React để chắc là đã tìm thấy nút.
+  - Trong suốt khoá, chúng ta hay dùng ba nút này:
+    - React: thả khi bạn vẫn theo kịp
+    - Raise hand: bấm khi bạn muốn nói
+    - Chat: gõ câu hỏi vào bất cứ lúc nào
+  - Giờ chúng ta thử luôn, mỗi bạn thả một react để chắc là đã tìm thấy nút.
 - 🎨 Visual hint: Ba card trắng cùng cấp với line-art trái tim, bàn tay và khung chat. Hiện dần theo click. Có thể thay bằng ảnh chụp thanh công cụ Zoom.
 
 ---
 
-### STATEMENT · Theo luồng chính của buổi học
+### STATEMENT · Tập trung vào bài đang học
 - Slide: `rules-focus`
 - Kicker: Ground rules
-- Title: Theo luồng chính *của buổi học*
+- Title: Tập trung vào *bài đang học*
 - On-slide:
-  - Đừng để chat kéo bạn đi. Câu hỏi ngoài lề cứ ghi vào chat, cuối buổi chúng ta trả lời.
+  - Chat sôi nổi quá thì dễ lỡ bài. Câu hỏi ngoài lề bạn cứ ghi lại trong chat, cuối buổi chúng ta trả lời.
 - Speaker notes:
-  - Chat rất vui, nhưng đôi khi nó kéo chúng ta ra khỏi bài.
-  - Bạn nghe phần đang dạy trước. Câu hỏi ngoài lề cứ gõ vào chat, cuối buổi chúng ta quay lại trả lời.
+  - Lớp chat rôm rả thì vui, nhưng có lúc bạn mải đọc chat mà lỡ mất đoạn đang giảng.
+  - Bạn cứ nghe bài trước đã. Câu nào ngoài lề thì gõ vào chat, cuối buổi chúng ta quay lại trả lời.
 - 🎨 Visual hint: Nền tím, line-art trắng (đường đi thẳng tới đích giữa hai khung chat), tiêu đề và một câu căn giữa.
 
 ---
@@ -134,19 +154,28 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
   - Lesson, practice và project brief
   - vannguyen2910.github.io/ai-design-workflow
   - Discord
-  - #announcements: Lịch học, link Zoom và thay đổi giờ
-  - #q-and-a: Hỏi về bài học và công cụ
-  - #homework: Gửi link practice để được review
-  - #showcase: Bài hay được chọn mỗi Chủ nhật
+  - Thông báo, hỏi đáp và phần làm project
 - Speaker notes:
   - Tài liệu nằm trên site khoá học, gồm lesson, practice và project brief.
-  - Trao đổi thì chúng ta dùng Discord, mỗi kênh một việc:
-    - #announcements có lịch học, link Zoom và thay đổi giờ
-    - #q-and-a là chỗ hỏi về bài học và công cụ
-    - #homework để bạn gửi link practice và được review
-    - #showcase là bài hay được chọn mỗi Chủ nhật
+  - Trao đổi thì chúng ta dùng Discord. Lớp có hai kênh riêng:
+    - #adw1-general để xem thông báo và hỏi đáp
+    - #adw1-project cho phần làm project
   - Sau buổi này, bạn kiểm tra xem đã mở được site và vào được Discord chưa.
-- 🎨 Visual hint: Hai card: trái là site khoá học với line-art trình duyệt và link, phải là bốn kênh Discord xếp dòng. Mỗi click hiện một card.
+- 🎨 Visual hint: Hai card cùng cỡ, mỗi card có ảnh chụp màn hình (trang giới thiệu trên site, kênh #adw1-general), tên và một dòng mô tả. Mỗi click hiện một card.
+
+---
+
+### STATEMENT · Giới thiệu bản thân
+- Slide: `activity-intro`
+- Kicker: Activity
+- Title: Giới thiệu *bản thân*
+- On-slide:
+  - Bạn nói tên và vị trí đang làm, rồi mời người tiếp theo.
+- Speaker notes:
+  - Giờ đến lượt các bạn. Mỗi bạn mở mic, nói tên và vị trí đang làm.
+  - Nói xong, bạn gọi tên một người chưa giới thiệu để chuyền lượt. Cứ vậy đến hết lớp.
+  - Ai muốn mở đầu nào?
+- 🎨 Visual hint: Nền tím, line-art trắng (ba người thành vòng, mũi tên chuyền lượt), tiêu đề và một câu căn giữa.
 
 ---
 
