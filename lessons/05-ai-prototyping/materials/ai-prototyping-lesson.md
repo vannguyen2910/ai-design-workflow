@@ -14,7 +14,7 @@ practice_slides: "https://claude.ai/artifact/WXz6yTMvjSHV3pT8jx3WLW"
 previous-session: "Explore Ideas (Lesson 4 và Practice 4)"
 next-session: "Practice 5: Build prototype main flow"
 ---
-Chúng ta dựng prototype từ design system riêng bằng rules file, thay vì để AI tự vẽ lại từng màn hình. Bạn học bốn layer của Design Pattern (token, component, shell, template), phân biệt One View với The Second View, và viết rules file mà AI tool phải làm theo trước mỗi lần dựng.
+Chúng ta dựng prototype từ design system riêng bằng rules file, thay vì để AI tự vẽ lại từng màn hình. Bạn học bốn layer của Design Pattern, phân biệt One View với The Second View, và viết rules file mà công cụ AI phải làm theo trước mỗi lần dựng.
 
 > **AI soạn nháp. Bạn kiểm tra. Bạn quyết định.** Chất lượng prototype phụ thuộc vào bộ context đưa cho AI trước khi dựng, nhiều hơn là cách viết một prompt. Bạn giữ các quyết định; AI lắp ráp.
 
@@ -41,18 +41,18 @@ Chúng ta dựng prototype từ design system riêng bằng rules file, thay vì
 
 ### 1.1 Dựng từng màn hình từ đầu thì lệch dần
 
-Quy trình thường gặp: mở một màn hình, mô tả, để AI dựng, rồi sang màn kế. Màn đầu và màn hai thường ổn; từ màn ba, bốn vấn đề bắt đầu xuất hiện:
+Quy trình thường gặp: mô tả một màn, để AI dựng, rồi sang màn kế. Màn một và hai thường ổn; từ màn ba, bốn vấn đề bắt đầu xuất hiện:
 
-- **Component bị lệch.** Nút ở màn một hơi khác nút ở màn ba; mỗi màn có một kiểu điều hướng.
-- **Không có trí nhớ giữa các prompt.** Mỗi yêu cầu bắt đầu lại từ đầu và không có gì cố định phía sau.
-- **Trạng thái bị quên.** Trạng thái rỗng, đang tải, lỗi thường chỉ lộ ra khi developer hoặc người dùng gặp sau khi ra mắt.
-- **Mỗi lần làm lại đều tốn token.** Prompt lại thì AI xử lý lại toàn bộ phần đi trước.
+- **Component bị lệch.** Nút ở màn một hơi khác nút ở màn ba; mỗi màn một kiểu điều hướng.
+- **Không có trí nhớ giữa các prompt.** Mỗi yêu cầu bắt đầu lại từ đầu.
+- **Trạng thái bị quên.** Trạng thái rỗng, đang tải, lỗi thường chỉ lộ ra sau khi ra mắt.
+- **Mỗi lần làm lại đều tốn token.**
 
-Khi thiết kế đổi, mọi màn đều phải sửa lại. Với Delivery App, ba màn "Giỏ hàng", "Chọn thời gian giao" và "Thanh toán" dựng ở ba lần prompt riêng dễ cho ra ba thanh điều hướng khác nhau, và màu nút chính cũng có thể lệch. Sửa từng màn không chặn được lỗi tiếp theo; phải đổi thứ AI được đưa vào trước khi dựng. Mô tả này đến từ thực hành của chương trình, chưa có số đo.
+Khi thiết kế đổi, mọi màn đều phải sửa lại. Với Delivery App, ba màn "Giỏ hàng", "Chọn thời gian giao" và "Thanh toán" dựng ở ba lần prompt riêng dễ cho ra ba thanh điều hướng khác nhau và màu nút chính lệch. Sửa từng màn không chặn được lỗi tiếp theo; phải đổi thứ AI được đưa vào trước khi dựng. Mô tả này đến từ thực hành của chương trình, chưa có số đo.
 
 ### 1.2 Pattern first
 
-Design system là **đầu vào** của prototype, không phải đầu ra của việc thiết kế. Thay vì bắt đầu từ màn hình, bắt đầu từ thứ đã có: component (kể cả trạng thái) và cách các màn nối với nhau. Mỗi màn chỉ còn là một cách sắp xếp những thứ đã tồn tại. Trong chương trình, bộ nền này gọi là **Design Pattern**. Bốn vấn đề ở 1.1 có cùng một cách sửa:
+Design system là **đầu vào** của prototype, không phải đầu ra của việc thiết kế. Bắt đầu từ thứ đã có: component (kể cả trạng thái) và cách các màn nối với nhau; mỗi màn chỉ là một cách sắp xếp những thứ đã tồn tại. Trong chương trình, bộ nền này gọi là **Design Pattern**. Bốn vấn đề ở 1.1 có cùng một cách sửa:
 
 | Vấn đề | Cách sửa |
 |---|---|
@@ -61,15 +61,15 @@ Design system là **đầu vào** của prototype, không phải đầu ra của
 | Trạng thái bị quên | Component inventory ghi mọi trạng thái ngay từ đầu |
 | Làm lại tốn token | Ít phải suy lại thì ít phải thử lại |
 
-Giống như trong lập trình: định nghĩa một mẫu một lần, dùng lại nhiều lần, và chỉ tuỳ chỉnh phần khác biệt. Mỗi màn do AI dựng là một bản sao của cùng một mẫu, không phải một thứ được phát minh lại.
+Giống lập trình: định nghĩa một mẫu một lần, dùng lại nhiều lần, chỉ tuỳ chỉnh phần khác biệt. Mỗi màn do AI dựng là một bản sao của cùng một mẫu.
 
 ### 1.3 Tư duy hệ thống: AI-assisted, không phải AI-generated
 
-Tư duy hệ thống nghĩa là bạn giữ các quyết định: định nghĩa hệ thống, đặt ràng buộc, review từng màn. AI lắp ráp.
+Tư duy hệ thống nghĩa là bạn giữ các quyết định: định nghĩa hệ thống, đặt ràng buộc, review từng màn; AI lắp ráp.
 
 ### 1.4 Các đội lớn đưa gì cho AI
 
-Điểm chung ở các nguồn công khai: đội không để AI tự nghĩ ra giao diện, mà đưa design system vào dạng AI đọc được trước.
+Điểm chung ở các nguồn công khai: đội không để AI tự nghĩ ra giao diện mà đưa design system vào dạng AI đọc được trước.
 
 | Đội | Điều nguồn mô tả | Mức nguồn |
 |---|---|---|
@@ -78,9 +78,9 @@ Tư duy hệ thống nghĩa là bạn giữ các quyết định: định nghĩa
 | Vercel | Registry đóng gói component và block để AI đọc, nối MCP để dùng ở nhiều tool | Blog của vendor, không có số liệu |
 | Uber | Agent đọc design system và tạo spec accessibility ba nền tảng trong dưới 2 phút | Số liệu của chính Uber, không có số đo độ chính xác |
 
-Thông điệp rút ra là suy luận của chương trình: chất lượng đầu ra phụ thuộc vào bộ context đưa vào trước khi dựng, hơn là vào cách viết một prompt.
+Thông điệp rút ra là suy luận của chương trình: chất lượng đầu ra phụ thuộc vào bộ context đưa vào trước khi dựng, hơn là cách viết một prompt.
 
-**Giới hạn của bằng chứng.** Phần lớn nguồn là tài liệu của vendor hoặc lời kể của một người; chưa có nghiên cứu độc lập đo hiệu quả. Chưa nguồn nào đo thứ tự shell, template rồi màn hình; thứ tự này là phương pháp của chương trình cộng suy luận từ cấu trúc của các hệ thống thiết kế.
+**Giới hạn của bằng chứng.** Phần lớn nguồn là tài liệu của vendor hoặc lời kể của một người; chưa có nghiên cứu độc lập đo hiệu quả. Chưa nguồn nào đo thứ tự shell, template rồi màn hình; đây là phương pháp của chương trình cộng suy luận từ cấu trúc của các hệ thống thiết kế.
 
 ---
 
@@ -88,7 +88,7 @@ Thông điệp rút ra là suy luận của chương trình: chất lượng đ�
 
 ### 2.1 One View là gì
 
-**One View** là nền chuẩn mà mọi prototype xuất phát từ nó: cùng parent prototype, cấu trúc folder, component và content voice. Trong One View có bốn layer (2.2) và một journey chuẩn (2.4). Trong khoá AI Prototype Development, One View là trang `design-system.html`: một trang gom token, component inventory, template và shell, nơi bạn kiểm tra hệ thống trước khi dựng màn hình. The Second View là prototype dựng từ trang này.
+**One View** là nền chuẩn mà mọi prototype xuất phát từ nó: cùng parent prototype, cấu trúc folder, component và content voice, gồm bốn layer (2.2) và một journey chuẩn (2.4). Trong khoá AI Prototype Development, One View là trang `design-system.html`: gom token, component inventory, template và shell để bạn kiểm tra hệ thống trước khi dựng màn hình. The Second View là prototype dựng từ trang này.
 
 **Content voice** là cách đặt nhãn, thông báo và thuật ngữ nhất quán giữa các màn hình. Ví dụ trong Delivery App: luôn gọi là "Đơn hàng", không lúc "Đơn" lúc "Order".
 
@@ -109,33 +109,31 @@ flowchart LR
   TP --> SV["The Second View<br/>các màn hình của journey"]
 ```
 
-**Design Pattern** là tên chung cho cả bộ bốn layer này. **Experience pattern** là cụm component lặp ở nhiều màn (search, navigation, bộ lọc, trạng thái rỗng), ghép từ component có sẵn và khác với Design Pattern; dựng experience pattern ở bài tập về nhà là tuỳ chọn. Design system dùng làm chuẩn trong buổi này chỉ có token và component. Shell và template thuộc về từng product, nên bạn tự định nghĩa cho product đang làm.
+**Design Pattern** là tên chung cho cả bộ bốn layer. **Experience pattern** là cụm component lặp ở nhiều màn (search, navigation, bộ lọc, trạng thái rỗng), khác với Design Pattern; dựng nó ở bài tập về nhà là tuỳ chọn. Design system dùng làm chuẩn trong buổi này chỉ có token và component; shell và template thuộc về từng product, nên bạn tự định nghĩa.
 
 ### 2.3 Tên gọi khác nhau theo hệ thống
 
 | Hệ thống | Cách gọi shell | Cách gọi template |
 |---|---|---|
-| IBM Carbon | UI shell: header, left panel, right panel | Không có layer riêng; template chỉ là nguyên liệu của pattern |
 | Shopify Polaris | Khung admin do nền tảng cấp; app chỉ dựng nội dung trong khung | Template là mẫu trang đầy đủ (Homepage, Index, Details, Settings); composition là nhóm component nhỏ |
 | Material Design 3 | Layout scaffold | Canonical layout: feed, list-detail, supporting pane |
-| Atlassian | Layout: Root bọc Banner, Top nav, Side nav, Main, Panel | Không có layer template riêng trong các trang đã đọc |
 | Atomic Design | Header là một organism | Template là bộ khung cấp trang, chưa có nội dung cuối; trang mới là nơi kiểm tra hệ thống |
 
-Vì mỗi nơi gọi khác nhau, bộ từ của buổi này là bộ ở 2.2.
+Mỗi nơi gọi khác nhau, nên bộ từ của buổi này là bộ ở 2.2.
 
 ### 2.4 Một journey: một đường đi từ đầu đến thành công
 
-Phạm vi của prototype ở buổi này là **một shell và một journey**: đường chính từ lúc người dùng bắt đầu đến lúc đạt mục tiêu, ví dụ từ mở app đến đặt xong một đơn. Đó là một mảnh của product, nên prototype là thứ để test đường chính, không phải bằng chứng cho toàn bộ trải nghiệm. Theo quan sát của chương trình, journey thứ hai tốn ít công hơn journey đầu vì hệ thống đã có; đây chưa có số đo.
+Phạm vi của prototype ở buổi này là **một shell và một journey**: đường chính từ lúc người dùng bắt đầu đến lúc đạt mục tiêu, ví dụ từ mở app đến đặt xong một đơn. Prototype là thứ để test đường chính, không phải bằng chứng cho toàn bộ trải nghiệm. Theo quan sát của chương trình, journey thứ hai tốn ít công hơn journey đầu; chưa có số đo.
 
 ### 2.5 Vì sao thứ tự này
 
-- **Phát hiện:** Material khuyên khi tạo layout mới thì dùng scaffold, bắt đầu từ một canonical layout, và kiểm tra layout co giãn qua các breakpoint. Brad Frost mô tả template là bộ khung cấp trang, và nội dung thật ở trang là nơi kiểm tra hệ thống: nếu nội dung làm vỡ một pattern thì quay lại sửa layer dưới.
-- **Suy luận:** layer càng thấp càng ít thay đổi và càng nhiều thứ phụ thuộc vào nó, nên cố định trước. Đổi shell là đổi mọi màn hình; đổi một màn hình thì không ảnh hưởng layer nào.
+- **Phát hiện:** Material khuyên tạo layout mới bằng scaffold, bắt đầu từ một canonical layout, và kiểm tra qua các breakpoint. Brad Frost mô tả template là bộ khung cấp trang, và nội dung thật là nơi kiểm tra hệ thống: nội dung làm vỡ một pattern thì quay lại sửa layer dưới.
+- **Suy luận:** layer càng thấp càng ít thay đổi và càng nhiều thứ phụ thuộc, nên cố định trước. Đổi shell là đổi mọi màn; đổi một màn thì không ảnh hưởng layer nào.
 - **Phương pháp của chương trình:** cố định quy tắc, rồi shell, rồi đưa flow vào, rồi dựng. Chưa có nghiên cứu đo hiệu quả của thứ tự này.
 
 ### 2.6 Ví dụ: cùng một màn hình, hai prompt
 
-Cùng màn hình "Chọn thời gian giao", hai kết quả dựng khác nhau. Bản một đến từ prompt mơ hồ: AI tự chọn màu, tự thêm thanh điều hướng và đặt tên nút theo ý nó. Bản hai đến từ prompt kèm rules file: màn dùng đúng token, đúng component trong inventory và nằm trong shell đã có. Hai bản được dựng sẵn trước buổi dạy, không chạy trực tiếp. Bạn thử chỉ ra bản nào dùng đúng design system trước khi mở file ra đối chiếu.
+Cùng màn hình "Chọn thời gian giao", hai kết quả dựng khác nhau. Bản một từ prompt mơ hồ: AI tự chọn màu, tự thêm thanh điều hướng và đặt tên nút theo ý nó. Bản hai từ prompt kèm rules file: đúng token, đúng component trong inventory, nằm trong shell đã có. Hai bản được dựng sẵn trước buổi dạy. Bạn thử chỉ ra bản nào dùng đúng design system trước khi mở file ra đối chiếu.
 
 ---
 
@@ -143,11 +141,11 @@ Cùng màn hình "Chọn thời gian giao", hai kết quả dựng khác nhau. B
 
 ### 3.1 The Second View là gì
 
-**The Second View** là prototype thật: chạy được trong trình duyệt, dựng từ One View. Đây là thứ bạn sửa, test và đưa cho người khác. One View cho biết "đúng" trông như thế nào; The Second View là nơi áp dụng nó vào flow của bạn.
+**The Second View** là prototype thật: chạy được trong trình duyệt, dựng từ One View, là thứ bạn sửa, test và đưa cho người khác. One View cho biết "đúng" trông thế nào; The Second View áp nó vào flow của bạn.
 
 ### 3.2 Sửa ở One View, rồi cập nhật The Second View theo quy tắc
 
-Một thay đổi ở One View có thể cập nhật sang The Second View, nhưng **chỉ layer token tự động cập nhật**. Với component, shell và template, thay đổi được đưa sang qua một prompt có kiểm soát, theo quy tắc đã viết. Cả trang `design-system.html` và các màn hình đều dùng `tokens.css`, nên đổi token là cả hai đổi theo. Quy tắc của chương trình: sửa ở nguồn trước, dựng lại phần bị ảnh hưởng, rồi review. Các demo hay nói "tự động cập nhật" mà không nói rõ lớp nào; điều đáng giá hơn là hệ thống cập nhật đáng tin cậy qua một prompt có quy tắc.
+Một thay đổi ở One View có thể cập nhật sang The Second View, nhưng **chỉ layer token tự động cập nhật**: cả `design-system.html` và các màn hình đều dùng `tokens.css`. Với component, shell và template, thay đổi được đưa sang qua một prompt có kiểm soát, theo quy tắc đã viết. Quy tắc của chương trình: sửa ở nguồn trước, dựng lại phần bị ảnh hưởng, rồi review.
 
 ```mermaid
 flowchart LR
@@ -173,13 +171,13 @@ flowchart LR
   RV -. "sửa ở layer rộng nhất<br/>mà lỗi còn đúng" .-> SH
 ```
 
-Skill `prototype` của toolkit có thêm các điểm kiểm tra, từ Check A đến E (đối chiếu kế hoạch, bàn phím, hai độ rộng, giá trị thô) và có thể dùng ở bài tập (tuỳ chọn).
+Skill `prototype` của toolkit có thêm các điểm kiểm tra Check A đến E (đối chiếu kế hoạch, bàn phím, hai độ rộng, giá trị thô), dùng ở bài tập là tuỳ chọn.
 
 ### 3.4 Sửa ở đúng layer
 
-Báo cáo của AI chỉ là bản tóm tắt. Bằng chứng là trang bạn mở ra và so với quy tắc. Một lượt dựng cả journey cho ra nhiều chỗ cần sửa, nên review là phần dài nhất của quá trình.
+Báo cáo của AI chỉ là bản tóm tắt; bằng chứng là trang bạn mở ra và so với quy tắc. Một lượt dựng cả journey cho ra nhiều chỗ cần sửa, nên review là phần dài nhất.
 
-Quy tắc: sửa ở **layer rộng nhất mà lỗi còn đúng**. Câu hỏi kiểm tra: lỗi này có sai ở nhiều hơn một màn không? Có hai cách sai:
+Quy tắc: sửa ở **layer rộng nhất mà lỗi còn đúng**. Hỏi: lỗi này có sai ở nhiều hơn một màn không? Có hai cách sai:
 
 - **Fix too low:** sửa lại ở từng màn hình, và các bản lệch nhau thêm sau mỗi lần sửa.
 - **Push too high:** hệ thống mang một thứ mà chỉ một màn hình cần.
@@ -198,11 +196,11 @@ Màn hình không dẫn đi đâu thì sửa ở flow.
 
 ### 3.5 Gắn requirement vào element (mẫu Link, tuỳ chọn)
 
-Một cách một số designer dùng để kiểm prototype: mỗi requirement có một ID (R1, R2, R3), và mỗi element trong prototype mang ID của requirement mà nó thể hiện. Ví dụ màn thanh toán của Delivery App có ba requirement: R1 áp dụng mã giảm giá, R2 thanh toán một chạm, R3 hiển thị phí vận chuyển. AI dựng ô nhập mã mang R1 và nút Thanh toán mang R2, nhưng không element nào mang R3.
+Một cách một số designer dùng để kiểm prototype: mỗi requirement có một ID (R1, R2, R3), và mỗi element mang ID của requirement nó thể hiện. Ví dụ màn thanh toán của Delivery App có R1 áp dụng mã giảm giá, R2 thanh toán một chạm, R3 hiển thị phí vận chuyển; AI dựng ô nhập mã mang R1 và nút Thanh toán mang R2, nhưng không element nào mang R3.
 
-**Một requirement chưa có element nào gắn là chỗ hở:** màn hình trông đủ nhưng thiếu một thứ nó phải có. Ngược lại, một element không mang ID nào là chỗ để hỏi: nó thể hiện requirement nào? Bạn, không phải AI, quyết định chỗ hở được bổ sung hay requirement bị bỏ. Mục này là nội dung thêm, không bắt buộc.
+**Requirement chưa có element nào gắn là chỗ hở:** màn trông đủ nhưng thiếu một thứ nó phải có. Element không mang ID nào là chỗ để hỏi: nó thể hiện requirement nào? Bạn, không phải AI, quyết định bổ sung chỗ hở hay bỏ requirement. Mục này là tuỳ chọn.
 
-Sơ đồ: mỗi requirement gắn vào một element. Mở [ai-pattern-link.html](../assets/ai-pattern-link.html) trong trình duyệt để xem.
+Xem sơ đồ ở [ai-pattern-link.html](../assets/ai-pattern-link.html).
 
 ### 3.6 Prototype là gì, và cái gì đi cùng nó
 
@@ -220,16 +218,16 @@ Khi chuyển cho người khác, ba thứ đi cùng prototype: link chạy đư�
 | Lớp | Là gì | Dùng để |
 |---|---|---|
 | **Rules** | Rules file: các quy tắc AI đọc trước mỗi lần dựng | Giữ AI trong One View |
-| **Skill** | Các bước và prompt mà AI tool làm theo | Làm quy trình có thể dùng lại |
+| **Skill** | Các bước và prompt mà công cụ AI làm theo | Làm quy trình có thể dùng lại |
 | **Hook** | Bước kiểm tra máy tự chạy mỗi khi AI làm xong một việc | Bắt lỗi có đúng sai rõ mà không cần ai nhớ |
 
-Ba lớp nằm ở ba thời điểm: rules trước khi dựng, skill trong lúc dựng, hook sau mỗi việc. Rules và skill là thứ AI đọc và làm theo; hook là việc máy làm. Việc cần phán đoán, như màn này có dễ dùng không, vẫn là của bạn.
+Ba lớp nằm ở ba thời điểm: rules trước khi dựng, skill trong lúc dựng, hook sau mỗi việc. Việc cần phán đoán, như màn này có dễ dùng không, vẫn là của bạn.
 
-Atlassian cài bộ skill vào repo kèm một chỉ dẫn ngắn trong `AGENTS.md`; Uber dùng các skill riêng cho từng loại spec, ví dụ spec screen reader. Cả hai là cách giữ cho quy trình không nằm trong trí nhớ của một người.
+Atlassian cài bộ skill vào repo kèm một chỉ dẫn ngắn trong `AGENTS.md`; Uber dùng skill riêng cho từng loại spec. Cả hai giữ cho quy trình không nằm trong trí nhớ của một người.
 
 ### 4.2 Rules là gì
 
-Rules file là file quy tắc mà AI đọc trước mỗi lần dựng; mỗi dòng là một quy tắc kiểm tra được. Không có nó thì AI quay về default của nó, và một token còn thiếu dễ biến thành một mã màu tự bịa mà trông vẫn ổn. Ví dụ ở delivery app, quy tắc 1: thiếu component trong inventory thì yêu cầu thêm trước, rồi mới dựng. Bộ mẫu gồm mười quy tắc, nói ở mục 4.3. Rules chỉ là lời nhắc; phần chạy tự động là hook (mục 4.8).
+Rules file là file quy tắc mà AI đọc trước mỗi lần dựng; mỗi dòng là một quy tắc kiểm tra được. Không có nó thì AI quay về default của nó. Ví dụ ở Delivery App, quy tắc 1: thiếu component trong inventory thì yêu cầu thêm trước, rồi mới dựng. Bộ mẫu gồm mười quy tắc (mục 4.3). Rules chỉ là lời nhắc; phần chạy tự động là hook (mục 4.8).
 
 ### 4.3 Mười quy tắc của rules file
 
@@ -251,19 +249,19 @@ Bộ mẫu của buổi này gồm mười quy tắc, chia hai nhóm: năm quy t
 9. Lưu trước khi sửa cấu trúc.
 10. WCAG 2.1 AA ở mọi màn hình: độ tương phản, focus nhìn thấy, kích thước vùng chạm.
 
-> **Ghi chú:** quy tắc 1 đến 3 cần nhấn nhất; quy tắc 1 và 2 cùng trả lời câu "đừng dùng gì ngoài design system". Vế sau của quy tắc 2 ngăn một token còn thiếu biến thành một mã màu tự bịa mà trông vẫn ổn. Quy tắc 3 giúp việc cập nhật thay đổi xuống các màn hình khả thi về sau. Quy tắc 7 ngược trực giác: thêm context không giúp mà chỉ mở rộng phạm vi tool có thể sửa. Quy tắc 10: màn do AI dựng thường có focus không nhìn thấy và độ tương phản sát ngưỡng; áp quy tắc lúc dựng không tốn gì, kiểm tra sau thì tốn cả một buổi. Quy tắc 9: "lưu" là lưu một checkpoint (skill `prototype` dùng lệnh "Lưu lại").
+> **Ghi chú:** quy tắc 1 đến 3 cần nhấn nhất; quy tắc 1 và 2 cùng trả lời "đừng dùng gì ngoài design system", và vế sau của quy tắc 2 ngăn một token còn thiếu biến thành mã màu tự bịa mà trông vẫn ổn. Quy tắc 3 giúp cập nhật thay đổi xuống các màn khả thi về sau. Quy tắc 7 ngược trực giác: thêm context chỉ mở rộng phạm vi tool có thể sửa. Quy tắc 10: màn do AI dựng thường có focus không nhìn thấy và độ tương phản sát ngưỡng; áp lúc dựng không tốn gì, kiểm sau thì tốn cả một buổi. Quy tắc 9: "lưu" là lưu một checkpoint (skill `prototype` dùng lệnh "Lưu lại").
 
 ### 4.4 Phải cập nhật cùng design system
 
-Rules file và design system có thể lệch nhau khi một bên đổi mà bên kia không đổi. Một nguồn agency báo rủi ro này; đó là kinh nghiệm của một agency, chưa phải kết quả đo. Quy tắc của chương trình: khi thêm component hoặc đổi token, cập nhật `design-system-notes.md` và rules file trong cùng lượt.
+Rules file và design system có thể lệch nhau khi một bên đổi mà bên kia không đổi (kinh nghiệm của một agency, chưa phải kết quả đo). Quy tắc của chương trình: khi thêm component hoặc đổi token, cập nhật `design-system-notes.md` và rules file trong cùng lượt.
 
 ### 4.5 Quy tắc nhận từ người khác chưa thuộc về bạn
 
-Bộ quy tắc mẫu đến từ kinh nghiệm của người khác. Quy tắc chỉ thật sự thuộc về bạn sau khi bạn dựng một lần, thấy quy tắc nào AI vẫn vi phạm hoặc quy tắc nào thiếu, và tự viết lại bằng lời riêng. Quy tắc nào chưa có thì viết thêm bằng lời của bạn, đặt ở đầu danh sách. Một quy tắc không bắt được gì chưa chắc là sai: đánh dấu, đừng xoá, xem lại sau journey thứ hai.
+Bộ quy tắc mẫu đến từ kinh nghiệm của người khác. Nó chỉ thuộc về bạn sau khi bạn dựng một lần, thấy quy tắc nào AI vẫn vi phạm hoặc còn thiếu, và viết lại bằng lời riêng. Quy tắc không bắt được gì chưa chắc là sai: đánh dấu, đừng xoá, xem lại sau journey thứ hai.
 
 ### 4.6 Biến pattern thành định luật thiết kế
 
-Nếu chỉ đưa AI một đoạn HTML mẫu của danh sách khung giờ, AI biết nó trông thế nào nhưng không biết khi nào dùng; khi không chắc, AI quay về default của nó. Viết thành một dòng bốn phần thì AI có lý do để chọn. Ví dụ ở màn Chọn thời gian giao của Delivery App:
+Nếu chỉ đưa AI một đoạn HTML mẫu của danh sách khung giờ, AI biết nó trông thế nào nhưng không biết khi nào dùng, và khi không chắc thì quay về default. Viết thành một dòng bốn phần thì AI có lý do để chọn. Ví dụ ở màn Chọn thời gian giao:
 
 | Phần | Ví dụ |
 |---|---|
@@ -272,34 +270,34 @@ Nếu chỉ đưa AI một đoạn HTML mẫu của danh sách khung giờ, AI b
 | Vì | Chip bị chồng trên small screen |
 | Không dùng cho | Chọn ngày giao |
 
-Sau dòng đầu tiên còn hai việc đi kèm:
+Còn hai việc đi kèm:
 
-- **Ghi ra những thứ AI hay tự thêm**, như nền cream với serif và accent coral, font Inter, card grid kiểu icon, heading một câu kèm nhãn nhỏ phía trên, đánh số 01/02/03 không có thứ tự thật. Mỗi thứ hoặc được giải thích trong một câu hoặc bị thay, và không cần cấm.
-- **Ghi lại mỗi lần bạn loại một kết quả của AI:** trường hợp, lý do, cách kiểm tra. Sau đó chuyển dần thành dòng trong rules file.
+- **Ghi ra những thứ AI hay tự thêm**, như nền cream với serif, font Inter, card grid kiểu icon, đánh số 01/02/03 không có thứ tự thật. Mỗi thứ được giải thích trong một câu hoặc bị thay; không cần cấm.
+- **Ghi lại mỗi lần bạn loại một kết quả của AI:** trường hợp, lý do, cách kiểm tra, rồi chuyển dần thành dòng trong rules file.
 
-Nên giữ rules file là một file markdown của bạn và đưa vào mọi project, thay vì dựa vào việc import design system giữa các tool. Thấy AI lặp lại một lỗi thì ghi vào rules file ngay, đừng sửa lại mỗi ngày; ví dụ chữ trắng trên nền vàng khó đọc, hoặc khoảng cách không được nhỏ hơn 16px. Viết một lần thì AI tự kiểm tra ở mọi màn.
+Giữ rules file là một file markdown của bạn, đưa vào mọi project. Thấy AI lặp lại một lỗi thì ghi vào rules file ngay, ví dụ chữ trắng trên nền vàng khó đọc, hoặc khoảng cách không nhỏ hơn 16px.
 
-Mười quy tắc nói AI không được làm gì; dòng bốn phần nói khi nào chọn pattern nào. Không cần cấm mọi default của AI; chỉ không để default xuất hiện ngẫu nhiên. Nguồn: lời kể của người dùng trên Reddit, chưa phải nghiên cứu đo.
+Mười quy tắc nói AI không được làm gì; dòng bốn phần nói khi nào chọn pattern nào. Không cần cấm mọi default của AI, chỉ không để chúng xuất hiện ngẫu nhiên. Nguồn: lời kể của người dùng trên Reddit, chưa phải nghiên cứu đo.
 
 ### 4.7 Skill là gì
 
-Skill là các bước và prompt mà AI tool làm theo, gói lại thành một quy trình dùng lại được. Rules là quy tắc cố định; skill là các bước của một quy trình. Skill `prototype` của toolkit đi từ design system, shell, Screen plan và journey, đến review và Known gaps, và có một chỗ để bạn kiểm tra sau mỗi bước. Trong toolkit, các chỗ kiểm tra này được đặt tên Check A đến E (xem Practice 5). Skill là file do bạn kiểm soát. Bản copy trong project của bạn sẽ không tự đổi khi bạn chưa biết, vì nó chỉ là một file nằm trong folder. Bạn nên ghi phiên bản hoặc ngày vào đầu `SKILL.md`. Nhiều công ty cũng không cho skill, plugin hay connector tự cập nhật, vì phần được nạp vào có thể đổi sau khi đã được duyệt.
+Skill là các bước và prompt mà công cụ AI làm theo, gói thành một quy trình dùng lại được. Rules là quy tắc cố định; skill là các bước của một quy trình. Skill `prototype` của toolkit đi từ design system, shell, Screen plan và journey, đến review và Known gaps, với một chỗ kiểm tra sau mỗi bước (Check A đến E, xem Practice 5). Skill là file nằm trong folder của bạn nên không tự đổi; bạn nên ghi phiên bản hoặc ngày vào đầu `SKILL.md`. Nhiều công ty cũng không cho skill, plugin hay connector tự cập nhật, vì phần được nạp vào có thể đổi sau khi đã được duyệt.
 
 ### 4.8 Hook: bước kiểm tra tự chạy (nâng cao)
 
-Rules file là lời nhắc, và AI có thể bỏ sót khi dựng nhiều màn liên tiếp. Hook là bước kiểm tra tự chạy mỗi khi AI làm xong một việc, không cần ai nhớ. Phần kiểm tra bằng mắt vẫn là của bạn; hook là phần kiểm tra mà máy làm thay. Ví dụ ở delivery app: AI vừa dựng xong màn Chọn thời gian giao, hook tự kiểm tra màn đó có đủ state loading, empty, error và không có mã màu viết tay ngoài token. Thiếu thì báo ngay, trước khi bạn mở màn ra xem.
+Rules file là lời nhắc, và AI có thể bỏ sót khi dựng nhiều màn liên tiếp. Hook là bước kiểm tra tự chạy mỗi khi AI làm xong một việc, không cần ai nhớ. Ví dụ ở Delivery App: AI vừa dựng xong màn Chọn thời gian giao, hook tự kiểm tra màn đó có đủ state loading, empty, error và không có mã màu viết tay ngoài token; thiếu thì báo ngay.
 
-Mỗi hook có hai phần: sự kiện kích hoạt (AI sửa xong một file, xong một lượt việc) và việc tự chạy theo (một lệnh kiểm tra, một thông báo). Thường developer hoặc người rành tool cài đặt; phần của designer là quyết định kiểm tra cái gì, tức các quy tắc bạn viết ở mục 4.3. Hook chỉ bắt được lỗi có đúng sai rõ, như thiếu state, token sai, nhãn lệch. Việc cần phán đoán, như màn này có dễ dùng không, vẫn cần designer và người dùng thật ở Lesson 6.
+Mỗi hook có hai phần: sự kiện kích hoạt (AI sửa xong một file, xong một lượt việc) và việc tự chạy theo (một lệnh kiểm tra, một thông báo). Thường developer cài; phần của designer là quyết định kiểm tra cái gì, tức các quy tắc ở mục 4.3. Hook chỉ bắt được lỗi có đúng sai rõ, như thiếu state, token sai, nhãn lệch.
 
-Hook phổ biến chia theo thời điểm chạy: trước khi AI làm (chặn, ví dụ chặn sửa file token), sau mỗi lần AI sửa (kiểm: tìm màu và cỡ chữ viết tay ngoài token, kiểm tra component nằm trong inventory, tương phản, vùng chạm 44 px, một h1), và khi AI xong lượt việc (báo: nhắc ghi điều chưa làm, gửi thông báo cho team). Đây là phần nâng cao: designer không cần cài hook, chỉ cần nói được mình muốn kiểm gì ở thời điểm nào. Tên gọi và cách cài hook khác nhau theo từng tool; buổi này chỉ dạy khái niệm. Mức cơ sở: một số AI tool dạng agent có tính năng hook; cách ghép với design system là đề xuất của khoá, chưa phải cách làm do khoá đo. Hook tự chạy lệnh trên máy bạn, nên nhóm security thường xem rất kỹ. Bạn nhờ developer cài, và cho security xem lệnh của hook trước khi dùng.
+Hook chia theo thời điểm chạy: trước khi AI làm (chặn, ví dụ chặn sửa file token), sau mỗi lần AI sửa (kiểm: màu và cỡ chữ ngoài token, component ngoài inventory, tương phản, vùng chạm 44 px, một h1), và khi AI xong lượt việc (nhắc ghi điều chưa làm, thông báo cho team). Designer chỉ cần nói được mình muốn kiểm gì ở thời điểm nào; tên gọi và cách cài khác nhau theo công cụ. Mức cơ sở: một số công cụ AI dạng agent có hook; cách ghép với design system là đề xuất của khoá, chưa đo. Hook tự chạy lệnh trên máy bạn nên security thường xem kỹ: nhờ developer cài, và cho security xem lệnh trước khi dùng.
 
 ### 4.9 Package trong toolkit (tuỳ chọn)
 
-Toolkit của khoá có sẵn hai lớp đầu trong thư mục `toolkit/skills/prototype/`: rules là `starter/project-rules.md` (mười quy tắc để copy vào project rồi viết lại) và skill là `SKILL.md` (các bước và prompt từ design system đến Known gaps). Các công ty lớn để rules trong repo, thường là file `AGENTS.md` mà nhiều tool tự đọc; bản khởi đầu `project-rules.md` được copy vào `AGENTS.md` (hoặc file rules mà tool của bạn đọc) rồi viết lại. Cách dùng: copy thư mục `starter` thành `work/prototype/`, đưa `project-rules.md` cho AI tool ở mỗi lần dựng, và chạy các bước của skill theo thứ tự. Không bắt buộc; bạn có thể tự viết rules của mình. Hook thì toolkit chưa có bản mẫu; Hook là phần nâng cao ở mục 4.8: khi cần, nhờ developer cài. Skill `prototype` đang ở trạng thái draft, chưa thử với lớp thật.
+Toolkit của khoá có sẵn hai lớp đầu trong `toolkit/skills/prototype/`: rules là `starter/project-rules.md` (mười quy tắc để copy vào `AGENTS.md` hoặc file rules mà công cụ của bạn đọc, rồi viết lại) và skill là `SKILL.md`. Cách dùng: copy thư mục `starter` thành `work/prototype/`, đưa `project-rules.md` cho công cụ AI ở mỗi lần dựng, và chạy các bước của skill theo thứ tự. Không bắt buộc. Toolkit chưa có hook mẫu. Skill `prototype` còn ở trạng thái bản nháp, chưa thử với lớp thật.
 
-Khi cần cập nhật skill, bạn đọc phần thay đổi, thử trên project mẫu rồi mới đưa vào project thật. Với skill hoặc plugin lấy từ nguồn bên ngoài, bạn không nên bật cập nhật tự động. Hãy chọn một phiên bản đã đọc và giữ nguyên cho đến khi bạn đọc xong bản mới.
+Khi cần cập nhật skill, bạn đọc phần thay đổi, thử trên project mẫu rồi mới đưa vào project thật; với skill từ nguồn ngoài, không bật cập nhật tự động mà giữ một phiên bản đã đọc.
 
-Bộ này là cách khoá xếp lại các thực hành có thật, không phải một package có sẵn của các công ty lớn. Các công ty không đóng gói thành một bộ: skill và MCP được phát hành qua npm hoặc registry, rules nằm trong repo, và việc kiểm tra chạy bằng lint, CI hoặc hook. Chưa tìm thấy case study công khai nào dùng đủ cả bộ.
+Bộ này là cách khoá xếp lại các thực hành có thật, không phải một package có sẵn của các công ty lớn: họ phát hành skill và MCP qua npm hoặc registry, để rules trong repo, và kiểm tra bằng lint, CI hoặc hook. Chưa tìm thấy case study công khai nào dùng đủ cả bộ.
 
 ---
 
@@ -309,7 +307,7 @@ Prototype chạy được rồi thì bước tiếp theo là đưa nó đến ng
 
 ### 5.1 Vì sao prototype code cần cách chia sẻ riêng
 
-Với Figma, bạn gửi link file và người xem có thể comment ngay. Prototype code thì không có sẵn bước đó, nên bạn phải chọn cách chia sẻ. Figma file thường chỉ nằm trong team design; stakeholder cần xem prototype chạy được.
+Với Figma, bạn gửi link file và người xem comment ngay. Prototype code không có sẵn bước đó, nên bạn phải chọn cách chia sẻ; stakeholder cần xem prototype chạy được.
 
 ### 5.2 Ba cách chia sẻ
 
@@ -321,12 +319,12 @@ Với Figma, bạn gửi link file và người xem có thể comment ngay. Prot
 
 ### 5.3 Cách 1: gửi file HTML
 
-File HTML mở được ngay trên trình duyệt, nên là cách nhanh nhất. Vấn đề nằm ở việc theo dõi: sau vài vòng sửa, bạn có `prototype.html`, `prototype_v2.html` và `prototype_final.html` nằm rải rác ở Slack, email và Drive, và không biết người xem đang mở bản nào. Cách này không nên dùng cho bản stakeholder cần xem nhiều lần. Nếu file lớn hơn giới hạn gửi thì chuyển sang live site.
+File HTML mở được ngay trên trình duyệt nên nhanh nhất. Vấn đề là theo dõi: sau vài vòng sửa, bạn có `prototype.html`, `prototype_v2.html` và `prototype_final.html` rải rác ở Slack, email và Drive, và không biết người xem đang mở bản nào. Không dùng cho bản stakeholder cần xem nhiều lần; file quá lớn thì chuyển sang live site.
 
 ### 5.4 Cách 2: live site trên GitHub
 
-Ba bước: push prototype lên repo GitHub, bật GitHub Pages để repo thành website có một link, rồi gửi link cho stakeholder. Link giữ nguyên; bạn push bản mới thì mọi người cùng thấy bản mới. Đây là mặc định nên dùng vì giải quyết chính vấn đề của cách 1: chỉ có một bản. Chỗ này cần cẩn thận: với repo public, GitHub Pages khiến cả prototype và mọi dữ liệu trong đó đều public, ai có link cũng mở được. Bạn chỉ nên đưa dữ liệu giả hoặc dữ liệu đã ẩn danh lên, và kiểm tra ai mở được site trước khi đưa bất kỳ thứ gì thật. Repo public hay private tuỳ chính sách của công ty `[to confirm]`; GitHub Pages với repo private có thể cần gói trả phí `[to confirm]`. Vercel hay Netlify cũng được, nguyên tắc giống nhau: một link cho một bản mới nhất. Các bước làm nằm ở Step 9 của practice.
+Ba bước: push prototype lên repo GitHub, bật GitHub Pages để repo thành website có một link, rồi gửi link. Bạn push bản mới thì mọi người cùng thấy bản mới, nên đây là mặc định. Cần cẩn thận: với repo public, GitHub Pages khiến cả prototype và mọi dữ liệu trong đó đều public. Bạn chỉ đưa dữ liệu giả hoặc đã ẩn danh lên, và kiểm tra ai mở được site trước khi đưa bất kỳ thứ gì thật. Repo public hay private tuỳ chính sách công ty `[to confirm]`; Pages với repo private có thể cần gói trả phí `[to confirm]`. Vercel hay Netlify cũng được, nguyên tắc giống nhau. Các bước làm nằm ở Step 9 của practice.
 
 ### 5.5 Cách 3: prototype hub
 
-Hub là một trang chung liệt kê mọi prototype của product, mỗi prototype có link, ngày cập nhật và người phụ trách, giúp team khỏi hỏi "link ở đâu". Đây là tuỳ chọn: nếu product chỉ có vài prototype thì live site là đủ. Cần hub khi bạn mất thời gian tìm link hoặc phải trả lời "đây có phải bản mới nhất không?". Hub có thể là một trang mở rộng của Knowledge Hub hoặc một hub riêng `[to confirm]`.
+Hub là một trang chung liệt kê mọi prototype của product, mỗi prototype có link, ngày cập nhật và người phụ trách. Là tuỳ chọn: product chỉ có vài prototype thì live site là đủ; cần hub khi bạn mất thời gian tìm link hoặc phải trả lời "đây có phải bản mới nhất không?". Hub có thể là một trang mở rộng của Knowledge Hub hoặc một hub riêng `[to confirm]`.

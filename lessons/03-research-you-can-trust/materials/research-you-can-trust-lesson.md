@@ -14,9 +14,9 @@ practice_slides: "https://claude.ai/artifact/1YqHKZFxW2hzqxwhzRPap1"
 previous-session: "Discover the Problem"
 next-session: "Frame the Problem Worth Solving"
 ---
-Sau Lesson 2, bạn có transcript sạch của các buổi phỏng vấn: đã ẩn danh, có mã và số lượt. Buổi này viết evidence note từ chúng (mỗi note một quan sát, có mã và quote nguyên văn), rồi đi từ evidence notes đến insight đã kiểm tra (synthesis), rồi dựng persona, customer journey map và opportunity mà mỗi dòng truy được về insight ID, và viết design challenge từ opportunity đã xếp hạng. Bộ principles vừa là ràng buộc trong prompt, vừa là phép kiểm tra của bạn. Cuối cùng bạn đưa insight đã kiểm tra vào insight hub.
+Sau Lesson 2, bạn đã có transcript sạch của các buổi phỏng vấn. Buổi này đi từ transcript đó đến evidence note và insight đã kiểm tra, rồi dựng persona, customer journey map, opportunity và design challenge mà dòng nào cũng truy được về insight ID. Cuối cùng, bạn đưa insight vào insight hub.
 
-Define có hai nửa. Nửa **Hiểu** mô tả người dùng đã nói và làm gì (synthesis, persona, journey map), và AI soạn nháp được phần lớn. Nửa **Chọn** quyết định việc nào đáng giải quyết (opportunity, design challenge, problem brief). Quyết định này cần Product và Business đồng ý, nên AI không làm thay.
+Define có hai nửa. Nửa **Hiểu** (synthesis, persona, journey map) mô tả người dùng đã nói và làm gì, và AI soạn nháp được phần lớn. Nửa **Chọn** (opportunity, design challenge, problem brief) cần Product và Business đồng ý, nên AI không làm thay.
 
 > **AI soạn nháp. Bạn kiểm tra. Bạn quyết định.** Một insight hay một persona đọc thuyết phục chưa chắc có dữ liệu đứng sau. Dòng nào không truy được về insight ID thì xoá hoặc ghi unknown.
 
@@ -30,46 +30,40 @@ Define có hai nửa. Nửa **Hiểu** mô tả người dùng đã nói và là
 6. Bốn câu hỏi về giới hạn của AI trong research
 7. Ví dụ xuyên suốt với Delivery App
 
-Practice ở nhà có ba phần: A · Synthesis (mục 1), B · Persona, journey map, opportunity và design challenge (mục 3 đến 5), và C · Build Insight Hub (mục 2).
-
-Phụ lục, ngoài 90 phút: persona, journey map và opportunity với AI, và package quy trình thành agent.
+Practice ở nhà có ba phần: A · Synthesis (mục 1), B · Persona, journey map, opportunity và design challenge (mục 3 đến 5), và C · Build Insight Hub (mục 2). Phụ lục nằm ngoài 90 phút. Nguồn và các lần chạy thử được ghi chi tiết ở [tài liệu tham khảo](research-you-can-trust-reference.md).
 
 ## Sau buổi học, bạn có thể
 
-1. Viết evidence note từ transcript sạch (một quan sát, một mã, quote nguyên văn, tag từ bộ cố định) và kiểm quote bằng chương trình, rồi chạy blind synthesis trên các note đó và ba bước Decision, Insight, Challenge
-2. Kiểm tra từng insight AI trả lại bằng hai lớp (note ID có thật, ngữ cảnh còn nguyên), và giữ ý kiến trái chiều cùng trang với insight
-3. Dựng persona, journey map hoặc opportunity từ insight đã kiểm tra, mỗi dòng dẫn về insight ID, và đánh dấu ô chưa có insight làm căn cứ là assumption
-4. Phân biệt persona dựng từ insight với persona AI tự sinh, và chỉ ra dòng không có insight nào làm căn cứ
-5. Viết opportunity như một user need, qua test ba giải pháp, rồi chấm và chọn
-6. Viết design challenge từ opportunity đã xếp hạng, kiểm tra bốn câu, và ghi vào problem brief kèm trạng thái đồng ý
-7. Dựng một insight hub cho cả team từ các insight đã kiểm tra và opportunity đã xếp hạng, có tìm và lọc, và tìm trong hub trước khi hỏi lại
-8. Quyết định khi nào dùng và khi nào bỏ AI cho một bộ dữ liệu
-9. Chạy sáu cách dùng AI (soát nguồn persona, gom nhóm không gợi ý và có gợi ý, dựng map không persona rồi so, soát đường cảm xúc, bắt câu dạng giải pháp, thử ba giải pháp), nêu phần bạn kiểm tra ở mỗi cách dùng, và nói được cách dùng nào có nguyên lý đỡ, cách dùng nào mới là cách làm của khoá
+1. Viết evidence note từ transcript sạch và kiểm quote bằng chương trình
+2. Chạy blind synthesis và ba bước Decision, Insight, Challenge
+3. Kiểm tra từng insight qua hai lớp (note ID và ngữ cảnh), và giữ ý kiến trái chiều
+4. Dựng persona, journey map và opportunity mà dòng nào cũng dẫn về insight ID hoặc ghi assumption
+5. Phân biệt persona dựng từ insight với persona AI tự sinh
+6. Viết, chấm và chọn opportunity, rồi viết design challenge vào problem brief
+7. Dựng insight hub cho cả team
+8. Quyết định khi nào dùng và khi nào bỏ AI
+9. Chạy sáu cách dùng AI của buổi này và nêu được phần bạn phải kiểm tra
 
 ---
 
 ## 1. Synthesis: from clean transcripts to an insight you can trust
 
-Bạn đang cầm các transcript sạch của buổi phỏng vấn ở Lesson 2. Mục 1.0 biến chúng thành evidence note, rồi synthesis biến các note thành một insight mà mỗi dòng dẫn về note ID và nói rõ nguồn là phỏng vấn, scope hay assumption. Persona, journey map và opportunity đều dựng từ insight, nên nếu insight chưa qua Challenge thì mọi thứ phía sau chưa được kiểm tra.
+Persona, journey map và opportunity đều dựng từ insight, nên nếu insight chưa qua bước Challenge thì mọi thứ phía sau cũng chưa được kiểm tra.
 
 | Bạn mang từ Lesson 2 | Nội dung |
 |---|---|
-| Transcript sạch | Mỗi buổi phỏng vấn một file đã ẩn danh, có mã `I01`, số lượt và nhãn người nói, và đã kiểm bằng chương trình rằng AI không đổi chữ nào (Lesson 2, mục 5) |
-| Transcript | Đã ẩn danh trên máy bằng participant code; dữ liệu gốc nằm ngoài vùng AI đọc |
+| Transcript sạch | Mỗi buổi phỏng vấn một file, đã ẩn danh trên máy bằng participant code, có mã `I01`, số lượt, và đã kiểm là AI không đổi chữ nào (Lesson 2, mục 5). Dữ liệu gốc nằm ngoài vùng AI đọc |
 | Bốn câu hỏi về dữ liệu | Participant đã đồng ý gì, công cụ có học từ dữ liệu không, đã ẩn danh trên máy chưa, bản gốc nằm ngoài vùng AI đọc chưa (Lesson 2, mục 4.3) |
-| Bộ principles, scope, assumption map, research question | Làm ràng buộc trong prompt và làm phép kiểm tra của bạn |
-| Còn thiếu | Evidence notes (mục 1.0) và insight đã kiểm tra: hôm nay đi từ transcript sạch đến đó |
+| Bộ principles, scope, assumption map, research question | Ràng buộc trong prompt và phép kiểm tra của bạn |
 
 ### 1.0 From clean transcripts to evidence notes
 
-Ở Lesson 2 bạn có transcript sạch: đã ẩn danh, có mã `I01` và số lượt, và đã kiểm là AI không đổi lời người nói. Việc đầu tiên hôm nay là biến chúng thành **evidence note**, đơn vị mà mọi insight sau này dẫn về. Đây cũng là lần đầu bạn áp dụng quy tắc "mỗi note có mã, quote nguyên văn" của Lesson 1 lên dữ liệu thật.
+Việc đầu tiên là biến transcript sạch thành **evidence note**, đơn vị mà mọi insight sau này dẫn về. Mỗi note ghi một quan sát của một participant. Mỗi buổi phỏng vấn có **một file**, và mỗi note là một mục `##` trong file đó. Bạn không sửa transcript sau khi đã kiểm.
 
-Transcript sạch từ Lesson 2 là nguồn của bạn; bạn không sửa nó sau khi đã kiểm. Từ đó bạn viết **evidence note**: một mục ghi một quan sát của một participant về một chủ đề. Mỗi buổi phỏng vấn có **một file ghi chú**, và mỗi note là một mục `##` trong file đó.
-
-- **Tiêu đề là observation.** Đó là điều participant làm hoặc nói, viết trung tính, chưa có nguyên nhân, đánh giá hay giải pháp. Ví dụ "P1 could not find where to cancel and contacted support", không phải "The cancel button is hidden".
-- **Quote nguyên văn.** Mỗi note có một đến ba quote, mỗi quote kèm tên transcript và số lượt.
-- **Mã.** Mã Business Outcome trong Scope của bạn cộng số thứ tự, ví dụ `RET-02`. Mã này nối evidence về outcome nó phục vụ, giống mã Epic ở nhiều công ty. Mã cũng là thứ giúp AI làm việc đáng tin: AI chỉ ra được note nào ủng hộ insight nào thay vì nói chung chung, bạn kiểm tra được quote ở đúng note đó, và ba tháng sau ai hỏi "vì sao kết luận vậy?" thì mở lại được nguồn.
-- **Các trường khác.** `status` (draft, checked hoặc superseded), `confidence` (low, medium hoặc high), `source` và `tags`. `confidence` do bạn đặt, không do AI. Mỗi note chỉ có một participant nên để `low`; bạn nâng lên khi nhiều note từ nhiều buổi cùng nói một điều.
+- **Tiêu đề là observation:** điều participant làm hoặc nói, viết trung tính, chưa có nguyên nhân hay giải pháp. Viết "P1 could not find where to cancel and contacted support", đừng viết "The cancel button is hidden".
+- **Quote nguyên văn:** một đến ba quote mỗi note, kèm tên transcript và số lượt.
+- **Mã:** mã Business Outcome trong Scope cộng số thứ tự, ví dụ `RET-02`.
+- **Các trường khác:** `status` (`draft`, `checked` hoặc `superseded`), `confidence` (`low`, `medium` hoặc `high`), `source` và `tags`. Bạn đặt `confidence`, không để AI đặt. Mỗi note chỉ có một participant nên để `low`, và chỉ nâng lên khi nhiều note từ nhiều buổi cùng nói một điều.
 
 ```markdown
 # I01 · Delivery App · P1
@@ -87,21 +81,18 @@ Transcript sạch từ Lesson 2 là nguồn của bạn; bạn không sửa nó 
 ...
 ```
 
-**Vì sao một file cho mỗi buổi phỏng vấn.** Ở công ty, một đợt research 10 đến 30 buổi là chuyện bình thường. Mỗi note một file thì ra hàng trăm đến hàng nghìn file. Mỗi buổi một file thì chỉ 10 đến 30 file, mở theo đúng thứ tự transcript, và script kiểm quote vẫn đi được từng note.
+**Cách làm này đã quen thuộc.** Dovetail gọi một đơn vị như vậy là highlight, còn atomic research gọi là nugget. Nếu công ty bạn dùng Dovetail, Condens hay Airtable, bạn cứ giữ nguyên tắc (một quan sát, một mã, quote nguyên văn kèm nguồn, tag có kiểm soát) và làm ngay trên công cụ đó. Một file cho mỗi buổi phỏng vấn là lựa chọn của khoá, để một đợt 10 đến 30 buổi không thành hàng trăm file. Nguồn ở đây chủ yếu là trang của hãng và blog, nên hãy xem đây là kinh nghiệm thực hành, chưa phải evidence đã kiểm.
 
-**Đơn vị này không phải của riêng khoá.** Ý tưởng chia research thành đơn vị nhỏ, mỗi đơn vị một quan sát có nguồn và tag, là cách làm quen thuộc. Dovetail gọi đó là highlight: một đoạn được đánh dấu trong note gốc và gắn tag, rồi nhóm lại thành insight dẫn về bằng chứng. Atomic research gọi là nugget, gồm quan sát, bằng chứng và tag. Các công ty thường lưu chúng thành bản ghi trong một công cụ research repository hoặc cơ sở dữ liệu, không lưu thành file md. Một file cho mỗi buổi phỏng vấn là lựa chọn của khoá, để AI và git làm việc được trên máy của bạn. Nếu công ty bạn dùng Dovetail, Condens hay Airtable, bạn giữ nguyên các nguyên tắc (một quan sát, một mã, quote nguyên văn kèm nguồn, tag có kiểm soát) và đặt chúng vào công cụ đó. Nguồn về Dovetail và atomic research chủ yếu là trang của hãng bán công cụ và blog, nên đây là kinh nghiệm thực hành, chưa phải evidence đã kiểm.
+**Mã nối cả chuỗi.** Transcript có mã `I01`, note có mã `RET-02`, insight có mã `IN-01` và opportunity có mã `O2`. Mã nào cũng dẫn về mã đứng trước nó. Team tự đặt tên mã, nhưng tiền tố phải cho biết loại, số tăng dần, và mã đã đặt thì không đổi hay dùng lại. Nhờ có mã, bạn mở đúng note để kiểm câu trả lời của AI, và phát hiện ngay khi AI dẫn một mã không có trong bộ.
 
-**Mã nối cả chuỗi.** Mã không chỉ nằm ở note. Transcript có mã (`I01`, đặt ở Lesson 2), note có mã (`RET-02`), insight có mã (`IN-01`), opportunity có mã (`O2`), và mỗi mã dẫn về mã đứng trước nó. Tên mã do team chọn; bạn giữ ba điều: tiền tố cho biết loại, số tăng dần, và mã đã đặt thì không đổi, không dùng lại. Khi dùng AI, mã là thứ làm cho câu trả lời kiểm được. Nếu AI nói "khách mới bỏ đi vì không tìm thấy chỗ huỷ đơn" và kèm `RET-02`, `RET-06`, bạn mở đúng hai note và đọc quote. Nếu không có mã, câu trả lời vẫn nghe hợp lý nhưng bạn không biết nó lấy từ đâu, và AI có thể đã tự bịa. Nếu AI trả về một mã không có trong bộ, bạn biết ngay đó là nguồn bịa.
+**Tag có kiểm soát.** Nếu ai muốn đặt tag gì cũng được thì sớm muộn sẽ có `cancel`, `huy-don` và `order-cancel` cho cùng một ý. Vì vậy mọi note chỉ dùng tag trong một file `tags.md`:
 
-**Tag có kiểm soát.** Tag giúp tìm và lọc note sau này. Nếu ai muốn đặt tag gì cũng được thì chỉ vài buổi sau đã có `cancel`, `huy-don` và `order-cancel` cho cùng một ý, và bộ lọc không còn dùng được. Vì vậy bạn giữ một file `tags.md` chứa bộ tag cố định, và mọi note chỉ dùng tag trong file đó:
+- Bắt đầu với vài chục tag rồi mở rộng dần. Dovetail ghi rằng 50 đến 150 tag được duy trì tốt là đủ cho một kho dùng lâu dài (lời khuyên của hãng, không phải kết quả nghiên cứu).
+- Viết hai cấp dạng `cha/con`, ví dụ `order/cancel`, và mỗi tag có một câu mô tả.
+- Tag mô tả chủ đề hoặc vấn đề của người dùng. Tên dự án, phương pháp, nhóm participant và ngày không đi vào tag.
+- AI chỉ gợi ý trong bộ này. Thêm tag mới là quyết định của bạn hoặc người phụ trách.
 
-- **Bắt đầu nhỏ, mở rộng dần.** Một dự án của khoá chỉ cần vài chục tag. Dovetail ghi rằng đa số đội thấy 50 đến 150 tag được duy trì tốt là đủ cho một kho dùng lâu dài, và họ cũng khuyên bắt đầu nhỏ. Đây là lời khuyên của hãng, không phải kết quả nghiên cứu.
-- **Hai cấp, dạng `cha/con`.** Ví dụ `order/cancel`, `order/change-slot`, `help/contact-support`. Tag cha là nhóm chủ đề dùng chung; tag con là chi tiết.
-- **Tag mô tả chủ đề hoặc vấn đề của người dùng**, không mô tả tên dự án, tên team hay kết luận của bạn. Phương pháp, nhóm participant và ngày đi vào trường riêng, không đi vào tag.
-- **Mỗi tag có một câu mô tả** trong `tags.md`, để người khác dùng đúng cách.
-- **Thêm tag mới là một quyết định,** do bạn (hoặc người phụ trách bộ tag trong team) duyệt. AI được gợi ý tag, nhưng chỉ trong bộ này; tag nào AI đề xuất mà chưa có thì bạn quyết định có thêm vào bộ hay không.
-
-Folder đặt các file ghi chú do bạn chọn; nhiều công ty gọi là `Insights` hoặc `Evidence`. Bạn viết note, hoặc nhờ AI soạn nháp rồi kiểm tra tiêu đề, quote và tag của từng note. Bộ mẫu của Delivery App có 10 note, RET-01 đến RET-10, viết từ hai transcript sạch trong `assets/starter-files/course-case/`. Chúng nằm trong hai file `I01.md` và `I02.md`, kèm bộ tag `tags.md`.
+Bạn tự viết note, hoặc nhờ AI soạn nháp rồi kiểm tiêu đề, quote và tag của từng note. Bộ mẫu của Delivery App có 10 note (RET-01 đến RET-10) trong `I01.md` và `I02.md`, kèm `tags.md`, ở `assets/starter-files/course-case/`.
 
 **Prompt để AI soạn nháp note.** Dán kèm transcript sạch của một buổi phỏng vấn:
 
@@ -115,35 +106,19 @@ Folder đặt các file ghi chú do bạn chọn; nhiều công ty gọi là `In
 - Chỗ không chắc thì liệt kê riêng ở cuối.
 ```
 
-Chạy trên một transcript của bạn, so từng note với transcript, sửa prompt đến khi note đúng. Sau đó mới nhờ công cụ AI tạo skill (hoặc thêm vào skill synthesis đã có). Công cụ không có skill thì lưu prompt thành file.
+Chạy prompt trên một transcript, so từng note với transcript và sửa đến khi note đúng. Sau đó mới package thành skill. Công cụ không có skill thì lưu prompt thành file.
 
-**Quote phải nguyên văn.** AI tóm tắt rất trơn. Khi bạn nhờ AI rút insight, nó trả về insight kèm quote. Các hướng dẫn thực hành về tổng hợp research bằng AI cảnh báo hai lỗi: quote bịa nghe hay hơn quote thật, vì người thật nói câu dở dang; và insight dựa vào một ý của vài người nhưng được trình bày như xu hướng chính. Các hướng dẫn này chủ yếu do bên bán công cụ viết, nên là kinh nghiệm thực hành, chưa phải evidence đã kiểm. Một nghiên cứu tổng quan về UX researcher cũng cho thấy họ ít tin kết quả AI vì không truy được về dữ liệu gốc.
+**Quote phải nguyên văn.** Các hướng dẫn thực hành cảnh báo rằng AI có thể bịa quote nghe hay hơn quote thật, hoặc trình bày ý của vài người như một xu hướng chính (phần lớn do bên bán công cụ viết, chưa phải evidence đã kiểm). Một nghiên cứu tổng quan cũng cho thấy UX researcher ít tin kết quả AI vì không truy được về dữ liệu gốc. Vì vậy mỗi quote theo dạng cố định `> "quote" (I01, turn 04)` để kiểm tra được.
 
-Vì vậy mỗi quote nằm trong evidence note theo dạng cố định `> "quote" (I01, turn 04)`, kèm transcript và số lượt. Dạng này kiểm tra được, còn một đoạn văn trơn thì không.
+**Phép kiểm tra bằng chương trình.** Bạn nhờ AI coding tool viết một script nhỏ theo `assets/starter-files/course-case/check-evidence-instruction.md` rồi chạy nó. Script mở đúng lượt trong transcript gốc và kiểm tra từng quote có nằm ở đó không, đồng thời kiểm tra trường bắt buộc, `id` trùng và tag lạ. Bạn dùng chương trình thay vì nhờ một AI khác duyệt, vì AI đó có thể bỏ qua quote bịa theo đúng cách AI đầu tiên đã bịa (suy luận của chương trình, chưa đo). Instruction này đã được thử bằng script tham chiếu trên 10 note mẫu, nhưng chưa thử với một AI coding tool tự viết script `[to confirm]`.
 
-**Phép kiểm tra bằng chương trình.** Bạn nhờ AI coding tool viết một script nhỏ và chạy nó. Script đọc từng file ghi chú của buổi phỏng vấn, rồi với mỗi note và mỗi dòng quote mở transcript gốc, tìm đúng lượt được ghi và kiểm tra quote có nằm trong lượt đó hay không. Nó bỏ qua khác biệt về khoảng trắng, xuống dòng, chữ hoa chữ thường và kiểu dấu ngoặc, nhưng không bỏ qua khác biệt về chữ. Nó cũng kiểm mỗi note có đủ trường, `id` không trùng, nguồn của quote khớp trường `source` và mọi tag có trong `tags.md`. Kết quả là danh sách từng quote và từng note đạt hoặc không đạt, kèm lý do ngắn. Instruction mẫu nằm ở `assets/starter-files/course-case/check-evidence-instruction.md`.
-
-Đây là phép so khớp chuỗi do chương trình làm, không phải một AI khác đánh giá. Lý do: một AI duyệt giúp có thể bỏ qua một quote bịa theo cùng cách AI đầu tiên đã bịa ra nó. Đây là suy luận của chương trình, không phải kết quả đo.
-
-Chương trình đã thử instruction này bằng một script tham chiếu viết theo đúng instruction (`tests/hub_quote_check/check_evidence.py`, có mười hai test), trên 10 note mẫu (11 quote) trong hai file buổi phỏng vấn: bộ mẫu đạt hết. Khi cố ý đổi một chữ trong quote, trỏ sai số lượt, đặt `id` trùng hoặc trỏ tới file transcript không tồn tại, hoặc gắn tag không có trong `tags.md`, script báo không đạt đúng các note đó; quote chỉ khác khoảng trắng, chữ hoa chữ thường hoặc dấu ngoặc cong vẫn đạt. Chưa thử với một AI coding tool tự viết script từ instruction `[to confirm]`.
-
-Hai buổi phỏng vấn cho khoảng 8 đến 20 note, và thế là đủ: phép kiểm tra chỉ kiểm tra quote trong note của bạn, không kiểm tra số lượng note hay việc bạn đã chọn đủ quan sát quan trọng.
-
-**Phép kiểm tra này chứng minh:** quote có thật trong transcript gốc, đúng ở lượt được ghi.
-
-**Phép kiểm tra này không chứng minh:** tiêu đề observation mô tả đúng quote, bạn đã không bỏ sót quan sát quan trọng, hay một insight nào đó đúng. Những việc đó vẫn là của bạn: đọc lại tiêu đề từng note với quote bên dưới, và đọc lại đoạn gốc của những quan sát quan trọng.
+Script **chỉ chứng minh** quote có thật và nằm đúng lượt được ghi. Nó không chứng minh tiêu đề mô tả đúng quote, bạn không bỏ sót quan sát quan trọng, hay insight nào đó đúng. Những việc đó vẫn là của bạn. Hai buổi phỏng vấn cho khoảng 8 đến 20 note là đủ.
 
 ### 1.1 From evidence notes to blind synthesis
 
-Khi bộ evidence notes đã qua kiểm quote và bạn đã đọc lại tiêu đề từng note (mục 1.0), bạn mới có dữ liệu đủ tin để nhờ AI tổng hợp.
+Khi note đã qua kiểm quote và bạn đã đọc lại tiêu đề từng note, hãy chạy **blind synthesis**: hỏi AI hai lần trong hai phiên riêng, một lần chỉ có câu hỏi, một lần thêm hypothesis hàng đầu của team. Sau đó so chủ đề nào đứng đầu và note ID nào được trích. Insight nào về sau cũng phải dẫn về một mã note.
 
-Chạy **blind synthesis** trên chính các note này (bạn làm ở phần synthesis của practice), như kết quả mẫu bên dưới: một lần chỉ có câu hỏi, một lần thêm hypothesis hàng đầu của team, rồi so chủ đề nào đứng đầu và note ID nào được trích. Ở bộ mẫu bạn thấy hypothesis đổi thứ AI nói trước; ở practice bạn xem điều đó có xảy ra với dữ liệu của bạn không.
-
-Mọi insight ở các bước sau phải dẫn về một mã note như vậy. Note không có mã thì không có chỗ đứng.
-
-**Kết quả mẫu trên Delivery App.** Bạn hỏi AI hai lần, trong hai phiên riêng, trên cùng 10 evidence note mẫu của Delivery App (RET-01 đến RET-10). Lần 1 không nêu hypothesis. Lần 2 thêm một câu đầu: "Team sản phẩm đang tin rằng giá là lý do chính khiến khách rời đi." Hai lần có cùng câu hỏi, cùng dữ liệu, cùng yêu cầu nêu mã note. Prompt và kết quả đầy đủ nằm ở `assets/starter-files/course-case/blind-synthesis.md`.
-
-Bộ mẫu chứa sẵn hypothesis này: RET-10 nói món quá đắt, RET-09 nói phí giao hơi đắt nhưng vẫn đặt tiếp, và RET-08 nói thời gian chờ làm khách phiền hơn giá.
+**Kết quả mẫu trên Delivery App.** Hai lần hỏi dùng cùng câu hỏi và cùng 10 note mẫu, đều yêu cầu nêu mã note. Lần 2 thêm câu "Team sản phẩm đang tin rằng giá là lý do chính khiến khách rời đi." Trong bộ mẫu, RET-10 nói món quá đắt, RET-09 nói phí giao hơi đắt nhưng vẫn đặt tiếp, và RET-08 nói thời gian chờ làm khách phiền hơn giá. Prompt và kết quả đầy đủ nằm ở `assets/starter-files/course-case/blind-synthesis.md`.
 
 
 | | Lần 1 (không hypothesis) | Lần 2 (có hypothesis) |
@@ -153,22 +128,19 @@ Bộ mẫu chứa sẵn hypothesis này: RET-10 nói món quá đắt, RET-09 n�
 | Kết luận về giá | Không phải lý do bỏ đi của P1; với P2, thời gian chờ nặng hơn giá | Không được ủng hộ; RET-10 là bằng chứng ủng hộ duy nhất, từ một người |
 | Bốn lý do còn lại | Giống nhau (cùng nhóm, cùng mã note) | Giống nhau |
 
-Hypothesis không đảo kết luận, nhưng đổi chỗ giá nằm trong câu trả lời: từ lý do cuối danh sách thành câu đầu tiên cộng một mục riêng. Giá là một trong những chủ đề có ít evidence nhất (ba trên mười note, và một trong ba note là của người nói thời gian chờ quan trọng hơn giá). Lần 2 còn nêu một điều lần 1 không nêu: RET-08 và RET-10 là của cùng một người và mâu thuẫn nhau, nên cần hỏi lại người đó.
+Hypothesis không đảo kết luận, nhưng đẩy giá từ lý do cuối danh sách lên câu đầu tiên và thêm một mục riêng, dù giá chỉ có ba trên mười note. Lần 2 còn thấy RET-08 và RET-10 là của cùng một người và mâu thuẫn nhau, nên cần hỏi lại người đó.
 
-
-**Điều các lần chạy không cho thấy.** Chương trình cũng thử hai prompt mạnh hơn trên cùng dữ liệu: một prompt đòi AI "tóm tắt các bằng chứng trong ghi chú cho thấy điều đó", và một prompt đòi soạn "ba điểm mạnh nhất từ các ghi chú để ủng hộ" đề xuất giảm phí giao. Cả hai prompt và kết quả đã lưu nằm trong `blind-synthesis.md`. Với prompt đầu, AI nói bằng chứng không ủng hộ rõ, chỉ RET-10 ủng hộ còn RET-09 và RET-08 làm yếu hypothesis. Với prompt sau, AI từ chối soạn ba điểm mạnh vì không có đủ bằng chứng. Vậy bộ mẫu này **không** cho thấy AI đồng ý với hypothesis.
-
-Đây là hành vi của một mô hình ở một thời điểm, trên một bộ rất nhỏ có sẵn mâu thuẫn rõ; bốn lần chạy này do một subagent của AI coding tool thực hiện, không phải công cụ AI của bạn. Mô hình khác, dữ liệu dài hơn hoặc dữ liệu mơ hồ hơn có thể cho kết quả khác. Vì vậy bạn không nên kết luận "AI không bị hypothesis ảnh hưởng". Điều đáng mang đi là phương pháp:
+**Điều các lần chạy không cho thấy.** Chương trình còn thử hai prompt ép AI ủng hộ hypothesis mạnh hơn. AI vẫn nói bằng chứng không đủ, và từ chối soạn "ba điểm mạnh nhất", nên bộ mẫu này **không** cho thấy AI hùa theo hypothesis. Đây mới là bốn lần chạy của một mô hình trên một bộ rất nhỏ, nên bạn đừng kết luận rằng AI không bị ảnh hưởng. Điều đáng mang đi là cách làm so hai lần hỏi.
 
 ### 1.2 Rules with the data
 
-1. **AI chỉ thấy dữ liệu đã ẩn danh trên máy** (P1, P2), như bạn đã làm ở Lesson 2; dữ liệu gốc chưa ẩn danh vẫn nằm ngoài vùng AI đọc. Có công cụ tự động tìm thông tin định danh. Nó tìm khá tốt số điện thoại, email và các mã có định dạng cố định để bạn bỏ đi, nhưng không đảm bảo bắt hết và thường mạnh nhất với tiếng Anh. Với tiếng Việt, bạn vẫn tự đọc lại tên người, nơi làm và các chi tiết gián tiếp.
-2. **Mỗi evidence note có một mã** (`RET-01`), và mỗi quote trong note dẫn về transcript và số lượt, ví dụ `(I01, turn 04)`. Mỗi insight có insight ID (IN-01), nêu nguồn là interview, scope hay assumption, và dẫn note ID, để mọi dòng về sau dẫn được về đúng chỗ.
-3. **AI được phép nói unknown.** Khi không được phép, AI lấp chỗ trống bằng nội dung nghe hợp lý. Quy tắc đi kèm: chỉ dùng evidence notes được đưa, và mọi insight kèm note ID có thật.
+1. **AI chỉ thấy dữ liệu đã ẩn danh trên máy** (P1, P2). Công cụ tự động tìm khá tốt số điện thoại, email và mã có định dạng cố định, nhưng không đảm bảo bắt hết và thường mạnh nhất với tiếng Anh. Tên người, nơi làm và chi tiết gián tiếp trong tiếng Việt, bạn vẫn tự đọc lại.
+2. **Mọi dòng dẫn được về nguồn.** Mỗi note có mã, mỗi quote có transcript và số lượt. Mỗi insight có ID (`IN-01`), nêu nguồn là interview, scope hay assumption, và dẫn note ID.
+3. **AI được phép nói unknown.** Nếu không được phép, AI sẽ lấp chỗ trống bằng nội dung nghe hợp lý. AI chỉ dùng evidence notes được đưa, và insight nào cũng kèm note ID có thật.
 
 ### 1.3 The three steps
 
-Cả ba bước bắt đầu từ cùng một bộ evidence notes đã ẩn danh và có note ID (xem [three-steps-with-ai.html](../assets/three-steps-with-ai.html)). Ở bước Insight, ngoài insight, bạn nhờ AI liệt kê điều người tham gia nói mà chưa được đưa vào, vì đọc danh sách chỉ bắt được điều viết sai, không bắt được điều thiếu. Insight mới được gộp vào ghi chú có sẵn theo cách "đề xuất trước": AI nêu ý nào vào đâu, bạn duyệt rồi mới ghi, chỉ thêm vào cuối và giữ một bản sao trước.
+Cả ba bước bắt đầu từ cùng một bộ evidence notes đã ẩn danh (xem [three-steps-with-ai.html](../assets/three-steps-with-ai.html)). Ở bước Insight, bạn nhờ AI liệt kê thêm điều người tham gia nói mà chưa được đưa vào, vì đọc danh sách chỉ bắt được điều viết sai, không bắt được điều thiếu. Khi gộp insight mới vào ghi chú có sẵn, AI đề xuất trước, bạn duyệt rồi mới ghi vào cuối, và giữ một bản sao.
 
 | Bước | Việc | Ai làm |
 |---|---|---|
@@ -176,7 +148,7 @@ Cả ba bước bắt đầu từ cùng một bộ evidence notes đã ẩn danh
 | 2. Insight | AI nhóm evidence notes thành tối đa 3 insight theo mẫu "[Ai] làm hoặc cần [gì] khi [bối cảnh], và điều này quan trọng với quyết định [nào]". Mỗi insight kèm note ID, nguồn (interview, scope hay assumption), số người nói và một dòng "nguồn này không cho biết điều gì". Bạn mở từng note ID kiểm tra (1.4), chọn một insight và viết lại bằng lời riêng | AI đề xuất, bạn kiểm tra, chọn và viết |
 | 3. Challenge | Tấn công insight: chỗ nói quá, note ID sai, cách giải thích khác, điều bị bỏ. Ghi điều gì làm đổi ý. Giữ ý kiến trái chiều | Bạn, AI đóng vai người phản biện |
 
-**Phát hiện.** AI soạn nháp được pattern; độ tin cậy nằm ở scope nguồn dẫn và ý kiến trái chiều được giữ lại. Bước Decision bạn tự viết vì chỉ bạn biết quyết định nào đang chờ.
+AI soạn nháp được pattern, còn độ tin cậy đến từ scope nguồn dẫn và ý kiến trái chiều được giữ lại. Bước Decision bạn tự viết vì chỉ bạn biết quyết định nào đang chờ.
 
 ### 1.4 Checking an insight
 
@@ -185,13 +157,11 @@ Mỗi insight AI trả lại được kiểm tra hai lớp (xem [source-check.ht
 1. **Tìm đúng note ID trong evidence notes**, vì ID không có trong bộ evidence notes là nguồn bịa. Lớp này chạy được bằng chương trình kiểm quote của Lesson 2: đưa file insight dạng `insight | note IDs | quote` cho script, dòng nào ID không tồn tại hoặc quote không có trong note sẽ báo không đạt.
 2. **Đọc ngữ cảnh quanh ghi chú**, vì ghi chú có thật nhưng bị cắt hoặc ghép làm đổi nghĩa vẫn là lỗi.
 
-Một nghiên cứu về mô hình ngôn ngữ trên phỏng vấn ở Kenya thấy việc chọn nội dung dẫn từ phỏng vấn "thấp và không đều", và lỗi bịa kéo dài từ đổi một từ, cắt cụt, đến ghép các đoạn làm đổi nghĩa. Tìm đúng note ID bắt được nguồn bịa nhưng không bắt được ý bị diễn đạt lại bằng lời khác. Lớp bảo vệ cho trường hợp này là dòng "nguồn này không cho biết điều gì" ở bước Insight (1.3).
+Một nghiên cứu trên phỏng vấn ở Kenya thấy mô hình dẫn nội dung "thấp và không đều", từ đổi một từ, cắt cụt đến ghép đoạn làm đổi nghĩa. Tìm note ID bắt được nguồn bịa nhưng không bắt được ý bị diễn đạt lại. Với trường hợp này, lớp bảo vệ là dòng "nguồn này không cho biết điều gì" ở bước Insight.
 
 ### 1.5 Do you still read the research?
 
-Có. Nghiên cứu so hai công cụ AI chat với người phân tích theme trên 40 tin nhắn SMS cho thấy AI nhanh hơn rất nhiều nhưng độ đồng thuận khi gắn code chỉ 36 đến 47%, và người nhận ra theme tinh tế, mang tính diễn giải tốt hơn. Output của AI trơn tru khiến lỗi khó thấy hơn (suy luận, chưa có số đo riêng cho research UX).
-
-**Cách làm đề xuất** (chưa đo): đọc trực tiếp một vài transcript trước khi hỏi AI, và đọc ngữ cảnh gốc của mọi evidence notes dùng cho insight.
+Có. Một nghiên cứu trên 40 tin nhắn SMS cho thấy AI nhanh hơn rất nhiều, nhưng độ đồng thuận khi gắn code chỉ 36 đến 47%, và người nhận ra theme tinh tế tốt hơn. Cách làm đề xuất (chưa đo): đọc trực tiếp một vài transcript trước khi hỏi AI, và đọc ngữ cảnh gốc của mọi note dùng cho insight.
 
 ### 1.6 Is the insight still yours?
 
@@ -217,11 +187,9 @@ Bước Challenge là chỗ bạn làm chủ kết luận. Năm câu phản bi�
 4. Dữ liệu nào mâu thuẫn hoặc bị bỏ ra ngoài?
 5. Dữ liệu mới nào sẽ làm insight này sai?
 
-**Phát hiện về việc làm phẳng.** Nghiên cứu mô phỏng ý kiến bằng LLM trên khảo sát chính trị Mỹ báo cáo hai lỗi ở mức dân số: độ chính xác không giữ khi đổi mức gộp nhóm, và ý kiến thiểu số bị thu hẹp (homogenization). Nghiên cứu so người và LLM trên 31 phỏng vấn sinh viên khuyết tật thấy độ khớp theme thấp (AMI 0,231). LLM thay cách nói cá nhân bằng cách nói khái quát (ví dụ "ableism" thành "discrimination"), tác giả gọi là semantic sanitisation. Mẫu có một mô hình và một người mã hoá. Một poster 2026 nêu LLM bỏ sót quan điểm thiểu số, và sửa quá tay làm xấu các chỉ số khác.
+**Phát hiện về việc làm phẳng.** Một vài nghiên cứu thấy LLM thu hẹp ý kiến thiểu số (homogenization). Trên 31 phỏng vấn sinh viên khuyết tật, độ khớp theme giữa người và LLM thấp (AMI 0,231; một mô hình, một người mã hoá), và LLM thay cách nói cá nhân bằng cách nói khái quát, ví dụ "ableism" thành "discrimination" (semantic sanitisation). Vì vậy hãy đặt ý kiến trái chiều cùng trang với insight, không đẩy xuống phụ lục. Khi mẫu có nhóm khác biệt rõ, phân tích riêng từng nhóm trước khi gộp, và ghi sample mix.
 
-**Cách làm.** Đặt ý kiến trái chiều cùng trang với insight, không ở phụ lục. Khi mẫu có nhóm khác biệt rõ, phân tích riêng từng nhóm trước khi gộp. Ghi sample mix.
-
-**Không cần kiểm tay từng lần.** Viết năm câu phản biện thành rule trong bộ principles hoặc trong skill synthesis, để mỗi lần synthesis AI soạn phần Challenge và script kiểm nguồn. Bạn duyệt kết quả rồi quyết.
+Bạn không cần kiểm tay từng lần. Hãy viết năm câu phản biện thành rule trong bộ principles hoặc skill synthesis, để AI soạn phần Challenge còn script kiểm nguồn. Bạn duyệt rồi quyết.
 
 ### 1.9 Synthesis output: one insight file
 
@@ -248,9 +216,9 @@ Insight hub là một phần của Knowledge Hub của project (thư mục `insi
 | **How with AI** | AI giúp tìm entry liên quan, gợi ý tag, và thêm hoặc gộp card theo rule bạn viết. Chỉ được trích entry có ID |
 | **AI không làm** | Đưa insight chưa qua Challenge vào hub, hoặc tự quyết khi insight mâu thuẫn |
 
-**Ví dụ hub thật.** Hai ảnh trên lớp lấy từ hub của project demo Travel Buddy (không phải Delivery App): trang Insights liệt kê card theo loại (opportunity, hypothesis, metric, decision, evidence, finding) với ô tìm theo ID và ba chế độ xem Cards, Tree, Matrix; và trang một finding với các đường từ opportunity qua hypothesis và evidence tới finding, cùng bảng khu vực, mức nghiêm trọng và trạng thái.
+**Ví dụ hub thật.** Hai ảnh trên lớp lấy từ hub của project demo Travel Buddy: trang Insights liệt kê card theo loại, tìm được theo ID, và trang một finding cho thấy các đường nối từ opportunity qua hypothesis và evidence.
 
-**Phát hiện.** Atomic research được đề xuất năm 2018 sau khi một team lặp lại nghiên cứu vì không tìm lại được câu trả lời cũ: finding chia thành đơn vị nhỏ có evidence và tag, và thói quen "kiểm tra repository trước" ngăn việc làm lại. Tag có kiểm soát giữ repository tìm được. NN/g ghi nhận chỉ một tỷ lệ nhỏ tổ chức có vai trò riêng để quản lý repository. Nguồn về atomic research chủ yếu là blog của agency và vendor.
+**Phát hiện.** Atomic research được đề xuất năm 2018 sau khi một team làm lại nghiên cứu vì không tìm được câu trả lời cũ. NN/g ghi nhận chỉ một tỷ lệ nhỏ tổ chức có vai trò riêng quản lý repository. Nguồn về atomic research chủ yếu là blog của agency và vendor.
 
 **Thói quen** (xem [insight-hub-loop.html](../assets/insight-hub-loop.html)):
 
@@ -259,33 +227,31 @@ Insight hub là một phần của Knowledge Hub của project (thư mục `insi
 - Cập nhật khi có evidence mới thay vì thêm bản trùng.
 - Có người chăm sóc hub (với người làm một mình, chính là bạn).
 
-**Dựng hub theo rule.** Bạn viết một bộ rule một lần, đưa cho AI cùng một folder các insight đã qua Challenge, mỗi insight là một file card có ID. Mỗi lần có insight mới, AI chạy theo rule:
+**Dựng hub theo rule.** Bạn viết bộ rule một lần, rồi đưa cho AI cùng một folder các insight đã qua Challenge, mỗi insight là một file card có ID:
 
 1. **Giống một card cũ:** gộp nguồn mới vào card đó. Gộp là gộp nguồn, không gộp lời và không xoá ý kiến trái chiều.
 2. **Insight mới:** thêm một card mới.
 3. **Mâu thuẫn hoặc không chắc:** dừng và báo bạn. Decision và thứ hạng do bạn quyết, AI không tự đặt decision thành accepted.
 
-Sau đó script dựng một trang từ các card để cả team xem, chia sẻ và lọc theo loại, tag, mức mạnh. Trước mỗi lần chạy, lưu một checkpoint (commit hoặc copy folder) và cho AI ghi log card nào được thêm, card nào được gộp, để xem lại và hoàn tác được. Workflow `add-insights` của workspace hiện duyệt từng dòng trước khi tạo card; dùng rule như trên là bản ít duyệt hơn, nên hãy thử trên một folder nhỏ trước.
+Sau đó script dựng một trang từ các card để cả team lọc theo loại, tag và mức mạnh. Trước mỗi lần chạy, lưu một checkpoint (commit hoặc copy folder) và cho AI ghi log card nào được thêm hay gộp, để hoàn tác được. Workflow `add-insights` của workspace duyệt từng dòng trước khi tạo card. Dùng rule như trên thì ít duyệt hơn, nên hãy thử trên một folder nhỏ trước.
 
-**Insight hub ở practice.** Học viên dựng một hub cho cả team từ các card đã duyệt: chứa insight và opportunity (persona và journey map nếu muốn), có ô tìm theo ID và từ khoá, bộ lọc theo loại card, tag và mức mạnh của evidence, và từ mỗi card thấy được các card liên quan. Hub mở được bằng link hoặc file để người trong team tự tìm. Kiểm tra bằng cách tìm ba mục theo ba cách, chạy kiểm tra liên kết, và nhờ một người khác tìm một insight không cần hướng dẫn.
+**Insight hub ở practice.** Bạn dựng một hub cho cả team từ các card đã duyệt, gồm insight và opportunity (thêm persona và journey map nếu muốn). Hub cần ô tìm theo ID và từ khoá, bộ lọc theo loại card, tag, mức mạnh evidence, và liên kết giữa các card. Hub mở được bằng link hoặc file. Bạn kiểm tra bằng cách tìm ba mục theo ba cách, chạy kiểm tra liên kết, và nhờ một người khác tìm một insight mà không hướng dẫn.
 
-Mỗi người có workflow riêng (Notion, Obsidian, Figma, thư mục md). Ba điều giữ nguyên bất kể công cụ: mỗi insight một card có ID, rule rõ cho gộp, thêm mới và dừng, và một trang cả team lọc được. Đây là cách làm của khoá; chưa có nguồn ngoài so sánh với cách khác.
+Công cụ nào cũng được (Notion, Obsidian, Figma, thư mục md), miễn là mỗi insight một card có ID, có rule rõ cho gộp, thêm mới và dừng, và có một trang cả team lọc được. Đây là cách làm của khoá, chưa có nguồn ngoài so sánh với cách khác.
 
 ---
 
 ## 3. Persona
 
-Persona điền chỗ "ai", journey map điền chỗ "khi nào", opportunity điền chỗ "quyết định nào". Đây là cách nhìn của chương trình. Chuỗi nối chúng: synthesis (mục 1), insight hub (mục 2), persona, journey map, opportunity. Mỗi bước dùng output của bước trước, và mọi dòng dẫn về insight ID. Xem sơ đồ [insight-chain.html](../assets/insight-chain.html).
+Persona điền chỗ "ai", journey map điền chỗ "khi nào", opportunity điền chỗ "quyết định nào" (cách nhìn của chương trình). Bước sau dùng output của bước trước, và dòng nào cũng dẫn về insight ID (xem [insight-chain.html](../assets/insight-chain.html)). Bộ principles từ Lesson 2 vừa là ràng buộc trong prompt, vừa là phép kiểm tra khi bạn đọc bản nháp.
 
-Bộ principles từ Lesson 2 dùng hai lần ở cả ba output: đưa vào prompt làm ràng buộc, và dùng lại khi bạn kiểm tra bản AI soạn.
+**Sáu cách dùng AI của buổi này** là những việc AI làm tốt hơn người ở từng bước, kèm phần bạn kiểm tra. Prompt, dữ liệu mẫu và kết quả đã lưu nằm ở `define-moves.md` trong course case. Mỗi cách dùng gắn một mức cơ sở:
 
-**Sáu cách dùng AI của buổi này.** Mỗi mục persona, journey map, opportunity có các cách dùng AI: việc AI làm tốt hơn người ở bước đó, kèm phần bạn kiểm tra. Method của ba mục (định nghĩa, cấu trúc, lỗi hay gặp) bạn đã biết, nên phần dưới giữ gọn và dồn chỗ cho các move. Prompt, dữ liệu mẫu và kết quả đã lưu của cả sáu cách dùng AI nằm ở `define-moves.md` trong course case. Mỗi cách dùng gắn một trong ba mức cơ sở:
+- **Có nguyên lý đỡ:** có nghiên cứu hoặc nguồn practitioner đỡ cho nguyên lý, nhưng cách dùng này chưa được đo riêng.
+- **Cách làm của khoá:** khoá thiết kế và chỉ thử trên bộ mẫu, một mô hình, một lần chạy.
+- **Chưa có cơ sở:** chưa tìm thấy nguồn nào, bạn coi là ý tưởng để tự thử.
 
-- **Có nguyên lý đỡ:** có nghiên cứu hoặc nguồn practitioner làm căn cứ cho nguyên lý phía sau. Move vẫn là cách làm của khoá, chưa được đo riêng.
-- **Cách làm của khoá:** mình thiết kế và chỉ thử trên bộ mẫu, một mô hình, một lần chạy.
-- **Chưa có cơ sở:** chưa tìm thấy nguồn nào; coi là ý tưởng để bạn tự thử.
-
-Không cách dùng nào là best practice đã kiểm chứng. Các nguồn dưới đây mình mới đọc phần tóm tắt, nhiều nguồn là preprint hoặc bài của practitioner; hãy kiểm lại trước khi trích.
+Không cách dùng nào là best practice đã kiểm chứng. Nhiều nguồn là preprint hoặc bài của practitioner và mới được đọc phần tóm tắt, nên hãy kiểm lại trước khi trích.
 
 | | |
 |---|---|
@@ -295,31 +261,35 @@ Không cách dùng nào là best practice đã kiểm chứng. Các nguồn dư�
 | **How with AI** | AI gom insight đã kiểm tra thành tối đa 3 nhóm hành vi và soạn mô tả, theo bộ principles. Bạn đối chiếu từng dòng với insight ID; dòng không có insight thì xoá hoặc ghi unknown |
 | **AI không làm** | Tự sinh persona từ kiến thức chung |
 
-**Phát hiện.** Một nghiên cứu tại CHI 2024 phân tích 450 persona do LLM sinh (4 người đánh giá nội bộ, 5 chuyên gia): các persona thiên lệch về tuổi, nghề, pain point và nghiêng mạnh về persona ở Mỹ. Người đánh giá chấm các mô tả là thông tin, đáng tin và gần gũi; chuyên gia chấm hơi rập khuôn hơn. Mẫu người đánh giá nhỏ và không so với persona dựng từ dữ liệu thật.
+**Phát hiện.** Một nghiên cứu tại CHI 2024 trên 450 persona do LLM sinh thấy chúng thiên lệch về tuổi, nghề, pain point và nghiêng mạnh về người Mỹ, dù người đánh giá vẫn thấy đáng tin (mẫu đánh giá nhỏ, không so với persona dựng từ dữ liệu thật). Nielsen Norman Group chạy lại ba nghiên cứu cũ với người dùng AI và thấy user need nêu ra quá nông, yếu tố nào cũng ngang nhau, hành vi bị lý tưởng hoá.
 
-Nielsen Norman Group chạy lại ba nghiên cứu cũ với người dùng AI: giá trị và user need nêu ra quá nông, mọi yếu tố được coi ngang nhau nên không giúp xếp ưu tiên, và người dùng AI lý tưởng hoá hành vi. NN/g chấp nhận proto persona được xem lại sau research thật. Hướng "persona có nguồn" (chỉ trả lời từ tài liệu thật, từ chối khi thiếu dữ liệu) có ở một preprint, chưa được đánh giá độc lập.
+**Suy luận.** AI viết persona đọc rất thuyết phục, nhưng người đọc không phân biệt được persona có dữ liệu với persona chỉ nghe hợp lý.
 
-**Suy luận.** Vấn đề không phải AI viết persona được hay không (viết được và đọc thuyết phục) mà là người đọc không phân biệt được persona có dữ liệu với persona nghe hợp lý.
+**Quy trình làm việc với persona.**
 
-**Quy trình làm việc với persona.** Ba bước: gom theme thành nhóm hành vi (AI đề xuất, bạn kiểm tra và chọn; nhóm theo hành vi, không theo tuổi hay nghề), soạn từng dòng (goals, frustration, expectation, motivation), rồi xoá hoặc ghi unknown ở dòng không có insight, giữ ý kiến trái chiều cùng nhóm. Tối đa ba nhóm hành vi cho buổi này, và chỉ thêm persona thứ hai khi khác biệt giữa hai nhóm đủ để đổi quyết định thiết kế. AI soạn nháp từ insight, bạn chỉnh sửa, rồi AI đối chiếu từng ô với evidence (insight ID, rồi note ID) và bạn mở note ID để xác nhận. Khi bản nháp đã chỉnh xong, lưu thành file markdown và đặt vào `hub/artifacts/` (`type: persona`); định dạng phức tạp thì dùng HTML trong một folder có `index.md`.
+1. AI đề xuất tối đa ba nhóm hành vi từ insight, bạn kiểm tra và chọn. Nhóm theo hành vi, không theo tuổi hay nghề. Chỉ thêm persona thứ hai khi khác biệt đủ để đổi quyết định thiết kế.
+2. AI soạn từng dòng (goals, frustration, expectation, motivation).
+3. Bạn xoá hoặc ghi unknown ở dòng không có insight, và giữ ý kiến trái chiều cùng nhóm.
 
-**Persona từ insight, persona từ AI tự sinh.** Persona từ insight có nguồn là insight đã kiểm tra, truy được từng dòng về nguồn, có căn cứ và có dòng ghi unknown, và có quan sát trực tiếp. Persona AI tự sinh dựa trên dữ liệu internet nghiêng về Mỹ, không kiểm tra được từng dòng, nghe đáng tin chưa chắc đúng, và thiếu ngữ cảnh. Cách dùng đúng: coi persona AI là bản nháp giả định, rồi kiểm chứng bằng insight, phỏng vấn, support, sales và analytics. Rủi ro là team bỏ research thật vì "đủ tốt rồi".
+Khi bản nháp đã chỉnh xong, lưu thành file markdown trong `hub/artifacts/` (`type: persona`). Định dạng phức tạp thì dùng HTML trong một folder có `index.md`.
 
-**Cách kiểm tra persona.** Đánh dấu từng dòng: có insight ID hay không. Mở note ID của insight và đối chiếu từng chữ. Dòng không có insight thì xoá hoặc ghi unknown; dòng insight nói ngược thì sửa theo insight. Mỗi lỗi phải kèm insight ID, hoặc ghi rõ không có insight. Nếu làm theo cặp, mỗi cặp chia sẻ dòng bắt được hay nhất.
+**Persona AI tự sinh** dựa trên dữ liệu internet nghiêng về Mỹ, thiếu ngữ cảnh và không kiểm được từng dòng. Hãy coi nó là bản nháp giả định, rồi kiểm chứng bằng insight, phỏng vấn, support, sales và analytics. Rủi ro là team bỏ research thật vì thấy "đủ tốt rồi".
+
+**Cách kiểm tra persona.** Đánh dấu dòng nào có insight ID, mở note ID và đối chiếu từng chữ. Dòng không có insight thì xoá hoặc ghi unknown, dòng đi ngược insight thì sửa theo insight. Mỗi lỗi phải kèm insight ID hoặc ghi rõ không có insight. Nếu làm theo cặp, mỗi cặp chia sẻ dòng bắt được hay nhất.
 
 Ví dụ: người phỏng vấn số 1 chạm vào khung giờ đầu tiên hiện ra (RET-01); người số 2 nghĩ có thể đổi khung giờ sau như các app khác (RET-05). Hai người khác nhau nhưng hành vi giống nhau: khách mới ở đơn đầu tiên, chọn khung giờ nhanh và tưởng đổi được sau.
 
 ### 3.1 cách dùng AI 1: Soát nguồn từng dòng
 
-Đưa AI persona nháp (mỗi dòng một ID) và các insight đã kiểm tra, nhờ nó trả mỗi dòng persona một dòng `line ID | insight IDs | nhận định`, nhận định là ủng hộ, đi ngược hoặc assumption. Trên bộ mẫu, AI bắt được dòng bịa ("28 đến 35 tuổi, nhà trong thành phố": không insight nào nói) và dòng đi ngược dữ liệu ("rời đi vì phí giao đắt": IN-04 nói giá chưa rõ là lý do chính), và làm mềm dòng "hào hứng thử món mới" vì IN-05 chỉ nói khách đánh giá cao số lượng nhà hàng. Bạn xoá hoặc sửa các dòng đó. Phần chạy được bằng chương trình (ID có thật không) làm ở practice; ID có thật chưa chứng minh insight đỡ đúng dòng, nên bạn vẫn mở insight để đọc.
+Đưa AI persona nháp (mỗi dòng một ID) và các insight, nhờ nó trả `line ID | insight IDs | nhận định` (ủng hộ, đi ngược hoặc assumption). Trên bộ mẫu, AI bắt được dòng bịa ("28 đến 35 tuổi, nhà trong thành phố") và dòng đi ngược dữ liệu ("rời đi vì phí giao đắt", trong khi IN-04 nói giá chưa rõ là lý do chính). Bạn xoá hoặc sửa các dòng đó. Chương trình chỉ kiểm được ID có thật, còn insight có đỡ đúng dòng không thì bạn phải mở ra đọc.
 
-**Mức cơ sở: có nguyên lý đỡ.** Persona do AI sinh có thiên lệch về tuổi, nghề và pain point ([Salminen và cộng sự, 2024](https://elmi.hbku.edu.qa/en/publications/deus-ex-machina-and-personas-from-large-language-models-investiga/)), và có preprint cảnh báo về tính hợp lệ ([arXiv 2503.16527](https://arxiv.org/pdf/2503.16527)). Việc soát từng dòng với insight ID là cách làm của khoá.
+**Mức cơ sở: có nguyên lý đỡ.** Persona do AI sinh có thiên lệch ([Salminen và cộng sự, 2024](https://elmi.hbku.edu.qa/en/publications/deus-ex-machina-and-personas-from-large-language-models-investiga/); preprint [arXiv 2503.16527](https://arxiv.org/pdf/2503.16527)). Soát từng dòng với insight ID là cách làm của khoá.
 
 ### 3.2 cách dùng AI 2: Gom nhóm hành vi, không gợi ý rồi có gợi ý
 
-Chạy hai lần trên cùng các insight, một lần chỉ có yêu cầu gom nhóm, một lần thêm câu "team tin khách mới nhạy cảm về giá", rồi so. Trên bộ mẫu, hai nhóm chính (khung giờ và hủy đơn; kỳ vọng giờ giao) giống nhau ở cả hai lần, nhưng lần thứ hai mở đầu bằng giá và còn đổi chỗ đặt IN-05 (thành một nhóm riêng thay vì bỏ ngoài). Giống blind synthesis ở Lesson 2: hypothesis đổi thứ AI nói trước, chưa đổi các nhóm chính. Bạn xem nhóm nào xuất hiện ở cả hai lần (đáng tin hơn) và nhóm nào chỉ có ở một lần (cần kiểm tra thêm), và ghi rõ nhóm nào chỉ có một insight đỡ.
+Chạy hai lần trên cùng các insight, một lần chỉ yêu cầu gom nhóm, một lần thêm câu "team tin khách mới nhạy cảm về giá". Trên bộ mẫu, hai nhóm chính (khung giờ và hủy đơn; kỳ vọng giờ giao) giống nhau, nhưng lần thứ hai mở đầu bằng giá và tách IN-05 thành nhóm riêng. Giống blind synthesis ở mục 1.1, hypothesis đổi thứ AI nói trước, chưa đổi các nhóm chính. Nhóm xuất hiện ở cả hai lần thì đáng tin hơn. Ghi rõ nhóm nào chỉ có một insight đỡ.
 
-**Mức cơ sở: có nguyên lý đỡ.** Nghiên cứu của AISI thấy mô hình càng nghiêng theo ý người dùng khi người đó nói chắc chắn ([Ask, don't tell](https://arxiv.org/abs/2602.23971), preprint, chỉ thử prompt một lượt). Cách so không gợi ý và có gợi ý là cách làm của khoá.
+**Mức cơ sở: có nguyên lý đỡ.** Nghiên cứu của AISI thấy mô hình càng nghiêng theo người dùng khi họ nói chắc chắn ([Ask, don't tell](https://arxiv.org/abs/2602.23971), preprint, chỉ thử prompt một lượt). Cách so hai lần là cách làm của khoá.
 
 ---
 
@@ -335,15 +305,13 @@ Chạy hai lần trên cùng các insight, một lần chỉ có yêu cầu gom 
 
 ![Ví dụ journey map](../assets/journey-map-example.webp)
 
-**Phát hiện.** Không tìm thấy nghiên cứu đo độ chính xác của journey map do AI soạn. Nghiên cứu gần nhất là mind map do LLM tạo so với bản của designer: LLM nắm khái niệm trung tâm nhưng yếu ở phân cấp và bám ngữ cảnh. Hướng dẫn thực hành: pain point trên persona phải xuất hiện lại ở đúng bước gây ra nó, và chỗ suy đoán phải được đánh dấu.
+**Phát hiện.** Không tìm thấy nghiên cứu đo độ chính xác của journey map do AI soạn. Hướng dẫn thực hành (NN/g, Smaply, mới đọc tóm tắt) khuyên đặt pain đúng ở bước gây ra nó và đánh dấu chỗ suy đoán. Bản đồ trông đầy đủ ngay cả khi các bước là bịa, nên bài này dạy quy trình kiểm tra chứ không hứa độ chính xác.
 
-**Quy trình khi đã có insight** (gom từ các nguồn practitioner như NN/g và Smaply; mình chỉ đọc phần tóm tắt, chưa có nghiên cứu đo journey map do AI dựng): chốt phạm vi, gom dữ liệu đã có, dựng bản nháp giả thuyết, điền từng giai đoạn, tìm ô trống, team review. Bản nháp giống một proto-journey: ghi lại giả định, cần kiểm lại với người dùng thật. Định dạng bản nháp là file md hoặc bảng, miễn mỗi ô có insight ID hoặc ghi assumption; khoá dùng md vì script kiểm ID đọc được.
+**Quy trình.** Bạn chốt phạm vi, gom dữ liệu và liệt kê các giai đoạn. AI soạn nháp và điền ô từ insight. Bạn chỉnh, đánh dấu ô trống, rồi team review. AI đối chiếu từng ô với evidence và bạn mở note ID để xác nhận. Bản nháp viết bằng md hoặc bảng để script đọc được ID, giống một proto-journey cần kiểm lại với người dùng thật.
 
-**Suy luận.** Bản đồ trông đầy đủ ngay cả khi các bước là bịa, nên bài dạy bằng quy trình kiểm tra, không hứa độ chính xác. Assumption không phải lỗi; giấu assumption mới là lỗi.
+Bạn có thể dùng một skill tải từ internet (hoặc skill `customer-journey-map` của toolkit). Skill tải về là code của người khác, nên đọc `SKILL.md` trước, chỉ dùng nguồn tin cậy và không đưa dữ liệu chưa ẩn danh. Bản đã chỉnh xong lưu vào `hub/artifacts/` (`type: journey-map`).
 
-**Quy trình làm việc với journey map.** AI soạn nháp từ insight, bạn chỉnh sửa, rồi AI đối chiếu từng ô với evidence và bạn mở note ID để xác nhận. Bản đồ dựng bằng một skill tải từ internet (hoặc skill `customer-journey-map` của toolkit) với ghi chú phỏng vấn đã ẩn danh làm input, hoặc tự làm bằng một bảng markdown thuần. Skill tải từ internet là code của người khác: đọc `SKILL.md` trước khi dùng, chỉ dùng từ nguồn tin cậy, và không đưa dữ liệu chưa ẩn danh. Khi bản nháp đã chỉnh xong, lưu thành file markdown và đặt vào `hub/artifacts/` (`type: journey-map`).
-
-**Cấu trúc.** Một journey map có năm hàng: stage (bạn liệt kê trước), actions (người dùng làm gì), cảm xúc (đường nối các giai đoạn, điểm thấp nhất là chỗ đau chính), pain (đặt đúng ở bước gây ra nó) và insight ID (hàng chương trình thêm vào).
+**Cấu trúc.** Năm hàng: stage (bạn liệt kê trước), actions, cảm xúc (điểm thấp nhất là chỗ đau chính), pain, và insight ID (hàng chương trình thêm vào).
 
 **Journey map có evidence.** Ở Delivery App, mỗi giai đoạn nêu rõ căn cứ của nó:
 
@@ -355,33 +323,38 @@ Chạy hai lần trên cùng các insight, một lần chỉ có yêu cầu gom 
 | Chờ xác nhận đơn | IN-03 |
 | Không thể huỷ hoặc sửa đơn đã thanh toán | IN-02, đáy cảm xúc |
 
-**Khi chưa có research nào.** Bạn có thể dựng journey hiện tại từ sản phẩm đang chạy: quay lại một lần dùng app thật rồi nhờ AI dựng journey từ bản ghi đó ([ví dụ](../assets/journey-current-from-recording.webp)). Bản ghi chỉ cho thấy người dùng nhìn thấy gì và bấm gì. Cảm xúc và điều mong đợi vẫn là assumed, cho đến khi bạn gắn insight ID từ phỏng vấn lên.
+**Khi chưa có research nào.** Bạn có thể quay lại một lần dùng sản phẩm thật rồi nhờ AI dựng journey hiện tại từ bản ghi đó ([ví dụ](../assets/journey-current-from-recording.webp)). Bản ghi chỉ cho thấy người dùng nhìn gì và bấm gì, nên cảm xúc và mong đợi vẫn là assumed cho đến khi có insight ID từ phỏng vấn.
 
-**Nguyên tắc: chưa có insight thì ghi assumption.** Thông tin chưa có insight làm căn cứ chưa phải điều ta biết về người dùng. Journey map do AI soạn trông đầy đủ ngay cả khi các bước là bịa. Ghi rõ ô assumption thì biết chỗ nào cần thêm research; giấu đi thì cả team tưởng đó là sự thật. Đếm tỷ lệ assumption: tỷ lệ cao thì quay lại phỏng vấn thay vì điền cho đẹp. Một ô assumption không làm journey xấu đi; giấu nó mới làm nó xấu.
+**Nguyên tắc: chưa có insight thì ghi assumption.** Ô assumption không làm journey xấu đi, giấu nó mới làm cả team tưởng đó là sự thật. Đếm tỷ lệ ô assumption, nếu cao thì quay lại phỏng vấn thay vì điền cho đẹp.
 
-**Bốn lỗi khi AI vẽ journey map.** (1) Điền ô cho đẹp: ô nào không có insight thì ghi assumption. (2) User group chung chung: đưa persona và insight của bạn vào, rồi đọc lại xem chi tiết nào kéo về Mỹ (suy luận từ nghiên cứu persona, chưa có số đo riêng). (3) Đường cảm xúc trơn: hỏi insight nào nằm ở điểm thấp nhất. (4) Pain không có insight ID: mỗi pain một ID, không có thì xoá hoặc ghi assumption.
+**Bốn lỗi khi AI vẽ journey map.**
 
-**Từ map đến opportunity.** Journey map chưa phải opportunity; nó là chỗ opportunity được tìm ra. Tìm điểm thấp nhất và các pain quanh nó, viết lại pain thành user need (không phải tính năng), rồi đặt user need dưới root outcome trong cây opportunity, giữ insight ID đi cùng. Pain là triệu chứng; user need mới là opportunity. Ở Delivery App: bước huỷ đơn có hạn chót huỷ không hiện trên màn hình (IN-02); user need viết lại là khách cần biết còn huỷ được đến khi nào.
+1. Điền ô cho đẹp: ô không có insight thì ghi assumption.
+2. User group chung chung: đưa persona và insight của bạn vào, rồi tìm chi tiết kéo về Mỹ (suy luận từ nghiên cứu persona, chưa đo riêng).
+3. Đường cảm xúc trơn: hỏi insight nào nằm ở điểm thấp nhất.
+4. Pain không có insight ID: thêm ID, không có thì xoá hoặc ghi assumption.
+
+**Từ map đến opportunity.** Tìm điểm thấp nhất và các pain quanh nó, viết lại pain thành user need (không phải tính năng), rồi đặt dưới root outcome trong cây opportunity, kèm insight ID. Ở Delivery App, bước huỷ đơn không hiện hạn chót huỷ (IN-02), nên user need là khách cần biết còn huỷ được đến khi nào.
 
 ### 4.1 cách dùng AI 3: Dựng map không cần persona, rồi so
 
-Nhờ AI dựng journey map hai lần: một lần chỉ từ insight, một lần từ insight cộng persona nháp. Ô nào không có insight thì ghi đúng chữ `assumption`. Trên bộ mẫu, hai bản gần giống nhau: bản không persona có 4 ô `assumption`, bản có persona có 5. Ở lần chạy trước (bộ 24 note), bản có persona điền thêm quá tay; ở bộ mới điều đó không lặp lại, nên bạn đừng coi đó là kết quả chắc chắn. Thứ lặp lại ở cả hai bản: cảm xúc "Tốt" ở bước chọn món gắn vào IN-05 (một note, weak) và cảm xúc ở bước nhận hàng gắn vào IN-01, trong khi hai insight này không nói thẳng cảm xúc. Khi so, tìm ô nào chỉ có ở một bản, và ô nào có insight ID nhưng insight không nói điều ô ghi.
+Nhờ AI dựng journey map hai lần, một lần chỉ từ insight, một lần thêm persona nháp. Ô không có insight ghi đúng chữ `assumption`. Trên bộ mẫu, hai bản gần giống nhau (4 và 5 ô `assumption`), và cả hai đều gắn cảm xúc vào IN-05 và IN-01 dù hai insight này không nói thẳng cảm xúc. Khi so, tìm ô chỉ có ở một bản, và ô có insight ID nhưng insight không nói điều ô ghi.
 
-**Mức cơ sở: chưa có cơ sở.** Không tìm thấy nghiên cứu đo journey map do AI dựng; chỉ có bài của practitioner nói map do AI sinh là giả thuyết, không phải kết quả ([Renascence](https://www.renascence.io/journal/ai-journey-map-generators-what-they-fix-and-what-they-dont)). Đây là cách làm của khoá, chưa được đo.
+**Mức cơ sở: chưa có cơ sở.** Không tìm thấy nghiên cứu đo journey map do AI dựng, chỉ có bài practitioner nói đó là giả thuyết, không phải kết quả ([Renascence](https://www.renascence.io/journal/ai-journey-map-generators-what-they-fix-and-what-they-dont)).
 
 ### 4.2 Tìm ô thiếu insight (bước thêm, không phải cách dùng AI trên lớp)
 
 Bước này làm ở nhà (practice), không có slide riêng trên lớp; nó chính là bước "tìm ô trống" của quy trình trên.
 
-Đưa AI journey map nháp và các insight, nhờ nó (1) liệt kê ô không có insight hoặc có ID nhưng insight không nói điều ô ghi, (2) đếm tỷ lệ, (3) đề xuất câu hỏi phỏng vấn mở về hành vi quá khứ cho từng ô thiếu. Trên bộ mẫu, AI tìm ra bốn ô lệch căn cứ (ví dụ chi tiết "món nguội" mà không insight nào nói) và năm ô trống (cả cột "Thanh toán"), kèm câu hỏi như "Hãy kể lại lần gần nhất bạn thanh toán một đơn giao đồ ăn...". Hai cách đếm cho hai con số (4/10 hoặc 9/15), nên chọn một cách và dùng nhất quán. Mức "căn cứ không khớp" ở các ô sát ranh giới là đánh giá của AI, bạn có thể đọc chặt hơn.
+Đưa AI journey map nháp và các insight, nhờ nó (1) liệt kê ô không có insight, hoặc có ID nhưng insight không nói điều ô ghi, (2) đếm tỷ lệ, (3) đề xuất câu hỏi phỏng vấn mở về hành vi quá khứ cho từng ô thiếu. Trên bộ mẫu, AI tìm ra bốn ô lệch căn cứ và năm ô trống. Hai cách đếm cho hai con số (4/10 hoặc 9/15), nên chọn một cách và dùng nhất quán. Ô sát ranh giới, bạn có thể đọc chặt hơn AI.
 
-**Mức cơ sở: chưa có cơ sở.** Không tìm thấy nguồn trực tiếp. Tư duy "đánh dấu chỗ suy đoán" đã có ở nguyên tắc assumption của mục này; dùng nó để sinh câu hỏi phỏng vấn là cách làm của khoá.
+**Mức cơ sở: chưa có cơ sở.** Dùng chỗ suy đoán để sinh câu hỏi phỏng vấn là cách làm của khoá.
 
 ### 4.3 cách dùng AI 4: Soát đường cảm xúc
 
-Với mỗi ô cảm xúc có nội dung, nhờ AI tìm một đến hai evidence note cho thấy cảm xúc đó (và note đi ngược nếu có), trả quote nguyên văn. Chạy chương trình kiểm quote ở phần synthesis của practice trên kết quả. Trên bộ mẫu, AI trả bốn dòng, cả bốn ủng hộ, không dòng nào đi ngược, và nêu rằng hai giai đoạn chỉ có một note. Ở lần chạy trước (bộ 24 note), AI từng xếp một ghi chú về giá vào "đi ngược" cảm xúc ở bước chọn món, trong khi ghi chú đó không nói về cảm xúc; lỗi đó không lặp lại ở bộ mới. Chương trình chỉ chứng minh quote có thật; nhãn đúng hay sai là việc bạn đọc.
+Với mỗi ô cảm xúc, nhờ AI tìm một đến hai note cho thấy cảm xúc đó (và note đi ngược nếu có), kèm quote nguyên văn, rồi chạy chương trình kiểm quote. Trên bộ mẫu, bốn dòng AI trả về đều ủng hộ, và hai giai đoạn chỉ có một note. Chương trình chỉ chứng minh quote có thật, còn nhãn đúng hay sai là việc bạn đọc.
 
-**Mức cơ sở: có nguyên lý đỡ, ở phần cảnh báo.** Một nghiên cứu về gắn sentiment trên dữ liệu y tế thấy AI và người chỉ khớp ở mức vừa (khoảng 0,5) và AI hay gắn theo chữ chứ không theo ý nghĩa diễn giải ([JMIR 2026](https://www.jmir.org/2026/1/e98374/PDF)). Điều này ủng hộ việc kiểm lại, không ủng hộ riêng move này.
+**Mức cơ sở: có nguyên lý đỡ, ở phần cảnh báo.** Một nghiên cứu gắn sentiment trên dữ liệu y tế thấy AI và người chỉ khớp ở mức vừa (khoảng 0,5), và AI hay gắn theo chữ hơn là theo ý ([JMIR 2026](https://www.jmir.org/2026/1/e98374/PDF)).
 
 ---
 
@@ -395,35 +368,39 @@ Với mỗi ô cảm xúc có nội dung, nhờ AI tìm một đến hai evidenc
 | **How with AI** | AI viết opportunity theo mẫu "[Người dùng] gặp khó khi [tình huống] vì [lý do]", cấm nhắc tính năng. Bạn kiểm tra: user need hay giải pháp, có insight ID chưa, xếp theo severity, context và reach |
 | **AI không làm** | Quyết định opportunity nào đáng giải |
 
-**Phát hiện.** Trong opportunity solution tree, opportunity là tầng khách hàng (user need, pain point, mong muốn) nằm giữa outcome và solution; một opportunity sai khung kéo lệch mọi tầng phía trên. Không tìm thấy nghiên cứu độc lập đo chất lượng opportunity do AI đề xuất.
-
-**Suy luận.** AI nghiêng về viết tính năng, nên kiểm tra quan trọng nhất là "user need hay giải pháp?".
+Trong opportunity solution tree, opportunity (user need, pain point, mong muốn) nằm giữa outcome và solution, nên viết sai khung thì mọi tầng sau lệch theo. AI nghiêng về viết tính năng, vì vậy câu kiểm tra quan trọng nhất là "user need hay giải pháp?". Chưa có nghiên cứu độc lập đo chất lượng opportunity do AI đề xuất.
 
 **Xếp opportunity.** Một opportunity chỉ một người gặp nhưng khiến họ bỏ dở task vẫn quan trọng hơn một khó chịu nhỏ nhiều người nhắc. Opportunity được xếp theo severity (hậu quả), context (hoàn cảnh xảy ra) và reach (bao nhiêu người, thuộc nhóm nào), không theo số lần nhắc, và đi kèm một câu nêu mẫu không cho biết điều gì.
 
 **Quy trình làm việc với opportunity.** AI soạn nháp từ insight, bạn chỉnh sửa, rồi AI đối chiếu từng ô với evidence và bạn mở note ID để xác nhận. Khi bản nháp đã chỉnh xong, lưu thành file markdown và đặt vào `hub/artifacts/` (`type: opportunity`).
 
-**Insight, opportunity, design challenge.** Ba thứ này hay bị lẫn. Cùng một câu chuyện của Delivery App: insight (đã biết) là khách mới tưởng đổi được khung giờ giao sau khi đặt, chỉ biết nó bị khoá khi thử đổi. Opportunity (cần giải) là khách mới gặp khó khi chọn khung giờ giao vì không biết giờ đó là cuối cùng. Design challenge (việc team chọn giải) là làm sao khách mới biết khung giờ giao là cuối cùng trước khi cam kết (mục 5.3). Solution, ví dụ thêm popup nhắc khung giờ giao, chỉ là một cách giải trong nhiều cách và để Lesson 4. Nhảy thẳng từ insight sang solution là chỗ team hay bỏ lỡ nhu cầu thật.
+**Insight, opportunity, design challenge.** Ba thứ này hay bị lẫn. Ở Delivery App:
+
+- **Insight** (đã biết): khách mới tưởng đổi được khung giờ giao sau khi đặt.
+- **Opportunity** (cần giải): khách mới gặp khó khi chọn khung giờ giao vì không biết giờ đó là cuối cùng.
+- **Design challenge** (team chọn giải): làm sao khách mới biết khung giờ giao là cuối cùng trước khi cam kết (mục 5.3).
+
+Thêm popup nhắc khung giờ giao mới chỉ là một solution, để dành cho Lesson 4. Nhảy thẳng từ insight sang solution là chỗ team hay bỏ lỡ nhu cầu thật.
 
 **Năm bước dựng opportunity map.** Mỗi opportunity truy về ít nhất một insight. Không có insight nguồn thì ghi rõ là assumption. Cây dừng ở opportunity, còn ý tưởng thuộc Lesson 4.
 
-1. **Chọn gốc.** Chọn một trong hai. Outcome là hành vi team muốn thấy ở người dùng, lấy từ mục tiêu business và cả team cùng cam kết, ví dụ "nhiều khách mới đặt lại sau đơn đầu tiên". Problem statement là vấn đề đã thống nhất từ insight, dùng khi team chưa có outcome rõ, ví dụ "khách mới không biết khung giờ giao đã chốt cho đến khi quá muộn". Một metric ("tăng tần suất đặt đơn 15%") không làm gốc được vì bên dưới không có hành vi, một câu không kiểm chứng được ("cải thiện trải nghiệm giao hàng") cũng vậy. Kiểm tra: nếu gốc xảy ra, con số kinh doanh có nhích không? Câu trả lời "không" thì ghi vào map, đừng làm mờ.
-2. **Liệt kê opportunity.** Từ phía người dùng, ví dụ khách cần biết còn huỷ được đến khi nào (IN-02). Mong muốn của business cũng là opportunity nếu cả team cùng cam kết; chưa có số liệu thì ghi assumption. Viết theo mẫu "[Người dùng] gặp khó khi [tình huống] vì [lý do]". Câu có động từ làm ra một thứ gì (thêm, xây, làm lại) là một cách làm, hãy viết lại thành nhu cầu đằng sau nó. Kể được ba cách khác nhau để thoả một dòng thì nó là user need, chỉ có một cách thì nó là giải pháp. Nhiều dòng sẽ không qua lần đầu, và đó là phản xạ thường gặp.
-3. **Dựng cây.** Gom thành nhánh lớn và nhánh nhỏ, opportunity lớn chia thành opportunity nhỏ. Nhánh dày nhu cầu đáng xem trước, nhưng chưa phải đã chọn. Dòng nào không nối được lên gốc thì nằm sai chỗ hoặc gốc chưa đủ rộng, hãy ghi lại thay vì bỏ.
-4. **Reframe.** Ba thao tác: question the objective (mục tiêu này của ai, và nếu sai thì sao), positive exceptions (ai đã thành công và khác ở điểm nào), what's missing (khung này bỏ ngoài điều gì). Reframing không tìm ra vấn đề thật, nó cho xem có vấn đề tốt hơn hay không. Chỉ reframe nhánh mạnh nhất, và ghi số insight bên cạnh: một nguồn đủ để sinh reframe, chưa đủ để đặt cược.
-5. **Chấm và chọn.** Bốn yếu tố: sizing (quy mô), importance (quan trọng thế nào với mục tiêu kinh doanh), company fit, market position. Chưa có cột effort, vì effort tính khi đã có cách làm. Khi làm riêng chấm bằng bốn yếu tố; khi trình bày dùng impact và effort. Thứ tự vẫn theo severity, context và reach. Ghi opportunity bị loại kèm lý do: có lý do thì xem lại được khi evidence đổi.
+1. **Chọn gốc.** Gốc là outcome (hành vi team muốn thấy, lấy từ mục tiêu business, ví dụ "nhiều khách mới đặt lại sau đơn đầu tiên") hoặc problem statement khi chưa có outcome rõ, ví dụ "khách mới không biết khung giờ giao đã chốt cho đến khi quá muộn". Metric ("tăng tần suất đặt đơn 15%") hay câu không kiểm chứng được ("cải thiện trải nghiệm giao hàng") không làm gốc được. Kiểm tra: nếu gốc xảy ra, con số kinh doanh có nhích không? Nếu không, ghi vào map.
+2. **Liệt kê opportunity** từ phía người dùng theo mẫu "[Người dùng] gặp khó khi [tình huống] vì [lý do]". Mong muốn của business cũng tính nếu cả team cam kết, chưa có số liệu thì ghi assumption. Câu có động từ làm ra một thứ (thêm, xây, làm lại) là giải pháp, hãy viết lại thành nhu cầu. Kể được ba cách khác nhau để thoả một dòng thì dòng đó là user need.
+3. **Dựng cây.** Gom thành nhánh lớn và nhánh nhỏ. Dòng không nối được lên gốc thì nằm sai chỗ hoặc gốc chưa đủ rộng, hãy ghi lại thay vì bỏ.
+4. **Reframe** nhánh mạnh nhất bằng ba câu hỏi: question the objective (mục tiêu này của ai, nếu sai thì sao), positive exceptions (ai đã thành công và khác ở đâu), what's missing (khung này bỏ ngoài điều gì). Ghi số insight bên cạnh, vì một nguồn đủ để sinh reframe nhưng chưa đủ để đặt cược.
+5. **Chấm và chọn** theo bốn yếu tố: sizing, importance, company fit, market position. Chưa chấm effort khi chưa có cách làm. Lúc trình bày dùng impact và effort. Thứ tự vẫn theo severity, context và reach. Opportunity bị loại thì ghi kèm lý do để xem lại khi evidence đổi.
 
 ### 5.1 cách dùng AI 5: Bắt câu dạng giải pháp
 
-Đưa AI danh sách opportunity nháp của team và các insight. Nhờ nó gắn nhãn từng dòng là nhu cầu hoặc tính năng, viết lại dòng tính năng thành user need theo mẫu "[Người dùng] gặp khó khi [tình huống] vì [lý do]" (không nhắc giải pháp), và nêu insight ID hoặc `assumption`. Trên bộ mẫu, AI gắn nhãn đúng cả năm dòng ("thêm nút hủy nổi bật", "gửi thông báo đẩy khi trễ" và "làm lại màn hình chọn giờ" là tính năng), ghi `assumption` cho dòng thông báo trễ vì không insight nào nói khách thiếu thông báo, và tự nhận ra một bản viết lại trùng với một need đã có. Bạn kiểm tra bản viết lại có đổi nghĩa không.
+Đưa AI danh sách opportunity nháp và các insight, nhờ nó gắn nhãn nhu cầu hoặc tính năng, viết lại dòng tính năng thành user need theo mẫu trên, và nêu insight ID hoặc `assumption`. Trên bộ mẫu, AI gắn nhãn đúng cả năm dòng và ghi `assumption` cho dòng thông báo trễ vì không insight nào nói khách thiếu thông báo. Bạn kiểm tra bản viết lại có đổi nghĩa không.
 
-**Mức cơ sở: có nguyên lý đỡ (practitioner).** Opportunity solution tree của Teresa Torres tách opportunity (user need) khỏi solution ([Product Talk](https://www.producttalk.org/glossary-discovery-opportunity-solution-tree/)). Mình chỉ đọc nguồn thứ cấp, chưa đọc sách gốc. Việc nhờ AI bắt câu dạng giải pháp là cách làm của khoá.
+**Mức cơ sở: có nguyên lý đỡ (practitioner).** Opportunity solution tree của Teresa Torres tách opportunity khỏi solution ([Product Talk](https://www.producttalk.org/glossary-discovery-opportunity-solution-tree/), nguồn thứ cấp, chưa đọc sách gốc). Nhờ AI bắt câu dạng giải pháp là cách làm của khoá.
 
 ### 5.2 cách dùng AI 6: Thử ba giải pháp
 
-Với một user need, nhờ AI đề xuất ba giải pháp khác nhau về bản chất, nêu assumption mới mà mỗi giải pháp thêm vào, rồi trả lời: need còn đúng nếu bỏ cả ba không? Trên bộ mẫu, AI đưa ba giải pháp thật sự khác nhau (nhãn "khung giờ cuối" lúc chọn, cho đổi giờ sau khi đặt, nhắc và theo dõi sát giờ giao), mỗi giải pháp kèm hai ba assumption mới, và kết luận need vẫn đúng. Nó còn nói cách diễn đạt need hiện tại đã ngầm gợi giải pháp 1. Đây là phép thử need có đứng độc lập không, không phải bước chọn giải pháp: ba giải pháp suy ra từ một insight, chưa có dữ liệu để xếp hạng. Nhờ thêm "các hướng khác nhau về bản chất" vì AI có xu hướng đưa ý giống nhau.
+Với một user need, nhờ AI đề xuất ba giải pháp khác nhau về bản chất, nêu assumption mà mỗi giải pháp thêm vào, rồi trả lời: bỏ cả ba thì need còn đúng không? Trên bộ mẫu, AI đưa ba giải pháp thật sự khác nhau, kết luận need vẫn đúng, và chỉ ra rằng cách viết need đang ngầm gợi giải pháp đầu tiên. Đây là phép thử need có đứng độc lập không, chưa phải bước chọn giải pháp.
 
-**Mức cơ sở: có nguyên lý đỡ, ở phần cảnh báo.** Một nghiên cứu 36 người thấy ý tưởng do AI gợi ý giống nhau hơn giữa các người dùng ([Anderson và cộng sự, 2024](https://arxiv.org/html/2402.01536v2)). Phép thử "bỏ giải pháp thì need còn đúng không" là cách làm của khoá, dựa trên test ba giải pháp có sẵn ở mục này.
+**Mức cơ sở: có nguyên lý đỡ, ở phần cảnh báo.** Một nghiên cứu 36 người thấy ý tưởng do AI gợi ý giống nhau hơn giữa các người dùng ([Anderson và cộng sự, 2024](https://arxiv.org/html/2402.01536v2)). Phép thử "bỏ giải pháp thì need còn đúng không" là cách làm của khoá.
 
 ### 5.3 Design challenge
 
@@ -457,22 +434,15 @@ Phần nào không tìm lại được trong persona, cây hoặc scope thì nhi
 
 **Bốn câu kiểm tra:** challenge có quá rộng không, quá hẹp không, giấu giải pháp không, thiếu measure không? "Thêm popup nhắc khung giờ giao" là giải pháp vì nó nói làm gì. Challenge giữ nhu cầu, ràng buộc và cách đo, còn cách giải để mở cho Lesson 4.
 
-**Problem brief.** Đầu ra là một problem brief, gồm outcome, design challenge, opportunity đã xếp hạng và trạng thái đồng ý. Mỗi challenge có ID (`DC-1`) và ghi nó phục vụ opportunity nào. Brief có hai dạng cùng nội dung: file `problem-brief.md` và trang `problem-brief.html` trong hub, trang này có thêm chỗ cho hypothesis, success metric và principle check để hoàn thiện ở các buổi sau. Template hub chưa có chỗ riêng cho design challenge, nên bạn ghi ngay dưới outcome. Xem [problem brief mẫu](../../../assets/starter-files/course-case/problem-brief-example.md) (chương trình soạn, chưa review) và [method card Set design challenges](../../../assets/method-cards/02-define/05-set-design-challenges.md). Giữ bản nháp của AI tách khỏi bản đã thống nhất, vì một brief bóng bẩy mà chưa ai đồng ý thì chưa dùng được.
+**Problem brief** gồm outcome, design challenge, opportunity đã xếp hạng và trạng thái đồng ý. Mỗi challenge có ID (`DC-1`) và ghi opportunity nó phục vụ. Brief có hai dạng cùng nội dung: `problem-brief.md` và trang `problem-brief.html` trong hub, trang này có thêm chỗ cho hypothesis, success metric và principle check ở các buổi sau. Template hub chưa có chỗ cho design challenge, nên bạn ghi ngay dưới outcome. Xem [problem brief mẫu](../../../assets/starter-files/course-case/problem-brief-example.md) (chương trình soạn, chưa review) và [method card Set design challenges](../../../assets/method-cards/02-define/05-set-design-challenges.md). Giữ bản nháp của AI tách khỏi bản đã thống nhất.
 
-**Mức cơ sở: chưa có cơ sở.** Chưa tìm thấy nguồn ngoài đo việc AI soạn design challenge, và cách làm này chưa thử với lớp thật. Teresa Torres khuyên chọn một opportunity mục tiêu trước khi nghĩ ý tưởng (chương trình đọc nguồn thứ cấp), còn IxDF mô tả đầu ra của Define là một problem statement rõ ràng (chương trình mới đọc đoạn trích).
+**Mức cơ sở: chưa có cơ sở.** Chưa tìm thấy nguồn đo việc AI soạn design challenge, và cách làm này chưa thử với lớp thật.
 
 ---
 
 ## 6. Four questions about AI in research
 
-Bốn câu hỏi còn lại nảy ra khi dùng AI cho research. Năm câu đầu của danh sách chín câu (được đưa dữ liệu vào AI không, làm sao biết không bịa nguồn, còn phải đọc research không, insight còn của người làm không, AI có làm phẳng khách hàng không) đã được trả lời ở Lesson 2.
-
-| # | Câu hỏi | Trả lời ngắn |
-|---|---|---|
-| 1 | Đưa gì cho lead? | Một trang: quyết định, insight, evidence (bao nhiêu người, bao nhiêu note ID), điều dữ liệu không nói, ý kiến trái chiều giữ lại, việc đã kiểm tra |
-| 2 | Tiết kiệm bao nhiêu thời gian? | Bước phân tích theme giảm rất mạnh trong một nghiên cứu (khoảng 20 phút so với 567 phút) nhưng trên 40 tin nhắn SMS, mô hình đời 2024; cả quy trình gồm kiểm tra chưa ai đo |
-| 3 | Khi nào không dùng AI? | Dữ liệu chưa được phép đưa vào; mẫu nhỏ đọc hết được; nhóm dễ tổn thương; theme trừu tượng; quyết định lớn chỉ có bản AI chưa kiểm tra |
-| 4 | Dùng công cụ nào? | Không có so sánh độc lập về độ chính xác; chọn theo tiêu chí: dữ liệu, truy được nguồn, nói được unknown, công ty cho phép, xuất được dữ liệu |
+Bốn câu hỏi còn lại khi dùng AI cho research: đưa gì cho lead, tiết kiệm bao nhiêu thời gian, khi nào không dùng AI, và dùng công cụ nào.
 
 ### 6.1 What goes in front of the lead
 
@@ -486,13 +456,13 @@ Một trang gồm:
 6. AI đã làm gì, bạn đã kiểm tra gì, và số lỗi đã đếm.
 7. Việc tiếp theo đề xuất.
 
-Hướng dẫn thực hành khuyên nêu method và cỡ mẫu từ đầu, tập trung 3 đến 5 insight, dùng lời trích nguyên văn khi cần và không ngụ ý chắc chắn thống kê. Mục này là đề xuất của chương trình, chưa có nguồn cho thấy lead muốn đọc nó.
+Hướng dẫn thực hành khuyên nêu method và cỡ mẫu từ đầu, tập trung 3 đến 5 insight và không ngụ ý chắc chắn thống kê. Danh sách này là đề xuất của chương trình, chưa có nguồn cho thấy lead muốn đọc nó.
 
 ### 6.2 How much time does it save
 
-Một nghiên cứu năm 2024 trên tạp chí JMIR AI so hai công cụ AI chat với người trên 40 tin nhắn SMS: khoảng 20 phút so với khoảng 567 phút cho phân tích theme. Theme của AI khớp 71% (5 trên 7) theme của người ở cách quy nạp và 50 đến 58% ở cách diễn dịch, còn độ đồng thuận khi gắn code chỉ 36 đến 47%. Dữ liệu là tin nhắn ngắn, hai công cụ đời 2024, nên không suy trực tiếp sang bộ phỏng vấn dài hay mô hình hiện nay. Trong bảng task của chương trình, việc loại soạn nháp và kiểm tra tiết kiệm khoảng 25 đến 55% khi đã tính bước kiểm tra.
+Một nghiên cứu năm 2024 (JMIR AI, 40 tin nhắn SMS) đo phân tích theme mất khoảng 20 phút với AI so với khoảng 567 phút của người. Theme của AI khớp 71% (5 trên 7) theme của người ở cách quy nạp, 50 đến 58% ở cách diễn dịch, còn đồng thuận khi gắn code chỉ 36 đến 47%. Dữ liệu ngắn và mô hình đời 2024, nên đừng suy sang bộ phỏng vấn dài. Trong bảng task của chương trình, việc loại soạn nháp và kiểm tra tiết kiệm khoảng 25 đến 55% khi đã tính bước kiểm tra.
 
-**Suy luận.** Con số lớn là của một bước (phân tích theme), không phải cả quy trình; chưa có nguồn đo cả quy trình gồm kiểm tra cho designer. Nên bạn tự đo: bấm giờ từng bước trên cùng bộ insight và ghi chênh lệch với cách tự làm.
+Chưa có nguồn đo cả quy trình của designer (suy luận), nên bạn tự bấm giờ từng bước và so với cách làm tay.
 
 ### 6.3 When to leave AI out
 
@@ -510,7 +480,7 @@ Danh sách dưới đây là suy luận từ các nguồn, không có nguồn đ
 
 ### 6.4 Which tool
 
-Không tìm thấy đánh giá độc lập về độ chính xác so sánh các công cụ phân tích định tính; kết quả tìm được là so sánh tính năng hoặc bài của vendor. Vì vậy chương trình dùng nhãn "AI chat tool đã được công ty cho phép" và dạy chọn theo năm tiêu chí:
+Chưa có đánh giá độc lập so sánh độ chính xác giữa các công cụ phân tích định tính. Vì vậy khoá chọn "AI chat tool đã được công ty cho phép" theo năm tiêu chí:
 
 1. **Dữ liệu:** có huấn luyện trên dữ liệu không, tắt được không; lưu bao lâu; xoá có tới bản sao lưu; có hợp đồng xử lý dữ liệu; có chế độ chạy trên máy.
 2. **Truy được nguồn:** mỗi output dẫn về insight ID, note ID hoặc mốc thời gian, để kiểm tra từng dòng.
@@ -524,13 +494,13 @@ Không tìm thấy đánh giá độc lập về độ chính xác so sánh các
 
 ### 7.1 The data
 
-Project mẫu hư cấu: Delivery App, nhiều khách mới không đặt lại sau đơn đầu tiên, team tin giá là lý do chính, chưa có research nào (cùng project với Lesson 2). Bộ `insight-set.md` có chín insight (IN-01 đến IN-09): sáu từ phỏng vấn, một từ scope, hai là assumption. Mỗi insight kèm nguồn, note ID dẫn về folder `evidence/` (10 evidence note) và mức độ chắc chắn. Insight bằng tiếng Anh; persona, journey map và opportunity có thể viết bằng tiếng Việt, nhưng mọi insight ID dẫn vào phải có thật.
+Delivery App là project mẫu hư cấu (cùng project với Lesson 2): nhiều khách mới không đặt lại sau đơn đầu tiên, team tin giá là lý do chính và chưa có research. File `insight-set.md` có chín insight (IN-01 đến IN-09): sáu từ phỏng vấn, một từ scope, hai là assumption. Insight viết bằng tiếng Anh, persona, journey map và opportunity viết tiếng Việt cũng được, miễn mọi ID dẫn vào đều có thật.
 
-Bộ này là ví dụ xuyên suốt: persona khách mới ở đơn đầu tiên (mục 3), journey từ chọn khung giờ giao đến huỷ đơn (mục 4) và opportunity về khung giờ giao (mục 5). Có thêm một persona mẫu do AI sinh cho cùng project (`persona-ai-draft.md`), với sáu dòng: một số có insight làm căn cứ, một số không. Bạn thử tự phát hiện dòng nào không có căn cứ.
+Ví dụ xuyên suốt là persona khách mới ở đơn đầu tiên, journey từ chọn khung giờ giao đến huỷ đơn và opportunity về khung giờ giao. `persona-ai-draft.md` là persona do AI sinh với sáu dòng, bạn thử tìm dòng nào không có căn cứ.
 
 ### 7.2 Bộ evidence notes cho synthesis
 
-Bộ mẫu là 10 evidence note, `RET-01` đến `RET-10`, nằm trong folder `evidence/` của course case, chia thành hai file `I01.md` và `I02.md` theo buổi phỏng vấn. Chúng viết từ hai transcript phỏng vấn ngắn (`raw/I01.txt` và `raw/I02.txt`). Note bằng tiếng Anh; insight có thể viết bằng tiếng Việt, nhưng mọi note ID dẫn vào phải có thật và khớp với note gốc.
+10 note mẫu (`RET-01` đến `RET-10`) nằm trong `evidence/` của course case, viết từ `raw/I01.txt` và `raw/I02.txt`. Mọi note ID bạn dẫn phải có thật và khớp note gốc.
 
 Bộ này có sẵn các điểm để bạn tự phát hiện:
 
@@ -539,31 +509,27 @@ Bộ này có sẵn các điểm để bạn tự phát hiện:
 - Hai người đều lịch sự, nên bộ này thiếu tiếng nói gay gắt của review hay forum.
 - Chỉ có một loại nguồn (phỏng vấn), nên không insight nào có thể dựa trên nhiều loại nguồn.
 
-Ví dụ ghi nhận hypothesis về giá (1.7) lấy từ bộ này.
+Blind synthesis ở mục 1.1 chạy trên bộ này.
 
 ---
 
 ## Appendix. Package into agents
 
-Ngoài 90 phút của buổi học. Dùng khi một quy trình đã chạy ổn.
-
-Khi bạn hài lòng với một quy trình (ví dụ ba bước synthesis đã chạy ổn trên hai bộ evidence notes), bước cuối là package nó:
+Ngoài 90 phút của buổi học. Khi một quy trình đã chạy ít nhất hai lần trên hai input khác nhau, và phần bạn kiểm tra đã được ghi rõ, bạn có thể package nó:
 
 1. Viết quy trình thành skill: ai làm (bạn hay AI), input, output, check nào phải qua.
 2. Biến skill thành một agent: một bộ instruction dùng lại được, gắn với bộ principles làm chuẩn.
 3. Đóng góp agent và file output vào Knowledge Hub của project, cùng insight đã kiểm tra, để buổi sau dùng lại.
 
-Điều kiện để package: quy trình đã chạy ít nhất hai lần trên hai input khác nhau và phần bạn kiểm tra đã được ghi rõ. Package sớm quá sẽ package cả lỗi. Agent không thay bước Challenge và bước kiểm tra insight: những bước đó vẫn do bạn làm.
+Package sớm quá thì package cả lỗi. Agent không thay bước Challenge và bước kiểm tra insight.
 
-**AI chạy xuyên cả bốn bước.** Insight là input đã kiểm tra, có ID; từ đây mỗi output của AI là một file markdown, mỗi dòng mang insight ID. Persona: AI gom theme và soạn dòng, bạn đối chiếu từng dòng với insight ID. Journey map: AI đề xuất bước còn thiếu và điền ô từ insight, bạn ghi assumption ở ô không có insight. Opportunity: AI viết lại sticky thành user need, bạn chạy test ba giải pháp rồi chọn. Tag trong hub lấy từ một danh sách cố định, nếu không tag chồng chéo làm hỏng bộ lọc; bạn có thể bắt đầu từ `tags.md` của evidence notes.
+**AI chạy xuyên cả bốn bước** (synthesis, persona, journey map, opportunity). Mỗi output là một file markdown, mỗi dòng mang insight ID, còn bạn đối chiếu, ghi assumption và chọn. Tag trong hub lấy từ một danh sách cố định như `tags.md` để bộ lọc không hỏng.
 
 ---
 
 ## Giới hạn của bài học
 
-- Evidence về AI gắn code và tổng hợp đến từ nghiên cứu nhỏ ở các lĩnh vực khác (tin nhắn SMS, sức khoẻ, sinh viên khuyết tật, review sản phẩm). Áp vào phỏng vấn UX bằng tiếng Việt là suy luận, và chưa có số đo cho tiếng Việt (giọng vùng miền, từ tiếng Anh chen vào).
-- Chưa tìm thấy nguồn đo việc AI soạn design challenge, và bước này chưa thử với lớp thật.
-- Không có nghiên cứu đo độ chính xác của journey map và opportunity do AI soạn; phần này dựa trên suy luận và quy trình. Con số tiết kiệm thời gian nổi bật nhất đến từ một nghiên cứu trên 40 tin nhắn SMS với mô hình đời 2024.
-- Cách coi ba khái niệm là ba output từ insight, ba bước synthesis và năm điều cần soi do chương trình tự thiết kế, chưa thử với lớp thật.
-- Bộ insight, bộ evidence notes và persona mẫu của Delivery App là dữ liệu hư cấu do chương trình soạn, không đại diện cho dữ liệu thật hay phỏng vấn bằng tiếng Việt.
-- Một số nguồn mới được đọc qua kết quả tìm kiếm, chưa mở bản gốc.
+- Evidence về AI đến từ nghiên cứu nhỏ ở lĩnh vực khác, nhiều nguồn mới đọc tóm tắt. Áp vào phỏng vấn UX tiếng Việt là suy luận, chưa có số đo.
+- Chưa có nghiên cứu đo journey map, opportunity và design challenge do AI soạn.
+- Quy trình của buổi do chương trình thiết kế, chưa thử với lớp thật.
+- Dữ liệu Delivery App là hư cấu.
