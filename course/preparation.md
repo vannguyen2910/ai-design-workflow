@@ -28,7 +28,7 @@ Bạn hãy dành khoảng 30 phút để đọc và làm theo checklist để đ
 <a class="prep-link-card" href="https://us06web.zoom.us/j/86858277138"><span class="prep-link-card__icon">🔗</span><span class="prep-link-card__body"><strong>Vào lớp học qua Zoom tại đây</strong><span>Meeting ID: 868 5827 7138</span></span><span class="prep-link-card__arrow">→</span></a>
 
 - Hai buổi theory của tuần 3 và tuần 4 (24/12 và 31/12) dời sang **thứ 4 (23/12 và 30/12)** để các bạn nghỉ lễ, vẫn giữ giờ 19h30.
-- Team sẽ gửi **🗓️ calendar invite**, bạn hãy bấm **“YES”** trên invite để được nhắc đi học nhé.
+- Team sẽ gửi **🗓️ calendar invite** (2 cái cho 2 buổi học), bạn hãy bấm **“YES”** trên invite để được nhắc đi học nhé.
 - Mỗi tuần, đề practice sẽ được giao vào thứ 5. Bạn cần làm bài ở nhà và nộp bản nháp trước buổi học chủ nhật. Buổi chủ nhật cả lớp sẽ sửa bài, thảo luận và feedback chéo.
 - Toàn bộ nội dung các buổi đều có ghi hình. Bạn có thể xem lại video trên trang Batch 1.
 
