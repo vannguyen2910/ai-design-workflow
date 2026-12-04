@@ -54,8 +54,7 @@ starlight-toc a[aria-current='true'], mobile-starlight-toc a[aria-current='true'
 
 /* a slide deck shown in a page (home), and the button that opens a deck */
 .hub-slides { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--radius-card); box-shadow: var(--shadow-panel); background: var(--canvas); }
-.hub-deck a, .hub-deck button { display: inline-block; border: 0; font: inherit; cursor: pointer; padding: 10px 16px; border-radius: var(--radius-control); background: var(--primary-bg); color: var(--primary-text); font-weight: var(--w-strong); text-decoration: none; }
-.hub-deck a[hidden] { display: none; }
+.hub-deck a { display: inline-block; padding: 10px 16px; border-radius: var(--radius-control); background: var(--primary-bg); color: var(--primary-text); font-weight: var(--w-strong); text-decoration: none; }
 
 /* pinned callout (📌): plain bordered box for key facts, e.g. start date on the preparation page */
 .callout-pin { border-radius: var(--radius-card); padding: 16px; background: var(--accent-soft); box-shadow: inset 0 0 0 1.5px var(--accent); }
