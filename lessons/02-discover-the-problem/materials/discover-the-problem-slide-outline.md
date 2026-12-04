@@ -2,7 +2,7 @@
 title: "Discover the Problem"
 lesson_file: "discover-the-problem-lesson.md"
 level: ""
-slide_count: 74
+slide_count: 82
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/5imC8V6rhuh6XrztMw32F6"
@@ -80,21 +80,23 @@ last_synced: 2026-11-29
 ---
 
 ### MILESTONE · Activity
-- Title: Vấn đề hay giải pháp?
+- Title: AI biết gì về sản phẩm?
 - On-slide:
-  - Sub: Brief gần nhất bạn nhận nêu vấn đề hay nêu giải pháp?
+  - Sub: Nếu hôm nay bạn nhờ AI giúp một việc cho sản phẩm, AI cần biết những gì trước?
+- Kiểu thảo luận: Câu hỏi mở
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Brief gần nhất chúng ta nhận nêu vấn đề hay nêu giải pháp?
-  - Chúng ta có thể phân loại nhanh như sau:
-    - Brief nêu vấn đề khi nó nói điều cần giải quyết, ví dụ “khách mới không đặt lại sau đơn đầu tiên”.
-    - Brief nêu giải pháp khi nó nói thứ cần làm, ví dụ “thêm bước onboarding” hay “làm lại màn hình thanh toán”.
-  - Nếu ai còn phân vân, chúng ta hỏi: brief này đang nói “cần giải quyết điều gì”, hay đang nói “cần làm cái gì”?
-  - Chúng ta giữ lại bảng này để quay lại xem khi gom các tài liệu có sẵn.
-  - Bài tập buổi 1 gồm case folder và product-and-users. Bạn nào chưa làm xong thì dùng case mẫu.
-  - Bảng hai cột vừa rồi cho thấy brief thường đến với chúng ta dưới dạng một thứ cần làm. Vì vậy chúng ta vào phần một, cho AI những gì team đã biết, trước khi đi hỏi người thật.
-- 🎨 Visual hint: Nền tím; line-art trắng hai người đang trò chuyện (một bong bóng có tia sáng, một bong bóng có đường rối) phía trên tiêu đề, một câu căn giữa bên dưới.
+  - Nếu hôm nay bạn nhờ AI giúp một việc cho sản phẩm, AI cần biết những gì trước? Designer hay product đều trả lời được. Bạn gõ vào chat hoặc bật mic.
+  - Câu trả lời hay gặp:
+    - Sản phẩm làm gì, cho ai.
+    - Business đang muốn gì, đo bằng số nào.
+    - Ràng buộc: kỹ thuật, pháp lý, hạn chót.
+    - Những gì team đã biết về người dùng.
+    - Design system và những quyết định đã chốt.
+  - Hỏi tiếp: những thứ đó đang nằm ở đâu? Trong tài liệu, trong chat, hay trong đầu một người?
+  - Chúng ta giữ danh sách này để so lại khi gom tài liệu. Giờ vào phần một: cho AI những gì team đã biết, trước khi đi hỏi người thật.
+- 🎨 Visual hint: Nền tím như slide Activity; line-art trắng hai người đang trò chuyện, hai bong bóng có ký hiệu theo nội dung; tiêu đề lớn và một câu căn giữa.
 
 ---
 
@@ -257,6 +259,27 @@ last_synced: 2026-11-29
 
   > Project hiện tại của chúng ta đã có gì trong library, và phần nào còn là “chưa có nguồn”?
 - 🎨 Visual hint: PROCESS. Ba bước nối nhau bằng mũi tên ngang (số tím, tiêu đề đậm, một câu); một thanh nền vàng bên dưới cho câu chốt.
+
+---
+
+### MILESTONE · Discussion: Ai quyết định
+- Title: Ai quyết định?
+- On-slide:
+  - Sub: Ở công ty bạn, khi hai người chọn hai hướng khác nhau, ai quyết định và dựa vào đâu?
+- Kiểu thảo luận: So với thực tế
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Trước khi sang phần Principles, chúng ta nghe vài bạn kể.
+  - Ở công ty bạn, khi hai người chọn hai hướng khác nhau, ai quyết định và dựa vào đâu? Designer, PM hay dev đều có chuyện để kể. Bạn nào muốn nói thì bật mic hoặc gõ vào chat.
+  - Câu trả lời hay gặp:
+    - Người có chức cao nhất quyết.
+    - Ai thuyết phục hơn thì thắng.
+    - Xem data, hoặc chạy A/B test.
+    - Không ai quyết, chuyện cứ kéo dài.
+  - Nếu lớp còn hứng, hỏi tiếp: lần đó, nếu team có sẵn một câu chuẩn mà ai cũng đã đồng ý, chuyện có xong nhanh hơn không?
+  - Câu chuẩn đó chính là principle. Con người còn cần nó để chọn, thì AI càng cần, vì AI không biết team ưu tiên điều gì. Đó là phần tiếp theo: Principles cho AI.
+- 🎨 Visual hint: Nền tím như slide Activity; line-art trắng hai người đang trò chuyện, hai bong bóng có ký hiệu theo nội dung; tiêu đề lớn và một câu căn giữa.
 
 ---
 
@@ -441,6 +464,27 @@ last_synced: 2026-11-29
 
 ---
 
+### IMAGE · Principles as markdown files
+- Kicker: Ví dụ
+- Title: Principles lưu thành *file markdown*
+- On-slide:
+  - Trái: ảnh file business-principles.md (`../assets/example-principles-business.png`)
+  - Phải: ảnh file service-principles.md (`../assets/example-principles-service.png`)
+- Ví dụ: có (hình)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là hai file principles của dự án mẫu Travel Buddy, mỗi file là một file markdown trong folder standards.
+  - Bên trái là business principles, quyết định sản phẩm làm gì, thu tiền cho cái gì và từ chối cái gì. Bên phải là service principles, nói về những gì sản phẩm hứa với người đi du lịch và người địa phương.
+  - Chúng ta chú ý ba điểm:
+    - Mỗi principle đi kèm một câu hỏi có hoặc không, nên AI và chúng ta kiểm tra được.
+    - Bảng có thứ tự. Phần hướng dẫn trong file ghi: khi hai principle va nhau, cái nằm trên thắng, trừ khi product owner quyết khác.
+    - Hai file này còn là bản nháp đề xuất, product owner chưa đồng ý.
+
+  > Principle nào của sản phẩm chúng ta viết được thành câu hỏi có hoặc không?
+- 🎨 Visual hint: IMAGE. Hai ảnh chụp đặt cạnh nhau, tên file ở trên; mỗi click hiện một ảnh.
+
+---
+
 ### NUMBERED · What AI does with principles
 - Kicker: AI giúp được
 - Title: AI làm được gì với *bộ principles*
@@ -485,6 +529,25 @@ last_synced: 2026-11-29
 
   > Bộ principles của chúng ta nên là rules luôn được nạp, hay là skill chỉ nạp khi cần đối chiếu?
 - 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
+
+### IMAGE · Rules file and skill example
+- Kicker: Ví dụ
+- Title: Rules file và skill *trông thế nào*
+- On-slide:
+  - Trái, Rules file: CLAUDE.md (`../../01-design-process-with-ai/assets/example-claude-md.webp`)
+  - Phải, Skill: một folder có SKILL.md (`../../01-design-process-with-ai/assets/example-skill-md.webp`)
+- Trạng thái: đang ẩn trên deck
+- Ví dụ: có (hình)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước nói principles.md được đóng gói thành rules file và skill. Slide này cho thấy hai thứ đó ngoài thực tế.
+  - Bên trái là một file CLAUDE.md, đặt ở gốc folder. Đây là loại điều luôn đúng, ví dụ sửa lesson thì phải kiểm tra slide outline. Công cụ AI load file này ở đầu mỗi session.
+  - Bên phải là skill competitor-research. Mỗi skill là một folder có file SKILL.md, đầu file ghi name và description, bên dưới là các bước làm. Tên và mô tả luôn có sẵn, còn nội dung đầy đủ chỉ load khi cần đến.
+
+  > Điều nào trong principles của chúng ta nên nằm trong rules file, và việc nào nên thành skill?
+- 🎨 Visual hint: IMAGE. Hai ảnh chụp đặt cạnh nhau, tên loại ở trên; mỗi click hiện một ảnh.
+
+---
 
 ### MILESTONE · Quick check
 - Title: Quick check
@@ -950,6 +1013,47 @@ last_synced: 2026-11-29
 
 ---
 
+### IMAGE · Assumptions as a file
+- Kicker: Ví dụ
+- Title: Assumptions *thành file*
+- On-slide:
+  - Trái: Mỗi dòng viết theo mẫu “We believe that…”; Chấm Importance và Evidence cho từng assumption; Ghi nguồn của evidence, chưa có thì ghi “None”
+  - Phải: ảnh file assumptions-map.md của Travel Buddy, bốn dòng đầu (`../assets/example-assumptions.png`)
+- Ví dụ: có (hình)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide này cho thấy bảng assumption của dự án mẫu Travel Buddy, lưu thành file assumptions-map.md.
+  - Mỗi dòng là một điều team đang tin, viết theo mẫu “We believe that”, kèm loại assumption như desirability hoặc viability.
+  - Hai cột Importance và Evidence là điểm chấm. Cột cuối ghi evidence lấy từ đâu.
+  - Ví dụ dòng 1, người địa phương sẵn sàng làm hướng dẫn viên: Importance 5, Evidence 1, nguồn ghi “None” vì chưa phỏng vấn người địa phương nào. Quan trọng cao mà evidence thấp thì đây là chỗ cần kiểm chứng trước.
+  - Dòng 2 có người nói sẽ chuyển sang dùng một app, nhưng chưa có gì cho thấy ai đã làm thật, nên Evidence chỉ là 2.
+
+  > Assumption nào của chúng ta đang phải ghi “None” ở cột nguồn?
+- 🎨 Visual hint: IMAGE. Ba ý bên trái hiện theo click; ảnh bảng bên phải.
+
+---
+
+### MILESTONE · Discussion: Cho AI đóng vai người dùng
+- Title: Cho AI đóng vai người dùng?
+- On-slide:
+  - Sub: Có người nói: “Có AI rồi, cho AI đóng vai người dùng là đủ, khỏi phỏng vấn.” Bạn đồng ý hay không?
+- Kiểu thảo luận: Phản biện
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta đã có danh sách assumption quan trọng mà evidence còn ít. Trước khi bàn cách kiểm chứng, nghe thử một ý kiến.
+  - Có người nói: “Có AI rồi, cho AI đóng vai người dùng là đủ, khỏi phỏng vấn.” Bạn đồng ý thì gõ A, không đồng ý thì gõ B. Rồi mời mỗi bên một bạn nói lý do.
+  - Bên đồng ý hay nói:
+    - Nhanh, rẻ, không phải hẹn ai.
+    - Dùng để chạy thử câu hỏi thì được.
+  - Bên không đồng ý hay nói:
+    - AI trả lời nghe rất hợp lý, nhưng đó là câu trả lời trung bình, không phải chuyện của một người thật.
+    - Assumption đang thiếu evidence. AI đoán thì vẫn là đoán.
+  - Hai bên đều có ý đúng. AI giúp chuẩn bị và chạy thử câu hỏi, còn evidence phải đến từ người thật, giống slide “Đừng để AI trả lời thay stakeholder”. Slide tiếp theo cho thấy đi từ assumption đến câu hỏi phỏng vấn thế nào.
+- 🎨 Visual hint: Nền tím như slide Activity; line-art trắng hai người đang trò chuyện, hai bong bóng có ký hiệu theo nội dung; tiêu đề lớn và một câu căn giữa.
+
+---
+
 ### DIAGRAM · From assumption to interview guide
 - Kicker: Khung làm việc
 - Title: Từ assumption đến *interview guide*
@@ -1161,6 +1265,25 @@ last_synced: 2026-11-29
 
 ---
 
+### MILESTONE · Discussion: Đưa gì cho AI
+- Title: Đưa gì cho AI?
+- On-slide:
+  - Sub: Phỏng vấn user xong rồi, chúng ta sẽ đưa cho AI những gì?
+- Kiểu thảo luận: Câu hỏi mở
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Giả sử chúng ta đã phỏng vấn user xong.
+  - Phỏng vấn user xong rồi, chúng ta sẽ đưa cho AI những gì? Bạn gõ vào chat hoặc bật mic.
+  - Câu trả lời hay gặp:
+    - Recording hoặc transcript.
+    - Ghi chú trong buổi phỏng vấn.
+    - Research question và interview guide, để AI biết chúng ta đang tìm gì.
+  - Chúng ta xem buổi phỏng vấn cho ra những gì ở slide tiếp theo: recording và transcript.
+- 🎨 Visual hint: Nền tím như slide Activity; line-art trắng hai người đang trò chuyện, hai bong bóng có ký hiệu theo nội dung; tiêu đề lớn và một câu căn giữa.
+
+---
+
 ### DIAGRAM · Recording and transcript
 - Kicker: Outcome
 - Title: Recording và *transcript*
@@ -1188,6 +1311,24 @@ last_synced: 2026-11-29
   > Cuộc họp nào trong tuần này của chúng ta đang không được ghi lại, dù chứa một quyết định?
 - 🎨 Visual hint: SCHEMATIC. Ba dải ngang, mỗi dải có hình line-art nhỏ (loa, bàn họp, hai bong bóng thoại) và nhãn mức Cao, Giữa, Thấp; hiện từng dải theo click.
 - Nguồn: hướng dẫn của người làm nghề (Product Talk, 18F, Harvard user research guide), blog của hãng bán công cụ phiên âm (Rev, GoTranscript, Granola, Tana) và ghi chú của hãng luật (Littler, Proskauer, Bloomberg Law). Chưa có nghiên cứu chính thức; ý truyền vision, mission từ cấp cao xuống là suy luận của khoá `[to confirm]`
+
+---
+
+### IMAGE · Recording and transcript example
+- Kicker: Ví dụ
+- Title: Recording và *transcript* trông thế nào
+- On-slide:
+  - Trái, Recording: file audio và video (`../assets/example-recording-folder.png`, đã che tên học viên)
+  - Phải, Transcript: file markdown có ngày và nguồn (`../assets/example-transcript.png`, đã ẩn danh)
+- Ví dụ: có (hình)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là ví dụ thật từ các buổi mentoring, đã che tên học viên.
+  - Bên trái là thứ chúng ta có ngay sau buổi: một folder gồm file audio và file video.
+  - Bên phải là transcript đã lưu thành file markdown. Đầu file ghi tiêu đề, buổi, ngày và nguồn. Phần ghi chú nói rõ chữ nào máy nghe nhầm và nhãn người nói đã được gộp lại thế nào. Các buổi nằm chung một folder transcripts, đặt tên theo số buổi và ngày.
+
+  > Transcript của chúng ta đang nằm ở đâu, và sáu tháng sau có tìm lại được không?
+- 🎨 Visual hint: IMAGE. Ảnh folder ghi hình bên trái, ảnh transcript lớn hơn bên phải; mỗi click hiện một ảnh.
 
 ---
 
@@ -1314,6 +1455,26 @@ last_synced: 2026-11-29
 
 ---
 
+### IMAGE · Transcript before and after cleaning
+- Kicker: Ví dụ
+- Title: Transcript trước và sau *khi làm sạch*
+- On-slide:
+  - Trái, Trước: đã ẩn danh, chưa làm sạch. Lượt 01 đến 04 của `assets/starter-files/course-case/transcript-before-clean/I01-before-clean.txt`, timestamp và chữ đệm gạch ngang
+  - Phải, Sau: bản sạch có số lượt. Lượt 01 đến 04 của `assets/starter-files/course-case/raw/I01.txt`
+  - Cuối slide: Dữ liệu mẫu hư cấu. Chỉ timestamp và chữ đệm được bỏ, lời người nói giữ nguyên.
+- Ví dụ: có (trên slide)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước nói AI được đổi gì và không được đổi gì. Slide này cho thấy đúng bốn lượt đầu của một buổi phỏng vấn, trước và sau khi làm sạch. Đây là dữ liệu mẫu hư cấu của khoá, về app giao đồ ăn.
+  - Bên trái là bản đã ẩn danh trên máy, xuất từ công cụ phiên âm. Mỗi lượt còn timestamp và chữ đệm, người tham gia đã mang tên P1.
+  - Bên phải là bản sạch. Timestamp được thay bằng số lượt, chữ đệm Um và Uh đã bỏ, chữ đứng sau được viết hoa lại. Mọi chữ còn lại giữ nguyên.
+  - Số lượt là thứ chúng ta dùng ở Lesson 3 để chỉ đúng chỗ một quote được lấy ra.
+
+  > So hai bên, có chữ nào bị đổi ngoài chữ đệm không?
+- 🎨 Visual hint: SPLIT. Hai khung chữ mono đặt cạnh nhau; mỗi click hiện một khung, click cuối hiện dòng chốt.
+
+---
+
 ### SPLIT · Prompt to clean a transcript
 - Kicker: Ingest data
 - Title: Prompt để làm sạch transcript
@@ -1347,6 +1508,7 @@ last_synced: 2026-11-29
   - Chương trình báo gì? Lượt 02 Đạt; Lượt 04 Đạt; Lượt 08 Không đạt: chữ bị đổi; Lượt 11 Không đạt: còn tên Lan
   - Chứng minh: AI không đổi chữ nào ngoài chữ đệm đã khai báo; không còn tên trong danh sách
   - Chưa chứng minh: đã hết thông tin định danh gián tiếp; bản phiên âm khớp recording
+- Trạng thái: đã xoá trên deck, giữ lại ở đây để tham khảo
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -1365,6 +1527,26 @@ last_synced: 2026-11-29
 
 ---
 
+
+### IMAGE · Check program output
+- Kicker: Ingest data
+- Title: Chương trình *kiểm tra*
+- On-slide:
+  - Trái, Bản sạch đúng: kết quả chạy `learning/tooling/hub_quote_check/check_clean.py` trên mẫu I01, lượt 01 đến 06 và dòng gộp 07 đến 16, đều OK
+  - Phải, Sau khi cố ý sửa một câu ở lượt 04: lượt 04 báo `NOT OK turn 04: words differ at word 15: draft 'did not think', clean 'didn't think about'`
+  - Cuối slide: Câu đã sửa để thử: “I did not think about whether I would be at my desk.” thành “I didn’t think about being at my desk.”
+- Ví dụ: có (trên slide)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Làm sạch xong, chúng ta cho một chương trình so từng lượt của bản sạch với bản đã ẩn danh. Slide này cho thấy kết quả thật khi chạy trên buổi phỏng vấn mẫu I01, dữ liệu hư cấu của khoá.
+  - Bên trái là bản sạch đúng: cả 16 lượt đều OK.
+  - Bên phải là cùng bản đó sau khi chúng ta cố ý sửa một câu ở lượt 04 cho gọn. Chương trình báo NOT OK, chỉ ra lượt nào, chữ thứ mấy và hai bên khác nhau ra sao. 15 lượt còn lại vẫn OK.
+  - Gặp một dòng NOT OK, chúng ta mở đúng lượt đó, so với bản đã ẩn danh rồi sửa. Cả 16 lượt OK cũng chưa chứng minh bản phiên âm khớp recording, nên chỗ nghi ngờ vẫn phải nghe lại.
+
+  > Một câu bị gọt như vậy, đọc bằng mắt chúng ta có nhận ra không?
+- 🎨 Visual hint: SPLIT. Hai khung chữ mono; dòng NOT OK tô purple; mỗi click hiện một khung, click cuối hiện câu đã sửa.
+
+---
 
 ## 7. Hub, Q&A, practice and close
 
