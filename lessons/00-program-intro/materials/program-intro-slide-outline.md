@@ -15,7 +15,7 @@ Ba mươi lăm slide, xếp đúng theo thứ tự trong deck; dòng `Slide:` gh
 Deck chia sáu phần, mỗi phần mở bằng một section page nền vàng:
 
 0. Trước khi bắt đầu: mentor, ground rules, logistics
-1. Nghề design đang đổi thế nào: số liệu, áp lực, ba hướng đi
+1. Nghề làm product đang đổi thế nào: số liệu, áp lực, ba hướng đi
 2. Chương trình giải quyết điều gì: hai câu hỏi, Mission và Vision
 3. Góc nhìn hiện tại về AI: năm theme và hallucination
 4. Chi tiết nội dung giáo trình
@@ -178,13 +178,13 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
 
 ---
 
-### SECTION DIVIDER · 01 Nghề design đang đổi thế nào
+### SECTION DIVIDER · 01 Nghề làm product đang đổi thế nào
 - Slide: `divider-01`
 - Num: 01
-- Title: How design work\n*is changing*
+- Title: How product work\n*is changing*
 - Sub: The numbers, the pressure and three paths
 - Speaker notes:
-  - Trước khi nói về khoá học, chúng ta xem design work đang thay đổi ra sao.
+  - Trước khi nói về khoá học, chúng ta xem product work đang thay đổi ra sao.
   - Có vài con số, một chỗ pressure cho người mới vào nghề, và ba paths để bạn cân nhắc.
 - 🎨 Visual hint: Section page nền vàng, số Syne lớn ở góc trên trái, tiêu đề hai dòng căn giữa.
 
@@ -245,7 +245,7 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
 ### NUMBERED · Three paths
 - Slide: `career-paths`
 - Kicker: Where to next
-- Title: Three paths\n*for designers*
+- Title: Three paths\n*in design*
 - On-slide:
   - 01
   - Strategic designer
@@ -420,13 +420,13 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
 - Kicker: Week 1
 - Title: Set Up Your\n*AI Workspace*
 - On-slide:
-  - The designer’s role when AI joins the process
+  - Your role when AI joins the process
   - How AI reads context, and why it can still get things wrong
   - Setting up a project so AI can work with you long term
   - Habits for using AI safely and responsibly with data
 - Speaker notes:
   - Tuần đầu là Set Up Your AI Workspace, dựng nền để những tuần sau AI làm việc cùng bạn được.
-  - Trước hết là the designer’s role. AI soạn bản nháp rất nhanh, còn quyết định và chịu trách nhiệm vẫn là bạn.
+  - Trước hết là your role. AI soạn bản nháp rất nhanh, còn quyết định và chịu trách nhiệm vẫn là bạn.
   - How AI reads context: AI chỉ biết những gì bạn đưa cho nó. Bạn sẽ gặp context, grounding và hallucination, hiểu ba cái này thì bớt tin ngay câu trả lời đầu tiên.
   - Muốn AI làm việc cùng bạn long term thì project phải gọn: project folder, file markdown, rules file, rồi tới skill, connector và agent. Hub là nơi giữ lại kiến thức.
   - Còn dùng AI safely với data, bạn tự viết data rules của mình, và chỉ publish qua GitHub khi dữ liệu được phép công khai.
@@ -497,13 +497,13 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
 - Title: AI\n*prototyping*
 - On-slide:
   - From drawing screens one by one to thinking in systems
-  - Hand your design decisions to AI clearly
+  - Hand your product decisions to AI clearly
   - Keep quality up when AI builds very fast
   - Use prototypes to start conversations and learn early
 - Speaker notes:
   - Week 5 là AI prototyping: chúng ta dựng prototype từ design system của bạn.
   - Dựng từng màn từ đầu thì màn sau lệch màn trước. Vì vậy cần thinking in systems, ở đây là Design Pattern, gồm token, component, shell và template.
-  - Hand your design decisions to AI: quyết định thiết kế được viết thành rules file, AI đọc trước khi dựng, khỏi phải đoán.
+  - Hand your product decisions to AI: quyết định về sản phẩm được viết thành rules file, AI đọc trước khi dựng, khỏi phải đoán.
   - Rules, Skill và Hook là mấy lớp giúp keep quality up. Bạn cũng tập nhìn ra màn nào AI làm sai quy tắc.
   - Prototype là để trao đổi, learn early và đem đi test. Phân biệt One View là nền chuẩn với The Second View là prototype thật, rồi chọn cách share cho hợp.
 - 🎨 Visual hint: Hai cột căn giữa theo chiều cao slide. Trái: “Tuần 5” màu đen, title, line-art (component ghép thành hai màn hình điện thoại). Phải: bốn dòng có dấu tích, ngăn bằng đường kẻ mảnh. Mỗi click hiện một dòng.
@@ -643,7 +643,7 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
   - AI có thể biến một brief thành màn hình rất nhanh. Nhưng việc xác định vấn đề nào đáng giải quyết và thống nhất thế nào là thành công vẫn cần designer, Product và Business cùng trao đổi.
   - Shape it together cần cả hai phía cùng tham gia: Design mang theo research và evidence, còn Product và Business chia sẻ những gì họ biết về vấn đề, mục tiêu và các ràng buộc.
   - Nếu lớp có PO, PM hoặc BA, mời họ chia sẻ họ cần gì từ Design
-  - Mức độ làm việc chung giữa các designer rất khác nhau: có người làm sát Product mỗi ngày, có người chỉ liên lạc qua người trung gian, và có người chưa có cơ hội trao đổi
+  - Mức độ làm việc chung giữa các team rất khác nhau: có người làm sát Product mỗi ngày, có người chỉ liên lạc qua người trung gian, và có người chưa có cơ hội trao đổi
   - Dù mức độ phối hợp hiện tại khác nhau, bạn vẫn có thể áp dụng cách làm trong buổi học này. Những buổi tiếp theo sẽ đi vào cách thực hiện cụ thể.
   - Đừng hứa là cuộc họp đó sẽ xảy ra với mọi người
   - Nửa phút; nếu phần nghề quá giờ, chỉ nói hai ý đầu
@@ -677,8 +677,8 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Một khảo sát 1.150 desk worker toàn thời gian ở Mỹ (2025) cho thấy 40% đã nhận sản phẩm AI looked finished nhưng thiếu nội dung trong tháng qua, và mỗi lần mất khoảng hai giờ để xử lý
-  - Với designer, đó có thể là UX yếu được làm cho trông chỉn chu, prototype nhìn đúng thương hiệu nhưng lệch design system, hoặc bản tổng hợp nghe như insight nhưng không trả lời được gì
-  - Vì vậy bước kiểm tra, từ looks done tới đã đúng, là việc của designer và không thể bỏ qua
+  - Với team product, đó có thể là UX yếu được làm cho trông chỉn chu, prototype nhìn đúng thương hiệu nhưng lệch design system, hoặc bản tổng hợp nghe như insight nhưng không trả lời được gì
+  - Vì vậy bước kiểm tra, từ looks done tới đã đúng, là việc của chúng ta và không thể bỏ qua
   - Nửa phút
 - 🎨 Visual hint: Title lớn bên trái, dòng khảo sát in nghiêng bên dưới; bên phải là tảng băng line-art, phần nổi tô vàng “Trông đã xong”, phần chìm “Chưa kiểm tra”.
 

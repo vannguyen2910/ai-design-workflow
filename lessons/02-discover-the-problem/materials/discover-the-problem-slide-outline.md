@@ -14,7 +14,7 @@ last_synced: 2026-11-29
 | Field           | Value                                                                                                                                    |
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
 | Program         | AI Design Workflow                                                                                                                       |
-| Track / session | Buổi 2 của series, 90 phút, online, 7 đến 8 designer; sau đó là chuỗi practice ở nhà, rồi buổi practice trên lớp |
+| Track / session | Buổi 2 của series, 90 phút, online, 7 đến 8 người (designer, PO, PM); sau đó là chuỗi practice ở nhà, rồi buổi practice trên lớp |
 | Stage           | Discover                                                                                                                                 |
 | Prior session   | Buổi 1: Set Up Your AI Workspace                                                                                                     |
 | Next session    | Practice 2                                                                                                                               |
@@ -296,8 +296,8 @@ last_synced: 2026-11-29
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Phần một cho thấy AI làm được nhiều việc ở Discover, nhưng xác định vấn đề cần giải quyết vẫn là việc của designer. Muốn kiểm tra được AI, designer cần một chuẩn để đối chiếu.
-  - Phần này trả lời ba câu: chuẩn đó là gì, ai viết, và viết lúc nào. Nói ngắn gọn thì designer là người viết, và viết trước khi AI chạy.
+  - Phần một cho thấy AI làm được nhiều việc ở Discover, nhưng xác định vấn đề cần giải quyết vẫn là việc của team product. Muốn kiểm tra được AI, chúng ta cần một chuẩn để đối chiếu.
+  - Phần này trả lời ba câu: chuẩn đó là gì, ai viết, và viết lúc nào. Nói ngắn gọn thì team product là người viết, và viết trước khi AI chạy.
 
   > Khi chúng ta nhờ AI đánh giá một màn hình, AI đang so với chuẩn nào?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
@@ -501,7 +501,7 @@ last_synced: 2026-11-29
     1. Viết principles: AI soạn nháp từ research và scope, rồi chỉ ra hai principle đang mâu thuẫn nhau. Chúng ta có thể nhờ AI chấm lại theo bốn tiêu chí của một principle tốt, sau đó tự chọn và quyết từng cái.
     2. Đối chiếu: AI cross-check finding với principle, ví dụ so finding “khách không tìm thấy nút đổi khung giờ” với principle “đổi ý phải dễ hơn cam kết”. Chúng ta kiểm tra lại, vì AI dễ gán sai principle cho finding.
     3. Kiểm tra: AI chấm output của chính nó hoặc của AI khác theo rubric viết từ bộ principles. Chúng ta viết tiêu chí sao cho quan sát được, và chạy thử vài vòng trước khi tin.
-  - Lưu ý: AI rất giỏi biến principle thành những nhận xét nghe chắc chắn, như “vi phạm nhất quán”, mà không hỏi sự không nhất quán đó có giải quyết một vấn đề thật hay không. Principle giúp AI bám chuẩn, còn quyết định vẫn là của designer.
+  - Lưu ý: AI rất giỏi biến principle thành những nhận xét nghe chắc chắn, như “vi phạm nhất quán”, mà không hỏi sự không nhất quán đó có giải quyết một vấn đề thật hay không. Principle giúp AI bám chuẩn, còn quyết định vẫn là của chúng ta.
   - Cách đóng gói bộ principles để dùng lại nằm ở slide kế tiếp.
 
   > Trong những việc này, việc nào chúng ta đang tự làm tay mỗi lần?
@@ -579,7 +579,7 @@ last_synced: 2026-11-29
     - B đúng vì khi nhiều direction đều ổn, principles cho chúng ta lý do để chọn.
     - C sai vì design system mới là nơi lo component và quy tắc hình thức, còn principles là cách chọn khi hai hướng đều hợp lệ.
     - D sai vì AI vẫn dễ gán sai principle, nên chúng ta vẫn kiểm tra lại.
-    - E sai vì chỗ xung đột do designer quyết, AI chỉ nêu nó ra.
+    - E sai vì chỗ xung đột do team quyết, AI chỉ nêu nó ra.
 
   > Set principles cho product giúp chúng ta điều gì? Câu này có hơn một đáp án đúng, nên mỗi người gõ các chữ cái vào chat.
 - 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
@@ -628,7 +628,7 @@ last_synced: 2026-11-29
     - Scope quyết business question và thế nào là thành công.
     - Challenge assumptions liệt kê những điều team đang tin và xếp theo mức cần kiểm chứng.
     - Research questions biến các giả định hàng đầu thành câu hỏi để hỏi user.
-  - Việc nào cũng đi theo cùng một nhịp ba pha: chúng ta nhắc lại method, AI soạn nháp theo method đó, rồi designer kiểm tra từng dòng và quyết định. Mỗi việc ra một file trong hub, như hàng chip tím ở phía dưới slide.
+  - Việc nào cũng đi theo cùng một nhịp ba pha: chúng ta nhắc lại method, AI soạn nháp theo method đó, rồi chúng ta kiểm tra từng dòng và quyết định. Mỗi việc ra một file trong hub, như hàng chip tím ở phía dưới slide.
   - Cả ba việc đều bắt đầu từ các file context chúng ta đã chuẩn bị ở Practice 1. Hôm nay chúng ta demo challenge assumptions và research questions. Vì ba việc nối nhau, chúng ta nên làm đúng thứ tự.
 
   > Chúng ta đang làm bước nào rồi, dù chưa gọi tên?
@@ -652,7 +652,7 @@ last_synced: 2026-11-29
     3. Tìm assumption từ tài liệu: AI liệt kê những điều brief đang tin, kèm quote, rồi đối chiếu với research có sẵn để chúng ta xếp theo mức cần kiểm chứng.
   - Kết quả cuối cùng là research question, tức là biến các assumption ưu tiên thành câu hỏi để hỏi user.
   - Mỗi việc tạo ra một thứ để lưu vào hub, và thứ đó trở thành đầu vào của việc sau. Vì vậy chúng ta nên làm đúng thứ tự.
-  - Việc nào cũng theo cùng một nhịp: chúng ta nhắc lại method, AI soạn nháp theo method đó, rồi designer kiểm tra từng dòng và quyết định. Tất cả đều bắt đầu từ các file context đã chuẩn bị ở Practice 1. Hôm nay chúng ta demo tìm assumption và research question.
+  - Việc nào cũng theo cùng một nhịp: chúng ta nhắc lại method, AI soạn nháp theo method đó, rồi chúng ta kiểm tra từng dòng và quyết định. Tất cả đều bắt đầu từ các file context đã chuẩn bị ở Practice 1. Hôm nay chúng ta demo tìm assumption và research question.
 
   > Chúng ta đang làm bước nào rồi, dù chưa gọi tên?
 - 🎨 Visual hint: DIAGRAM. Ba box line-art nối bằng mũi tên ngang, ba box cùng một kiểu, hiện từng box theo click; brief đi vào từ trên, research question đi ra ở dưới.
@@ -738,7 +738,7 @@ last_synced: 2026-11-29
     3. Baseline: là con số hiện tại. Không có điểm xuất phát thì “tăng lên 50%” không có nghĩa gì. Nếu business chưa biết, chúng ta ghi là assumed và nêu ai cần xác nhận.
     4. Constraints: là ràng buộc về thời gian, ngân sách và quy định. Hỏi sớm để loại các hướng không khả thi, thay vì làm ra một giải pháp rồi bị loại ở cuối. Ví dụ: quý này không đổi giá.
     5. Timeline và decider: timeline cho biết cần khi nào, và thời hạn quyết định chúng ta làm được bao nhiêu. Decider là người xác nhận scope. Không biết ai quyết thì scope còn pending, và mọi việc sau dựa trên một thứ chưa ai đồng ý.
-  - Designer nêu business question và quyết định mà câu trả lời sẽ phục vụ, AI soạn năm câu, rồi designer sửa và gửi bằng văn bản.
+  - Bạn nêu business question và quyết định mà câu trả lời sẽ phục vụ, AI soạn năm câu, rồi bạn sửa và gửi bằng văn bản.
   - Mỗi câu chỉ hỏi một ý, để người bận trả lời được trong vài dòng.
   - Câu đã có trả lời được ghi vào scope là confirmed. Câu chưa có thì ghi assumed, kèm người cần xác nhận.
 - 🎨 Visual hint: SCHEMATIC. Năm card line-art cùng cấp: hình ở trên, số tím, tên mục, một câu hỏi.
@@ -780,7 +780,7 @@ last_synced: 2026-11-29
     1. Full access: chúng ta gặp được PO và business. Chúng ta gửi câu hỏi, họp nếu được mời, và chia sẻ lại bản scope nháp. Status là agreed.
     2. Limited access: chúng ta chỉ tiếp cận gián tiếp, qua lead, PM hoặc account manager. Chúng ta gửi câu hỏi và danh sách điều đang tin kèm ngày cần trả lời, rồi xin chỉnh sửa thay vì xin họp. Status là pending cho đến khi có trả lời.
     3. No access: chúng ta dựng scope từ PRD, thông tin công khai và dữ liệu nhìn thấy được, và ghi mọi outcome, metric là assumed. Status là not available.
-  - Ví dụ, designer chỉ nói chuyện được với PM. Designer gửi câu hỏi qua PM kèm một ngày cần trả lời và ghi pending vào scope. Nếu không có trả lời, chúng ta đi tiếp với assumption đã gắn nhãn.
+  - Ví dụ, bạn chỉ nói chuyện được với PM. Bạn gửi câu hỏi qua PM kèm một ngày cần trả lời và ghi pending vào scope. Nếu không có trả lời, chúng ta đi tiếp với assumption đã gắn nhãn.
   - Không có access là một vị thế yếu hơn. Quy trình này chỉ giảm nhẹ chứ không che đi điều đó.
 
   > Với case này, chúng ta đang ở access level nào?
@@ -798,7 +798,7 @@ last_synced: 2026-11-29
 - Speaker notes:
   - Chúng ta vừa xem năm câu hỏi cho business. Đây là một bản scope đã viết, lấy từ case Travel Buddy và đang hiển thị trong hub. Slide sau là chính nội dung này dưới dạng file markdown.
   - Chúng ta đọc trang theo thứ tự:
-    - Business question được viết bằng lời của business, không phải lời của designer.
+    - Business question được viết bằng lời của business, không phải lời của chúng ta.
     - Outcome và success metric, mỗi cái một dòng.
     - Người xác nhận, ngày và trạng thái.
   - Tình huống này gần với mức no access, tức là chưa gặp được PO và business. Dù vậy, một scope có nhãn assumed vẫn tốt hơn một brief giấu assumption.
@@ -895,7 +895,7 @@ last_synced: 2026-11-29
     - Có bốn loại giả định: User (khách mới 25 đến 40 tuổi), Problem (giá là lý do chính), Solution (onboarding sẽ giữ chân khách) và Business (tăng được 9 điểm phần trăm trong một quý).
     - Mỗi giả định viết theo công thức: “Chúng ta tin rằng [nhóm người dùng nào] sẽ [làm gì] vì [vì sao]. Chúng ta biết mình đúng khi [tín hiệu].”
     - Chúng ta xếp lên ma trận Importance × Evidence. Giả định quan trọng cao mà bằng chứng thấp là chỗ phải kiểm chứng trước, và chúng ta chọn ba giả định hàng đầu vì thời gian của lớp có hạn.
-  - Về chia việc, AI liệt kê giả định theo công thức, gắn loại, tìm giả định ẩn và hỏi lại bằng chứng của từng cái (“dựa vào file nào? Nếu không có, ghi unknown”). AI đề xuất vị trí trên ma trận và nêu lý do, designer chốt, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh mà AI không có, rồi sửa ít nhất hai giả định cho cụ thể với project.
+  - Về chia việc, AI liệt kê giả định theo công thức, gắn loại, tìm giả định ẩn và hỏi lại bằng chứng của từng cái (“dựa vào file nào? Nếu không có, ghi unknown”). AI đề xuất vị trí trên ma trận và nêu lý do, chúng ta chốt, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh mà AI không có, rồi sửa ít nhất hai giả định cho cụ thể với project.
   - Việc cập nhật bản đồ (Confirmed, Unconfirmed, Unknown) chúng ta làm ở nhà, sau khi phỏng vấn.
 
   > Trong case này, điều nào nghe rất hợp lý nhưng chúng ta chưa từng thấy bằng chứng?
@@ -983,7 +983,7 @@ last_synced: 2026-11-29
     - Ô 02 là bằng chứng mạnh nhưng quan trọng cao, nên chúng ta kiểm tra nhanh trước khi cam kết.
     - Ô 03 chúng ta theo dõi sau, lúc này chưa cần nghiên cứu.
     - Ô 04 thì an toàn để đi tiếp.
-  - Designer là người chốt vị trí, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh mà AI không có. AI đề xuất và nêu lý do, rồi hỏi lại bằng chứng.
+  - Chúng ta là người chốt vị trí, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh mà AI không có. AI đề xuất và nêu lý do, rồi hỏi lại bằng chứng.
   - Lưu ý, ở slide này bằng chứng yếu nằm bên trái. Một số bản ma trận đảo trục, như ví dụ ở slide kế tiếp, nên chúng ta luôn đọc nhãn trục trước khi đọc vị trí.
 
   > Trong case này, giả định nào nằm ở ô 01, và vì sao chúng ta chắc rằng bằng chứng của nó còn yếu?
@@ -1005,7 +1005,7 @@ last_synced: 2026-11-29
     - Trục ngang là bằng chứng, strong evidence nằm bên trái và weak evidence nằm bên phải.
     - Mỗi sticky là một giả định, màu của sticky cho biết mức risk.
   - Trên ma trận này, quan trọng cao mà bằng chứng thấp nằm ở góc trên bên phải, nên đó là chỗ phải kiểm chứng trước. Chúng ta chọn ba giả định hàng đầu ở góc đó để đưa vào research question. Vì một số bản ma trận đảo trục ngang khiến góc này nằm bên trái, chúng ta đọc nhãn trục trước khi đọc vị trí.
-  - AI có thể đề xuất vị trí và nêu lý do, nhưng designer chốt, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh AI không có.
+  - AI có thể đề xuất vị trí và nêu lý do, nhưng chúng ta chốt, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh AI không có.
   - Cách xếp này còn dùng được cho những việc ưu tiên khác, chỉ cần đổi trục. Ví dụ, khi muốn biết nên làm gì trước, chúng ta xếp theo impact và effort, còn việc nào bằng chứng yếu thì nên kiểm chứng trước khi làm. Sau vài lần làm tay, chúng ta có thể gói các trục và cách xếp thành một skill: AI tìm bằng chứng, còn chúng ta chấm mức quan trọng, impact và effort.
 
   > Trong case này, chúng ta sẽ đặt giả định nào vào góc cần kiểm chứng trước?
@@ -1137,7 +1137,7 @@ last_synced: 2026-11-29
     2. Kiểm tra sở thích: câu hỏi về nút xanh hay xanh lá không nói gì về việc khách có bỏ đơn hay không. Viết lại thành câu hỏi về điều khách dựa vào khi chọn.
     3. Hành vi giả định: khách nói “có” với một tính năng chưa tồn tại, nhưng điều đó không đo được hành vi thật. Viết lại thành lần gần nhất họ gặp tình huống đó.
     4. Tìm phản hồi: “nghĩ gì về app” quá rộng, câu trả lời lan ra mọi hướng. Viết lại thành một bước cụ thể.
-  - AI soạn research question cho từng assumption hàng đầu bằng prompt trung tính. Designer cắt câu dẫn dắt hoặc câu hỏi sở thích, sửa câu quá rộng hay quá hẹp, rồi quyết danh sách. Mỗi câu còn phải gắn với đúng một assumption và một quyết định, và chúng ta biết tìm câu trả lời ở đâu: file, desk research, phỏng vấn hay data. Danh sách này là đầu vào của research plan và phỏng vấn.
+  - AI soạn research question cho từng assumption hàng đầu bằng prompt trung tính. Bạn cắt câu dẫn dắt hoặc câu hỏi sở thích, sửa câu quá rộng hay quá hẹp, rồi quyết danh sách. Mỗi câu còn phải gắn với đúng một assumption và một quyết định, và chúng ta biết tìm câu trả lời ở đâu: file, desk research, phỏng vấn hay data. Danh sách này là đầu vào của research plan và phỏng vấn.
 
   > Trong research question nháp của chúng ta, câu nào thuộc một trong bốn kiểu chưa tốt này?
 - 🎨 Visual hint: TABLE. Bốn hàng, ba cột, hiện từng hàng theo click; cột Chưa tốt chữ xám, cột Viết lại chữ đậm hơn.
@@ -1211,8 +1211,8 @@ last_synced: 2026-11-29
     - Với research plan, AI gợi ý cách diễn đạt goal, profile người tham gia và câu hỏi lọc.
     - Với interview questions, AI soạn nháp 8 đến 10 câu mở từ một research question.
     - Với interview script, AI soạn lời mở, câu hỏi, nhánh follow-up và lời kết.
-  - Ví dụ, AI soạn cho designer mười câu hỏi từ research question về việc dời khung giờ giao. Cô sẽ cắt, sửa và chạy thử trước buổi phỏng vấn.
-  - Designer cắt ít nhất một nửa số câu hỏi AI soạn và viết lại những câu dẫn dắt. Các nhánh follow-up dạng “nếu user nói X thì hỏi Y” giúp giữ mạch trò chuyện mà không phải đọc script như đọc bài. Chúng ta cũng có thể nhờ AI dựng một trang nhỏ từ script, gồm câu hỏi theo thứ tự, ô ghi chú và timer, rồi dùng lại cho các round sau.
+  - Ví dụ, AI soạn cho bạn mười câu hỏi từ research question về việc dời khung giờ giao. Bạn sẽ cắt, sửa và chạy thử trước buổi phỏng vấn.
+  - Chúng ta cắt ít nhất một nửa số câu hỏi AI soạn và viết lại những câu dẫn dắt. Các nhánh follow-up dạng “nếu user nói X thì hỏi Y” giúp giữ mạch trò chuyện mà không phải đọc script như đọc bài. Chúng ta cũng có thể nhờ AI dựng một trang nhỏ từ script, gồm câu hỏi theo thứ tự, ô ghi chú và timer, rồi dùng lại cho các round sau.
   - Tất nhiên, cả ba bước đều chỉ ra bản nháp. Chúng ta vẫn giữ vai moderator, còn công cụ chỉ giữ cấu trúc.
 
   > Trong ba bước này, bước nào chúng ta đang làm tay lâu nhất?
@@ -1669,7 +1669,7 @@ last_synced: 2026-11-29
   - Chúng ta mang về ba điều: đặt chuẩn trước, kiểm tra brief trước khi nhận, và mọi thứ đều tìm lại được nguồn. Cụ thể, interview question xuất phát từ research question, còn research question xuất phát từ giả định.
   - Ba điều này đi đúng thứ tự của buổi học: nguyên tắc, brief, rồi phỏng vấn.
   - Tiếp theo là chuỗi practice ở nhà, sau đó là buổi practice trên lớp và buổi 3.
-  - Nguyên tắc làm việc của chúng ta là AI soạn nháp, còn designer kiểm tra rồi quyết định.
+  - Nguyên tắc làm việc của chúng ta là AI soạn nháp, còn bạn kiểm tra rồi quyết định.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper, câu takeaway lớn, chữ ký ở cuối.
 
 ---
@@ -1735,7 +1735,7 @@ last_synced: 2026-11-29
 - On-slide:
   - What: hai đến bốn đối thủ, trực tiếp và gián tiếp; ghi pattern, không ghi ảnh chụp
   - Why: trả lời một giả định, không liệt kê tính năng; chỉ cho biết họ làm gì, không cho biết vì sao user chọn họ
-  - When: sau Research questions, khi cần thêm hypothesis; AI mô tả trước, designer đối chiếu
+  - When: sau Research questions, khi cần thêm hypothesis; AI mô tả trước, chúng ta đối chiếu
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -1744,7 +1744,7 @@ last_synced: 2026-11-29
     - Mục đích là trả lời một giả định, không phải liệt kê đối thủ có gì. Mỗi thứ chúng ta ghi lại đều gắn với một giả định mà nó xác nhận hoặc bác bỏ.
     - Chúng ta chọn hai đến bốn đối thủ, trộn trực tiếp và gián tiếp (khác loại sản phẩm nhưng cùng giải quyết một việc cho user), gồm cả đối thủ tốt hơn sản phẩm đang xét.
     - Chúng ta ghi pattern, không ghi ảnh chụp. Pattern có giá trị khi thấy ở nhiều nguồn.
-    - AI mô tả trước rồi mới đánh giá, còn designer đối chiếu với ảnh gốc. Trước đó chúng ta quyết phạm vi: một journey và tối đa sáu tiêu chí.
+    - AI mô tả trước rồi mới đánh giá, còn chúng ta đối chiếu với ảnh gốc. Trước đó chúng ta quyết phạm vi: một journey và tối đa sáu tiêu chí.
     - Về giới hạn, cách này chỉ cho biết đối thủ làm gì, không cho biết vì sao user chọn họ. Đây là competitive review của chuyên gia, khác với competitive testing cùng user.
   - Kết luận rút ra là giả thuyết để hỏi trong phỏng vấn. Testing sẽ làm sau, khi đã có prototype.
 
@@ -1761,9 +1761,9 @@ last_synced: 2026-11-29
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Slide trước nói về method. Đây là bảng đối thủ trong hub Travel Buddy, do AI điền rồi designer đối chiếu.
+  - Slide trước nói về method. Đây là bảng đối thủ trong hub Travel Buddy, do AI điền rồi chúng ta đối chiếu.
   - Ảnh có hai bảng: bảng đối thủ theo vai trò (trực tiếp hay gián tiếp) và bảng bằng chứng theo tiêu chí. Mỗi ô đều ghi tên file ảnh nguồn.
-  - Chúng ta thử tưởng tượng một lỗi hay gặp với app giao đồ ăn: nhờ AI điền bảng so sánh luồng chọn khung giờ giao của ba app từ ảnh chụp. Bảng trả ra rất gọn, nhưng có một ô ghi một tính năng mà ảnh không hề có. Vì bảng gọn tạo cảm giác chắc chắn, designer cần mở ảnh gốc cho hai ba tiêu chí quan trọng nhất và ghi lại tỷ lệ ô sai.
+  - Chúng ta thử tưởng tượng một lỗi hay gặp với app giao đồ ăn: nhờ AI điền bảng so sánh luồng chọn khung giờ giao của ba app từ ảnh chụp. Bảng trả ra rất gọn, nhưng có một ô ghi một tính năng mà ảnh không hề có. Vì bảng gọn tạo cảm giác chắc chắn, chúng ta cần mở ảnh gốc cho hai ba tiêu chí quan trọng nhất và ghi lại tỷ lệ ô sai.
   - Chúng ta có thể dùng lại bộ principles đã viết làm tiêu chí. Kết quả được đưa vào bản phân tích đối thủ, và sau này ghép với điều user nói và làm.
   - Đối thủ cho biết họ làm gì, nhưng không cho biết vì sao user chọn họ. Câu trả lời đó nằm ở người dùng thật. Khi cần biết user nói và làm gì, chúng ta quay lại phần bốn, từ research question đến cuộc phỏng vấn.
 
@@ -1812,7 +1812,7 @@ last_synced: 2026-11-29
     - Mục tiêu là gì? Đó là một câu nói rõ điều cần học để ra quyết định thiết kế.
     - Chỉ số đo là gì? Đó là dấu hiệu cho biết chúng ta đã có câu trả lời.
     - Plan trả lời câu hỏi nào? Đó là research question và giả định rủi ro nhất.
-  - AI giúp rõ nhất ở khâu chuẩn bị này, ví dụ gợi ý cách diễn đạt mục tiêu, hỏi ngược “điều gì thay đổi nếu biết câu trả lời”, và gợi ý profile cùng câu hỏi lọc. Còn designer quyết định mục tiêu, tuyển người thật và xin phép họ.
+  - AI giúp rõ nhất ở khâu chuẩn bị này, ví dụ gợi ý cách diễn đạt mục tiêu, hỏi ngược “điều gì thay đổi nếu biết câu trả lời”, và gợi ý profile cùng câu hỏi lọc. Còn chúng ta quyết định mục tiêu, tuyển người thật và xin phép họ.
 
   > Nếu phỏng vấn xong mà không đổi được quyết định thiết kế nào, plan của chúng ta đang thiếu phần nào?
 - 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
@@ -1968,7 +1968,7 @@ last_synced: 2026-11-29
 - Speaker notes:
   - Cả ba câu weak đều trượt theo những cách quen thuộc.
     - “Có thích sản phẩm không?” là câu hỏi về sở thích, và chỉ trả lời được có hoặc không.
-    - “Muốn tính năng nào?” đang nhờ người dùng làm việc của designer.
+    - “Muốn tính năng nào?” đang nhờ người dùng làm việc của team.
     - “Vì sao không tin chúng ta?” đã coi như họ không tin, nên là câu dẫn dắt.
   - Ba câu strong thì hỏi về hành vi và khoảnh khắc cụ thể: họ làm gì, vào lúc nào, và tin điều gì. Vì vậy câu trả lời chúng ta nhận được là chuyện thật, không phải ý kiến.
   - Chúng ta có một phép thử nhanh. Câu này có trả lời được bằng một chữ có hoặc không không? Nó đang nói về sản phẩm thay vì người dùng không? Nó có thiếu một giả định để gắn vào không? Nếu một trong ba câu trả lời là có, chúng ta viết lại.

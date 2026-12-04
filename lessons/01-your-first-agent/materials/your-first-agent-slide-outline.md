@@ -40,8 +40,8 @@ last_synced: 2026-12-03
 ---
 
 ### DIAGRAM · Your AI team
-- Kicker: Agent design workflow
-- Title: A design workflow\nwith *agents*
+- Kicker: Agent product workflow
+- Title: A product workflow\nwith *agents*
 - On-slide:
   - WHAT
   - One agent for each process
@@ -59,9 +59,9 @@ last_synced: 2026-12-03
 - Ví dụ: Bước lặp lại và đầu ra kiểm tra nhanh thì hợp giao cho agent; vấn đề còn mơ hồ hoặc cần người thật thì chưa nên.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Vậy nếu muốn tuỳ chỉnh theo workflow thiết kế, chúng ta nên làm gì?
+  - Vậy nếu muốn tuỳ chỉnh theo workflow làm product, chúng ta nên làm gì?
   - Ba câu hỏi:
-    - What: workflow thiết kế theo kiểu one agent for each process, có instructions, inputs và outputs riêng, cùng ghi vào một design memory. Chúng ta duyệt trước mỗi lần chuyển phase
+    - What: workflow làm product theo kiểu one agent for each process, có instructions, inputs và outputs riêng, cùng ghi vào một design memory. Chúng ta duyệt trước mỗi lần chuyển phase
     - Why: AI soạn nháp nhanh phần lặp lại, còn the decisions stay with you. Mỗi bước để lại file và nguồn, nên người khác lần ngược được lập luận. Nối lại nguyên tắc đã học ở buổi 0 (intro): AI soạn nháp, chúng ta kiểm tra rồi quyết định
     - When: chỉ khi workflow đã ổn. Workflow phải ổn trước khi giao cho agent, slide “Ổn định cách làm trước” phía sau nói kỹ hơn. Bước càng lặp lại và đầu ra càng kiểm tra nhanh thì càng hợp giao cho agent
   - Nói cho chính xác: theo cách phân loại của Anthropic, quy trình có phase và gate định sẵn như thế này gần với workflow hơn, còn agent làm việc bên trong từng bước.
@@ -105,7 +105,7 @@ last_synced: 2026-12-03
   - Ví dụ với agent UI/UX designer, cùng agent ở slide “Agent đầu tiên”: skill là user-research, user-flow, prototype, validation; tool là đọc folder project, ghi file .md, Figma qua MCP và tìm web. Một agent dùng nhiều skill, và mỗi skill vẫn dùng lại được cho agent khác. Tên skill và tool trong ví dụ là tên minh hoạ.
   - Ví dụ trong Delivery App: agent tổng hợp research. Skill synthesis dạy nó gom ghi chú thành các nhóm, ghi nguồn cho từng ý, và đánh dấu chỗ chưa chắc. Tool cho nó đọc folder ghi chú và ghi ra một file kết quả. Thiếu một trong ba thì kết quả khác hẳn: có tool mà không có skill thì nó làm theo thói quen của AI, có skill mà không có tool thì nó biết cách nhưng không với tới dữ liệu.
   - Quan hệ giữa ba thứ: một tool phục vụ nhiều skill, và một skill dùng được cho nhiều agent. Chúng ta viết skill một lần rồi dùng lại, không phải viết lại cho từng agent.
-  - Trong deck này skill chỉ là chỉ dẫn viết bằng chữ, nên designer tự viết và tự đọc lại được, không cần biết code.
+  - Trong deck này skill chỉ là chỉ dẫn viết bằng chữ, nên bạn tự viết và tự đọc lại được, không cần biết code.
   - Khi kết quả chưa ổn, ba thứ này giúp chúng ta biết sửa ở đâu: làm sai cách thì sửa skill, không với tới dữ liệu thì sửa tool hoặc kết nối, giao sai việc hoặc sai mức tự quyết thì sửa agent.
   - Skill và connector đã học ở Lesson 1.1; slide này đặt chúng cạnh agent để thấy ai làm, làm thế nào, và có gì trong tay.
   - Câu hỏi cho lớp: Với một việc chúng ta hay làm, đâu là agent, skill và tool của việc đó?
@@ -236,7 +236,7 @@ last_synced: 2026-12-03
 - Ví dụ: Agent UI/UX designer: file agents/ui-ux-designer.md khai báo vai, bốn skill (user-research, user-flow, prototype, validation) và ghi kết quả vào work/. Tên skill và file là tên minh hoạ.
 - Câu hỏi hay gặp: "Cấu trúc file agent có cố định không?" Trả lời: không. Nhiều công cụ dùng phần đầu có tên và mô tả, thân file là chỉ dẫn (ví dụ Claude Code); tên file, chỗ đặt và các trường khác nhau theo công cụ.
 - Speaker notes:
-  - Ví dụ xuyên suốt slide này là một agent UI/UX designer. Agent này giữ cả vai: nó biết làm user research, user flow, prototype và validation. Nếu việc chỉ có một vài bước hoặc chỉ làm một lần thì dùng skill hoặc prompt là đủ.
+  - Ví dụ xuyên suốt slide này là một agent UI/UX designer. Agent này giữ cả vai: nó biết làm user research, user flow, prototype và validation. Đây chỉ là một ví dụ: bạn nào là PO hay PM thì chọn vai và việc lặp lại của chính mình. Nếu việc chỉ có một vài bước hoặc chỉ làm một lần thì dùng skill hoặc prompt là đủ.
   - Năm bước:
     - Pick a role and a recurring job: vai là UI/UX designer, việc là đi từ research đến validation cho một project. Chọn việc chúng ta đã làm tay và ra kết quả ổn. Slide “Ổn định cách làm trước” nói lý do
     - List the skills it needs: mỗi skill là một cách làm, ví dụ user-research, user-flow, prototype, validation. Mỗi skill là một folder có SKILL.md như ở Lesson 1.1, và một skill dùng lại được cho agent khác
@@ -248,7 +248,7 @@ last_synced: 2026-12-03
   - File bên phải là ví dụ một agent. Phần đầu file ghi tên và mô tả: mô tả nói agent làm gì và dùng khi nào. Phần thân ghi vai, skill cần dùng, quy trình và nơi ghi kết quả. Nhiều công cụ dùng cấu trúc tương tự; ví dụ Claude Code đọc agent từ file markdown có phần đầu name và description, thân file là chỉ dẫn của agent. Định dạng, tên file, chỗ đặt file và các trường khác nhau theo công cụ, có công cụ không dùng markdown, nên kiểm tra tài liệu của công cụ chúng ta dùng. Tên skill và tên file là tên minh hoạ.
   - Cách gọi agent cũng tuỳ công cụ. Trong Claude Code, claude --agent ui-ux-designer mở cả session ở vai agent đó, còn @agent-ui-ux-designer gọi agent cho một việc. Gõ /tên thường dùng để gọi skill hoặc command chứ không phải agent, nên kiểm tra tài liệu công cụ trước khi dạy lớp một cú pháp.
   - Bước chạy thử là chỗ chúng ta kiểm tra: kết quả của từng skill phải đối chiếu được với nguồn, ví dụ insight của user research phải truy được về quote gốc.
-  - Trong toolkit của khoá, Competitor Analysis là một skill theo cách này; card của nó ghi trạng thái bản nháp vì chưa thử với lớp thật. AGENTS.md không điều phối các agent, nó chỉ là quy tắc chung mà công cụ đọc mỗi lần mở folder; người điều phối vẫn là designer.
+  - Trong toolkit của khoá, Competitor Analysis là một skill theo cách này; card của nó ghi trạng thái bản nháp vì chưa thử với lớp thật. AGENTS.md không điều phối các agent, nó chỉ là quy tắc chung mà công cụ đọc mỗi lần mở folder; người điều phối vẫn là chúng ta.
   - Câu hỏi cho lớp: Nếu chúng ta có một agent UI/UX designer cho project của mình, nó cần những skill nào?
 - 🎨 Visual hint: SPLIT. Trái: năm bước đánh số tím, mỗi bước một ví dụ ngắn; phải: khung file agents/ui-ux-designer.md hiện cùng bước 4.
 
@@ -290,10 +290,10 @@ last_synced: 2026-12-03
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - AI thường khuếch đại cách làm hiện tại, nên chúng ta stabilise the method first, then automate. Quy trình tốt có thể chạy nhanh hơn, còn quy trình chưa ổn thì tạo ra nhiều kết quả chưa ổn hơn, cũng trong thời gian ngắn hơn.
-  - Báo cáo DORA 2025 ghi nhận throughput tăng nhưng độ bất ổn cũng tăng (khảo sát gần 5.000 người làm công nghệ, 2025). Số liệu này từ phát triển phần mềm, còn áp vào design là suy luận của mình.
+  - Báo cáo DORA 2025 ghi nhận throughput tăng nhưng độ bất ổn cũng tăng (khảo sát gần 5.000 người làm công nghệ, 2025). Số liệu này từ phát triển phần mềm, còn áp vào công việc làm product là suy luận của mình.
   - Ví dụ: chúng ta chưa có định nghĩa thế nào là thành công của 1 qui trình, rồi nhờ AI tạo mười hướng.
   - Kết quả là mười option cho workflow và không ai chọn được.
-  - Nên hãy dành thôi gian suy nghĩ quy trình thiết kế product hay thiết kế design hiện tại của chúng ta như thế nào.
+  - Nên hãy dành thời gian suy nghĩ quy trình làm product hiện tại của chúng ta như thế nào.
   - Cái nào cần manual, cái nào cần automate.
   - Nếu chúng ta đã có quy trình rồi thì nếu mà ở milestone nào bị lỗi lặp lại trên 3 lần thì hãy dừng lại, và chỉnh sửa workflow cho đến khi nó chạy thật sự đúng, rồi mới apply tiếp tục trong công việc của mình.
   - Câu hỏi cho lớp: Trong công việc của chúng ta, có bước nào chúng ta làm vì thói quen chứ không vì nó tạo giá trị?
@@ -311,7 +311,7 @@ last_synced: 2026-12-03
 - Speaker notes:
   - Mình chiếu sơ đồ và đi qua từng phase, khoảng 40 giây mỗi phase. Mỗi agent có một instruction, một input riêng và một output ghi vào design memory.
   - Design memory là record dùng chung cho cả tám agent. Hôm nay nó chính là project folder và hub.
-  - Designer duyệt ở mỗi mũi tên REVIEW. Không agent nào duyệt thay, vì một agent duyệt cũng có thể sai.
+  - Chúng ta duyệt ở mỗi mũi tên REVIEW. Không agent nào duyệt thay, vì một agent duyệt cũng có thể sai.
   - Có hai vai mình không giao cho AI: người dùng thật, và người phía Product và Business.
   - Ví dụ ở Delivery App: desk research agent đọc review công khai, interview agent soạn guide, synthesis agent gom theme, framing agent soạn problem statement, prototype agent dựng màn hình onboarding.
   - Nói thật về hiện trạng: toolkit mới có skill cho agent 01 và 03. Sáu agent còn lại mới có template tài liệu, card dựng ở các buổi sau.
@@ -331,7 +331,7 @@ last_synced: 2026-12-03
 - On-slide:
   - Build our AI team together: agents for each design stage, then the skills they need
 - Speaker notes:
-  - Nửa sau buổi, cả lớp cùng dựng một đội AI cho quy trình thiết kế, trên board Figma của lớp.
+  - Nửa sau buổi, cả lớp cùng dựng một đội AI cho quy trình làm product, trên board Figma của lớp.
   - Board đã chia sẵn bốn giai đoạn: Discover, Define, Develop, Deliver. Chúng ta đi lần lượt: agent trước, skill sau, rồi mỗi bạn tự dựng một agent.
   - Không cần đúng ngay từ đầu. Agent nào trùng hay chưa rõ, chúng ta gộp hoặc bỏ khi bàn.
 - 🎨 Visual hint: Nền tím, hình line-art trắng bốn agent cùng ghi vào một khối memory, chữ Activity lớn và một câu.
@@ -382,12 +382,12 @@ last_synced: 2026-12-03
 - On-slide:
   - What would you like to ask about?
   - Today’s content
-  - Design career paths
+  - Career paths
   - The course
 - Speaker notes:
   - Rồi đến các câu hỏi đã ghi trong chat suốt buổi; chọn câu được nhiều người quan tâm nhất trước
   - Câu nào cần số liệu hoặc cần nghĩ thêm: trả lời ngắn và hẹn trả lời bằng văn bản sau buổi
-  - Nếu hỏi đáp kết thúc sớm: để designer hỏi về hướng đi nghề nghiệp, và ai cần giúp cài công cụ AI thì ở lại làm cùng
+  - Nếu hỏi đáp kết thúc sớm: để học viên hỏi về hướng đi nghề nghiệp, và ai cần giúp cài công cụ AI thì ở lại làm cùng
   - Sau đó là bài về nhà: push lên Git và bật trang live
   - Câu hỏi cho lớp: Skill hay agent bạn vừa tạo còn vướng ở đâu?
 
