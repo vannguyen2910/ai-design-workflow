@@ -2,8 +2,6 @@
 // Title block: title, one-line lead, then the tabs of a lesson or of a class playback.
 import { LESSON_ROUTE, PLAYBACK_PAGES, PLAYBACK_ROUTE, lessonPages, listLessons } from '../../scripts/lessons.mjs';
 import Tabs from './Tabs.astro';
-import briefMd from '../../../course/project/brief.md?raw';
-import contextMd from '../../../course/project/context.md?raw';
 
 const { id, entry } = Astro.locals.starlightRoute;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -14,8 +12,6 @@ const lesson = listLessons().find((l) => l.slug === (m?.[1] || p?.[2]));
 const title = lesson ? lesson.lesson.title : entry.data.title;
 // one lead for all tabs of a lesson: a tab with and without a lead would move the tab row up and down
 const lead = lesson && m ? lesson.lesson.summary || lesson.lesson.subtitle : entry.data.description;
-// the Project brief page offers its source files as context for an AI tool
-const downloads = id === 'project/brief' ? [['brief.md', briefMd], ['context.md', contextMd]] : null;
 const tabs = !lesson
 	? null
 	: m
@@ -26,17 +22,9 @@ const tabs = !lesson
 {/* search shows the page's own name ("Thực hành · Lesson 3"), because the heading is the same on every tab */}
 <h1 id="_top" data-pagefind-meta={tabs ? `title:${entry.data.title}` : undefined}>{title}</h1>
 {lead && <p class="lead">{lead}</p>}
-{downloads && (
-	<p class="hub-deck not-content">
-		<button type="button" data-download-md>Tải brief và context (.md)</button>
-		{downloads.map(([name, text]) => <a hidden download={name} href={`data:text/markdown;charset=utf-8,${encodeURIComponent(text)}`}>{name}</a>)}
-	</p>
+{id === 'project/brief' && (
+	<p class="hub-deck not-content"><a href={`${base}/project-brief.zip`} download>Tải brief và context (.zip)</a></p>
 )}
-<script>
-	document.querySelector('[data-download-md]')?.addEventListener('click', (e) => {
-		(e.currentTarget as HTMLElement).parentElement!.querySelectorAll('a').forEach((a) => a.click());
-	});
-</script>
 {tabs && <Tabs tabs={tabs} label={m ? 'Lesson' : 'Playback'} />}
 
 <style>
