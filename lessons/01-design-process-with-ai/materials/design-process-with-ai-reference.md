@@ -69,10 +69,6 @@ lesson: design-process-with-ai
 - [Use connectors to extend Claude's capabilities](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities)
 - [Connect Claude Code to tools via MCP](https://code.claude.com/docs/en/mcp)
 
-## Agents
-
-- [Create custom subagents](https://code.claude.com/docs/en/sub-agents)
-
 ## Setup plugin
 
 - [Use plugins in Claude](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)

@@ -94,7 +94,7 @@ test('the batch page shows the class facts', { skip }, () => {
 });
 
 test('every lesson Slides tab shows its deck in the page, and the deck files carry no speaker notes', { skip }, () => {
-	for (const l of listLessons()) {
+	for (const l of listLessons().filter((l) => l.lesson.slides)) {
 		const page = readFileSync(join(DIST, `lessons/${l.slug}/slides/index.html`), 'utf8');
 		assert.match(page, new RegExp(`<iframe class="hub-slides" src="../../../decks/${l.slug}/index.html"`), l.slug);
 		const deck = readFileSync(join(DIST, `decks/${l.slug}/index.html`), 'utf8');

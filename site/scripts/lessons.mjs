@@ -39,11 +39,13 @@ export function listLessons() {
 			};
 			const lessonFile = read(slug, 'lesson');
 			const practiceFile = read(slug, 'practice');
+			const lesson = lessonFile && frontmatter(lessonFile);
 			return lessonFile && {
-				num,
+				// two classes can share a week: `number: "1.2"` in the lesson file wins over the folder number
+				num: Number(lesson.number ?? num),
 				slug,
 				materials,
-				lesson: frontmatter(lessonFile),
+				lesson,
 				practice: practiceFile ? frontmatter(practiceFile) : null,
 				practiceText: practiceFile ? readFileSync(practiceFile, 'utf8') : null,
 				reference: !!read(slug, 'reference'),
