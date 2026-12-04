@@ -256,7 +256,7 @@ Không cách dùng nào là best practice đã kiểm chứng. Nhiều nguồn l
 | | |
 |---|---|
 | **What** | Mô tả một nhóm người dùng có cùng hành vi, mục tiêu và kỳ vọng trong một tình huống, dựng từ dữ liệu research. Không phải một người điển hình, cũng không phải một nhóm nhân khẩu học |
-| **Why** | Cả team nói về cùng một người thay vì mỗi người hình dung một kiểu, và tránh thiết kế theo sở thích của người thiết kế |
+| **Why** | Cả team nói về cùng một người thay vì mỗi người hình dung một kiểu, và tránh thiết kế theo sở thích của team |
 | **When** | Sau khi synthesis cho thấy các nhóm hành vi khác nhau, trước journey map. Không cần khi chỉ có một nhóm rõ ràng; khi dữ liệu mới có vài phỏng vấn, gọi nó là assumption |
 | **How with AI** | AI gom insight đã kiểm tra thành tối đa 3 nhóm hành vi và soạn mô tả, theo bộ principles. Bạn đối chiếu từng dòng với insight ID; dòng không có insight thì xoá hoặc ghi unknown |
 | **AI không làm** | Tự sinh persona từ kiến thức chung |
@@ -462,7 +462,7 @@ Hướng dẫn thực hành khuyên nêu method và cỡ mẫu từ đầu, tậ
 
 Một nghiên cứu năm 2024 (JMIR AI, 40 tin nhắn SMS) đo phân tích theme mất khoảng 20 phút với AI so với khoảng 567 phút của người. Theme của AI khớp 71% (5 trên 7) theme của người ở cách quy nạp, 50 đến 58% ở cách diễn dịch, còn đồng thuận khi gắn code chỉ 36 đến 47%. Dữ liệu ngắn và mô hình đời 2024, nên đừng suy sang bộ phỏng vấn dài. Trong bảng task của chương trình, việc loại soạn nháp và kiểm tra tiết kiệm khoảng 25 đến 55% khi đã tính bước kiểm tra.
 
-Chưa có nguồn đo cả quy trình của designer (suy luận), nên bạn tự bấm giờ từng bước và so với cách làm tay.
+Chưa có nguồn đo cả quy trình này (suy luận), nên bạn tự bấm giờ từng bước và so với cách làm tay.
 
 ### 6.3 When to leave AI out
 

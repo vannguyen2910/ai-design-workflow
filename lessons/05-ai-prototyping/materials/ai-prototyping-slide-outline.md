@@ -14,11 +14,11 @@ last_synced: 2026-11-27
 | Field | Value |
 |---|---|
 | Program | AI Design Workflow |
-| Track / session | Buổi theory tuần 5 (Lesson 5), 90 phút, online, 7 đến 8 designer; Practice 5 ngay sau đó |
+| Track / session | Buổi theory tuần 5 (Lesson 5), 90 phút, online, 7 đến 8 người (designer, PO, PM); Practice 5 ngay sau đó |
 | Stage | Develop |
 | Prior session | Lesson 4 và Practice 4: Explore Ideas |
 | Next session | Practice 5: Build prototype main flow |
-| Running example | Một delivery app hư cấu (màn hình "Chọn thời gian giao" ở activity); designer làm trên một project cụ thể ở Practice 5 |
+| Running example | Một delivery app hư cấu (màn hình "Chọn thời gian giao" ở activity); học viên làm trên một project cụ thể ở Practice 5 |
 
 **Deck:** đã build tại https://claude.ai/artifact/XeNWGZiasHHRgF1Sai5bak (45 slide). File này được đồng bộ ngược từ deck; nội dung on-slide trích từ chính slide.
 
@@ -925,9 +925,9 @@ last_synced: 2026-11-27
   > Rules file là lời nhắc. AI đọc rồi vẫn có thể bỏ sót, nhất là khi dựng nhiều màn liên tiếp. Hook là bước kiểm tra tự chạy mỗi khi AI làm xong một việc, không cần ai nhớ. Phần kiểm tra bằng mắt vẫn là của bạn; hook là phần kiểm tra mà máy làm thay.
 
   - Ví dụ ở delivery app: AI vừa dựng xong màn Chọn thời gian giao. Hook tự kiểm tra màn đó có đủ state loading, empty và error không, có mã màu viết tay nào ngoài token không. Thiếu thì báo ngay, trước khi bạn mở màn ra xem.
-  - Mỗi hook có hai phần: sự kiện kích hoạt (AI sửa xong một file, AI xong một lượt việc) và việc tự chạy theo (một lệnh kiểm tra, một thông báo). Thường developer hoặc người rành tool cài đặt. Phần của designer là quyết định kiểm tra cái gì, và đó chính là các quy tắc bạn viết ở phần này.
-  - Hook chỉ bắt được lỗi có đúng sai rõ: thiếu state, token sai, nhãn lệch. Việc cần phán đoán, như màn này có dễ dùng không, vẫn cần designer và người dùng thật ở Lesson 6.
-  - Hook phổ biến chia theo thời điểm chạy: trước khi AI làm (chặn, ví dụ chặn sửa file token), sau mỗi lần AI sửa (kiểm: tìm mã màu viết tay ngoài token, kiểm tra component nằm trong inventory, tương phản, vùng chạm 44 px, một h1), và khi AI xong lượt việc (báo: nhắc ghi điều chưa làm, gửi thông báo cho team). Đây là phần nâng cao: designer không cần cài hook, chỉ cần nói được mình muốn kiểm gì ở thời điểm nào.
+  - Mỗi hook có hai phần: sự kiện kích hoạt (AI sửa xong một file, AI xong một lượt việc) và việc tự chạy theo (một lệnh kiểm tra, một thông báo). Thường developer hoặc người rành tool cài đặt. Phần của chúng ta là quyết định kiểm tra cái gì, và đó chính là các quy tắc bạn viết ở phần này.
+  - Hook chỉ bắt được lỗi có đúng sai rõ: thiếu state, token sai, nhãn lệch. Việc cần phán đoán, như màn này có dễ dùng không, vẫn cần người xem lại và người dùng thật ở Lesson 6.
+  - Hook phổ biến chia theo thời điểm chạy: trước khi AI làm (chặn, ví dụ chặn sửa file token), sau mỗi lần AI sửa (kiểm: tìm mã màu viết tay ngoài token, kiểm tra component nằm trong inventory, tương phản, vùng chạm 44 px, một h1), và khi AI xong lượt việc (báo: nhắc ghi điều chưa làm, gửi thông báo cho team). Đây là phần nâng cao: chúng ta không cần cài hook, chỉ cần nói được mình muốn kiểm gì ở thời điểm nào.
   - Hook tự chạy lệnh trên máy bạn, nên nhóm security thường xem rất kỹ. Bạn nhờ developer cài, và cho security xem lệnh của hook trước khi dùng
   - Tên gọi và cách cài hook khác nhau theo từng tool; lớp này chỉ dạy khái niệm. Mức cơ sở: một số công cụ AI dạng agent có tính năng hook; cách ghép với design system là đề xuất của khoá, chưa phải cách làm do khoá đo.
   - Slide kế là tuỳ chọn, nói về package trong toolkit. Nếu bỏ qua thì sang phần năm: Share prototype.
@@ -1193,7 +1193,7 @@ last_synced: 2026-11-27
 - Title: Build the prototype
 - On-slide:
   - Chuẩn bị (Homework)
-  - Có một bộ design system trong Figma
+  - Có một bộ design system trong Figma (của bạn hoặc có sẵn)
   - Chọn một flow muốn develop
   - Dựng concept design bằng Figma hoặc AI-generated (tối đa 5 màn)
   - Build one view (Homework)
@@ -1213,6 +1213,7 @@ last_synced: 2026-11-27
   - Chuẩn bị, rules, design system và template làm ở nhà; prototype làm trên lớp. Mỗi bước có một file lưu lại.
   - Mang theo: - design system trong Figma (token, component kèm trạng thái) - hướng đã chọn - user flow hoặc process map từ tuần 4, kèm flow narrative nếu có - nội dung thật - một AI coding tool đã được công ty cho phép
   - Design system của công ty có thể là tài liệu mật; không chắc thì dùng bản của giảng viên.
+  - PO, PM hay bạn nào chưa có design system thì dùng bộ của team hoặc của giảng viên, không cần tự dựng từ đầu.
   - Hai làn: Figma (bạn tự làm) và AI coding tool (AI dựng, bạn kiểm tra). Check A ở Step 3, Check B ở Step 4, Check C ở Screen plan của Step 6, Check D ở Step 7, Check E ở Step 8; số step của skill prototype khớp với bài này.
   - Gợi ý chia việc (chưa thử với lớp thật): Step 1 đến 3 ở nhà, Step 4 đến 9 trên lớp. Nếu đến lớp mà Step 3 chưa đúng, dừng ở Step 3: một design system lệch sẽ làm lệch mọi màn sau.
   - Output: tokens.css, components.css, components.html, project-rules.md, file shell và template, file màn hình, work/prototype/index.md, _personal/learning-log.md, link GitHub Pages của prototype.

@@ -14,11 +14,11 @@ last_synced: 2026-11-28
 | Field           | Value                                                                                                                                                                                                                                       |
 | --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Program         | AI Design Workflow                                                                                                                                                                                                                          |
-| Track / session | Buổi 3 của series, 90 phút, online, 7 đến 8 designer; sau đó là chuỗi practice ở nhà, rồi buổi practice trên lớp |
+| Track / session | Buổi 3 của series, 90 phút, online, 7 đến 8 người (designer, PO, PM); sau đó là chuỗi practice ở nhà, rồi buổi practice trên lớp |
 | Stage           | Discover                                                                                                                                                                                                                                    |
 | Prior session   | Buổi 2: Discover the Problem                                                                                                                                                                                                                |
 | Next session    | Chuỗi practice ở nhà và buổi practice trên lớp, rồi buổi 4 |
-| Running example | project app giao đồ ăn hư cấu của chương trình (chín insight IN-01 đến IN-09 dẫn về 10 evidence note RET-01 đến RET-10, viết từ hai phỏng vấn); designer làm việc trên bộ nguyên tắc và insight của một project cụ thể ở chuỗi practice |
+| Running example | project app giao đồ ăn hư cấu của chương trình (chín insight IN-01 đến IN-09 dẫn về 10 evidence note RET-01 đến RET-10, viết từ hai phỏng vấn); học viên làm việc trên bộ nguyên tắc và insight của một project cụ thể ở chuỗi practice |
 
 ---
 
@@ -656,7 +656,7 @@ last_synced: 2026-11-28
   - WHY
   - Ví dụ: sáu tháng sau, một đồng nghiệp hỏi lại vì sao khách huỷ đơn rồi vẫn bị tính tiền. Hub đã có entry INS-014 với insight ID và ngày, nên câu trả lời mất hai phút thay vì hai tuần phỏng vấn.
   - Ý tưởng này đến từ atomic research, bắt đầu khi một team lặp lại nghiên cứu vì không tìm được câu trả lời cũ.
-  - AI giúp tìm entry và gợi ý tag. AI chỉ được trích entry có ID, và designer quyết định là có nên làm thêm research hay sử dụng lại những insights có sẵn
+  - AI giúp tìm entry và gợi ý tag. AI chỉ được trích entry có ID, và chúng ta quyết định là có nên làm thêm research hay sử dụng lại những insights có sẵn
   - Thói quen cần nhớ là tìm trước khi hỏi lại. Ví dụ hub thật và cách từ ghi chú đến card nằm ở Appendix.
 - 🎨 Visual hint: TYPOGRAPHIC. Ba cột What, Why, When, mỗi cột hai dòng; kicker Định nghĩa, tiêu đề có accent ở dòng 2.
 
@@ -845,7 +845,7 @@ last_synced: 2026-11-28
   - Không phải một người điển hình, cũng không phải một nhóm nhân khẩu học
   - WHY
   - Cả team nói về cùng một người thay vì mỗi người hình dung một kiểu
-  - Tránh thiết kế theo sở thích của người thiết kế
+  - Tránh thiết kế theo sở thích của team
   - WHEN
   - Sau synthesis, khi có các nhóm hành vi khác nhau, trước journey map
   - Không cần khi chỉ có một nhóm rõ ràng. Mới có vài phỏng vấn thì gọi nó là giả định
@@ -1788,7 +1788,7 @@ last_synced: 2026-11-28
     - Phần B: dựng persona, journey map và opportunity từ insight đã kiểm tra, rồi viết design challenge và ghi trạng thái đồng ý với Product và Business. Mỗi dòng dẫn về insight ID.
     - Phần C: dựng insight hub cho cả team, một trang chứa các insight và opportunity, mở lên là tìm và lọc được.
   - Kết quả là evidence pack và bản đầu problem brief, có design challenge: một trang cho lead, cùng một insight hub cho cả team. Output của các buổi trước là input của chuỗi này: scope và research question cho Decision, giả định để insight xác nhận hoặc bác, UX audit và competitor analysis làm giả thuyết.
-  - Bạn bấm giờ từng bước; đây là cách designer tự trả lời câu hỏi AI tiết kiệm bao nhiêu thời gian. Ở buổi practice trên lớp, bạn làm tiếp phần chưa xong, chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
+  - Bạn bấm giờ từng bước; đây là cách bạn tự trả lời câu hỏi AI tiết kiệm bao nhiêu thời gian. Ở buổi practice trên lớp, bạn làm tiếp phần chưa xong, chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
 
   > Bạn nào chưa có transcript sạch từ Practice 2?
 - 🎨 Visual hint: THREE CARDS. Ba card cùng cấp viền ink, mỗi card một phần của practice (A, B, C), có nhãn pill Homework hoặc In class và các gạch đầu dòng chấm purple.
@@ -2418,7 +2418,7 @@ last_synced: 2026-11-28
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - AI giúp tìm entry và gợi ý tag; chỉ được trích entry có ID, và designer duyệt trước khi thêm
+  - AI giúp tìm entry và gợi ý tag; chỉ được trích entry có ID, và bạn duyệt trước khi thêm
   - Tag lấy từ một danh sách cố định, nếu không tag chồng chéo làm hỏng bộ lọc; có thể bắt đầu từ tags.md của evidence notes
   - Tìm trong hub trước khi lên kế hoạch research mới
   - Gom lại cả buổi: AI chạy xuyên các bước

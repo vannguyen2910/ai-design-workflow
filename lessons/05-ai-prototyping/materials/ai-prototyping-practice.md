@@ -11,7 +11,7 @@ draft: true
 
 ## Bạn sẽ có gì
 
-- Một bộ design system và một flow đã design bằng Figma
+- Một bộ design system và một flow đã design (Figma hoặc AI-generated)
 - Rules file, design system dạng code, shell và template
 - Journey prototype đã publish lên GitHub
 
@@ -36,7 +36,7 @@ Cách dựng và cách làm việc với AI là do bạn chọn.
 
 ### 1. Chuẩn bị (Homework)
 
-- Có một bộ design system trong Figma.
+- Có một bộ design system trong Figma, của bạn hoặc bộ có sẵn. Bạn chưa có (ví dụ PO, PM) thì dùng bộ của team hoặc của giảng viên, không cần tự dựng từ đầu.
 - Chọn một flow muốn develop từ user flow hoặc process map đó, vừa đủ để một người đi hết trong một lượt.
 - Dựng concept design cho flow đó bằng Figma hoặc AI-generated, tối đa 5 màn, với nội dung thật.
 

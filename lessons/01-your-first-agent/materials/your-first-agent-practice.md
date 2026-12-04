@@ -62,7 +62,7 @@ Cách sắp xếp folder và cách làm việc với AI là do bạn chọn.
 
 ### 5. Dựng agent (In class)
 
-- Nhờ AI viết agent thành một file markdown (ví dụ `agents/ui-ux-designer.md`): vai, skill, các bước và nơi ghi kết quả. Bạn đọc lại.
+- Nhờ AI viết agent thành một file markdown (ví dụ `agents/ui-ux-designer.md`): vai, skill, các bước và nơi ghi kết quả. Bạn đọc lại. Đây chỉ là ví dụ: bạn nào là PO hay PM thì chọn vai và việc lặp lại của chính mình.
 - Mở session mới, gọi agent, chạy thử và lưu kết quả vào file `.md`. Đối chiếu với nguồn rồi chỉnh file agent.
 
 ### 6. Pull và push lên repo batch-1 (In class)

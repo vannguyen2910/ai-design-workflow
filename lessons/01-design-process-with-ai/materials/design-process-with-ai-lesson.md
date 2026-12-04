@@ -296,14 +296,14 @@ GitHub là website lưu folder project của bạn trên mạng, kèm lịch s�
 | **Commit** | Một lần chốt phiên bản, kèm lời nhắn |
 | **Push** | Gửi các commit từ máy lên GitHub. Trước khi push, mọi thứ chỉ nằm trên máy bạn |
 | **Branch** | Bản nháp chạy song song, bản chính vẫn nguyên |
-| **Pull request** | Đề nghị ghép bản nháp vào bản chính; chỗ designer review output của AI |
+| **Pull request** | Đề nghị ghép bản nháp vào bản chính; chỗ bạn review output của AI |
 | **Run localhost** | Chạy và xem phiên bản trên máy ở địa chỉ dạng `localhost:3000`, chỉ bạn thấy được |
 
 ### 6.2 How a repo works
 
 Bạn chỉ đạo AI coding tool; AI sửa file trong folder project trên máy bạn. Bạn xem thử bằng run localhost; chưa ổn thì bảo AI sửa tiếp. Chỉ khi ổn bạn mới push lên repo. AI không tự push, nên bạn là điểm dừng kiểm tra duy nhất giữa AI và những người khác. Teammate pull về để dùng, hoặc gửi pull request để review.
 
-Khi AI mở một repo, nó đọc ba file đầu tiên: `README.md`, `AGENTS.md` và `SKILL.md`, đều là markdown mà bạn nhờ AI viết rồi đọc lại. Với designer, cần biết: repo là folder của project, commit là một lần chốt, pull request là chỗ review output của AI, và đọc được `README.md` và `AGENTS.md`. Chưa cần gõ lệnh terminal hay giải xung đột branch.
+Khi AI mở một repo, nó đọc ba file đầu tiên: `README.md`, `AGENTS.md` và `SKILL.md`, đều là markdown mà bạn nhờ AI viết rồi đọc lại. Điều bạn cần biết: repo là folder của project, commit là một lần chốt, pull request là chỗ review output của AI, và đọc được `README.md` và `AGENTS.md`. Chưa cần gõ lệnh terminal hay giải xung đột branch.
 
 ### 6.3 Why folder and GitHub, not Notion
 
