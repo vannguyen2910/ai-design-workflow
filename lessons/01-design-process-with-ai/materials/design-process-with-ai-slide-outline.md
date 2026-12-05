@@ -194,9 +194,9 @@ last_synced: 2026-11-28
 - Kicker: Cách đọc
 - Title: Đọc một file markdown
 - On-slide:
-  - RET-02.md
+  - I-03.md
   - ---
-  - id: RET-02
+  - id: I-03
   - status: checked
   - ---
   - # P1 không tìm được nút hủy
@@ -1126,16 +1126,16 @@ last_synced: 2026-11-28
   - 01
   - Tài liệu gốc: transcript đã ẩn danh, review, tài liệu của team. Lưu nguyên trạng.
   - 02
-  - Những điều đã tổng hợp: evidence notes, insight, decision, mỗi mục có một ID. AI soạn nháp, bạn kiểm tra.
+  - Những điều đã tổng hợp: synthesis, insight, decision, mỗi mục có một ID. AI soạn nháp, bạn kiểm tra.
   - 03
   - Quy tắc làm việc mà AI cần đọc trước: đọc gì, ghi ở đâu, quy tắc nào phải tuân theo. Trong khoá là AGENTS.md.
   - Hai file giúp tìm đường: index (README.md) cho biết hub có gì, log (case-log.md) ghi mỗi lần đưa nguồn vào hoặc đổi quyết định.
-- Ví dụ: Raw sources là transcript đã ẩn danh và review; Wiki là evidence notes, insight, decision; Schema là AGENTS.md.
+- Ví dụ: Raw sources là transcript đã ẩn danh và review; Wiki là synthesis, insight, decision; Schema là AGENTS.md.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Andrej Karpathy mô tả ý này vào tháng 4 năm 2026: để AI duy trì một wiki bền vững thay vì tìm lại tài liệu gốc ở mỗi câu hỏi; lý do ông nêu là người ta bỏ wiki vì công bảo trì, còn AI không ngại cập nhật liên kết. Ông gọi đây là một ý tưởng để thử, và trong mô tả của ông thì AI viết cả wiki. Khoá thêm bước designer kiểm tra trước khi dùng.
   - Raw sources gồm transcript đã ẩn danh, review và tài liệu của team. Đây là tài liệu gốc, được lưu nguyên trạng để có thể đối chiếu khi cần.
-  - Wiki gồm evidence notes, insight, opportunity và decision. Mỗi mục có một ID, được viết bằng Markdown và liên kết với nhau. Riêng evidence notes thì từ Lesson 2 chúng ta gom theo buổi phỏng vấn, mỗi buổi một file. AI có thể hỗ trợ soạn nháp, nhưng designer cần kiểm tra trước khi sử dụng.
+  - Wiki gồm synthesis, insight, opportunity và decision. Mỗi mục có một ID, được viết bằng Markdown và liên kết với nhau. Riêng transcript sạch thì từ Lesson 2 chúng ta gom theo buổi phỏng vấn, mỗi buổi một file. AI có thể hỗ trợ soạn nháp, nhưng designer cần kiểm tra trước khi sử dụng.
   - Schema là một file ngắn hướng dẫn AI cần đọc gì trước và những quy tắc nào phải tuân theo. Trong khoá học, file này là `AGENTS.md`.
   - Hai file giúp tìm đường: index (`README.md`) cho biết hub có gì, log (`case-log.md`) ghi mỗi lần đưa nguồn vào hoặc đổi quyết định
   - Chỉ vào ba file của project mẫu, một phút
@@ -1154,21 +1154,21 @@ last_synced: 2026-11-28
   - 02
   - Mỗi note có một ID
   - Một insight chỉ ra được nó dựa vào note nào.
-  - RET-02 | quote nguyên văn
+  - I-03 | quote nguyên văn
   - 03
   - Quote phải nguyên văn
   - Quote AI viết lại nghe hay hơn quote thật. Buổi 3 kiểm điều này bằng chương trình.
   - Ba quy tắc nằm trong AGENTS.md. Bạn viết lại bằng lời của mình ở Practice 1.
-- Ví dụ: RET-02 là note số 2 của outcome RET; quote AI viết lại nghe hay hơn quote thật nên phải nguyên văn.
+- Ví dụ: I-03 là quote thứ ba từ các buổi phỏng vấn; quote AI viết lại nghe hay hơn quote thật nên phải nguyên văn.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Quy tắc 1: nếu bản tóm tắt sai thì vẫn còn nguồn để đối chiếu. Karpathy cũng đặt nguyên tắc này: AI chỉ đọc raw sources chứ không sửa
   - Một nghiên cứu phỏng vấn 21 UX researcher, product manager và designer cho thấy phần lớn ít tin AI khi để nó rút insight. Không truy được về dữ liệu gốc là một trong các lý do, bên cạnh kết quả không ổn định, thiếu ý, và quote bịa hoặc gán sai người
-  - Quy tắc 2: mỗi note có một ID, ví dụ `RET-02` là note số 2 của outcome RET. Nhờ vậy một insight chỉ ra được nó dựa vào note nào
-  - Quy tắc 3: người thật nói câu dở dang, còn quote AI viết lại nghe tự nhiên hơn nên khó bắt; buổi 3 dạy cách kiểm điều này bằng chương trình. Trong note, mỗi quote ghi kèm mã transcript và số lượt, ví dụ `(I01, turn 04)`
+  - Quy tắc 2: mỗi note có một ID, ví dụ `I-03` là quote thứ ba từ các buổi phỏng vấn. Nhờ vậy một insight chỉ ra được nó dựa vào note nào
+  - Quy tắc 3: người thật nói câu dở dang, còn quote AI viết lại nghe tự nhiên hơn nên khó bắt; buổi 3 dạy cách kiểm điều này bằng chương trình. Trong file synthesis, mỗi quote ghi kèm mã quote, ví dụ `(I-02)`
   - Ba quy tắc nằm trong `AGENTS.md`; designer viết lại bằng lời của mình ở Practice 1, bước 4
   - Câu hỏi cho lớp: Quy tắc nào chúng ta dễ vi phạm nhất khi làm việc gấp?
-- 🎨 Visual hint: Ba card đánh số 01 đến 03, cả ba card nền trắng; card giữa có dòng mono ví dụ ID RET-02; dòng ghi chú nhỏ ở đáy.
+- 🎨 Visual hint: Ba card đánh số 01 đến 03, cả ba card nền trắng; card giữa có dòng mono ví dụ ID I-03; dòng ghi chú nhỏ ở đáy.
 
 ---
 
@@ -1323,7 +1323,7 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Mỗi mục mang ID và nêu ID của mục nó dựa vào. Ở ví dụ này, hạn chốt do cổng thanh toán đặt ra từ trước, nên decision DES-D3 dựa vào cả opportunity DES-O2 lẫn ràng buộc TEC-C1. Nhờ các ID đó, AI đi được từ test ngược về mục tiêu business qua cả ba hub
-  - Hub của designer đã dùng ý này ở quy mô nhỏ: note ID như `RET-02`, insight ID như `IN-01`
+  - Hub của designer đã dùng ý này ở quy mô nhỏ: mã quote như `I-03`, insight ID như `IN-01`
   - Ba quy tắc cho ID: không đổi, không dùng lại, mỗi chức năng một tiền tố để không trùng; BIZ, DES, TEC chỉ là tiền tố minh hoạ, không phải chuẩn
   - Các hub cần thêm vài field chung như owner, status, version
   - Hai rủi ro: hai hub cùng ID nhưng khác cấu trúc thì phép nối sai mà không báo lỗi; và AI nối nhanh nhưng designer vẫn mở cả hai nguồn để kiểm tra

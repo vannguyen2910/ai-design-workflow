@@ -251,19 +251,19 @@ Mỗi cuộc hội thoại AI mới bắt đầu từ trống. Insight từ proj
 | Lớp | Nội dung | Ai ghi |
 |---|---|---|
 | **Raw sources** | Thứ bạn thu được: transcript đã ẩn danh, review, tài liệu của team | Bạn đưa vào. Không ai sửa |
-| **Wiki** | Thứ rút ra: evidence notes, insight, opportunity, decision, finding; mỗi mục có một ID, viết bằng Markdown và liên kết với nhau | AI soạn nháp, bạn kiểm tra |
+| **Wiki** | Thứ rút ra: synthesis, insight, opportunity, decision, finding; mỗi mục có một ID, viết bằng Markdown và liên kết với nhau | AI soạn nháp, bạn kiểm tra |
 | **Schema** | Quy ước làm việc: AI đọc gì trước, ghi vào đâu, quy tắc nào cứng. Trong chương trình là `AGENTS.md` | Bạn viết, AI giúp soạn |
 
 Hai file giúp tìm đường trong hub. **Index** cho biết hub có gì và nên đọc gì trước (trong chương trình là `README.md`). **Log** ghi theo thứ tự thời gian mỗi lần đưa nguồn vào hoặc đổi quyết định, mỗi lần một dòng kèm lý do (trong chương trình là `case-log.md`).
 
-Từ Lesson 2, evidence notes được gom theo buổi phỏng vấn: mỗi buổi một file, mỗi note là một mục trong file.
+Từ Lesson 2, transcript sạch được gom theo buổi phỏng vấn: mỗi buổi một file, mỗi lượt nói có một số.
 
 ### 5.3 Three rules
 
 Ba quy tắc này nằm trong schema và giữ cho hub đáng tin.
 
 1. **Raw sources không bao giờ bị AI sửa.** Nếu bản tóm tắt sai, bạn vẫn có nguồn gốc để đối chiếu. Karpathy cũng đặt nguyên tắc này: AI chỉ đọc raw sources chứ không sửa. Một nghiên cứu phỏng vấn 21 UX researcher, product manager và designer ([arXiv 2512.15944](https://arxiv.org/abs/2512.15944)) cho thấy phần lớn người tham gia ít tin AI khi để nó rút insight. Không truy được về dữ liệu gốc là một trong các lý do, bên cạnh kết quả không ổn định, thiếu ý, và quote bịa hoặc gán sai người.
-2. **Mỗi note có một ID.** Có ID thì một insight chỉ ra được nó dựa vào note nào, và bạn tìm lại được nguồn. Ví dụ `RET-02` là note số 2 của outcome RET.
+2. **Mỗi note có một ID.** Có ID thì một insight chỉ ra được nó dựa vào note nào, và bạn tìm lại được nguồn. Ví dụ `I-03` là quote thứ ba từ các buổi phỏng vấn.
 3. **Quote phải nguyên văn.** Quote do AI tóm tắt lại nghe tự nhiên hơn quote thật, vì người thật nói câu dở dang. Buổi 3 dạy cách kiểm điều này bằng chương trình.
 
 ### 5.4 The schema file
@@ -290,7 +290,7 @@ Sợi dây nối các hub là ID chung. Ví dụ một chuỗi:
 - một ràng buộc kỹ thuật trong hub technical gắn với decision,
 - một test gắn với decision và ràng buộc.
 
-Mỗi mục mang ID và nêu ID của mục nó dựa vào. Nhờ vậy AI đi được từ test ngược về mục tiêu business, qua cả ba hub. Đây là ý của requirements traceability: ID có từ trước khi viết, và có hai chiều kiểm tra (mọi mục tiêu có ít nhất một test, và mọi test truy được về một mục tiêu). Hub của bạn đã dùng ý này ở quy mô nhỏ: note ID như `RET-02` và insight ID như `IN-01`.
+Mỗi mục mang ID và nêu ID của mục nó dựa vào. Nhờ vậy AI đi được từ test ngược về mục tiêu business, qua cả ba hub. Đây là ý của requirements traceability: ID có từ trước khi viết, và có hai chiều kiểm tra (mọi mục tiêu có ít nhất một test, và mọi test truy được về một mục tiêu). Hub của bạn đã dùng ý này ở quy mô nhỏ: mã quote như `I-03` và insight ID như `IN-01`.
 
 ### 6.3 Three rules for shared IDs
 

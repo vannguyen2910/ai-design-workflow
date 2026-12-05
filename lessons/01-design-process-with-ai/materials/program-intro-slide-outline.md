@@ -291,7 +291,7 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
   - Brief tới tay thì ai cũng muốn vẽ ngay. Tuần này chậm lại một nhịp để hỏi cho đúng, bắt đầu từ những gì team đã biết, gom vào context library.
   - Chuẩn chung ở đây là design principle. Bạn viết trước khi AI chạy, để nó đối chiếu theo chuẩn của team.
   - Với Break the brief, AI đề xuất scope, assumption và research question. Bạn xem cái nào có nguồn, cái nào còn đang đoán.
-  - Phỏng vấn người dùng thật: AI giúp soạn câu hỏi và evidence note từ transcript đã ẩn danh, còn quote thì phải đúng nguyên văn.
+  - Phỏng vấn người dùng thật: AI giúp soạn câu hỏi và nhóm theme từ transcript đã ẩn danh, còn quote thì phải đúng nguyên văn.
 - 🎨 Visual hint: Hai cột căn giữa theo chiều cao slide. Trái: “Tuần 2” màu đen, title, line-art (kính lúp soi hai bong bóng hội thoại). Phải: bốn dòng có dấu tích, ngăn bằng đường kẻ mảnh. Mỗi click hiện một dòng.
 
 ---
@@ -306,9 +306,9 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
   - Hiểu người dùng để cả team cùng nhìn ra cơ hội
   - Minh bạch giữa điều đã kiểm chứng và điều còn là giả định
 - Speaker notes:
-  - Tuần này chúng ta xử lý đống evidence note của tuần 2.
-  - AI synthesis từ evidence note, bạn mở note gốc ra check. Insight nào không chỉ được câu nào trong note thì bỏ.
-  - AI làm bản đầu rất nhanh, nên phán đoán mới là phần của bạn. Trước khi đưa note cho AI, bạn viết ra team đang cần quyết định chuyện gì.
+  - Tuần này chúng ta xử lý đống transcript của tuần 2.
+  - AI synthesis từ transcript, bạn mở lượt gốc ra check. Insight nào không chỉ được lượt nào trong transcript thì bỏ.
+  - AI làm bản đầu rất nhanh, nên phán đoán mới là phần của bạn. Trước khi đưa transcript cho AI, bạn viết ra team đang cần quyết định chuyện gì.
   - Persona, journey map và opportunity giúp cả team nhìn chung một bức tranh. AI viết, bạn chấm điểm và chọn, rồi đưa vào insight hub.
   - Dòng nào có insight đứng sau thì ghi insight ID, chưa có thì ghi assumption. Nói rõ vậy người khác mới tin được.
 - 🎨 Visual hint: Hai cột căn giữa theo chiều cao slide. Trái: “Tuần 3” màu đen, title, line-art (ghi chú nguồn nối vào một insight đã kiểm tra). Phải: bốn dòng có dấu tích, ngăn bằng đường kẻ mảnh. Mỗi click hiện một dòng.

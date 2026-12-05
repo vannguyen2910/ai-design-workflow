@@ -14,7 +14,7 @@ practice_slides: "https://claude.ai/artifact/CCrmo6w5h3njaKtmN3Vzhh"
 previous-session: "Your Design Process, with AI"
 next-session: "Turn Research into Insights You Can Trust"
 ---
-Buổi này mở stage Discover. Bạn gom tài liệu team đã có thành context library cho AI, đặt một bộ principles chung, học cách phá brief (break the brief), chuẩn bị và chạy phỏng vấn người dùng thật, rồi ingest data: ẩn danh transcript trên máy, nhờ AI làm sạch, và kiểm tra bản sạch bằng chương trình để biết AI không đổi lời người nói. Bạn làm cả chuỗi này trên project của mình ở nhà sau buổi học. Phần từ transcript sạch đến evidence note và insight (synthesis) học ở Lesson 3.
+Buổi này mở stage Discover. Bạn gom tài liệu team đã có thành context library cho AI, đặt một bộ principles chung, học cách phá brief (break the brief), chuẩn bị và chạy phỏng vấn người dùng thật, rồi ingest data: ẩn danh transcript trên máy, nhờ AI làm sạch, và kiểm tra bản sạch bằng chương trình để biết AI không đổi lời người nói. Bạn làm cả chuỗi này trên project của mình ở nhà sau buổi học. Phần từ transcript sạch đến insight (synthesis) học ở Lesson 3.
 
 > **AI soạn nháp. Bạn kiểm tra. Bạn quyết định.** Mọi điều bạn ghi ở Discover tìm lại được nguồn, hoặc mang nhãn "chưa có nguồn". Độ tin cậy nằm ở đó, không nằm ở độ trơn tru của bản AI soạn.
 
@@ -245,7 +245,7 @@ Không có access là vị thế yếu hơn, và quy trình chỉ giảm nhẹ c
 1. **Đưa tài liệu.** Đưa AI brief, PRD, research cũ hay ticket đã ẩn danh. Brief ngắn như bản mẫu thì bạn đánh số dòng để AI chỉ đúng chỗ; tài liệu dài thì nhờ AI ghi vị trí theo đề mục hoặc số trang. Đánh số từng dòng là cách làm của khoá, không phải cách phổ biến nhất.
 2. **AI trả về assumption.** AI chia theo user, business, solution và problem, dựa trên tài liệu bạn đưa, thành từng dòng `assumption | vị trí | quote` với quote chép nguyên văn.
 3. **Kiểm tra.** Mở đúng chỗ AI ghi và đối chiếu bằng mắt xem assumption có nói đúng với tài liệu không, và có lệch ra khỏi scope không. Mỗi assumption có một trong ba kết quả: **đạt** (có evidence ủng hộ, không có gì đi ngược), **không đạt** (evidence đi ngược, hoặc AI trích sai nguồn) hay **chưa kiểm chứng** (chưa có nguồn nào ngoài brief; cần thêm một buổi hỏi stakeholder hoặc phỏng vấn user để có câu trả lời). Trên brief mẫu, AI trả 18 dòng và 17 dòng đạt; dòng không đạt là một assumption trích hai dòng brief nhưng quote chỉ có ở một dòng.
-4. **Cross-check.** Nhờ AI đối chiếu các assumption với research có sẵn trong context library, rồi đánh dấu cái nào đã **validated** và cái nào **cần thêm evidence**. Với cái cần thêm evidence, AI có thể làm thêm desk research; bạn kiểm lại nguồn trước khi tin. Trên bộ mẫu (10 ghi chú research có mã từ hai buổi phỏng vấn), assumption về khung giờ có RET-01 và RET-05 ủng hộ, không note nào đi ngược, evidence yếu vì chỉ có hai người; assumption "giá là lý do chính" có RET-10 ủng hộ, RET-08 và RET-09 đi ngược; assumption "nhắc sau 7 ngày" là "chưa có nguồn". Hub còn trống thì mọi dòng là "chưa có nguồn", và đó là kết quả đúng: nó cho biết việc phải làm là phỏng vấn.
+4. **Cross-check.** Nhờ AI đối chiếu các assumption với research có sẵn trong context library, rồi đánh dấu cái nào đã **validated** và cái nào **cần thêm evidence**. Với cái cần thêm evidence, AI có thể làm thêm desk research; bạn kiểm lại nguồn trước khi tin. Trên bộ mẫu (10 ghi chú research có mã từ hai buổi phỏng vấn), assumption về khung giờ có I-02 và I-10 ủng hộ, không lượt nào đi ngược, evidence yếu vì chỉ có hai người; assumption "giá là lý do chính" có I-15 ủng hộ, I-13 và I-08 đi ngược; assumption "nhắc sau 7 ngày" là "chưa có nguồn". Hub còn trống thì mọi dòng là "chưa có nguồn", và đó là kết quả đúng: nó cho biết việc phải làm là phỏng vấn.
 
 Bước 3 chỉ cho biết assumption có đúng tài liệu và nằm trong scope. Bạn vẫn phải bỏ dòng trùng và dòng chỉ là sự kiện, rồi xếp phần còn lại lên ma trận.
 
@@ -330,7 +330,7 @@ Hai ví dụ tham khảo, từ một project khác (phỏng vấn mentor), để
 
 **Recording và transcript: nguyên liệu của mọi bước sau.** Sau khi có plan và script, thứ bạn cần mang ra khỏi buổi phỏng vấn là recording và transcript, và cách ghi lại này dùng được rộng hơn phỏng vấn user. Theo context từ cao xuống thấp: thông báo của lãnh đạo cho biết vì sao làm (vision, mission, ưu tiên); họp business hoặc họp với PO cho biết làm gì (quyết định, ràng buộc, người chịu trách nhiệm); daily meeting, user interview và user testing cho biết thực tế ra sao. AI đọc transcript ở từng mức để trích mục tiêu, quyết định hay quote, và mỗi dòng AI trích phải kèm quote và vị trí trong transcript. Phần "AI làm gì ở từng mức" là suy luận của khoá, chưa đo.
 
-Vì sao ghi lại thay vì chỉ ghi chép: recording giữ nguyên lời người nói, nên quote thật là nền cho evidence note; moderator tập trung nghe, và cách phổ biến là vừa ghi âm vừa ghi ngắn các mốc quan trọng kèm thời điểm; transcript cần cấu trúc (ngày, nguồn, quyết định, người chịu trách nhiệm) mới dùng lại được. Giới hạn: AI phiên âm vẫn sai, nhất là khi nhiều người nói chồng, giọng nặng hoặc có thuật ngữ, và có thể gán lời cho nhầm người, nên mục 5 có bước AI làm sạch rồi kiểm bằng chương trình. Về pháp lý, nhiều nơi chỉ cần một bên đồng ý nhưng có nơi cần tất cả mọi người, và tính năng nhận diện giọng có thể thu dữ liệu sinh trắc; nguyên tắc của lớp là xin đồng ý rõ ràng trước khi ghi. Đây là thông tin chung, không phải tư vấn pháp lý. Nguồn là hướng dẫn của người làm nghề, blog của hãng bán công cụ và ghi chú của hãng luật, chưa có nghiên cứu chính thức.
+Vì sao ghi lại thay vì chỉ ghi chép: recording giữ nguyên lời người nói, nên quote thật là nền cho synthesis; moderator tập trung nghe, và cách phổ biến là vừa ghi âm vừa ghi ngắn các mốc quan trọng kèm thời điểm; transcript cần cấu trúc (ngày, nguồn, quyết định, người chịu trách nhiệm) mới dùng lại được. Giới hạn: AI phiên âm vẫn sai, nhất là khi nhiều người nói chồng, giọng nặng hoặc có thuật ngữ, và có thể gán lời cho nhầm người, nên mục 5 có bước AI làm sạch rồi kiểm bằng chương trình. Về pháp lý, nhiều nơi chỉ cần một bên đồng ý nhưng có nơi cần tất cả mọi người, và tính năng nhận diện giọng có thể thu dữ liệu sinh trắc; nguyên tắc của lớp là xin đồng ý rõ ràng trước khi ghi. Đây là thông tin chung, không phải tư vấn pháp lý. Nguồn là hướng dẫn của người làm nghề, blog của hãng bán công cụ và ghi chú của hãng luật, chưa có nghiên cứu chính thức.
 
 ### 4.3 Three questions before sending interview data to AI
 
@@ -352,7 +352,7 @@ Luật Việt Nam về bảo vệ dữ liệu cá nhân (Luật 91/2025/QH15, hi
 
 ## 5. Ingest data: from recording to a clean transcript
 
-Sau phỏng vấn bạn có recording và bản phiên âm của công cụ ghi âm. Bản đó chưa nên đưa thẳng cho AI, và cũng chưa nên viết note ngay. Việc của mục này là biến chúng thành **dữ liệu sạch**: đã ẩn danh, đọc được, có mã và số lượt, và vẫn đúng từng chữ so với lời người nói. Từ dữ liệu sạch đến evidence note và insight là việc của Lesson 3.
+Sau phỏng vấn bạn có recording và bản phiên âm của công cụ ghi âm. Bản đó chưa nên đưa thẳng cho AI, và cũng chưa nên rút insight ngay. Việc của mục này là biến chúng thành **dữ liệu sạch**: đã ẩn danh, đọc được, có mã và số lượt, và vẫn đúng từng chữ so với lời người nói. Từ dữ liệu sạch đến evidence note và insight là việc của Lesson 3.
 
 Ba quy tắc ở Lesson 1 được áp dụng lần đầu ở đây: bản gốc có tên thật không bị sửa và nằm ngoài vùng AI đọc, mỗi transcript có một mã (`I01`), và lời người nói giữ nguyên văn.
 
@@ -406,7 +406,7 @@ Một script tham chiếu viết theo đúng instruction (`tests/hub_quote_check
 
 ### 5.5 Để Lesson 3
 
-Từ bản sạch, Lesson 3 đi tiếp: viết evidence note (mỗi note một quan sát, có mã và quote nguyên văn), kiểm quote bằng chương trình, gắn tag, rồi tổng hợp từ nhiều buổi phỏng vấn thành insight. Một insight có thể gom quote từ nhiều buổi, và mỗi quote vẫn tìm lại được đúng ở `I01`, `turn 04` của nó.
+Từ bản sạch, Lesson 3 đi tiếp: AI đọc thẳng transcript sạch, mỗi quote kèm mã quote, kiểm quote bằng chương trình, rồi tổng hợp từ nhiều buổi phỏng vấn thành insight. Một insight có thể gom quote từ nhiều buổi, và mỗi quote vẫn tìm lại được đúng ở `I01`, `turn 04` của nó.
 
 ---
 

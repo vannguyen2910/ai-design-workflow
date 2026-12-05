@@ -18,7 +18,7 @@ last_synced: 2026-11-29
 | Stage           | Discover                                                                                                                                 |
 | Prior session   | Buổi 1: Your Design Process, with AI                                                                                                     |
 | Next session    | Practice 2                                                                                                                               |
-| Timing note      | Ingest data (bốn bước, kiểm bản sạch) thêm khoảng 8 phút, năm slide cách dùng AI của Break the brief (một sơ đồ chuỗi, ba cách dùng và một slide ví dụ assumption) thêm khoảng 8 phút. Đã bớt khoảng 16 phút ở Understand our users: sáu slide nền tảng phỏng vấn (User interview, Research plan, một trang research plan, Interview fundamentals, Avoid and probe, Pilot with a colleague) và ba slide method recap của Break the brief chuyển sang Appendix, không xoá. Lớp cần ôn thì mở lại từ Appendix. Hai câu Quick check (sau Break the brief và trước Q&A) thêm khoảng 5 phút, chưa bớt phần nào để bù. Evidence notes và blind synthesis đã chuyển sang Lesson 3 |
+| Timing note      | Ingest data (bốn bước, kiểm bản sạch) thêm khoảng 8 phút, năm slide cách dùng AI của Break the brief (một sơ đồ chuỗi, ba cách dùng và một slide ví dụ assumption) thêm khoảng 8 phút. Đã bớt khoảng 16 phút ở Understand our users: sáu slide nền tảng phỏng vấn (User interview, Research plan, một trang research plan, Interview fundamentals, Avoid and probe, Pilot with a colleague) và ba slide method recap của Break the brief chuyển sang Appendix, không xoá. Lớp cần ôn thì mở lại từ Appendix. Hai câu Quick check (sau Break the brief và trước Q&A) thêm khoảng 5 phút, chưa bớt phần nào để bù. Blind synthesis đã chuyển sang Lesson 3 |
 | Running example | App giao đồ ăn                                                                                                                           |
 
 ---
@@ -835,8 +835,8 @@ last_synced: 2026-11-29
 - On-slide:
   - Bốn assumption của Delivery App, ba kết quả kiểm tra
   - Bảng bốn cột: Assumption, Type, Evidence, Validation
-  - Khách gặp vấn đề ở bước chọn hoặc đổi khung giờ giao | Problem | chọn nhầm khung giờ, đơn đến lúc đang họp (R01, RET-01); không đổi được khung giờ sau khi đặt (F02, RET-05) | Đạt
-  - Giá là lý do chính khiến khách rời đi | Problem | chê giá cao, mua tại quán rẻ hơn một nửa (F07); đi ngược: chờ lâu phiền hơn giá (RET-08) | Không đạt
+  - Khách gặp vấn đề ở bước chọn hoặc đổi khung giờ giao | Problem | chọn nhầm khung giờ, đơn đến lúc đang họp (R01, I-02); không đổi được khung giờ sau khi đặt (F02, I-10) | Đạt
+  - Giá là lý do chính khiến khách rời đi | Problem | chê giá cao, mua tại quán rẻ hơn một nửa (F07); đi ngược: chờ lâu phiền hơn giá (I-13) | Không đạt
   - Khách mới bật thông báo đẩy và sẽ đọc nó | User | “Gửi thông báo đẩy nhắc đặt lại” (B04); chưa có nguồn từ người dùng | Chưa kiểm chứng, cần user interview
   - Tỷ lệ đặt lại tăng 9 điểm trong một quý | Business | “từ 41% lên 50%” (B01); chưa có nguồn cho mốc một quý | Chưa kiểm chứng, cần hỏi stakeholder
   - Chú thích mã nguồn: B brief, R review, F diễn đàn, RET ghi chú phỏng vấn
@@ -849,8 +849,8 @@ last_synced: 2026-11-29
     - Không đạt: evidence đi ngược, hoặc AI trích sai nguồn.
     - Chưa kiểm chứng: chưa có nguồn nào ngoài brief. Muốn có câu trả lời, chúng ta cần thêm một buổi hỏi stakeholder hoặc một buổi phỏng vấn user.
   - Chúng ta đọc từng dòng:
-    1. Khách gặp vấn đề ở bước chọn hoặc đổi khung giờ giao, loại problem: có hai nguồn khác nhau, một review và một ghi chú phỏng vấn nói chọn nhầm khung giờ (R01, RET-01), và một bài diễn đàn cùng một ghi chú phỏng vấn nói không đổi được khung giờ (F02, RET-05). Không nguồn nào đi ngược, nên đạt.
-    2. Giá là lý do chính khiến khách rời đi, loại problem: brief nói thẳng điều này, và trên diễn đàn có người chê giá cao (F07). Nhưng một ghi chú phỏng vấn nói thời gian chờ làm phiền hơn giá (RET-08), đi ngược. Dòng này không đạt.
+    1. Khách gặp vấn đề ở bước chọn hoặc đổi khung giờ giao, loại problem: có hai nguồn khác nhau, một review và một ghi chú phỏng vấn nói chọn nhầm khung giờ (R01, I-02), và một bài diễn đàn cùng một ghi chú phỏng vấn nói không đổi được khung giờ (F02, I-10). Không nguồn nào đi ngược, nên đạt.
+    2. Giá là lý do chính khiến khách rời đi, loại problem: brief nói thẳng điều này, và trên diễn đàn có người chê giá cao (F07). Nhưng một ghi chú phỏng vấn nói thời gian chờ làm phiền hơn giá (I-13), đi ngược. Dòng này không đạt.
     3. Khách mới bật thông báo đẩy và sẽ đọc nó, loại user: brief không nói điều này, nhưng giải pháp ở B04 chỉ chạy được nếu nó đúng. Đây là assumption ngầm trong giải pháp, và chưa có nguồn nào từ người dùng. Chúng ta cần user interview.
     4. Tỷ lệ đặt lại tăng 9 điểm trong một quý, loại business: nằm ngầm trong mục tiêu ở B01, từ 41% lên 50%. Chưa có nguồn nào nói 9 điểm làm được trong một quý, nên chúng ta cần hỏi stakeholder.
   - Evidence trong project của chúng ta có thể đến từ user interview, testing report hay ticket hỗ trợ, và mã ID cho biết nguồn nào.
@@ -1181,7 +1181,7 @@ last_synced: 2026-11-29
     3. Daily meeting, user interview và user testing: cho chúng ta biết thực tế ra sao. AI trích quote để làm evidence.
   - Cột “Với AI” là suy luận của khoá, chưa đo.
   - Vì sao ghi lại, thay vì chỉ ghi chép:
-    - Recording giữ nguyên lời người nói. Ghi chép chỉ giữ phần chúng ta nhớ, và quote thật là nền cho evidence note ở bước sau.
+    - Recording giữ nguyên lời người nói. Ghi chép chỉ giữ phần chúng ta nhớ, và quote thật là nền cho synthesis ở bước sau.
     - Moderator tập trung nghe. Cách phổ biến là vừa ghi âm, vừa ghi ngắn các mốc quan trọng kèm thời điểm để tìm lại.
     - Transcript cần cấu trúc mới dùng lại được. Một thư mục transcript chưa phải bộ nhớ của team, nên mỗi bản cần ngày, nguồn, quyết định và người chịu trách nhiệm.
   - Giới hạn: AI phiên âm vẫn sai, nhất là khi nhiều người nói chồng, giọng nặng hoặc có thuật ngữ, và có thể gán lời cho nhầm người. Vì vậy phần Ingest có bước AI làm sạch rồi kiểm bằng chương trình. Về pháp lý, nhiều nơi chỉ cần một bên đồng ý nhưng có nơi cần tất cả mọi người, và tính năng nhận diện giọng có thể thu dữ liệu sinh trắc. Nguyên tắc của lớp là xin đồng ý rõ ràng trước khi ghi, như lời mở trong script mẫu. Đây là thông tin chung, không phải tư vấn pháp lý.
@@ -1256,7 +1256,7 @@ last_synced: 2026-11-29
 - Speaker notes:
   - Chúng ta sang phần Ingest data, đi từ recording đến transcript sạch.
   - Phần này gồm bốn việc theo đúng thứ tự: phiên âm, ẩn danh trên máy, AI làm sạch, rồi kiểm tra bằng chương trình.
-  - Đầu ra là một file transcript sạch cho mỗi buổi phỏng vấn, có mã và số lượt. Còn việc viết evidence note và rút insight từ các file này thuộc về Lesson 3.
+  - Đầu ra là một file transcript sạch cho mỗi buổi phỏng vấn, có mã và số lượt. Còn việc rút theme và insight từ các file này thuộc về Lesson 3.
   - Đây cũng là lần đầu chúng ta áp dụng quy tắc ở buổi 1: bản gốc không bị sửa, mỗi nguồn một mã, và lời người nói được giữ nguyên văn.
 
   > Trước buổi practice trên lớp, chúng ta sẽ có bao nhiêu transcript?
@@ -1392,7 +1392,7 @@ last_synced: 2026-11-29
     - Transcript sạch là mỗi buổi phỏng vấn một file đã ẩn danh, có mã I01 và số lượt, kèm kết quả kiểm tra cho thấy bản sạch không còn lượt không đạt.
   - Mỗi file đều có nguồn hoặc nhãn “chưa có nguồn”. Điều gì chưa kiểm chứng thì chúng ta ghi rõ, để người sau không coi giả định là sự thật.
   - Hub mặc định là private và nằm trong case folder. Xuất bản lên GitHub là tuỳ chọn.
-  - Lesson 3 bắt đầu từ các file này, và phần đi từ transcript sạch đến evidence notes và insight (synthesis) sẽ học ở đó.
+  - Lesson 3 bắt đầu từ các file này, và phần đi từ transcript sạch đến insight (synthesis) sẽ học ở đó.
   - Hỏi: hub nằm ở đâu? Hub nằm trong case folder của chúng ta, mặc định là private.
 
   > Trước Lesson 3, chúng ta muốn file nào đầy đủ nhất?
@@ -1472,7 +1472,7 @@ last_synced: 2026-11-29
   - Bạn nào chưa phỏng vấn được thì ở buổi practice, hai bạn vào một breakout room phỏng vấn lẫn nhau; còn thời gian thì swap sang bạn khác. Bạn cùng lớp chưa chắc là user thật, nên bạn ghi rõ đó là buổi tập và coi insight từ đó là assumption.
   - Chúng ta ẩn danh transcript trước khi đưa cho AI, còn dữ liệu gốc ở lại ngoài vùng AI đọc.
   - Ở buổi practice trên lớp, bạn làm tiếp phần chưa xong, chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
-  - Phần đi từ transcript sạch đến evidence notes và insight (synthesis) học ở Lesson 3, kể cả viết note, kiểm tra quote và blind synthesis.
+  - Phần đi từ transcript sạch đến insight (synthesis) học ở Lesson 3, kể cả kiểm tra quote và blind synthesis.
 
   > Chúng ta sẽ hẹn phỏng vấn ai, và có hẹn được trong tuần này không?
 - 🎨 Visual hint: THREE CARDS. Ba card viền ink cùng cấp, mỗi card một phần của chuỗi việc ở nhà, gạch đầu dòng chấm purple.

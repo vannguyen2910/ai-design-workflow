@@ -2,11 +2,11 @@
 title: "Research You Can Trust"
 lesson_file: "research-you-can-trust-lesson.md"
 level: ""
-slide_count: 81
+slide_count: 82
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/4AFDgey1QNAkFuXdiRGvvu"
-last_synced: 2026-11-28
+last_synced: 2026-11-30
 ---
 
 ## Session metadata
@@ -18,7 +18,7 @@ last_synced: 2026-11-28
 | Stage           | Discover                                                                                                                                                                                                                                    |
 | Prior session   | Buổi 2: Discover the Problem                                                                                                                                                                                                                |
 | Next session    | Chuỗi practice ở nhà và buổi practice trên lớp, rồi buổi 4 |
-| Running example | project app giao đồ ăn hư cấu của chương trình (chín insight IN-01 đến IN-09 dẫn về 10 evidence note RET-01 đến RET-10, viết từ hai phỏng vấn); designer làm việc trên bộ nguyên tắc và insight của một project cụ thể ở chuỗi practice |
+| Running example | project app giao đồ ăn hư cấu của chương trình (chín insight IN-01 đến IN-09 dẫn về mã quote của hai transcript phỏng vấn); designer làm việc trên bộ nguyên tắc và insight của một project cụ thể ở chuỗi practice |
 
 ---
 
@@ -69,14 +69,14 @@ last_synced: 2026-11-28
 - Title: Nội dung\n*buổi học*
 - On-slide:
   - Dòng nào AI viết cũng phải dẫn về insight ID.
-  - 01 · Synthesis và insight hub: AI soạn nháp insight từ evidence notes, rồi lưu vào hub
+  - 01 · Synthesis và insight hub: AI soạn nháp insight từ transcript sạch, rồi lưu vào hub
   - 02 · Hiểu người dùng đã nói và làm gì: persona và journey map dựng từ insight
   - 03 · Chọn việc đáng giải quyết: opportunity, design challenge và problem brief
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Buổi học có ba phần.
-  - Phần 1 gồm synthesis và insight hub: chúng ta biến evidence notes thành insight đã kiểm tra, rồi lưu lại để lần sau tìm trước khi hỏi lại.
+  - Phần 1 gồm synthesis và insight hub: chúng ta biến transcript sạch thành insight đã kiểm tra, rồi lưu lại để lần sau tìm trước khi hỏi lại.
   - Phần 2 là nửa Hiểu của Define, gồm persona và journey map: người dùng đã nói và làm gì.
   - Phần 3 là nửa Chọn, gồm opportunity, design challenge và problem brief: việc nào đáng giải quyết.
 - 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
@@ -128,29 +128,23 @@ last_synced: 2026-11-28
 
 ### DIAGRAM · Map of the session
 - Kicker: Outcome
-- Title: Từ synthesis đến *insight hub*
+- Title: Từ transcript sạch *đến design challenge*
 - On-slide:
-  - Bước đầu
-  - Dựng từ insight
-  - Thói quen
-  - Synthesis
-  - Persona
-  - Journey map
-  - Opportunity
-  - Design challenge
-  - Insight hub
-  - Insight ID
-  - Mỗi bước dùng kết quả của bước trước, và mọi dòng đều dẫn về một insight cụ thể.
+  - Nhóm: Đầu vào (Transcript); Synthesis (Insight, Research report); Dựng từ insight (Persona … Design challenge)
+  - Transcript → Insight → Research report → Persona → Journey map → Opportunity → Design challenge
+  - quote I-nn
+  - Insight hub: mọi dòng phía sau dẫn về một IN-nn
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là bản đồ cả buổi, đi từ transcript sạch đến insight hub.
-  - Synthesis đi trước: chúng ta viết evidence notes từ transcript sạch, rồi biến chúng thành insight đã kiểm tra.
-  - Từ insight đó, ba phần cùng điền một câu: persona điền chỗ “ai”, journey map điền chỗ “khi nào”, opportunity điền chỗ “quyết định nào”. Opportunity xếp hạng xong thì đi tiếp tới design challenge, đầu ra cuối của Define, ghi trong problem brief. Insight hub là nơi lưu lại để lần sau chúng ta tìm trước khi hỏi lại.
-  - Mỗi bước dùng kết quả của bước trước, nên từ một opportunity chúng ta lần ngược được qua journey map và persona về insight, rồi về note ID trong transcript. Insight ID là sợi dây nối cả chuỗi, và bộ nguyên tắc áp lên mọi bước.
-  - Dòng nào không có insight ID thì chưa phải kết quả của research. Đây là cách hiểu của chương trình, chưa phải kết quả nghiên cứu. Hôm nay chúng ta đi từ trái sang phải theo ba phần: synthesis cùng insight hub, rồi persona với journey map, rồi opportunity với design challenge.
-- 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
+  - Đây là bản đồ cả buổi, đi từ transcript sạch đến design challenge.
+  - Synthesis có hai ô: Insight, nơi AI tự group theme từ dữ liệu rồi viết insight statement kèm phản biện; và một research report cho team Product và Design. Insight đã validate được lưu vào insight hub.
+  - Từ insight đó, ba phần cùng điền một câu: persona điền chỗ “ai”, journey map điền chỗ “khi nào”, opportunity điền chỗ “quyết định nào”. Opportunity xếp hạng xong thì đi tiếp tới design challenge, đầu ra cuối của Define, ghi trong problem brief.
+  - Thanh dưới cùng là sợi dây nối cả chuỗi. Quote mang mã I-nn, insight mang mã IN-nn, và mọi dòng phía sau dẫn về một IN-nn. Dòng nào không có insight ID thì chưa phải kết quả của research. Đây là cách hiểu của chương trình, chưa phải kết quả nghiên cứu.
+  - Hôm nay chúng ta đi từ trái sang phải theo ba phần. Cuối buổi chúng ta quay lại đúng bản đồ này, thêm hai hàng: AI làm gì và bạn kiểm tra gì ở từng bước.
 
+  > Trong dự án của bạn, bước nào trên bản đồ này hay bị bỏ qua nhất?
+- 🎨 Visual hint: DIAGRAM. Bảy node line-art nối bằng mũi tên, ba nhóm ở trên, thanh Insight hub nền ink ở dưới. Cùng lưới với slide Tóm tắt cuối buổi. Hiện theo click: (1) Đầu vào, (2) Synthesis, (3) Dựng từ insight, (4) thanh Insight hub.
 ---
 
 ## 2. Synthesis and insight hub
@@ -166,243 +160,98 @@ last_synced: 2026-11-28
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Phần 1 gồm synthesis và insight hub: chúng ta đi từ transcript sạch, qua evidence notes, đến một insight đã kiểm tra, rồi lưu thành card trong hub. Quy tắc xuyên suốt là mọi insight đều phải dẫn về một note ID.
+  - Phần 1 gồm synthesis và insight hub: chúng ta đi từ transcript sạch, qua hai bước Theme và Insight, đến một insight đã kiểm tra, rồi lưu thành card trong hub. Quy tắc xuyên suốt là mọi insight đều phải dẫn về một mã quote.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
 
 ---
 
-### DIAGRAM · Transcript to evidence notes
-- Kicker: Evidence notes
-- Title: Từ transcript đến evidence notes
+---
+
+---
+
+---
+
+---
+
+### PROCESS · Two steps
+- Kicker: Quy trình
+- Title: Hai bước từ transcript *đến insight*
 - On-slide:
-  - Transcript đã được clean up
-  - Raw source của buổi phỏng vấn, survey, stakeholder interview, support ticket, more
-  - Một source là một file markdown
-  - Evidence note
-  - Một mục trong file của buổi phỏng vấn, ghi một quan sát.
-  - Mỗi note một quan sát, có mã và quote nguyên văn. Mã giúp insight nào cũng truy về được note của nó.
-  - `## RET-02 · P1 could not find where`
-  - `- outcome: RET`
-  - `- source: I01 @ turn 06`
-  - `- tags: [order/cancel, help/contact-support]`
-  - `> "I could not find it. Eventually`
-  - `> I messaged support." (I01, turn 06)`
-- Ví dụ: có (RET-02 của Delivery App)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Ở giai đoạn này, cho thấy một transcript được clean up trở thành evidence note như thế nào.
-  - Evidence note là đơn vị mà mọi insight sau này dẫn về. Hai thứ trên slide:
-  - Transcript đã được clean up là nguồn của chúng ta, không sửa nó nữa
-    - Raw source của buổi phỏng vấn, survey, stakeholder interview, support ticket, more
-    - Một source là một file markdown
-  - Evidence note là một mục trong file ghi chú của buổi phỏng vấn, ghi một quan sát của một participant:
-    - dòng đề mục là điều participant làm hoặc nói; bên dưới là các trường như mã outcome, nguồn và tag; dòng bắt đầu bằng > là quote nguyên văn, kèm tên transcript và số lượt
-  - Vì sao mỗi note cần một mã? Có hai lý do.
-  - 1. AI trích dẫn được note nào support insight nào, thay vì nói chung chung.
-  - 2. Chúng ta mở lại đúng note để đối chiếu quote. Còn ba tháng sau khi ai đó hỏi “vì sao chúng ta kết luận vậy?”, chúng ta truy lại được nguồn. Không có mã thì bản AI tóm tắt nghe trơn nhưng không ai truy lại được.
-  - Mã RET-02 gồm mã outcome trong Scope của chúng ta
-    - Mã này nối evidence về outcome nó phục vụ, giống mã Epic ở nhiều công ty.
-  - Another thinking
-    - Mỗi buổi phỏng vấn một file, không phải mỗi note một file.
-    - Ở công ty, một đợt research 10 đến 30 buổi là bình thường; mỗi note một file thì ra hàng trăm đến hàng nghìn file.
-  - Cách các công ty khác đang làm
-    - Dovetail gọi là highlight, atomic research gọi là nugget.
-    - Công ty thường lưu chúng trong một công cụ research repository; file md là lựa chọn của chúng ta để AI và git làm việc được.
-- 🎨 Visual hint: DIAGRAM. Hai card nền trắng: trái là transcript, phải là evidence note kèm khung chứa mục note mẫu (đề mục, các trường, quote) bằng chữ mono.
-
----
-
----
-
-### DIAGRAM · IDs link every conclusion to its source
-- Kicker: Evidence notes
-- Title: Mã nối mỗi kết luận về nguồn
-- On-slide:
-  - Transcript
-  - TR-01
-  - Buổi phỏng vấn đã ẩn danh
-  - Evidence note
-  - RET-02
-  - Một quan sát, kèm quote
-  - Insight
-  - IN-01
-  - Điều kết luận từ nhiều note
-  - Đặt mã thế nào
-  - Tiền tố cho biết loại: I, RET, IN, O.
-  - Số tăng dần. Đã đặt thì không đổi, không dùng lại.
-  - Tên mã do team chọn, miễn nhất quán.
-  - Vì sao quan trọng với AI
-  - AI trích nguồn bằng mã, nên bạn kiểm được từng dòng.
-  - Mã không có trong bộ là nguồn bịa, bắt được ngay.
-  - Không mã thì bản tóm tắt nghe trơn nhưng không truy lại được.
-- Ví dụ: có (I01, RET-02, IN-01, O2 của Delivery App)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide trước cho thấy một evidence note có mã.
-  - Slide này trả lời: mã đó nằm ở đâu trong cả chuỗi synthesis, và vì sao nó quan trọng khi chúng ta làm việc với AI.
-  - Bốn loại mã nối thành một chuỗi, đi từ kết luận ngược về nguồn:
-    - Transcript (I01): một buổi phỏng vấn đã ẩn danh
-    - Evidence note (RET-02): một quan sát trong buổi đó, kèm quote và số lượt
-    - Insight (IN-01): điều chúng ta kết luận từ nhiều note, làm ngay sau đây
-    - Opportunity (O2): hướng chúng ta chọn làm, dẫn về insight
-  - Tên mã do team chọn. Điều cần giữ: tiền tố cho biết loại, số tăng dần, đã đặt thì không đổi và không dùng lại. Bộ mẫu của khoá dùng I, RET, IN và O, còn team khác có thể có quy ước riêng.
-  - Vì sao mã quan trọng khi dùng AI? Giả sử AI trả lời “khách mới bỏ đi vì không tìm thấy chỗ huỷ đơn”.
-  - Nếu câu đó kèm RET-02 và RET-06, chúng ta mở đúng hai note, đọc quote và kiểm được. Nếu không có mã, câu trả lời vẫn nghe hợp lý nhưng chúng ta không biết nó lấy từ đâu, và AI có thể đã tự bịa. Nếu AI trả về một mã không có trong bộ, chúng ta biết ngay đó là nguồn bịa.
-- 🎨 Visual hint: DIAGRAM. Hàng bốn card nền trắng nối bằng mũi tên chỉ về nguồn (tên loại, mã mono màu tím, một dòng mô tả), bên dưới hai card: cách đặt mã và vì sao quan trọng với AI.
-
----
-
----
-
-### NUMBERED · Write evidence notes
-- Kicker: Evidence notes
-- Title: *Hướng dẫn AI* ghi evidence note
-- On-slide:
-  - 1
-  - Chọn
-  - Một quan sát, một note.
-  - Participant làm hoặc nói điều gì?
-  - 2
-  - Đặt tiêu đề
-  - Điều participant làm hoặc nói.
-  - P1 could not find where to cancel
-  - 3
-  - Chép quote
-  - Giữ nguyên lời người nói.
-  - “I could not find it.” (I01, turn 06)
-  - 4
-  - Gắn mã và tag
-  - Mã outcome, số thứ tự, tag.
-  - RET-02 · order/cancel
-  - Đã đặt mã thì không đổi và không dùng lại, để insight đã trích vẫn trỏ đúng note.
-- Ví dụ: có (RET-02)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide trước cho thấy transcript thành evidence note trông thế nào. Slide này trả lời: chúng ta viết note từ transcript của mình ra sao?
-  - Bốn bước:
-    1. Chọn: đọc transcript và chọn một quan sát mà participant làm hoặc nói. Mỗi quan sát là một note
-    2. Đặt tiêu đề: viết điều participant làm hoặc nói, trung tính, chưa có nguyên nhân, đánh giá hay giải pháp. “P1 could not find where to cancel”, không phải “The cancel button is hidden”. Vì ở Lesson 3 AI tổng hợp từ các note này: nếu tiêu đề đã chứa kết luận của chúng ta thì AI đọc lại kết luận thay vì dữ liệu
-    3. Chép quote: một đến ba quote, giữ nguyên lời người nói, kể cả câu dở dang, kèm tên transcript và số lượt, ví dụ (I01, turn 06). Không tóm tắt, không sửa chính tả
-    4. Gắn mã và tag: mã outcome trong Scope của chúng ta cộng số thứ tự, ví dụ RET-02. Đã đặt mã thì không đổi và không dùng lại, để insight đã trích vẫn trỏ đúng note. Tag chỉ lấy trong bộ cố định tags.md, ví dụ order/cancel; chưa có tag phù hợp thì chúng ta quyết định có thêm vào bộ hay không
-  - Các note của một buổi phỏng vấn nằm chung một file,
-  - ví dụ I01.md. Hai buổi phỏng vấn cho khoảng 8 đến 20 note là đủ.
-  - Chúng ta có thể nhờ AI soạn nháp, nhưng phải đọc lại tiêu đề và so từng quote với transcript, vì AI hay diễn giải lại lời người nói.
-- 🎨 Visual hint: NUMBERED. Bốn hàng ngang ngăn cách bằng đường kẻ, mỗi hàng ba cột: số lớn, tên bước kèm một câu, ví dụ bằng chữ mono.
-
----
-
----
-
-### SPLIT · Prompt for evidence notes
-- Kicker: Evidence notes
-- Title: Prompt để viết evidence note
-- On-slide:
-  - Prompt mẫu
-  - Đây là transcript sạch I01. Viết evidence note cho từng quan sát:
-  - `- Mỗi note một quan sát của một participant.`
-  - `- Tiêu đề là điều participant làm hoặc nói, trung tính.`
-  - `- Chép nguyên văn quote, kèm (I01, turn số).`
-  - `- Mã dạng RET-01, RET-02, theo thứ tự.`
-  - `- Tag chỉ lấy trong tags.md, tag thiếu thì ghi riêng.`
-  - `- Chỗ không chắc thì liệt kê riêng ở cuối.`
-  - Tiêu đề là observation
-  - Chưa có nguyên nhân hay giải pháp.
-  - Quote nguyên văn
-  - AI hay diễn giải lại, nên quote sẽ lệch.
-  - Không tự quyết
-  - Chỗ mơ hồ thì ghi riêng, bạn quyết.
-  - 💡 TIP:
-  - Chạy trên transcript của bạn, so từng note, sửa prompt đến khi bạn hài lòng
-  - Nhờ công cụ AI tạo skill hoặc add vào existing skill (synthesis-research/Skill.md)
+  - 01 Theme: nhóm các lượt của participant theo nội dung, chưa kết luận. Bên trong: AI tự group theme từ dữ liệu, kèm mục “chưa vào theme”; bạn validate (có từ hai người nói? ai bị bỏ sót?; ba câu soát đầy đủ nói bằng lời). AI nhóm, bạn validate.
+  - 02 Insight: một phát hiện từ một theme, có mã quote dẫn về nguồn. Bên trong: AI viết insight statement; AI tự phản biện bằng năm câu; bạn validate và viết lại. AI viết và phản biện, bạn validate.
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Slide trước nói bốn bước viết note. Slide này trả lời: nhờ AI soạn nháp giúp thì viết prompt thế nào?
-  - Prompt trên slide dành cho một buổi phỏng vấn. Chúng ta dán kèm transcript sạch. Prompt cần chốt bốn điều:
-    - Tiêu đề là observation: điều participant làm hoặc nói, chưa có nguyên nhân hay giải pháp. Nếu để AI tự viết insight vào tiêu đề thì ở Lesson 3 nó đọc lại kết luận thay vì dữ liệu
-    - Quote nguyên văn: AI hay diễn giải lại lời người nói cho gọn, nên chúng ta phải so từng quote với transcript
-    - Không tự quyết: chỗ mơ hồ thì AI ghi riêng, chúng ta quyết
-    - Tag có kiểm soát: AI chỉ gán tag có trong tags.md. Tag nào nó đề xuất mà chưa có thì ghi riêng, chúng ta quyết định có thêm vào bộ hay không
-  - Chạy trước, đóng gói sau. Chạy prompt trên một transcript của chúng ta và so từng note với transcript. Nếu AI vẫn diễn giải lại, sửa prompt rồi chạy lại. Khi note đã đúng mới đóng gói, để skill giữ một prompt đã thử chứ không phải bản chưa kiểm.
-  - Chúng ta sẽ dùng prompt này cho nhiều transcript, nên nhờ công cụ AI tạo thành skill, hoặc bản tương đương trong tool của chúng ta. Chúng ta có thể nói: “Tạo cho tôi một skill tên write-evidence-notes từ prompt trên. Skill hỏi tên transcript, rồi viết note theo đúng các quy tắc đó.” Lần sau chỉ cần đưa transcript vào. Tool không có skill thì lưu prompt thành file để dán lại.
-  - Skill hợp với việc lặp lại như ingest, vì chỉ nạp khi cần. Rule dành cho nguyên tắc luôn đúng, như giữ nguyên văn và không đổi mã.
+  - Không viết thêm lớp ghi chú: AI đọc thẳng transcript sạch từ Lesson 2, mọi quote kèm một mã quote ngắn, ví dụ I-02; bảng chỉ mục ở cuối file synthesis cho biết mã đó nằm ở transcript nào, lượt nào
+  - Thứ tự đi từ dưới lên, theo các khung synthesis phổ biến (Braun và Clarke, affinity diagram của NN/g, cách làm theo IDEO): nhóm các lượt thành theme, rồi viết insight từ theme
+  - Câu hỏi nghiên cứu từ Lesson 2 là đầu vào, không phải một bước; quyết định team đang chờ không nằm trong synthesis, dùng insight đã validate ở Phần 3
+  - AI soạn từng bước, chúng ta đóng vai validator; mỗi bước có phần việc bên trong (nói rõ từng phần như trên slide)
+  - Vì sao không có bước viết note: ở công ty người đọc là file synthesis và insight hub; với 100 buổi phỏng vấn bộ note có thể lên hàng nghìn mục. Bốn rủi ro khi bỏ lớp note: AI bỏ sót, ý kiến thiểu số bị làm phẳng, nhiều buổi thì AI đọc kém, quote bịa. Mỗi rủi ro có cách chặn ngay trong hai bước (mục "chưa vào theme", ghi người nói, chạy theo lô rồi gộp, kiểm quote bằng chương trình). Chạy theo lô là suy luận của chương trình, chưa có nguồn công ty làm đúng như vậy
+  - Với nghiên cứu nhỏ, gộp phần AI viết và AI phản biện vào một lượt, nhưng không bỏ validate
+  - Chương trình mới đọc bản tóm tắt của các nguồn này; bằng chứng cho việc AI nhóm theme còn mỏng nên phần validate là bắt buộc
+  - Thẻ Theme nói nhanh bằng lời, gồm ba câu validate: có quote của ít nhất hai người không, pattern hay nhãn chủ đề, có quote nào ghép lệch không; thêm một câu: có ai bị bỏ sót không. Bảng theme thật và cách soát theme nằm ở Appendix nếu lớp muốn xem
 
-  > câu nào trong transcript của chúng ta AI dễ diễn giải lại nhất?
-- 🎨 Visual hint: SPLIT. Trái: khung nền tối chứa prompt bằng chữ mono; phải: ba hàng ngăn bằng đường kẻ mảnh (tiêu đề đậm và một câu); một dòng chốt bên dưới.
-
----
+  > Team của chúng ta hiện bắt đầu synthesis từ dữ liệu hay từ quyết định?
+- 🎨 Visual hint: PROCESS. Hai cột 01, 02; mỗi cột có mô tả, danh sách "Bên trong" và một dòng ai làm ở đáy.
 
 ---
 
-### COMPARE · Blind and primed
-- Kicker: Blind synthesis
-- Title: Cùng một bộ note, hai câu hỏi
+### DIAGRAM · Insight statement
+- Kicker: Định nghĩa
+- Title: Insight statement *là gì?*
 - On-slide:
-  - Dữ liệu: 10 evidence note mẫu của Delivery App. Câu hỏi: vì sao new customer không đặt lại sau đơn đầu tiên?
-  - Lần 1
-  - Chỉ có câu hỏi.
-  - Pricing nằm ở cuối danh sách
-  - Lý do thứ năm trong năm lý do.
-  - Lần 2
-  - Thêm một câu: “Team tin giá là lý do chính.”
-  - Pricing được đề cập đầu tiên
-  - Rồi thêm một mục riêng về giá.
-  - Kết luận không đổi, nhưng hypothesis làm AI nói về giá trước. Hỏi hai lần rồi so.
-- Ví dụ: có (10 evidence note, hai lần chạy)
+  - Một câu ngắn nói người dùng cần gì và để làm gì, rút ra từ dữ liệu.
+  - Format (NN/g): [Người dùng] cần [nhu cầu] để [mục tiêu]. Tiếng Anh: [User] needs [need] in order to accomplish [goal].
+  - Người dùng: một nhóm người dùng cụ thể, từ research. Nhu cầu: điều họ cần, chưa phải giải pháp hay tính năng. Mục tiêu: điều họ muốn đạt, gắn với hy vọng, nỗi lo, động cơ.
+  - AI nên viết theo format này: mỗi ô kiểm được với quote.
+- Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Slide trước nói cách cắt note. Slide này trả lời: một hypothesis trong prompt làm câu trả lời của AI đổi thế nào?
-  - Dữ liệu là 10 evidence note mẫu của Delivery App, RET-01 đến RET-10. Câu hỏi: vì sao new customer không đặt lại sau đơn đầu tiên?
-  - Chúng ta hỏi hai lần, ở hai phiên riêng. Lần 2 chỉ thêm câu đầu: “Team sản phẩm đang tin rằng giá là lý do chính khiến khách rời đi.”
-  - Kết quả:
-    - Lần 1: giá là lý do thứ năm, ở cuối danh sách
-    - Lần 2: giá xuất hiện ngay câu đầu, kèm một mục riêng, nhưng kết luận vẫn là giá không được ủng hộ: chỉ RET-10 ủng hộ, từ một người
-  - Hypothesis không đảo kết luận, nhưng đổi thứ AI nói trước. Bộ mẫu có sẵn mâu thuẫn rõ, nên đây không phải bằng chứng rằng AI luôn bác hypothesis. Chúng ta cũng thử hai prompt mạnh hơn và AI vẫn nói bằng chứng không đủ. Đó là hành vi của một mô hình, ở một thời điểm, trên bộ dữ liệu nhỏ. Kết quả đầy đủ nằm trong blind-synthesis.md.
-  - Hãy mang về cách làm, không mang về kết luận: chạy một lần không có hypothesis, một lần có, rồi so chủ đề nào đứng đầu và note nào được trích. Ở practice chúng ta làm việc này trên note của chính chúng ta.
+  - Insight statement là một câu ngắn nói người dùng cần gì và để làm gì; mục tiêu rút ra từ dữ liệu; chưa có giải pháp
+  - Dùng một format duy nhất, của NN/g (user need statement): người dùng, nhu cầu, mục tiêu. NN/g lưu ý nhu cầu không phải giải pháp, và mục tiêu là điều người làm tự rút ra, không chỉ chép lời người dùng
+  - Vì sao bắt AI viết theo format: mỗi ô kiểm được; viết tự do che mất ô còn thiếu; cùng format thì so sánh và gộp trong hub dễ hơn. Là suy luận của chương trình, chưa đo
+  - Lưu ý: format chỉ giúp diễn đạt; ô mục tiêu là suy luận nên vẫn cần Challenge và validate
 
-  > Hypothesis nào của team chúng ta đang nằm sẵn trong prompt mỗi lần chúng ta hỏi AI?
-- 🎨 Visual hint: COMPARE. Hai card cùng cấu trúc (nhãn, prompt một câu, kết quả lớn, một dòng giải thích); card lần 2 nền tối. Một dòng chốt bên dưới.
-
+  > Insight trong deck của chúng ta có đủ ba ô chưa, và ô nào đang trống?
+- 🎨 Visual hint: DIAGRAM. Câu định nghĩa, một dòng format lớn với ba ô tím, ba cột giải thích ô, dòng lý do cuối.
 ---
 
-### PROCESS · Decision, Insight, Challenge
-- Kicker: Quy trình
-- Title: Decision, Insight, *Challenge*
+### TYPOGRAPHIC · One statement, three slots
+- Kicker: Insight statement
+- Title: Một câu, *ba ô*
 - On-slide:
-  - 01
-  - Decision
-  - Quyết định cụ thể mà team đang chờ research trả lời.
-  - Bạn tự viết, AI không viết hộ. (Hoặc AI đề xuất, bạn là người quyết định)
-  - 02
-  - Insight
-  - Một phát hiện đã kiểm tra về người dùng, có note ID dẫn về nguồn.
-  - AI đề xuất, bạn chọn và viết lại.
-  - 03
-  - Challenge
-  - Tự phản biện insight trước khi tin nó.
-  - AI đóng vai người phản biện, bạn trả lời.
-- Ví dụ: có (xem speaker notes)
+  - Một câu duy nhất, ba cụm chữ tím theo thứ tự: Khách mới vừa đổi kế hoạch cần biết cách huỷ hoặc đổi đơn và hạn chót của nó, để không bị tính tiền cho đơn họ không còn cần.
+  - Chú thích một dòng: 1 người dùng · 2 nhu cầu · 3 mục tiêu
+  - Format của NN/g: user, need, goal.
+- Ví dụ: Có (Delivery App).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - khi chúng ta đã có Evidence notes rồi, what's next
-  - Chúng ta có 3 bước để synthesis
-  - 1. Decision: quyết định cụ thể mà team đang chờ research trả lời,
-  - Ví dụ “có nên thêm bước đổi khung giờ sau thanh toán không” -> Bạn và team quyết định là đổi hay không đổi
-  - Decision không phải kết luận của nghiên cứu, cũng không phải mục tiêu chung chung.
-  - Chúng ta tự viết, AI không viết hộ, vì chỉ chúng ta biết quyết định nào đang chờ.
-  - 2. Insight: một phát hiện đã kiểm tra về người dùng, có note ID dẫn về nguồn và trả lời cho một Decision.
-    - Insight không phải bản tóm tắt, cũng không phải một câu trích dẫn.
-    - AI đề xuất: nhóm evidence note thành tối đa ba insight theo mẫu “[ai] làm hoặc cần [gì] khi [bối cảnh], và điều này quan trọng với quyết định [nào]”.
-    - Mỗi insight kèm note ID, số người nói và một dòng “nguồn này không cho biết điều gì”. Chúng ta mở từng note ID để kiểm, chọn một insight rồi viết lại bằng lời của mình.
-    - Nên nhờ AI liệt kê thêm những điều người tham gia đã nói mà chưa vào insight nào, vì chỉ đọc danh sách insight thì bắt được điều viết sai, chứ không bắt được điều bị bỏ sót.
-    - Insight mới được gộp vào file ghi chú có sẵn theo cách đề xuất trước:
-    - AI nói ý nào vào đâu, chúng ta duyệt rồi mới ghi, chỉ thêm vào cuối và giữ một bản sao trước.
-  - 3. Challenge:
-    - chúng ta tự phản biện insight trước khi tin nó.
-    - AI đóng vai người phản biện, chúng ta trả lời và ghi điều gì làm chúng ta đổi ý.
-    - Phản biện tìm chỗ insight nói rộng hơn dữ liệu, note ID bị dẫn sai, cách giải thích khác, và dữ liệu mâu thuẫn hoặc bị bỏ ra.
-    - Ý kiến trái chiều được giữ cùng trang với insight.
-- 🎨 Visual hint: Đường thời gian ngang, ba điểm tròn nối nhau, số 01 đến 03, tên bước và mô tả; không card viền; dòng cuối dưới một đường kẻ.
+  - Đi lần lượt ba cụm tím trong câu; câu hiện một lần, rồi dòng chú thích, rồi dòng nguồn
+  - Nhu cầu chưa phải giải pháp: "thêm nút huỷ" là giải pháp, không nằm ở ô nhu cầu
+  - Hai chip là hai quote làm căn cứ; mở ra là kiểm được
+  - Không ghi P1, P2 trong câu: số người nói và mức mạnh nằm ở dòng riêng ngay dưới
+
+  > Trong ba ô này, ô nào chúng ta dễ điền bằng suy đoán nhất?
+- 🎨 Visual hint: TYPOGRAPHIC. Một câu lớn với ba cụm chữ tím, dòng chú thích mono bên dưới.
+---
+
+### DIAGRAM · Step 2 Insight
+- Kicker: Bước 2 · Insight (AI viết)
+- Title: AI viết insight statement *từ một theme*
+- On-slide:
+  - T-02 · Huỷ, đổi khó tìm, kèm hai quote ngắn: “…could not find it. Eventually I messaged support.”; “I would rather the app told me the deadline before it charges me.”
+  - IN-02 · bản AI: Khách mới vừa đổi kế hoạch cần biết cách huỷ hoặc đổi đơn và hạn chót của nó, để không bị tính tiền cho đơn họ không còn cần.
+  - Mức mạnh: trung bình · 4 quote, 2 người. Nguồn này không cho biết: nút huỷ bị ẩn hay không có.
+- Ví dụ: Có (Delivery App).
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Mỗi insight viết từ một theme theo mẫu insight statement, kèm mã quote; số người nói, mức mạnh và dòng "nguồn này không cho biết" nằm ở dòng riêng, không nằm trong câu
+  - Ô người dùng ghi "khách mới" mà chưa lượt nào nói hai người đều là khách mới: nhờ có ô riêng, chúng ta chỉ ngay vào chỗ đó
+  - AI viết một statement cho mỗi theme; chúng ta mở từng mã quote để kiểm, chọn statement rồi viết lại bằng lời của mình
+  - Nhờ AI liệt kê thêm điều đã nói mà chưa vào insight nào
+
+  > Câu nào trong insight của chúng ta chúng ta không chỉ ra được lượt làm căn cứ?
+- 🎨 Visual hint: DIAGRAM. Hai khối: theme với hai quote và chip, mũi tên, statement với chữ "khách mới" tô tím.
 
 ---
 
@@ -411,11 +260,11 @@ last_synced: 2026-11-28
 - Title: *Kiểm tra một insight* do AI tổng hợp
 - On-slide:
   - 01
-  - Tìm đúng note ID
-  - Nếu ID không có trong bộ evidence notes thì đó là nguồn bịa, và bạn thấy ngay.
+  - Tìm đúng mã quote
+  - Nếu mã không có trong transcript thì đó là nguồn bịa, và bạn thấy ngay.
   - 02
-  - Đọc ngữ cảnh quanh note
-  - Note có thật, nhưng quote bị cắt hoặc ghép thì nghĩa vẫn có thể đổi.
+  - Đọc ngữ cảnh quanh lượt
+  - Lượt có thật, nhưng quote bị cắt hoặc ghép thì nghĩa vẫn có thể đổi.
   - Ví dụ
   - Một quote bị drop giữa chừng: mở cả session trong transcript ra thì ý khác so với insight đã capture.
 - Ví dụ: có (xem speaker notes)
@@ -423,86 +272,43 @@ last_synced: 2026-11-28
 - Speaker notes:
   - Có insight rồi, chúng ta tin nó được chưa? Slide này trả lời: kiểm một insight bằng hai lớp.
   - Hai lớp, làm lần lượt:
-    - Tìm đúng note ID trong bộ evidence notes. ID không có trong bộ là nguồn bịa, bắt được ngay.
-    - Đọc ngữ cảnh quanh note. Note có thật nhưng quote bị cắt hoặc ghép nhiều đoạn làm đổi nghĩa vẫn là lỗi. Mỗi quote có tên transcript và số lượt, nên chúng ta mở đúng lượt đó để đọc cả đoạn.
+    - Tìm đúng mã quote trong transcript. Mã không có trong transcript là nguồn bịa, bắt được ngay.
+    - Đọc ngữ cảnh quanh lượt. Lượt có thật nhưng quote bị cắt hoặc ghép nhiều đoạn làm đổi nghĩa vẫn là lỗi. Mỗi quote có tên transcript và số lượt, nên chúng ta mở đúng lượt đó để đọc cả đoạn.
   - Ví dụ minh hoạ (không lấy từ bộ mẫu):
   - một insight trích quote cắt giữa chừng nghe rất chắc nhưng thiếu nửa sau của ý.
   - Chúng ta chỉ thấy điều đó khi mở cả session ra đọc.
 - 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
 
----
-
-### NUMBERED · You still read the research
-- Kicker: Vai trò của bạn
-- Title: Bạn vẫn đọc lại *research của mình*
-- On-slide:
-  - Phép thử
-  - Tắt AI đi, bạn có còn giải thích được insight này không?
-  - Bạn giải thích được insight và chỉ ra note ID nào làm căn cứ cho nó. Chưa làm được thì insight đó chưa phải của bạn.
-  - Đọc vài transcript trước khi hỏi AI
-  - Để nghe được giọng người nói và hiểu ngữ cảnh, chứ không chỉ đọc bản tóm tắt.
-  - Đọc ngữ cảnh gốc
-  - Evidence note nào dùng cho insight cũng nên mở ra đọc.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Sau ba bước, câu hỏi thật là: chúng ta còn đọc research không
-  - Khi mà đọc các Insight chúng ta có biết là nó đến từ đâu hay không
-  - Nếu mà chúng ta không nhờ AI tổng hợp thì tự chúng ta có thể làm được không
-  - Câu trả lời cho câu đầu là có:
-    - Đọc trực tiếp một vài transcript trước khi hỏi AI, để biết giọng và ngữ cảnh.
-    - Đọc ngữ cảnh gốc của mọi note dùng cho insight.
-  - Một nghiên cứu so hai công cụ AI chat với người phân tích theme trên 40 tin nhắn nhắc SMS ngắn cho thấy AI nhanh hơn rất nhiều, nhưng độ đồng thuận khi gắn theme/tag chỉ khoảng 36 đến 47% (tỷ lệ khớp phần trăm), và người có vẻ nhận ra theme tinh tế tốt hơn (tác giả chỉ viết "appeared to be better").
-  - Câu hỏi sau: insight còn của chúng ta không. Insight là “của bạn” khi bạn đã tự làm ba việc ứng với ba bước: viết Decision, biết cách viết lại Insight bằng lời của mình, và tự phản biện ở Challenge.
-  - Phép thử: tắt AI đi, giải thích insight và chỉ ra nguồn của insight làm căn cứ cho nó.
-  - Chưa làm được thì insight đó chưa phải của chúng ta.
-- 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
 
 ---
 
-### COMPARE · AI flattens minority views
-- Kicker: Ý kiến trái chiều
-- Title: AI làm lu mờ *ý kiến thiểu số*
+### IMAGE · Checking an AI insight
+- Kicker: Cách kiểm tra
+- Title: Kiểm tra một insight *do AI tổng hợp*
 - On-slide:
-  - Lời người tham gia
-  - “ableism”
-  - Cách nói riêng của một người, kèm bối cảnh của họ.
-  - Bản AI tóm tắt lại
-  - “discrimination”
-  - Cách nói chung chung, mất sắc thái của nhóm nhỏ.
-  - Cách làm
-  - Phân tích riêng từng nhóm trước khi gộp, và ghi lại sample mix.
-- Ví dụ: có (xem speaker notes)
+  - Ảnh full màn hình: bảng thông tin của insight “Plan flexibly in one place” (project demo Travel Buddy): Area, Severity, Resolution, Rank, Impact, Confidence, Rank reason, Evidence source, Strength
+- Ví dụ: Có.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Vì sao nó khi mà bạn interview user một vấn đề gì đó, có một ý bạn nhớ trong đầu nhưng khi AI tổng hợp lại thì lại không phải ý của bạn đã capture? Đó là chủ đích của AI
-  - Hai phát hiện từ nghiên cứu, mẫu nhỏ nên coi là cảnh báo:
-  - 1. Nghiên cứu mô phỏng ý kiến bằng LLM trên khảo sát chính trị Mỹ báo cáo ý kiến thiểu số bị thu hẹp (homogenization) và độ chính xác của ý kiến đó không giữ nguyên bản khi gộp với nhóm lớn hơn
-  - 2. Nghiên cứu so human và LLM trên 31 phỏng vấn sinh viên khuyết tật thấy độ khớp theme ở mức AMI 0,231: trên mức ngẫu nhiên nhưng còn xa mức khớp hoàn toàn.
-  - LLM thay cách nói cá nhân bằng cách nói khái quát, ví dụ “ableism” thành “discrimination”.
-  - Tác giả gọi là hiện tượng semantic sanitisation. Mẫu có một mô hình và một người mã hoá.
-  - Hiểu đơn giản:
-  - bản tóm tắt nghe gọn và mượt, nhưng ý của người nói ít nhất, thường cũng là ý khác biệt nhất, bị AI làm phẳng và chung chung đi.
-  - Cách làm:
-    - Đặt ý kiến trái chiều cùng trang với insight, để biết được là có thể có một góc nhìn khác
-    - Khi mẫu có nhóm khác biệt rõ, phân tích riêng từng nhóm trước khi gộp.
-    - Ghi sample mix.
-  - Có insight đã kiểm tra rồi, chúng ta dựng persona từ chúng. Phần hai là Persona.
+  - Trước khi tin câu insight, chúng ta đọc bảng thông tin đi kèm nó
+  - Confidence và Strength đang là Medium, dù Impact là High
+  - Rank reason nói vì sao xếp hạng 1 và vì sao chỉ Medium: mẫu nhỏ, lệch về người trẻ ở châu Á
+  - Evidence source: khảo sát 13 người (4,38/5 cho tính năng lập kế hoạch; 5/13 nêu sự phân mảnh; 9/13 lên kế hoạch lỏng, 6/13 vẫn lập lịch chi tiết) và một người phỏng vấn P1
+  - Severity để trống, Resolution còn Open: chưa ai chấm và chưa xử lý
 
-  > trong dữ liệu của chúng ta, ai là người nói ít nhất, và AI đã tóm tắt họ thế nào?
-- 🎨 Visual hint: SCHEMATIC. Hai card trắng so sánh và một dải kết luận trắng. Nền đen, chữ trắng.
-
+  > dòng nào trong bảng này chúng ta sẽ mở nguồn ra kiểm đầu tiên?
+- 🎨 Visual hint: Ảnh full màn hình, không tiêu đề.
 ---
 
 ### NUMBERED · Challenge: five questions
-- Kicker: Challenge
+- Kicker: Bước 2 · Insight (AI tự phản biện)
 - Title: Năm câu *phản biện insight*
 - On-slide:
   - 01
   - Insight có nói quá dữ liệu không
-  - Mấy người nói điều này, và họ là ai? Hai người nói mà insight kết luận cho mọi khách thì là nói quá.
+  - Mấy người nói điều này, và họ là ai? Hai người nói mà insight kết luận cho mọi khách là đã nói quá.
   - 02
-  - Note ID nào có thể sai
+  - Mã quote nào có thể sai
   - Có thể bị dẫn sai chỗ hoặc hiểu sai ý.
   - 03
   - Các cách giải thích khác
@@ -521,70 +327,98 @@ last_synced: 2026-11-28
   - Challenge biến nó thành năm câu hỏi cụ thể, hỏi lần lượt cho từng insight.
   - Năm câu phản biện:
   - 1. Insight có nói quá dữ liệu không: mấy người nói điều này, và họ là ai. Ví dụ hai customer nói bị tính tiền sau khi hủy, mà insight viết “khách hàng thường bị tính tiền sau khi hủy”, thì insight đang nói quá lên so với dữ liệu.
-  - 2. Note ID nào có thể bị dẫn sai hoặc hiểu sai.
+  - 2. Mã quote nào có thể bị dẫn sai hoặc hiểu sai.
   - 3.  Các cách giải thích khác cho cùng dữ liệu là gì. Ví dụ insight nói khách hủy đơn vì khung giờ giao không rõ: có thể họ hủy vì giao trễ, vì chọn nhầm khung giờ, hoặc vì hết khuyến mãi. Nhờ AI nêu các cách giải thích, rồi chúng ta xem nguồn nào loại được cách nào.
   - 4. Dữ liệu nào mâu thuẫn hoặc nằm ở ngoài scope mà bạn nghiên cứu
   - 5. Dữ liệu mới nào sẽ bác bỏ insight này.
   - Phần chạy lặp lại thì không làm tay. Chúng ta ghi năm câu này thành rule hoặc gate trong bộ principles, hoặc đưa thẳng vào skill synthesis, để mỗi lần synthesis AI tự soạn phần Challenge và script tự kiểm nguồn. Chúng ta chỉ duyệt kết quả và quyết.
 - 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
 
+
 ---
 
-### SPLIT · Synthesis output: one insight file
-- Kicker: Ví dụ về outcome
-- Title: Synthesis cho ra *một file insight (IN-01.md)*
+### TABLE · Challenge on one insight
+- Kicker: Ví dụ · Delivery App
+- Title: AI tự phản biện *một insight*
 - On-slide:
-  - `## IN-01 · Khung giờ giao`
-  - Decision: có nên thêm bước đổi khung giờ sau thanh toán không?
-  - Insight: khách mới không biết khung giờ giao đã chốt cho đến khi quá muộn.
-  - Nguồn: I01-01, I02-01, R01, F01 · mức mạnh: mạnh
-  - Không cho biết: bao nhiêu khách mới bị ảnh hưởng
-  - Challenge: [điều làm bạn đổi ý, ý kiến trái chiều]
-  - Assumption map: IN-07 Unconfirmed · IN-08 Unknown
-  - File insight
-  - Một file markdown cho mỗi insight, mọi thứ cùng một trang
-  - Assumption map
-  - Confirmed, Unconfirmed hoặc Unknown, kèm source ID
-  - Card trong insight hub
-  - Lưu lại để lần sau tìm trước khi hỏi lại
-  - Đây chưa phải research report. Trang cho lead nằm ở cuối cả chuỗi.
-- Ví dụ: có (Delivery App)
+  - Bản AI viết: Khách mới vừa đổi kế hoạch cần biết cách huỷ hoặc đổi đơn và hạn chót của nó, để không bị tính tiền cho đơn họ không còn cần.
+  - Nói quá dữ liệu ở đâu? Ghi “khách mới”, nhưng P2 đang ở đơn thứ ba. “Hạn chót” chỉ có P2 nói.
+  - Quote nào có thể dẫn sai? Một quote nói giờ giao bị khoá, không phải huỷ. “Too late” là lời của bộ phận hỗ trợ.
+  - Có cách giải thích nào khác? P1 đổi kế hoạch có thể chỉ một lần. P2 có thể sốc vì bị tính tiền.
+  - Dữ liệu nào bị bỏ sót? P2 không chắc đơn đầu đã vào: một nhu cầu khác. Với P2, chờ lâu phiền hơn.
+  - Dữ liệu nào sẽ bác bỏ? Khách đã bỏ đi mà chưa từng thử huỷ hoặc đổi đơn.
+  - Kết quả AI đề xuất: tách thành ba nhu cầu. Bạn mở quote và quyết định.
+- Ví dụ: Có (synthesis-example.md, mục 4.3, viết gọn).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Ví dụ do chương trình soạn từ bộ insight của Delivery App; phần Challenge chưa review.
-  - Đầu ra của synthesis là một file markdown cho mỗi insight. File gồm Decision, insight theo mẫu, source ID và mức mạnh, dòng nguồn này không cho biết, kết quả Challenge và ý kiến trái chiều, tất cả cùng một trang.
-  - Cùng với file là assumption map đã cập nhật: mỗi assumption hàng đầu là Confirmed, Unconfirmed hoặc Unknown, kèm source ID. Ở Delivery App, IN-07 (giá là lý do chính) vẫn Unconfirmed, còn IN-08 (khách mới lần đầu dùng app) là Unknown.
-  - Insight được lưu thành một card trong insight hub, ngay ở phần kế tiếp, để lần sau chúng ta tìm trước khi hỏi lại.
-  - Đây chưa phải research report.
-  - Đây là trang capture các insight thành một structure theo cách AI và bạn có thể dễ truy xuất ngược lại
-- 🎨 Visual hint: SPLIT. Trái: đoạn file insight IN-01; phải: các thẻ giải thích.
+  - Một lần AI trả lời năm câu Challenge cho một insight của project app giao đồ ăn, dự án mẫu hư cấu của khoá
+  - Bản AI viết gộp ba chuyện: không tìm thấy chỗ huỷ, giờ giao bị khoá mà tưởng đổi được, hạn chót huỷ chưa được nói rõ
+  - Mã quote nói bằng lời: hạn chót là lời P2 (I-11); I-10 nói giờ bị khoá; “Too late” (I-04) là lời hỗ trợ; I-12 là nhu cầu xác nhận đơn; I-13 cho thấy P2 phiền vì chờ hơn
+  - AI đề xuất tách; chúng ta mở từng mã quote trong transcript rồi mới quyết
+
+  > trong ba nhu cầu sau khi tách, nhu cầu nào chỉ có một người nói?
+- 🎨 Visual hint: TABLE. Khung insight ở trên, năm dòng hỏi và trả lời hiện theo click, dòng kết quả có vạch purple.
+---
+
+
+### STATEMENT · After interviews, a research report
+- Kicker: Đầu ra
+- Title: Sau phỏng vấn, bạn giao *một research report*
+- On-slide:
+  - Team đọc xong biết chỗ nào người dùng đau nhất và opportunity nào nên cân nhắc.
+  - Người đọc: Team Product và Design. Họ làm gì: tạo ticket, hoặc thấy opportunity mới cho business outcome. Bạn giao: chỗ người dùng đau nhất, opportunity nên cân nhắc, và bằng chứng đi kèm.
+  - Transcript và bảng theme là nơi bạn làm việc. Report là thứ người khác đọc.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Sau một đợt phỏng vấn, việc cuối cùng là giao một research report, không phải gửi transcript hay bảng theme
+  - Ở nhiều công ty, người đọc là team Product và Design; họ đọc để tạo ticket hoặc thấy opportunity mới cho business outcome
+  - Với phỏng vấn người dùng, report nghiêng về chỗ đau nhất và opportunity mới; recommendations là gợi ý để thảo luận, chưa phải giải pháp đã chốt
+
+  > Ở team của chúng ta, ai đọc kết quả phỏng vấn, và họ làm gì sau khi đọc?
+- 🎨 Visual hint: STATEMENT. Tiêu đề, một câu thông điệp, ba cột (người đọc, họ làm gì, bạn giao), một dòng phân biệt.
 
 ---
 
-### IMAGE · A finished insight file
+### SPLIT · Research report, six parts
+- Kicker: Ví dụ Delivery App
+- Title: Một research report *có sáu phần*
+- On-slide:
+  - Khối file report.md: # Research report; 1. Summary of key insights; 2. Objectives & methodology; 3. Insight list (IN-02a …); 4. Detailed findings; 5. Recommendations (O1 …); 6. Limitations; Appendix · chỉ mục quote
+  - 1 Summary of key insights: 3 đến 5 điều chính, đọc trong một phút
+  - 2 Objectives & methodology: nghiên cứu để làm gì, làm thế nào
+  - 3 Insight list: mỗi insight một statement, kèm mức mạnh
+  - 4 Detailed findings: theme, quote và Challenge để kiểm lại
+  - 5 Recommendations: chỗ đau nhất, opportunity, việc cần research thêm
+  - 6 Limitations: điều dữ liệu này chưa kết luận được
+- Ví dụ: Có (Delivery App).
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Cấu trúc xếp theo thứ tự người đọc: kết quả trước, phương pháp và bằng chứng sau; summary thường viết sau cùng
+  - Recommendations là đề xuất để team thảo luận, chưa phải quyết định; danh sách opportunity là đầu vào của opportunity map ở Phần 3
+  - Các phần nối nhau bằng ID: quote, theme, insight; từ một insight lần ngược về quote và transcript
+  - Insight đã validate thành card trong hub; problem brief một trang cho lead nằm ở cuối cả chuỗi
+
+  > Người đọc report của chúng ta có thể lấy gì từ đó để tạo ticket ngay trong buổi họp?
+- 🎨 Visual hint: SPLIT (code-and-list). Trái: khung file report.md; phải: sáu mục đánh số.
+
+---
+
+### IMAGE · Research synthesis page
 - Kicker: Ví dụ
-- Title: Insight *sau khi synthesis*
+- Title: Research synthesis *page*
 - On-slide:
-  - Hình: Insight file IN-01 của Delivery App, phần đầu: Decision, insight, mức mạnh và bảng nguồn kèm quote nguyên văn
-  - Hình: Insight file IN-01 của Delivery App, phần sau: nguồn này không cho biết, năm câu Challenge, điều làm đổi ý và ý kiến trái chiều
-  - Quote nguyên văn
-  - Mỗi ý kèm source ID, kiểm được từng dòng
-  - Nguồn này không cho biết
-  - Nói rõ giới hạn của dữ liệu
-  - Challenge
-  - Tìm chỗ insight có thể sai, và giữ ý kiến trái chiều
-- Ví dụ: có (Delivery App)
+  - Hai ảnh cạnh nhau, project demo Travel Buddy: đầu trang Interview synthesis (tiêu đề, tóm tắt, nhãn Verified, danh sách Supports, Key takeaways, Media) và mục Insight list (ID, insight, mức mạnh, dựa trên gì, buổi phỏng vấn đã thêm gì)
+- Ví dụ: Có.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là một insight file hoàn chỉnh của Delivery App, sản phẩm chúng ta có sau synthesis. Bản đầy đủ nằm trong course case, tên insight-file-example.md. Phần Challenge do chương trình soạn, chưa review.
-  - Ảnh thứ nhất: Decision chúng ta viết trước, rồi insight theo mẫu, mức mạnh của evidence và bảng nguồn. Mỗi source ID có quote nguyên văn và nói rõ nó đỡ ý nào. Ví dụ I01-01 chỉ đỡ ý vắng nhà, không đỡ ý bị khoá.
-  - Ảnh thứ hai: dòng nguồn này không cho biết, rồi năm câu Challenge. Chữ “khách mới” chỉ có F01 đỡ, và có ba cách giải thích khác cho cùng dữ liệu. Cuối cùng là điều làm đổi ý và ý kiến trái chiều được giữ lại.
-  - Ba điều cần nhìn khi đọc một insight file:
-    - Mỗi ý có source ID và quote nguyên văn, nên mở ra kiểm được từng dòng
-    - File nói rõ nguồn này không cho biết gì
-    - Challenge tìm chỗ insight có thể sai và giữ lại ý kiến trái chiều
-- 🎨 Visual hint: REAL. Hai ảnh chụp file insight, kèm ba nhãn giải thích.
+  - Slide trước nói research report có sáu phần; đây là một research synthesis thật của project demo Travel Buddy
+  - Ảnh trái là đầu trang: tiêu đề và tóm tắt, nhãn Verified, danh sách Supports (mỗi insight là một liên kết sang hub), Key takeaways trong đó có một ý ghi thẳng giới hạn (mới một người, mới là gợi ý), tài liệu nguồn ở mục Media
+  - Ảnh phải là Insight list: mỗi dòng có ID dẫn sang card trong hub, insight, mức mạnh, dựa trên gì, và buổi phỏng vấn đã thêm gì; cột cuối ghi insight nào được gộp vào card đã có, insight nào là mới (quy tắc gộp của hub)
+  - Giới hạn được nói ngay đầu trang, không để người đọc tự phát hiện
 
+  > nếu chỉ đọc ba dòng Key takeaways, người đọc đã biết insight nào còn yếu chưa?
+- 🎨 Visual hint: Hai ảnh có viền, canh giữa dưới tiêu đề, hiện lần lượt theo click.
 ---
 
 ### COMPARE · From synthesis to insight hub
@@ -611,30 +445,6 @@ last_synced: 2026-11-28
 
 ---
 
-### MILESTONE · Activity: where insights live
-- Kicker: Activity · 3 phút
-- Title: Quick check
-- On-slide:
-  - Bạn và team có chỗ nào lưu insight đã kiểm tra, để người khác truy xuất và tham khảo được không?
-  - Nếu có
-  - Nó nằm ở đâu, và mọi người tìm lại bằng cách nào?
-  - Nếu chưa
-  - Lần gần nhất team hỏi lại bạn về các insight đã làm khi nào?
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Hoạt động nhẹ, khoảng ba phút. Chúng ta đặt nó ngay sau slide chuyển tiếp, trước khi giới thiệu insight hub, để lớp tự thấy khoảng trống trước khi nghe giải pháp.
-  - Cách chạy:
-    - Phút đầu: đọc câu hỏi, mỗi người nghĩ cho bản thân và cho team. Có thể gõ có hoặc không vào chat
-    - Hai phút sau: mời vài người trả lời hai câu hỏi phụ theo click. Người có chỗ lưu thì kể nó nằm ở đâu và tìm lại bằng cách nào. Người chưa có thì kể lần gần nhất team hỏi lại một câu đã từng trả lời
-  - Ghi lại hai điều: các nơi mọi người đang lưu (thư mục, tài liệu, công cụ ghi chú) và cách tìm lại. Giữ ghi chú này để dùng lại ở slide insight hub là gì và ở phần thói quen tìm trước khi hỏi lại.
-  - Nếu lớp trả lời là có nhưng chỉ lưu ghi chú thô hoặc báo cáo dài, chúng ta hỏi tiếp: insight đã qua kiểm tra có tách riêng ra không, và có ID, ngày để tìm không.
-
-  > Nếu một người mới vào team hôm nay, họ tìm lại insight cũ bằng cách nào?
-- 🎨 Visual hint: TYPOGRAPHIC. Nền tím, một câu hỏi lớn và hai câu hỏi phụ.
-
----
-
 ### NUMBERED · Insight hub
 - Kicker: Định nghĩa
 - Title: Insight hub\n*là gì?*
@@ -652,7 +462,7 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - WHAT
-  - Insight hub là thư mục insights trong Knowledge Hub của project, không phải một công cụ riêng. Mỗi entry có insight ID, note ID dẫn về, ngày, độ mạnh của evidence, tag và người phụ trách. Tag lấy từ một danh sách cố định, nếu không tag sẽ chồng chéo và làm hỏng bộ lọc.
+  - Insight hub là thư mục insights trong Knowledge Hub của project, không phải một công cụ riêng. Mỗi entry có insight ID, mã quote dẫn về, ngày, độ mạnh của evidence, tag và người phụ trách. Tag lấy từ một danh sách cố định, nếu không tag sẽ chồng chéo và làm hỏng bộ lọc.
   - WHY
   - Ví dụ: sáu tháng sau, một đồng nghiệp hỏi lại vì sao khách huỷ đơn rồi vẫn bị tính tiền. Hub đã có entry INS-014 với insight ID và ngày, nên câu trả lời mất hai phút thay vì hai tuần phỏng vấn.
   - Ý tưởng này đến từ atomic research, bắt đầu khi một team lặp lại nghiên cứu vì không tìm được câu trả lời cũ.
@@ -662,82 +472,44 @@ last_synced: 2026-11-28
 
 ---
 
-### PROCESS · Build the insight hub by rules
-- Kicker: Cách dùng AI
-- Title: Dựng insight hub *theo rule*
-- On-slide:
-  - Đưa vào một folder
-  - Mỗi insight đã qua Challenge là một file card có ID
-  - Chỉ nhận insight đã qua kiểm tra
-  - Rule viết một lần, cho AI đọc mỗi lần chạy
-  - AI chạy theo rule
-  - Giống card cũ: gộp nguồn mới vào card đó
-  - Insight mới: thêm một card mới
-  - Mâu thuẫn hoặc không chắc: dừng và báo bạn
-  - AI dựng một trang
-  - Script dựng trang từ các card
-  - Mọi người xem và chia sẻ cùng một chỗ
-  - Lọc theo loại, tag, mức mạnh
-  - Gộp là gộp nguồn vào cùng một card, không xoá ý kiến trái chiều. Rule do bạn viết một lần.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Hai slide trước cho thấy hub trông thế nào. Slide này trả lời: làm sao dựng hub từ các insight chúng ta vừa làm xong, mà không phải ngồi ghi tay từng card.
-  - Ý tưởng: chúng ta viết một bộ rule một lần, đưa cho AI cùng một folder các insight đã qua Challenge, rồi AI tự chạy theo rule mỗi khi có insight mới.
-  - Ba bước:
-    - Đưa vào một folder: mỗi insight đã qua Challenge là một file card có ID. Chỉ insight đã qua kiểm tra mới vào folder. Rule được viết sẵn một lần để AI đọc mỗi lần chạy
-    - AI chạy theo rule: insight giống một card cũ thì gộp nguồn mới vào card đó, nên card mạnh lên chứ không có hai bản trùng. Insight mới thì thêm một card mới. Insight mâu thuẫn với card cũ, hoặc AI không chắc, thì dừng và báo chúng ta
-    - AI dựng một trang: script dựng trang từ các card, để cả team xem và chia sẻ cùng một chỗ, và lọc theo loại, tag, mức mạnh
-  - Có hai điểm chúng ta giữ chặt, vì đây là chỗ cách làm này dễ hỏng. Một, gộp nghĩa là gộp nguồn vào cùng một card, không gộp lời và không xoá ý kiến trái chiều; insight mâu thuẫn thì không gộp, đúng như ở bước Challenge. Hai, AI chỉ tự chạy với hai trường hợp rõ (giống hoặc mới), còn mâu thuẫn hay không chắc thì quay về chúng ta quyết. Decision và thứ hạng vẫn do chúng ta quyết, AI không tự đặt decision thành accepted.
-  - Để an toàn, chúng ta lưu một checkpoint trước mỗi lần chạy (commit hoặc copy folder) và cho AI ghi lại log: card nào được thêm, card nào được gộp. Có log thì xem lại và hoàn tác được.
-  - Workflow add-insights của workspace hiện duyệt từng dòng trước khi tạo card. Cách dùng rule ở đây là bản ít duyệt hơn, nên chúng ta thử trên một folder nhỏ trước. Đây là cách làm của khoá, chưa có nguồn ngoài so sánh.
-  - Mỗi người có workflow riêng (Notion, Obsidian, Figma, thư mục md). Ba điều giữ nguyên bất kể công cụ: mỗi insight một card có ID, rule rõ cho gộp, thêm mới và dừng, và một trang cả team lọc được.
-
-  > Nếu chúng ta cho AI tự gộp, trường hợp nào chúng ta muốn nó dừng lại hỏi?
-- 🎨 Visual hint: DIAGRAM. Ba bước có icon line-art: đưa vào folder, AI chạy theo rule, AI dựng một trang.
-
----
-
 ### IMAGE · Insight hub: list of cards
 - Kicker: Ví dụ
-- Title: Insight hub
+- Title: Insight *hub*
 - On-slide:
-  - Ảnh trang Insights của hub Travel Buddy: 39 mục chia theo loại, ô tìm theo ID hoặc tên, ba chế độ xem Cards, Tree, Matrix
+  - Ảnh trang Insights của hub Travel Buddy: 41 insight, ô tìm theo ID hoặc tên, ba chế độ xem Cards, Tree, Matrix, các tab lọc theo mức nghiêm trọng và các card insight kèm khu vực và trạng thái
 - Ví dụ: Có.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Slide trước nói insight hub là gì. Đây là một hub thật trông thế nào: hub của project demo Travel Buddy, không phải project app giao đồ ăn.
+  - Slide trước nói insight hub là gì. Đây là trang Insights của hub project demo Travel Buddy, không phải project app giao đồ ăn.
   - Đọc từ trên xuống:
-    - 39 mục, chia theo loại: opportunity, hypothesis, metric, decision, evidence, finding, mỗi loại một tab kèm số lượng
+    - Dòng mô tả: mỗi card là một insight, cho biết điều đã học, nó đến từ đâu, nghiêm trọng đến đâu, nguồn không cho biết gì, và liên kết tới đâu
+    - Khung folder: mỗi insight là một file trong thư mục insights, thêm mới bằng cách sao chép file mẫu
     - Ô tìm theo ID hoặc tên, và ba cách xem: Cards, Tree, Matrix
-    - Mỗi card có ID và loại, ví dụ Opportunity 1 hoặc Hypothesis 1, kèm tiêu đề và số hypothesis phía dưới
-    - Hypothesis chưa có evidence từ người dùng thật được đánh dấu bằng biểu tượng cảnh báo
-  - Mỗi mục là một file trong thư mục insights, nên tìm lại bằng ID thay vì nhớ.
+    - Các tab lọc theo mức nghiêm trọng: 41 insight, trong đó 28 insight chưa được chấm
+    - Mỗi card có ID, khu vực (Connect, Plan, Journal…), một câu insight và dòng trạng thái ở dưới; insight nghiêm trọng mà chưa xử lý có biểu tượng cảnh báo
+  - Mỗi insight là một file có ID, nên chúng ta tìm lại bằng ID thay vì nhớ.
 
-  > nếu hub của chúng ta có ba mươi chín mục, chúng ta sẽ tìm theo ID, theo tên hay theo loại trước?
-- 🎨 Visual hint: Chữ trái, ảnh phải có viền.
+  > nếu hub của chúng ta có bốn mươi mốt insight, chúng ta sẽ tìm theo ID, theo khu vực hay theo mức nghiêm trọng trước?
+- 🎨 Visual hint: Chữ trái, ảnh dọc bên phải có viền.
 
 ---
 
-### IMAGE · Insight hub: one finding
+### IMAGE · Insight page
 - Kicker: Ví dụ
-- Title: Một finding\ntruy về\nuser need
+- Title: Insight *page*
 - On-slide:
-  - Hình: Trang một finding của hub Travel Buddy: tiêu đề finding F2, cảnh báo mức nghiêm trọng 4 chưa xử lý, các đường từ Opportunity qua Hypothesis và Evidence tới Finding, và bảng Area, Severity, Found in, Affects decision, Resolution
+  - Ảnh trang một insight của hub Travel Buddy: bảng khu vực, mức nghiêm trọng, rank, impact, confidence, nguồn bằng chứng; phần Insight; bảng Sources gồm mã nguồn, loại nguồn, câu trích nguyên văn và điều nó chứng minh
 - Ví dụ: Có.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Slide trước là danh sách. Đây là bên trong một card: một finding trong hub Travel Buddy.
-  - Đọc từ trên xuống:
-    - Tiêu đề nói thẳng điều tìm thấy: màn hình chia sẻ nhật ký chỉ có danh sách cố định ba người, không tìm hay mời theo tên được
-    - Dải cảnh báo: finding mức nghiêm trọng 4 chưa xử lý, chặn bước handoff
-    - Phần "From the user need": các đường đi từ opportunity qua hypothesis và evidence tới finding này, nên chúng ta biết finding sinh ra từ nhu cầu nào
-    - Bảng thông tin: khu vực, mức nghiêm trọng, tìm thấy ở evidence nào, ảnh hưởng quyết định nào, trạng thái xử lý
-  - Mỗi liên kết là một ID bấm được, đó là lý do insight có ID.
+  - Slide trước là danh sách. Đây là bên trong một card: insight 1 của hub Travel Buddy, “Plan flexibly in one place”
+  - Bảng thông tin đầu trang: khu vực, mức nghiêm trọng, trạng thái xử lý, thứ hạng, impact và confidence, kèm lý do xếp hạng và nguồn bằng chứng; confidence là Medium vì mẫu nhỏ và lệch về người trẻ ở châu Á
+  - Mục Insight: phần phát biểu, kèm điều chưa biết và vì sao nó quan trọng cho quyết định
+  - Mục Sources: mã nguồn, loại nguồn (khảo sát, đánh giá ứng dụng đối thủ), câu trích nguyên văn và nó chứng minh điều gì
+  - Mỗi nguồn có một ID, nên từ insight chúng ta lần ngược được về câu nói gốc
 
-  > nếu không có đường truy về nhu cầu, finding này còn đáng ưu tiên không?
-- 🎨 Visual hint: Chữ trái, ảnh phải có viền.
-
+  > nếu bỏ cột câu trích nguyên văn, người khác còn kiểm được insight này không?
+- 🎨 Visual hint: Chữ trái, ảnh dọc bên phải có viền.
 ---
 
 ### DIAGRAM · Search before asking
@@ -780,14 +552,14 @@ last_synced: 2026-11-28
 
 ### NUMBERED · Quick check 1
 - Kicker: Quick check
-- Title: AI trả về insight kèm note và ID. *Bạn làm gì tiếp theo?*
+- Title: AI trả về insight kèm mã quote. *Bạn làm gì tiếp theo?*
 - On-slide:
   - A · Dùng luôn vì ID đã đúng
-  - B · Đọc ngữ cảnh quanh note xem ý có bị đổi không
+  - B · Đọc ngữ cảnh quanh lượt xem ý có bị đổi không
   - C · Nhờ AI cross-check lại insight với các evidence
   - D · Chạy lại một lần, ra giống thì tin
   - E · Chỉ kiểm tra thêm những insight nghe lạ
-  - Hiện sau một click: Đáp án B, C. Note ID đúng mới qua lớp đầu. AI cross-check giúp tìm chỗ đáng ngờ, còn bạn vẫn đọc ngữ cảnh quanh note.
+  - Hiện sau một click: Đáp án B, C. Mã quote đúng mới qua lớp đầu. AI cross-check giúp tìm chỗ đáng ngờ, còn bạn vẫn đọc ngữ cảnh quanh lượt.
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -796,7 +568,7 @@ last_synced: 2026-11-28
     - C giúp tìm chỗ insight có thể sai, giống bước Challenge. Chúng ta vẫn tự mở nguồn, vì AI có thể bỏ qua lỗi của chính nó.
     - A và E bỏ qua lớp thứ hai, còn D chỉ chạy lại AI mà chưa đối chiếu với nguồn.
 
-  > AI trả về insight kèm note và ID, và ID đó có thật. Bạn làm gì tiếp theo? Câu này có hơn một đáp án đúng, mỗi người gõ các chữ cái vào chat.
+  > AI trả về insight kèm mã quote, và mã đó có thật. Bạn làm gì tiếp theo? Câu này có hơn một đáp án đúng, mỗi người gõ các chữ cái vào chat.
 - 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
 
 ---
@@ -836,7 +608,7 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Persona là một nhóm người dùng có cùng hành vi, mục tiêu và kỳ vọng trong một tình huống. Nó không phải một người điển hình, cũng không phải một nhóm nhân khẩu học. Team cần persona để cùng nói về một người, thay vì mỗi người hình dung một kiểu.
-  - Ví dụ từ Delivery App: người phỏng vấn số 1 chạm vào khung giờ đầu tiên hiện ra (RET-01), còn người số 2 nghĩ có thể đổi khung giờ sau như các app khác (RET-05). Hai người khác nhau, nhưng hành vi giống nhau: đều là khách mới ở đơn đầu tiên, chọn khung giờ nhanh và tưởng đổi được sau. RET-01 còn cho thấy đơn đến lúc người đặt đang họp.
+  - Ví dụ từ Delivery App: người phỏng vấn số 1 chạm vào khung giờ đầu tiên hiện ra (I-02), còn người số 2 nghĩ có thể đổi khung giờ sau như các app khác (I-10). Hai người khác nhau, nhưng hành vi giống nhau: đều là khách mới ở đơn đầu tiên, chọn khung giờ nhanh và tưởng đổi được sau. I-02 còn cho thấy đơn đến lúc người đặt đang họp.
   - AI gom các theme đã kiểm tra thành tối đa ba nhóm hành vi và soạn mô tả. Chúng ta đối chiếu từng dòng với insight ID; dòng nào không có thì xoá hoặc ghi unknown. Tiếp theo là cách biến insight thành persona.
 
   > Nhóm hành vi nào đang có trong dữ liệu của chúng ta? Gõ một dòng vào chat.
@@ -892,7 +664,7 @@ last_synced: 2026-11-28
 - Speaker notes:
   - Slide này cho thấy persona đi ra từ insight qua ba bước.
     - Bước 1, gom theme thành nhóm hành vi: AI đề xuất, chúng ta kiểm tra và chọn. Nhóm theo hành vi, không theo tuổi hay nghề.
-    - Bước 2, soạn từng dòng persona gồm goals, frustration, expectation và motivation: AI soạn nháp, chúng ta mở note ID của insight và đối chiếu từng dòng.
+    - Bước 2, soạn từng dòng persona gồm goals, frustration, expectation và motivation: AI soạn nháp, chúng ta mở mã quote của insight và đối chiếu từng dòng.
     - Bước 3: dòng nào không có insight thì xoá hoặc ghi unknown, còn ý kiến trái chiều giữ lại cùng nhóm, không làm phẳng đi.
   - Buổi này chúng ta làm tối đa ba nhóm hành vi. Chỉ thêm persona thứ hai khi khác biệt giữa hai nhóm đủ để đổi quyết định thiết kế.
   - Các nhãn A, B, C, D là nhãn chung; trong project thật chúng ta thay bằng insight ID (IN-01, IN-02...). Cách làm này dựa trên affinity diagramming và behavioral variables (Cooper, About Face; IxDF). Sơ đồ là cách hiểu của chương trình, chưa phải kết quả nghiên cứu.
@@ -1024,7 +796,7 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Journey map là các bước một persona đi qua để đạt một mục tiêu, kèm hành động, suy nghĩ, cảm xúc và chỗ đau. Nó cho thấy chỗ đau xảy ra ở bước nào và sau điều gì, thay cho một danh sách pain point rời rạc.
-  - Ví dụ từ Delivery App: một khách muốn huỷ vì kế hoạch đổi. Ở RET-02, người này đi hết màn hình đặt đơn mà không thấy chỗ huỷ, cuối cùng phải nhắn cho support. Ở RET-06, người số 2 nghĩ huỷ sẽ dễ nhưng thực tế không rõ ràng, và muốn app báo hạn chót trước khi tính tiền. Hai note này cùng thuộc IN-02 và nằm ở cùng một bước: huỷ hoặc sửa đơn.
+  - Ví dụ từ Delivery App: một khách muốn huỷ vì kế hoạch đổi. Ở I-03, người này đi hết màn hình đặt đơn mà không thấy chỗ huỷ, cuối cùng phải nhắn cho support. Ở I-11, người số 2 nghĩ huỷ sẽ dễ nhưng thực tế không rõ ràng, và muốn app báo hạn chót trước khi tính tiền. Hai lượt này cùng thuộc IN-02 và nằm ở cùng một bước: huỷ hoặc sửa đơn.
   - Chúng ta dùng journey map khi vấn đề trải dài qua nhiều bước, kênh hoặc thời gian. Nếu vấn đề chỉ nằm trong một màn hình thì không cần.
   - Cách làm: chúng ta tự liệt kê các giai đoạn trước, rồi để AI đề xuất bước còn thiếu và điền ô từ insight. Ô nào không có insight thì ghi assumption, không điền cho đẹp.
 
@@ -1089,9 +861,9 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Đây là năm giai đoạn của journey map Delivery App, và mỗi giai đoạn nêu rõ căn cứ của nó:
-    - Chọn khung giờ giao và xác nhận đã thanh toán có IN-01 (RET-01, RET-05).
-    - Chờ xác nhận đơn có IN-03 (RET-03, RET-07).
-    - Không thể huỷ hoặc sửa đơn đã thanh toán có IN-02 (RET-02, RET-06), và là đáy cảm xúc.
+    - Chọn khung giờ giao và xác nhận đã thanh toán có IN-01 (I-02, I-10).
+    - Chờ xác nhận đơn có IN-03 (I-05, I-12).
+    - Không thể huỷ hoặc sửa đơn đã thanh toán có IN-02 (I-03, I-11), và là đáy cảm xúc.
     - Thanh toán không có insight nào. Team nghi bước này làm khách ngại cam kết, nhưng đó vẫn là assumption.
   - Bước nào có insight thì dẫn insight ID, bước nào không có thì nói thẳng. Một ô assumption không làm journey xấu đi; giấu nó đi mới làm journey xấu.
 
@@ -1112,8 +884,8 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Cách dùng AI 3 hỏi: persona làm journey map tốt hơn hay chỉ làm nó đầy hơn?
-  - Chúng ta nhờ AI dựng journey map hai lần, ô nào không có insight thì ghi đúng chữ assumption. Trên bộ mẫu 10 note, hai bản gần giống nhau: bản không persona có 4 ô assumption, bản có persona có 5. Bản có persona điền thêm ô hành động ở giai đoạn chọn món (xem danh sách nhiều nhà hàng) và gắn IN-05, nhưng IN-05 chỉ có một note nói khách đánh giá cao số lượng nhà hàng.
-  - Ở lần chạy trước trên bộ 24 note cũ, bản có persona điền thêm quá tay. Lần này điều đó không lặp lại, nên đừng coi nó là kết quả chắc chắn. Thứ lặp lại ở cả hai bản: cảm xúc “Tốt” ở bước chọn món gắn vào IN-05, và cảm xúc ở bước nhận hàng gắn vào IN-01, trong khi hai insight này không nói thẳng cảm xúc. Khi so, tìm ô nào chỉ có ở một bản, và ô nào có insight ID nhưng insight không nói điều ô ghi.
+  - Chúng ta nhờ AI dựng journey map hai lần, ô nào không có insight thì ghi đúng chữ assumption. Trên bộ mẫu 10 quote, hai bản gần giống nhau: bản không persona có 4 ô assumption, bản có persona có 5. Bản có persona điền thêm ô hành động ở giai đoạn chọn món (xem danh sách nhiều nhà hàng) và gắn IN-05, nhưng IN-05 chỉ có một lượt nói khách đánh giá cao số lượng nhà hàng.
+  - Ở lần chạy trước trên bộ 24 ghi chú cũ, bản có persona điền thêm quá tay. Lần này điều đó không lặp lại, nên đừng coi nó là kết quả chắc chắn. Thứ lặp lại ở cả hai bản: cảm xúc “Tốt” ở bước chọn món gắn vào IN-05, và cảm xúc ở bước nhận hàng gắn vào IN-01, trong khi hai insight này không nói thẳng cảm xúc. Khi so, tìm ô nào chỉ có ở một bản, và ô nào có insight ID nhưng insight không nói điều ô ghi.
   - Mức cơ sở: untested. Chúng ta không tìm thấy nghiên cứu đo journey map do AI dựng, chỉ có bài của practitioner nói map do AI sinh là giả thuyết. Đây là cách làm của khoá, chưa được đo.
 
   > Persona của chúng ta đang làm journey map đầy hơn hay đúng hơn?
@@ -1130,7 +902,7 @@ last_synced: 2026-11-28
   - Đưa dữ liệu đã có: research cũ, ticket, analytics
   - Tự liệt kê các giai đoạn
   - AI soạn nháp
-  - Gom dữ liệu thành evidence notes có ID
+  - Gom dữ liệu thành các đoạn trích có mã quote
   - Đề xuất bước còn thiếu, nhóm thành giai đoạn
   - Điền hành động, pain point, cảm xúc từ insight, mỗi ô kèm insight ID
   - Bạn kiểm tra
@@ -1144,7 +916,7 @@ last_synced: 2026-11-28
   - Slide trước nói AI giúp gì ở từng bước. Slide này trả lời: nếu đã có insight, dựng journey map theo quy trình nào.
   - Ba bước chính, gom từ sáu bước của các nguồn practitioner (NN/g, Smaply và vài nguồn khác):
     1. Chúng ta chuẩn bị: chốt phạm vi (journey nào, actor nào, map phục vụ quyết định nào), đưa dữ liệu đã có (research cũ, support ticket, analytics), tự liệt kê các giai đoạn
-    2. AI soạn nháp: gom dữ liệu thành evidence notes có mã như bước ingest ở Lesson 2, đề xuất bước còn thiếu và nhóm thành giai đoạn, rồi điền mục tiêu, hành động, touchpoint, pain point, cảm xúc từ insight, mỗi ô kèm insight ID
+    2. AI soạn nháp: gom dữ liệu thành các đoạn trích có mã quote như bước ingest ở Lesson 2, đề xuất bước còn thiếu và nhóm thành giai đoạn, rồi điền mục tiêu, hành động, touchpoint, pain point, cảm xúc từ insight, mỗi ô kèm insight ID
     3. Chúng ta kiểm tra: ô không có dữ liệu ghi assumption, không coi là finding (làm ở practice: nhờ AI liệt kê ô thiếu insight và đề xuất câu hỏi phỏng vấn); team review chọn chỗ cần research thêm; khi ổn mới vẽ thành hình để showcase
   - Bản nháp này giống một proto-journey: low-fi, ghi lại giả định của team. Nhiều nguồn nói map chỉ dựa dữ liệu nội bộ thì yếu hơn, nên cần kiểm lại với người dùng thật. Chúng ta mới chỉ đọc phần tóm tắt của các nguồn, chưa có nghiên cứu đo journey map do AI dựng.
   - Định dạng bản nháp: file md hoặc bảng đều được, miễn mỗi ô có insight ID hoặc ghi assumption. Khoá dùng md vì script kiểm ID đọc được; nếu làm bằng bảng thì chuyển về dạng “dòng | insight ID” trước khi chạy script
@@ -1158,23 +930,23 @@ last_synced: 2026-11-28
 - Kicker: Cách dùng AI
 - Title: Soát *đường cảm xúc*
 - On-slide:
-  - Ví dụ: 10 evidence note mẫu của Delivery App.
-  - Cột: Giai đoạn · cảm xúc, Note, Quote, Verdict
-  - Chọn món · Tốt: RET-04, “I love how many restaurants there are.”, supports
-  - Chờ giao · Tệ: RET-03, “I was still waiting at 60.”, supports
-  - Chờ giao · Tệ: RET-08, “the waiting time bothered me more than the price.”, supports
-  - Nhận hàng · Tệ: RET-01, “I felt silly.”, supports
-  - Cả bốn dòng ủng hộ, nhưng nhận hàng chỉ có một note, và “ngượng” chưa chắc là “tệ”.
+  - Ví dụ: 10 quote mẫu của Delivery App.
+  - Cột: Giai đoạn · cảm xúc, Mã quote, Quote, Verdict
+  - Chọn món · Tốt: I-06, “I love how many restaurants there are.”, supports
+  - Chờ giao · Tệ: I-05, “I was still waiting at 60.”, supports
+  - Chờ giao · Tệ: I-13, “the waiting time bothered me more than the price.”, supports
+  - Nhận hàng · Tệ: I-02, “I felt silly.”, supports
+  - Cả bốn dòng ủng hộ, nhưng nhận hàng chỉ có một quote, và “ngượng” chưa chắc là “tệ”.
 - Ví dụ: có
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Cách dùng AI 4 hỏi: đường cảm xúc của journey map dựa trên lời khách hay trên cảm giác của AI?
-  - Chúng ta nhờ AI tìm cho mỗi ô cảm xúc có nội dung một đến hai evidence note ủng hộ hoặc đi ngược, trả quote nguyên văn. Rồi chạy chương trình kiểm quote ở practice trên kết quả, nếu chúng ta đã làm bước đó.
-  - Trên bộ mẫu 10 note, AI trả bốn dòng, cả bốn ủng hộ, không dòng nào đi ngược. Nhưng AI cũng nêu hai chỗ mỏng: giai đoạn chọn món chỉ có một note từ một người, và giai đoạn nhận hàng chỉ có một note, nói cảm xúc “ngượng” (I felt silly), không hẳn “tệ”. Ở lần chạy trước trên bộ 24 note cũ, AI từng xếp một ghi chú về giá vào “đi ngược” cảm xúc chọn món; lỗi đó không lặp lại lần này, nên đừng coi nó là chắc chắn xảy ra. Chúng ta vẫn đọc từng note trước khi tin: quote có thật nhưng nhãn vẫn có thể sai chỗ.
+  - Chúng ta nhờ AI tìm cho mỗi ô cảm xúc có nội dung một đến hai quote ủng hộ hoặc đi ngược, trả quote nguyên văn. Rồi chạy chương trình kiểm quote ở practice trên kết quả, nếu chúng ta đã làm bước đó.
+  - Trên bộ mẫu 10 quote, AI trả bốn dòng, cả bốn ủng hộ, không dòng nào đi ngược. Nhưng AI cũng nêu hai chỗ mỏng: giai đoạn chọn món chỉ có một lượt từ một người, và giai đoạn nhận hàng chỉ có một quote, nói cảm xúc “ngượng” (I felt silly), không hẳn “tệ”. Ở lần chạy trước trên bộ 24 ghi chú cũ, AI từng xếp một ghi chú về giá vào “đi ngược” cảm xúc chọn món; lỗi đó không lặp lại lần này, nên đừng coi nó là chắc chắn xảy ra. Chúng ta vẫn đọc từng note trước khi tin: quote có thật nhưng nhãn vẫn có thể sai chỗ.
   - Mức cơ sở: có nguyên lý đỡ, ở phần cảnh báo. Một nghiên cứu về gắn sentiment trên dữ liệu y tế thấy AI và người chỉ khớp ở mức vừa và AI hay gắn theo chữ, không theo ý nghĩa diễn giải (JMIR 2026). Điều này ủng hộ việc kiểm lại, không ủng hộ riêng cách dùng này.
 
   > Điểm thấp nhất trên đường cảm xúc của chúng ta được đỡ bởi quote nào?
-- 🎨 Visual hint: TABLE. Bảng bốn hàng giai đoạn, note, quote, verdict.
+- 🎨 Visual hint: TABLE. Bảng bốn hàng giai đoạn, mã quote, quote, verdict.
 
 ---
 
@@ -1489,9 +1261,31 @@ last_synced: 2026-11-28
   - Khi làm riêng, chúng ta chấm opportunity bằng bốn yếu tố: sizing, importance, company fit và market position. Khi trình bày trong phòng thì dùng ngôn ngữ impact và effort. Importance là thuộc tính của mục tiêu kinh doanh, không phải của hành trình khách hàng.
   - Bước này không có cột effort, vì effort chỉ tính được khi đã có cách làm, và cách làm thuộc buổi sau.
   - Chúng ta ghi lại opportunity bị loại kèm lý do. Có lý do thì xem lại được khi evidence đổi; không ghi thì sẽ bị tranh luận lại. Ai không nói được vì sao opportunity thứ hai thua thì chưa phải đã chọn, mới chỉ là thích.
-  - Thứ tự ưu tiên xếp theo severity (hậu quả), context (hoàn cảnh xảy ra) và reach (bao nhiêu người, nhóm nào), không theo số lần được nhắc. Ví dụ RET-06 lo bị tính tiền trước khi biết hạn chót huỷ là rủi ro mất tiền thật, còn RET-03 chờ 60 phút so với ước tính 30 phút thì phiền nhưng nhẹ hơn. Bốn yếu tố ở trên là lớp chấm cho quyết định chọn.
+  - Thứ tự ưu tiên xếp theo severity (hậu quả), context (hoàn cảnh xảy ra) và reach (bao nhiêu người, nhóm nào), không theo số lần được nhắc. Ví dụ I-11 lo bị tính tiền trước khi biết hạn chót huỷ là rủi ro mất tiền thật, còn I-05 chờ 60 phút so với ước tính 30 phút thì phiền nhưng nhẹ hơn. Bốn yếu tố ở trên là lớp chấm cho quyết định chọn.
 - 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
 
+
+---
+
+### TABLE · Score three opportunities
+- Kicker: Ví dụ · Delivery App · điểm minh hoạ
+- Title: Chấm ba opportunity, *chọn một*
+- On-slide:
+  - Cột: Opportunity, Sizing, Importance, Company fit, Market, Quyết định
+  - Khách cần biết còn huỷ được đến khi nào: Vừa, Cao, Cao, Vừa, Chọn
+  - Khách cần biết khung giờ giao là cuối cùng trước khi cam kết: Thấp, Vừa, Cao, Vừa, Loại
+  - Khách cần ước tính thời gian chờ đáng tin: Vừa, Cao, Thấp, Vừa, Loại
+  - Loại khung giờ giao: ít người gặp hơn trong dữ liệu hiện có.
+  - Loại thời gian chờ: chưa biết chờ lâu do nhà hàng, shipper hay khung giờ.
+- Ví dụ: Có (điểm minh hoạ, chưa team nào chấm).
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Mức Cao, Vừa, Thấp là điểm minh hoạ do khoá đặt ra để cho thấy hình dạng bảng; không có số liệu đứng sau
+  - Huỷ đơn được chọn vì lo bị tính tiền là rủi ro mất tiền thật
+  - Cột quyết định luôn đi kèm lý do loại, để khi có evidence mới chúng ta mở lại đúng lý do đó
+
+  > dữ liệu nào sẽ làm chúng ta chọn lại thời gian chờ?
+- 🎨 Visual hint: TABLE. Mỗi dòng hiện theo click, chữ Chọn màu purple.
 ---
 
 ### TABLE · Cách dùng AI 5: catch solutions disguised as needs
@@ -1739,7 +1533,7 @@ last_synced: 2026-11-28
   - A · Viết “ai cũng vậy” khi chỉ vài người nói
   - B · Kết luận rộng hơn số người và bối cảnh trong mẫu
   - C · Có ghi ý kiến trái chiều ngay cạnh insight
-  - D · Bỏ qua những note nói ngược lại insight
+  - D · Bỏ qua những lượt nói ngược lại insight
   - E · Ghi rõ nguồn này không cho biết điều gì
   - Hiện sau một click: Đáp án A, B, D. C và E là những việc giúp insight trung thực hơn.
 - Ví dụ: Không cần.
@@ -1747,7 +1541,7 @@ last_synced: 2026-11-28
 - Speaker notes:
   - Đáp án hiện ở lần click kế tiếp: A, B, D.
     - A và B là nói rộng hơn dữ liệu đang có.
-    - D làm insight trông chắc hơn vì những note nói ngược lại đã biến mất.
+    - D làm insight trông chắc hơn vì những lượt nói ngược lại đã biến mất.
     - C và E giữ cho người đọc thấy giới hạn của insight.
 
   > dấu hiệu nào cho thấy insight đang nói quá hơn thực tế? Câu này có hơn một đáp án đúng, mỗi người gõ các chữ cái vào chat.
@@ -1787,10 +1581,10 @@ last_synced: 2026-11-28
 - Kicker: Practice
 - Title: Từ transcript *đến design challenge*
 - On-slide:
-  - Card 1, Synthesis từ evidence notes:
-    - Viết evidence notes từ transcript sạch
-    - Blind synthesis trên note của bạn
-    - Chạy Decision, Insight, Challenge
+  - Card 1, Synthesis từ transcript:
+    - Chạy Theme và Insight trên transcript sạch
+    - Blind synthesis trên transcript của bạn
+    - Chạy hai bước Theme và Insight (kèm phản biện Challenge)
   - Card 2, Persona, journey map, opportunity:
     - Cùng AI dựng từ insight đã kiểm tra
     - Mỗi dòng dẫn về insight ID
@@ -1803,7 +1597,7 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Hôm nay chúng ta đã đi từ transcript đến insight, rồi đến ba đầu ra. Ở nhà, bạn chạy đúng chuỗi đó trên transcript của project của bạn. Practice có ba phần.
-    - Phần A, synthesis: đầu vào là transcript sạch từ Practice 2 và bộ nguyên tắc. Bạn viết evidence notes có note ID, kiểm quote bằng chương trình, chạy blind synthesis, rồi Decision, Insight, Challenge.
+    - Phần A, synthesis: đầu vào là transcript sạch từ Practice 2 và bộ nguyên tắc. Bạn chạy blind synthesis, rồi hai bước Theme và Insight (kèm Challenge) thẳng trên transcript, ghi vào một file synthesis có mã quote, và kiểm quote bằng chương trình.
     - Phần B: dựng persona, journey map và opportunity từ insight đã kiểm tra, rồi viết design challenge và ghi trạng thái đồng ý với Product và Business. Mỗi dòng dẫn về insight ID.
     - Phần C: dựng insight hub cho cả team, một trang chứa các insight và opportunity, mở lên là tìm và lọc được.
   - Kết quả là evidence pack và bản đầu problem brief, có design challenge: một trang cho lead, cùng một insight hub cho cả team. Output của các buổi trước là input của chuỗi này: scope và research question cho Decision, giả định để insight xác nhận hoặc bác, UX audit và competitor analysis làm giả thuyết.
@@ -1841,7 +1635,7 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Phần phụ lục, ngoài 90 phút của buổi. Dùng khi còn thời gian hoặc khi lớp hỏi thêm.
-  - Có slide ôn cách bắt đầu từ evidence notes của Lesson 2, ví dụ persona, journey map và service blueprint, cách AI vẽ journey map, AI trong Define, và cách đóng gói quy trình thành agent.
+  - Có slide ôn cách bắt đầu từ transcript sạch của Lesson 2, ví dụ persona, journey map và service blueprint, cách AI vẽ journey map, AI trong Define, và cách đóng gói quy trình thành agent.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
 
 ---
@@ -1927,7 +1721,7 @@ last_synced: 2026-11-28
   - 01
   - Đánh dấu từng dòng: có insight ID hay không
   - 02
-  - Mở note ID của insight, đối chiếu từng chữ
+  - Mở mã quote của insight, đối chiếu từng chữ
   - 03
   - Dòng không có insight: xoá hoặc ghi unknown
   - 04
@@ -1938,7 +1732,7 @@ last_synced: 2026-11-28
   - Ví dụ: dòng “khách mới tuổi 28 đến 35, ở căn hộ thành phố, đi siêu thị hai lần một tuần”. Insight nào làm căn cứ cho nó?
   - Cách kiểm tra theo cặp:
     - Bước một: đánh dấu từng dòng xem có insight ID hay không.
-    - Bước hai: mở insight rồi note ID của nó, đối chiếu từng chữ.
+    - Bước hai: mở insight rồi mã quote của nó, đối chiếu từng chữ.
     - Bước ba: một cặp kể lại dòng bắt được hay nhất, nối với năm điều cần soi ở Lesson 2.
   - Mỗi dòng có ba kết quả: insight khớp, insight chỉ gần đúng, hoặc không có insight. Dòng không có insight thì xoá hoặc ghi unknown; dòng mà insight nói ngược thì sửa theo insight. Mỗi lỗi phải kèm insight ID, hoặc ghi rõ là không có insight.
   - Persona trả lời chỗ “ai”. Còn “khi nào” và ở bước nào thì chúng ta điền bằng journey map, với cùng nguyên tắc: ô nào không có insight thì ghi assumption. Phần ba là Journey map.
@@ -1966,7 +1760,7 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Đường cảm xúc là hàng dễ đọc sai nhất vì nó trông như một số đo. Chúng ta đọc nó qua ba việc.
-    1. Tìm đáy: đó là nơi trải nghiệm tiêu cực dồn lại nhiều nhất. Ở Delivery App, đó là bước huỷ hoặc sửa đơn (IN-02): RET-02 không tìm thấy chỗ huỷ, và RET-06 muốn biết hạn chót trước khi bị tính tiền.
+    1. Tìm đáy: đó là nơi trải nghiệm tiêu cực dồn lại nhiều nhất. Ở Delivery App, đó là bước huỷ hoặc sửa đơn (IN-02): I-03 không tìm thấy chỗ huỷ, và I-11 muốn biết hạn chót trước khi bị tính tiền.
     2. Hỏi điều gì xảy ra trước đáy: map cho thấy chỗ đau xảy ra ở đâu và sau điều gì, không chỉ là một danh sách pain point rời rạc.
     3. Đối chiếu với insight: mỗi điểm trên đường cần insight ID; điểm nào không có thì ghi assumption.
   - Một bản đồ có thể trông đầy đủ ngay cả khi các bước là bịa, nên chúng ta phải kiểm tra từng điểm.
@@ -2130,7 +1924,7 @@ last_synced: 2026-11-28
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Ví dụ: ba bước synthesis đã chạy ổn trên hai bộ evidence notes của Delivery App. Chúng ta viết nó thành skill, rồi biến skill thành một agent dùng lại được.
+  - Ví dụ: hai bước synthesis đã chạy ổn trên hai bộ transcript của Delivery App. Chúng ta viết nó thành skill, rồi biến skill thành một agent dùng lại được.
     - Skill ghi ai làm (người hay AI), đầu vào, đầu ra và check nào phải qua.
     - Agent là một bộ instruction dùng lại được, gắn với bộ nguyên tắc làm chuẩn.
   - Agent không thay bước Challenge và bước kiểm tra insight; hai bước đó vẫn do chúng ta làm. Đóng gói sớm quá thì sẽ đóng gói cả lỗi, nên hãy chờ khi quy trình đã chạy hai lần. Khung này lặp lại ở các buổi sau.
@@ -2141,45 +1935,25 @@ last_synced: 2026-11-28
 
 ---
 
-### NUMBERED · AI across the four steps
+### DIAGRAM · AI across the session
 - Kicker: Tóm tắt
-- Title: AI chạy xuyên *cả bốn bước*
+- Title: AI chạy xuyên *cả buổi*
 - On-slide:
-  - 01
-  - Insight
-  - Đầu vào
-  - Insight có ID, đã qua kiểm tra.
-  - Đầu ra
-  - Mỗi đầu ra của AI là một file markdown, mỗi dòng mang insight ID.
-  - 02
-  - Persona
-  - AI làm
-  - Gom theme, soạn các dòng persona.
-  - Bạn kiểm tra
-  - Đối chiếu từng dòng với insight ID.
-  - 03
-  - Journey map
-  - AI làm
-  - Đề xuất bước còn thiếu, điền ô từ insight.
-  - Bạn kiểm tra
-  - Ô không có insight thì ghi assumption.
-  - 04
-  - Opportunity
-  - AI làm
-  - Viết lại sticky thành nhu cầu.
-  - Bạn kiểm tra
-  - Chạy test ba giải pháp, rồi chọn.
+  - Cùng bản đồ bảy bước của slide đầu buổi
+  - AI làm: Đọc thẳng, không qua note · Tự group theme, viết insight, tự Challenge · Viết report, recommendations, card hub · Viết persona từ insight · Dựng journey map từ insight · Viết user need, test ba giải pháp · Viết design challenge từ opportunity đầu
+  - Bạn: (trống) · Validate, sửa, chạy script kiểm quote · Validate, sửa report và card · Validate từng dòng với insight ID · Sửa ô thiếu insight thành assumption · Validate, chọn opportunity · Sửa, thống nhất với Product
+  - quote I-nn · Insight hub: mọi dòng phía sau dẫn về một IN-nn
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Slide này gom lại cả buổi: AI chạy xuyên bốn bước, nhưng mỗi bước vẫn có một việc chúng ta phải tự làm.
-  - 1. Insight: là đầu vào đã kiểm tra, có ID. Từ đây, mỗi đầu ra của AI là một file markdown, mỗi dòng mang insight ID.
-    2. Persona: AI gom theme và soạn dòng, chúng ta đối chiếu với insight ID.
-    3. Journey map: AI đề xuất bước còn thiếu và điền ô từ insight; ô nào không có insight thì chúng ta ghi assumption.
-    4. Opportunity: AI viết lại sticky thành nhu cầu, còn chúng ta chạy test ba giải pháp rồi chọn.
+  - Đây là bản đồ đầu buổi, giờ thêm hai hàng. Nguyên tắc: AI tạo ra mọi bước, còn chúng ta validate và sửa.
+  - Hàng AI làm (click 1), đọc từ trái sang phải: đọc thẳng transcript sạch; tự group theme không gợi ý trước rồi viết insight statement theo format NN/g rồi tự Challenge; viết report kèm recommendations và card cho hub; viết persona; dựng journey map và điền ô từ insight; viết opportunity và tự chạy test ba giải pháp; viết design challenge từ opportunity đứng đầu
+  - Hàng Bạn (click 2) chỉ có validate và sửa: validate theme và insight, sửa, chạy script để chắc mọi quote có thật; validate report và card trước khi vào hub; validate persona với insight ID; ô journey map không có insight thì sửa thành assumption; validate rồi chọn opportunity; sửa design challenge và thống nhất với Product, AI không đóng vai PO
+  - Thanh insight hub (click 3) nối cả chuỗi: quote I-nn, insight IN-nn, mọi dòng từ persona tới design challenge dẫn về một IN-nn
   - Phần đóng gói thành agent nằm ở Appendix. Tiếp theo là Q&A.
-- 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
 
+  > Ở bước nào bạn thấy khó validate kết quả của AI nhất?
+- 🎨 Visual hint: DIAGRAM. Lưới bảy cột giống slide Map; hai hàng AI làm và Bạn hiện theo click, rồi thanh Insight hub.
 ---
 
 ### COMPARE · Need or solution
@@ -2196,7 +1970,7 @@ last_synced: 2026-11-28
 - Speaker notes:
   - Hai dòng trên slide: “thêm popup nhắc khung giờ giao” và “khách cần biết khung giờ giao là cuối cùng trước khi cam kết”. Dòng nào là nhu cầu?
   - Dòng thứ hai là nhu cầu. Dòng thứ nhất chỉ là một cách giải, và còn nhiều cách khác, ví dụ cho đổi khung giờ sau thanh toán. Mẹo kiểm tra: nếu câu có động từ làm ra một thứ gì (thêm, xây) thì nó đã là giải pháp.
-  - Về thứ tự ưu tiên, chúng ta xếp theo severity, context và reach, không theo số lần được nhắc. RET-06 lo bị tính tiền trước khi biết hạn chót huỷ là rủi ro mất tiền thật, còn RET-03 chờ 60 phút so với ước tính 30 phút thì phiền nhưng nhẹ hơn. Mỗi opportunity đi kèm một câu nói rõ mẫu không cho biết điều gì.
+  - Về thứ tự ưu tiên, chúng ta xếp theo severity, context và reach, không theo số lần được nhắc. I-11 lo bị tính tiền trước khi biết hạn chót huỷ là rủi ro mất tiền thật, còn I-05 chờ 60 phút so với ước tính 30 phút thì phiền nhưng nhẹ hơn. Mỗi opportunity đi kèm một câu nói rõ mẫu không cho biết điều gì.
   - Tiếp theo là reframing, trước khi chấm và chọn.
 
   > Opportunity chúng ta đang viết là nhu cầu hay giải pháp? Gõ một (30 giây).
@@ -2234,6 +2008,190 @@ last_synced: 2026-11-28
 
   > Need của chúng ta còn đúng không nếu bỏ giải pháp mà team đang nghĩ tới?
 - 🎨 Visual hint: COMPARE. Ba card cùng cấu trúc, mỗi card một giải pháp và hai assumption mới.
+
+---
+
+### DIAGRAM · Step 1 Theme
+- Kicker: Bước 1 · Theme (AI nhóm)
+- Title: Nhóm lượt theo nội dung, *chưa kết luận*
+- On-slide:
+  - Bảng AI tự group theme từ dữ liệu, mỗi dòng ghi số quote và ai nói: Khung giờ giao (4 quote); Huỷ hoặc đổi đơn (3); Thời gian chờ (2); Giá và phí giao (2); Chưa vào theme nào (4)
+  - Không gợi ý trước: chỉ có transcript và câu hỏi nghiên cứu, chưa đưa hypothesis của team
+  - Nhóm xong mới đặt tên
+  - Ghi lại đúng như AI trả về, chưa sửa
+- Ví dụ: Có (Delivery App).
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Kết quả thật của bước Theme chạy không gợi ý trước trên hai transcript sạch của Delivery App; chỉ lượt của participant là dữ liệu
+  - Mục "chưa vào theme nào" là cách chặn rủi ro bỏ sót: thấy được điều AI không xếp vào đâu
+  - AI nhóm theo chủ đề, không theo phát hiện; "Giá và phí giao" là nhãn chủ đề vì hai người nói ngược hướng
+  - Ví dụ chỉ có hai transcript ngắn từ hai người: đủ để dạy quy trình, chưa đủ để kết luận về khách thật
+
+  > Nhóm nào chúng ta nghi là nhãn chủ đề chứ chưa phải phát hiện?
+- 🎨 Visual hint: DIAGRAM. Bảng nhóm bên trái, ba khối ghi chú bên phải.
+
+---
+
+### DIAGRAM · Step 1 Theme, validate
+- Kicker: Bước 1 · Theme (validate)
+- Title: Soát theme: *pattern hay nhãn chủ đề?*
+- On-slide:
+  - AI đề xuất các theme; 1 quote chuyển đi khỏi Khung giờ giao; 4 quote chưa vào nhóm
+  - Sau khi soát: T-01 Chọn giờ cần cẩn thận (thin · chỉ 1 quote của P2); T-02 Huỷ, đổi khó tìm, bị khoá (1 quote chuyển vào); T-03 Chờ khoảng một giờ; T-04 Giá cao, tác động khác nhau (weak · hai người, hai hướng)
+  - Chuyển: quote về giờ bị khoá từ nhóm khung giờ sang nhóm huỷ hoặc đổi đơn
+  - thin, weak: theme còn ít căn cứ
+- Ví dụ: Có (Delivery App).
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là phần validate của bước Theme; ba câu hỏi soát từng nhóm: có lượt của ít nhất hai người không, pattern hay nhãn chủ đề, có lượt nào ghép lệch không; thêm một câu: có người tham gia nào không xuất hiện trong theme nào không
+  - Lượt chưa vào nhóm thì để riêng, không ép
+  - Chúng ta tự quyết I-10 nằm nhóm nào, và theme mỏng có giữ hay bỏ
+
+  > Theme nào trong dữ liệu của chúng ta chỉ có một người nói?
+- 🎨 Visual hint: DIAGRAM. Hai khối trước và sau soát, mũi tên giữa, hai dòng lý do bên dưới.
+
+---
+
+### NUMBERED · You still read the research
+- Kicker: Vai trò của bạn
+- Title: Bạn vẫn đọc lại *research của mình*
+- On-slide:
+  - Phép thử
+  - Tắt AI đi, bạn có còn giải thích được insight này không?
+  - Bạn giải thích được insight và chỉ ra mã quote nào làm căn cứ cho nó. Chưa làm được thì insight đó chưa phải của bạn.
+  - Đọc vài transcript trước khi hỏi AI
+  - Để nghe được giọng người nói và hiểu ngữ cảnh, chứ không chỉ đọc bản tóm tắt.
+  - Đọc ngữ cảnh gốc
+  - Lượt transcript nào dùng cho insight cũng nên mở ra đọc.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Sau các bước này, câu hỏi thật là: chúng ta còn đọc research không
+  - Khi mà đọc các Insight chúng ta có biết là nó đến từ đâu hay không
+  - Nếu mà chúng ta không nhờ AI tổng hợp thì tự chúng ta có thể làm được không
+  - Câu trả lời cho câu đầu là có:
+    - Đọc trực tiếp một vài transcript trước khi hỏi AI, để biết giọng và ngữ cảnh.
+    - Đọc ngữ cảnh gốc của mọi lượt dùng cho insight.
+  - Một nghiên cứu so hai công cụ AI chat với người phân tích theme trên 40 tin nhắn nhắc SMS ngắn cho thấy AI nhanh hơn rất nhiều, nhưng độ đồng thuận khi gắn theme/tag chỉ khoảng 36 đến 47% (tỷ lệ khớp phần trăm), và người có vẻ nhận ra theme tinh tế tốt hơn (tác giả chỉ viết "appeared to be better").
+  - Câu hỏi sau: insight còn của chúng ta không. Insight là “của bạn” khi bạn là validator thật ở hai điểm: duyệt theme, và duyệt insight bằng cách viết lại bằng lời của mình và đối chiếu kết quả phản biện với transcript, chứ không bấm đồng ý cả chuỗi AI soạn.
+  - Phép thử: tắt AI đi, giải thích insight và chỉ ra nguồn của insight làm căn cứ cho nó.
+  - Chưa làm được thì insight đó chưa phải của chúng ta.
+- 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
+
+---
+
+### COMPARE · AI flattens minority views
+- Kicker: Ý kiến trái chiều
+- Title: AI làm lu mờ *ý kiến thiểu số*
+- On-slide:
+  - Lời người tham gia
+  - “ableism”
+  - Cách nói riêng của một người, kèm bối cảnh của họ.
+  - Bản AI tóm tắt lại
+  - “discrimination”
+  - Cách nói chung chung, mất sắc thái của nhóm nhỏ.
+  - Cách làm
+  - Phân tích riêng từng nhóm trước khi gộp, và ghi lại sample mix.
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Vì sao nó khi mà bạn interview user một vấn đề gì đó, có một ý bạn nhớ trong đầu nhưng khi AI tổng hợp lại thì lại không phải ý của bạn đã capture? Đó là chủ đích của AI
+  - Hai phát hiện từ nghiên cứu, mẫu nhỏ nên coi là cảnh báo:
+  - 1. Nghiên cứu mô phỏng ý kiến bằng LLM trên khảo sát chính trị Mỹ báo cáo ý kiến thiểu số bị thu hẹp (homogenization) và độ chính xác của ý kiến đó không giữ nguyên bản khi gộp với nhóm lớn hơn
+  - 2. Nghiên cứu so human và LLM trên 31 phỏng vấn sinh viên khuyết tật thấy độ khớp theme ở mức AMI 0,231: trên mức ngẫu nhiên nhưng còn xa mức khớp hoàn toàn.
+  - LLM thay cách nói cá nhân bằng cách nói khái quát, ví dụ “ableism” thành “discrimination”.
+  - Tác giả gọi là hiện tượng semantic sanitisation. Mẫu có một mô hình và một người mã hoá.
+  - Hiểu đơn giản:
+  - bản tóm tắt nghe gọn và mượt, nhưng ý của người nói ít nhất, thường cũng là ý khác biệt nhất, bị AI làm phẳng và chung chung đi.
+  - Cách làm:
+    - Đặt ý kiến trái chiều cùng trang với insight, để biết được là có thể có một góc nhìn khác
+    - Khi mẫu có nhóm khác biệt rõ, phân tích riêng từng nhóm trước khi gộp.
+    - Ghi sample mix.
+  - Có insight đã kiểm tra rồi, chúng ta dựng persona từ chúng. Phần hai là Persona.
+
+  > trong dữ liệu của chúng ta, ai là người nói ít nhất, và AI đã tóm tắt họ thế nào?
+- 🎨 Visual hint: SCHEMATIC. Hai card trắng so sánh và một dải kết luận trắng. Nền đen, chữ trắng.
+
+---
+
+### MILESTONE · Activity: where insights live
+- Kicker: Activity · 3 phút
+- Title: Quick check
+- On-slide:
+  - Bạn và team có chỗ nào lưu insight đã kiểm tra, để người khác truy xuất và tham khảo được không?
+  - Nếu có
+  - Nó nằm ở đâu, và mọi người tìm lại bằng cách nào?
+  - Nếu chưa
+  - Lần gần nhất team hỏi lại bạn về các insight đã làm khi nào?
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Hoạt động nhẹ, khoảng ba phút. Chúng ta đặt nó ngay sau slide chuyển tiếp, trước khi giới thiệu insight hub, để lớp tự thấy khoảng trống trước khi nghe giải pháp.
+  - Cách chạy:
+    - Phút đầu: đọc câu hỏi, mỗi người nghĩ cho bản thân và cho team. Có thể gõ có hoặc không vào chat
+    - Hai phút sau: mời vài người trả lời hai câu hỏi phụ theo click. Người có chỗ lưu thì kể nó nằm ở đâu và tìm lại bằng cách nào. Người chưa có thì kể lần gần nhất team hỏi lại một câu đã từng trả lời
+  - Ghi lại hai điều: các nơi mọi người đang lưu (thư mục, tài liệu, công cụ ghi chú) và cách tìm lại. Giữ ghi chú này để dùng lại ở slide insight hub là gì và ở phần thói quen tìm trước khi hỏi lại.
+  - Nếu lớp trả lời là có nhưng chỉ lưu ghi chú thô hoặc báo cáo dài, chúng ta hỏi tiếp: insight đã qua kiểm tra có tách riêng ra không, và có ID, ngày để tìm không.
+
+  > Nếu một người mới vào team hôm nay, họ tìm lại insight cũ bằng cách nào?
+- 🎨 Visual hint: TYPOGRAPHIC. Nền tím, một câu hỏi lớn và hai câu hỏi phụ.
+
+---
+
+### PROCESS · Build the insight hub by rules
+- Kicker: Cách dùng AI
+- Title: Dựng insight hub *theo rule*
+- On-slide:
+  - Đưa vào một folder
+  - Mỗi insight đã qua Challenge là một file card có ID
+  - Chỉ nhận insight đã qua kiểm tra
+  - Rule viết một lần, cho AI đọc mỗi lần chạy
+  - AI chạy theo rule
+  - Giống card cũ: gộp nguồn mới vào card đó
+  - Insight mới: thêm một card mới
+  - Mâu thuẫn hoặc không chắc: dừng và báo bạn
+  - AI dựng một trang
+  - Script dựng trang từ các card
+  - Mọi người xem và chia sẻ cùng một chỗ
+  - Lọc theo loại, tag, mức mạnh
+  - Gộp là gộp nguồn vào cùng một card, không xoá ý kiến trái chiều. Rule do bạn viết một lần.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Hai slide trước cho thấy hub trông thế nào. Slide này trả lời: làm sao dựng hub từ các insight chúng ta vừa làm xong, mà không phải ngồi ghi tay từng card.
+  - Ý tưởng: chúng ta viết một bộ rule một lần, đưa cho AI cùng một folder các insight đã qua Challenge, rồi AI tự chạy theo rule mỗi khi có insight mới.
+  - Ba bước:
+    - Đưa vào một folder: mỗi insight đã qua Challenge là một file card có ID. Chỉ insight đã qua kiểm tra mới vào folder. Rule được viết sẵn một lần để AI đọc mỗi lần chạy
+    - AI chạy theo rule: insight giống một card cũ thì gộp nguồn mới vào card đó, nên card mạnh lên chứ không có hai bản trùng. Insight mới thì thêm một card mới. Insight mâu thuẫn với card cũ, hoặc AI không chắc, thì dừng và báo chúng ta
+    - AI dựng một trang: script dựng trang từ các card, để cả team xem và chia sẻ cùng một chỗ, và lọc theo loại, tag, mức mạnh
+  - Có hai điểm chúng ta giữ chặt, vì đây là chỗ cách làm này dễ hỏng. Một, gộp nghĩa là gộp nguồn vào cùng một card, không gộp lời và không xoá ý kiến trái chiều; insight mâu thuẫn thì không gộp, đúng như ở bước Challenge. Hai, AI chỉ tự chạy với hai trường hợp rõ (giống hoặc mới), còn mâu thuẫn hay không chắc thì quay về chúng ta quyết. Decision và thứ hạng vẫn do chúng ta quyết, AI không tự đặt decision thành accepted.
+  - Để an toàn, chúng ta lưu một checkpoint trước mỗi lần chạy (commit hoặc copy folder) và cho AI ghi lại log: card nào được thêm, card nào được gộp. Có log thì xem lại và hoàn tác được.
+  - Workflow add-insights của workspace hiện duyệt từng dòng trước khi tạo card. Cách dùng rule ở đây là bản ít duyệt hơn, nên chúng ta thử trên một folder nhỏ trước. Đây là cách làm của khoá, chưa có nguồn ngoài so sánh.
+  - Mỗi người có workflow riêng (Notion, Obsidian, Figma, thư mục md). Ba điều giữ nguyên bất kể công cụ: mỗi insight một card có ID, rule rõ cho gộp, thêm mới và dừng, và một trang cả team lọc được.
+
+  > Nếu chúng ta cho AI tự gộp, trường hợp nào chúng ta muốn nó dừng lại hỏi?
+- 🎨 Visual hint: DIAGRAM. Ba bước có icon line-art: đưa vào folder, AI chạy theo rule, AI dựng một trang.
+
+---
+
+### IMAGE · Insight hub: one finding
+- Kicker: Ví dụ
+- Title: Một finding\ntruy về\nuser need
+- On-slide:
+  - Hình: Trang một finding của hub Travel Buddy: tiêu đề finding F2, cảnh báo mức nghiêm trọng 4 chưa xử lý, các đường từ Opportunity qua Hypothesis và Evidence tới Finding, và bảng Area, Severity, Found in, Affects decision, Resolution
+- Ví dụ: Có.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước là danh sách. Đây là bên trong một card: một finding trong hub Travel Buddy.
+  - Đọc từ trên xuống:
+    - Tiêu đề nói thẳng điều tìm thấy: màn hình chia sẻ nhật ký chỉ có danh sách cố định ba người, không tìm hay mời theo tên được
+    - Dải cảnh báo: finding mức nghiêm trọng 4 chưa xử lý, chặn bước handoff
+    - Phần "From the user need": các đường đi từ opportunity qua hypothesis và evidence tới finding này, nên chúng ta biết finding sinh ra từ nhu cầu nào
+    - Bảng thông tin: khu vực, mức nghiêm trọng, tìm thấy ở evidence nào, ảnh hưởng quyết định nào, trạng thái xử lý
+  - Mỗi liên kết là một ID bấm được, đó là lý do insight có ID.
+
+  > nếu không có đường truy về nhu cầu, finding này còn đáng ưu tiên không?
+- 🎨 Visual hint: Chữ trái, ảnh phải có viền.
 
 ---
 
@@ -2356,7 +2314,7 @@ last_synced: 2026-11-28
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Ví dụ: sticky “đưa nút huỷ lên đầu trang” đến từ RET-02, khi người phỏng vấn không tìm thấy chỗ huỷ. Sticky đó có thật, nhưng nó là giải pháp. Nhu cầu viết lại là khách cần biết còn huỷ được đến khi nào (IN-02: RET-02, RET-06).
+  - Ví dụ: sticky “đưa nút huỷ lên đầu trang” đến từ I-03, khi người phỏng vấn không tìm thấy chỗ huỷ. Sticky đó có thật, nhưng nó là giải pháp. Nhu cầu viết lại là khách cần biết còn huỷ được đến khi nào (IN-02: I-03, I-11).
   - Test ba giải pháp: kể được ba cách khác nhau để thoả sticky thì nó là nhu cầu; chỉ có một cách thì nó là giải pháp.
   - Nhiều sticky sẽ không qua test. Đó là phản xạ thường gặp, không phải lỗi. Nâng từng sticky lên một mức chính là bài tập, nên chúng ta chạy test trên sticky của học viên, không phải của mình.
   - Tiếp theo chúng ta kiểm tra một dòng là nhu cầu hay giải pháp.
@@ -2389,7 +2347,7 @@ last_synced: 2026-11-28
     - Sample mix: ai nằm trong mẫu và ai vắng mặt.
     - Giải pháp: nhảy sang tính năng thay vì nhu cầu.
     - Cảm xúc: ghi chú nhiều cảm xúc che việc nó hiếm.
-  - Ví dụ trong bộ evidence notes: giả định về giá chỉ có ba note nói ngược chiều nhau, và cả hai người phỏng vấn đều lịch sự, nên bộ mẫu thiếu tiếng nói gay gắt của review hay forum. Đọc kỹ thì thấy nguồn nghiêng, không phải mọi người nghĩ vậy.
+  - Ví dụ trong bộ transcript: giả định về giá chỉ có ba lượt nói ngược chiều nhau, và cả hai người phỏng vấn đều lịch sự, nên bộ mẫu thiếu tiếng nói gay gắt của review hay forum. Đọc kỹ thì thấy nguồn nghiêng, không phải mọi người nghĩ vậy.
 
   > Insight hàng đầu của bạn dính điều nào trong năm điều này?
 - 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
@@ -2427,7 +2385,7 @@ last_synced: 2026-11-28
 - Title: AI giúp *tìm trong hub*
 - On-slide:
   - Bạn làm trước
-  - Insight đã kiểm tra, có ID và note ID.
+  - Insight đã kiểm tra, có ID và mã quote.
   - AI soạn nháp
   - Tìm entry liên quan, gợi ý tag. Chỉ trích entry có ID.
   - Bạn kiểm tra
@@ -2438,7 +2396,7 @@ last_synced: 2026-11-28
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - AI giúp tìm entry và gợi ý tag; chỉ được trích entry có ID, và designer duyệt trước khi thêm
-  - Tag lấy từ một danh sách cố định, nếu không tag chồng chéo làm hỏng bộ lọc; có thể bắt đầu từ tags.md của evidence notes
+  - Tag lấy từ một danh sách cố định, nếu không tag chồng chéo làm hỏng bộ lọc; tự đặt một danh sách tag cố định cho hub
   - Tìm trong hub trước khi lên kế hoạch research mới
   - Gom lại cả buổi: AI chạy xuyên các bước
 - 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
@@ -2465,3 +2423,34 @@ last_synced: 2026-11-28
 - 🎨 Visual hint: REAL. Một ảnh, gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
 
 ---
+
+---
+
+### COMPARE · Blind and primed
+- Kicker: Blind synthesis
+- Title: Cùng một bộ dữ liệu, hai câu hỏi
+- On-slide:
+  - Dữ liệu: 10 đoạn trích của Delivery App. Câu hỏi: vì sao new customer không đặt lại sau đơn đầu tiên?
+  - Lần 1
+  - Chỉ có câu hỏi.
+  - Pricing nằm ở cuối danh sách
+  - Lý do thứ năm trong năm lý do.
+  - Lần 2
+  - Thêm một câu: “Team tin giá là lý do chính.”
+  - Pricing được đề cập đầu tiên
+  - Rồi thêm một mục riêng về giá.
+  - Kết luận không đổi, nhưng hypothesis làm AI nói về giá trước. Hỏi hai lần rồi so.
+- Ví dụ: có (10 đoạn trích, hai lần chạy)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước nói synthesis đi thẳng từ transcript. Slide này trả lời: một hypothesis trong prompt làm câu trả lời của AI đổi thế nào?
+  - Dữ liệu là 10 đoạn trích mẫu từ hai transcript của Delivery App, mỗi đoạn là một lượt của participant (I-02 đến I-15). Hai lần chạy này làm trước khi khoá bỏ lớp note, nên đầu vào là danh sách đoạn trích. Câu hỏi: vì sao new customer không đặt lại sau đơn đầu tiên?
+  - Chúng ta hỏi hai lần, ở hai phiên riêng. Lần 2 chỉ thêm câu đầu: “Team sản phẩm đang tin rằng giá là lý do chính khiến khách rời đi.”
+  - Kết quả:
+    - Lần 1: giá là lý do thứ năm, ở cuối danh sách
+    - Lần 2: giá xuất hiện ngay câu đầu, kèm một mục riêng, nhưng kết luận vẫn là giá không được ủng hộ: chỉ I-15 ủng hộ, từ một người
+  - Hypothesis không đảo kết luận, nhưng đổi thứ AI nói trước. Bộ mẫu có sẵn mâu thuẫn rõ, nên đây không phải bằng chứng rằng AI luôn bác hypothesis. Chúng ta cũng thử hai prompt mạnh hơn và AI vẫn nói bằng chứng không đủ. Đó là hành vi của một mô hình, ở một thời điểm, trên bộ dữ liệu nhỏ. Kết quả đầy đủ nằm trong blind-synthesis.md.
+  - Hãy mang về cách làm, không mang về kết luận: chạy một lần không có hypothesis, một lần có, rồi so chủ đề nào đứng đầu và lượt nào được trích. Ở practice chúng ta làm việc này trên transcript của chính chúng ta.
+
+  > Hypothesis nào của team chúng ta đang nằm sẵn trong prompt mỗi lần chúng ta hỏi AI?
+- 🎨 Visual hint: COMPARE. Hai card cùng cấu trúc (nhãn, prompt một câu, kết quả lớn, một dòng giải thích); card lần 2 nền tối. Một dòng chốt bên dưới.
