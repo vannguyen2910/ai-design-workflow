@@ -1,32 +1,36 @@
 ---
-// "Tuần này bạn cần": learning the theory in class, then the tasks from the practice file headings.
+// "Tuần này bạn cần": the theory, then the tasks from the practice file headings, grouped by where they are done.
+import { weekGroups } from '../../scripts/lessons.mjs';
+
 interface Props {
 	lesson: string;
 	tasks: { title: string; kind: 'homework' | 'inclass' | null }[];
 }
 const { lesson, tasks } = Astro.props;
-const KIND = { homework: 'Homework', inclass: 'In class' };
-const rows = [
-	{ title: 'Học lý thuyết', kind: 'inclass', label: KIND.inclass },
-	...tasks.map((t) => ({ title: t.title, kind: t.kind, label: t.kind && KIND[t.kind] })),
-];
 ---
 
 <section class="week" data-lesson={lesson} aria-labelledby="week-title">
 	<h2 id="week-title">Tuần này bạn cần</h2>
-	<ul>
-		{
-			rows.map((row) => (
-				<li>
-					<label>
-						<input type="checkbox" data-task={row.title} />
-						<span class="title">{row.title}</span>
-						{row.label && <span class:list={['chip', row.kind]}>{row.label}</span>}
-					</label>
-				</li>
-			))
-		}
-	</ul>
+	{
+		weekGroups(lesson, tasks).map((group) => (
+			<>
+				<h3 class={group.kind}>
+					<span>{group.title}</span>
+					{group.when && <span class="when">{group.when}</span>}
+				</h3>
+				<ul>
+					{group.tasks.map((title) => (
+						<li>
+							<label>
+								<input type="checkbox" data-task={title} />
+								<span class="title">{title}</span>
+							</label>
+						</li>
+					))}
+				</ul>
+			</>
+		))
+	}
 </section>
 
 <script>
@@ -61,7 +65,7 @@ const rows = [
 	}
 	ul {
 		margin: 0;
-		padding: 0;
+		padding: 0 0 0 16px;
 		list-style: none;
 	}
 	li + li {
@@ -92,24 +96,36 @@ const rows = [
 		color: var(--text-faint);
 		text-decoration: line-through;
 	}
-	.chip {
-		display: inline-flex;
+	h3 {
+		display: flex;
+		flex-wrap: wrap;
 		align-items: center;
-		gap: 6px;
-		font-size: var(--sl-text-xs);
-		color: var(--text-muted);
+		gap: 4px 8px;
+		margin: 16px 0 0;
+		font-size: var(--sl-text-sm);
+		font-weight: var(--w-strong);
+		color: var(--text);
 	}
-	.chip::before {
+	h3::before {
 		content: '';
-		width: 7px;
-		height: 7px;
+		width: 8px;
+		height: 8px;
 		border-radius: 50%;
 		background: var(--status-neutral);
 	}
-	.chip.inclass::before {
+	h3.theory::before {
+		background: var(--text);
+	}
+	h3.inclass::before {
 		background: var(--status-inclass);
 	}
-	.chip.homework::before {
+	h3.homework::before {
 		background: var(--status-homework);
+	}
+	.when {
+		margin-left: auto;
+		font-size: var(--sl-text-xs);
+		font-weight: var(--w-medium);
+		color: var(--text-muted);
 	}
 </style>

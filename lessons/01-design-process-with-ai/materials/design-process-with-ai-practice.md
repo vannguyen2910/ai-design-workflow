@@ -8,6 +8,10 @@ duration: "Khoảng 4 giờ (ước lượng, chưa đo)"
 draft: true
 ---
 
+<video controls preload="none" playsinline poster="/ai-design-workflow/videos/lesson-1-homework.jpg" src="/ai-design-workflow/videos/lesson-1-homework.mp4" style="width:100%;height:auto;aspect-ratio:16/9;border-radius:12px"></video>
+
+Video dài 3 phút rưỡi, hướng dẫn phần Homework: dựng project folder, push lên Git và bật trang live. Video có caption tiếng Anh, không có giọng nói. AI đề xuất cấu trúc folder, nên tên folder của bạn có thể khác trong video.
+
 ## Bạn sẽ có gì
 
 - Project folder trên máy, đủ context
