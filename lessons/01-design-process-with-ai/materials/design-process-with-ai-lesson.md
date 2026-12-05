@@ -15,7 +15,7 @@ next-session: "Discover the Problem"
 ---
 Buổi này đi theo thứ tự phụ thuộc, mỗi phần dùng thứ đã học ở phần trước: khái niệm làm việc với AI, file, folder và rules, skill và connector, hub, GitHub và publish, dữ liệu nào được đưa cho AI, rồi agent.
 
-Bài học trong hai buổi. Buổi 1 đi mục 1 đến 7. Buổi 2, vào Chủ nhật, đầu buổi chữa nhanh bài về nhà (project folder và trang live); nửa đầu là mục 8 về agent; nửa sau cả lớp dựng một đội AI trên board Figma, mỗi bạn dựng skill và agent cho một vai rồi push lên repo chung `batch-1` ([bài practice](design-process-with-ai-practice.md)).
+Bài học trong hai buổi. Buổi 1 đi mục 1 đến 7. Buổi 2, vào Chủ nhật, đầu buổi chữa nhanh bài về nhà (project folder và trang live); nửa đầu là mục 8 về agent; nửa sau cả lớp dựng một đội AI trên board Figma, mỗi bạn dựng skill và agent cho một vai rồi push lên repo của mình ([bài practice](design-process-with-ai-practice.md)).
 
 > **AI-assisted, không phải AI-generated.** AI soạn nháp. Bạn kiểm tra. Bạn quyết định. Lập trường của chương trình: bạn là partner cùng business và product xác định vấn đề cần giải quyết trước khi build.
 
@@ -42,7 +42,7 @@ Bài học trong hai buổi. Buổi 1 đi mục 1 đến 7. Buổi 2, vào Chủ
 8. Phân loại tài liệu thành ba nhóm (safe, ask first, never in a public tool) và viết bản đầu data rules
 9. Mô tả agent khác một lượt hỏi đáp ở điểm nào, phân biệt agent, skill và tool, và phác một đội AI cho product design
 10. Đánh giá một workflow có đáng automate hay chưa bằng ba câu hỏi
-11. Tạo skill và agent cho một vai trong đội AI, chạy thử, đối chiếu kết quả với nguồn và push lên repo chung
+11. Tạo skill và agent cho một vai trong đội AI, chạy thử, đối chiếu kết quả với nguồn và push lên repo của mình.
 
 ---
 
@@ -381,7 +381,7 @@ Với một số công cụ, bấm like hoặc dislike có thể gửi cả cu�
 
 ## 8. Agents and an AI team
 
-Agent dùng ba thứ đã học ở các mục trước: file và folder, rules, và skill cùng connector. Ở nửa sau buổi 2, cả lớp brainstorm agent cho từng milestone và skill cho mỗi agent, rồi mỗi bạn dựng một agent cùng các skill của nó và push lên repo `batch-1` ([bài practice](design-process-with-ai-practice.md)).
+Agent dùng ba thứ đã học ở các mục trước: file và folder, rules, và skill cùng connector. Ở nửa sau buổi 2, cả lớp brainstorm agent cho từng milestone và skill cho mỗi agent, rồi mỗi bạn dựng một agent cùng các skill của nó và push lên repo của mình ([bài practice](design-process-with-ai-practice.md)).
 
 **Workflow làm product với agent (What, Why, When).** What: mỗi quy trình giao cho một agent; mỗi agent có instruction, input và output riêng, ghi vào một design memory dùng chung (file markdown), và bạn duyệt trước mỗi lần chuyển phase. Why: AI soạn nháp nhanh phần lặp lại, mỗi bước để lại file và nguồn để truy vết, và quyết định vẫn ở bạn. When: workflow truyền thống đã ổn và đầu ra kiểm tra được nhanh; chưa dùng khi vấn đề còn mơ hồ hoặc cần người thật. Bắt đầu đơn giản, tăng độ phức tạp khi cần, và chọn mức tự chủ theo chi phí khi sai và khả năng hoàn tác.
 

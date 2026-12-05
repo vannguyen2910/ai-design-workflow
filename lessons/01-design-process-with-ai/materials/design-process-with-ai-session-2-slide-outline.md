@@ -17,7 +17,7 @@ last_synced: 2026-12-05
 - Subtitle: What an agent is, then hands-on: your first skill and agent
 - Speaker notes:
   - Đầu buổi, chúng ta chữa nhanh bài về nhà: project folder và trang live, khoảng năm phút.
-  - Sau đó nửa đầu chúng ta học agent là gì. Nửa sau cả lớp dựng một đội AI trên board Figma, mỗi bạn dựng skill và agent cho một vai, rồi push lên repo chung batch-1.
+  - Sau đó nửa đầu chúng ta học agent là gì. Nửa sau cả lớp dựng một đội AI trên board Figma, mỗi bạn dựng skill và agent cho một vai, rồi push lên repo của mình.
 
 ---
 
@@ -342,22 +342,22 @@ last_synced: 2026-12-05
 - Kicker: Practice · In class
 - Title: Build our\n*AI team*
 - On-slide:
-  - Where we work: Figma board (agents and skills), batch-1 repo (skill and agent files)
+  - Where we work: Figma board (agents and skills)
   - 01 Brainstorm agents: Which agent supports each milestone?
   - 02 Brainstorm skills: List the skills each agent needs
   - 03 Set up the skills: Pick one agent; AI writes each SKILL.md
   - 04 Set up the agent: AI writes the agent file; you test it
-  - 05 Pull, then push to batch-1: Add your skills and agent to the shared repo
-- Links: [Figma board](https://www.figma.com/board/Mm9vghSGlC2a7a8OJmoeOV/Batch-1---AI-Design-Workflow?node-id=0-1&t=OGOInPWCINOjQtbF-1), [batch-1](https://github.com/vannguyen2910/batch-1)
+  - 05 Push to your hub: Add your skills and agent to your repo
+- Links: [Figma board](https://www.figma.com/board/Mm9vghSGlC2a7a8OJmoeOV/Batch-1---AI-Design-Workflow?node-id=0-1&t=OGOInPWCINOjQtbF-1)
 - Speaker notes:
   - Bước 1, brainstorm agents: trên board Figma, mỗi giai đoạn có vài milestone. Cả lớp dán sticky note: milestone này agent nào hỗ trợ được? Nhắc lại slide đội AI: mỗi agent một vai, một input, một output.
   - Bước 2, brainstorm skills: với mỗi agent vừa chốt, list những skill nó cần.
   - Bước 3, set up the skills: mỗi bạn pick một agent, chọn skill đã từng làm tay, nhờ công cụ AI viết từng SKILL.md rồi đọc lại.
   - Bước 4, set up the agent: có skill rồi mới dựng agent, vì agent dùng lại skill. Mở session mới, gọi agent và chạy thử.
-  - Bước 5, pull rồi push lên repo batch-1: pull trước, thêm file theo README của repo, commit và push. Đây là lần đầu chúng ta tập pull và push với một repo chung.
-  - Repo này ai trong lớp cũng thấy, nên trong file skill và agent chỉ có cách làm, không có dữ liệu thật của project.
-  - Cuối phần, mình lấy vài agent các bạn vừa push để demo một full flow trên repo batch-1.
-- 🎨 Visual hint: Trái là title và khung "Where we work" có hai link; phải là năm dòng đánh số 01 đến 05, hiện từng dòng theo click.
+  - Bước 5, push lên hub: bạn thêm skill và agent vào project folder của mình, rồi commit và push lên repo của bạn.
+  - Trang hub là công khai, nên trong file skill và agent chỉ có cách làm, không có dữ liệu thật của project.
+  - Cuối phần, chúng ta lấy vài agent các bạn vừa push để demo một flow đầy đủ.
+- 🎨 Visual hint: Trái là title và khung "Where we work" có link board; phải là năm dòng đánh số 01 đến 05, hiện từng dòng theo click.
 
 ---
 
