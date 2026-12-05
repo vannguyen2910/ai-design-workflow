@@ -1,6 +1,6 @@
 ---
 title: "Skill, Agent and Hub"
-summary: "Dựng project folder và bật trang live trước buổi, rồi cùng lớp dựng một đội AI, tạo skill và agent cho một vai và push lên repo batch-1."
+summary: "Dựng project folder và bật trang live trước buổi, rồi cùng lớp dựng một đội AI, tạo skill và agent cho một vai và push lên repo của mình."
 type: practice
 program: ai-design-workflow
 lesson: design-process-with-ai
@@ -12,10 +12,10 @@ draft: true
 
 - Project folder trên máy, đủ context
 - GitHub repo của folder đó
-- Một agent và các skill của nó, đã chạy thử và nằm trong repo chung `batch-1`
+- Một agent và các skill của nó, đã chạy thử và đã push lên repo của bạn
 - Một trang live, link hub đã share trong chat
 
-Trước buổi 2, bạn dựng folder, push lên Git và bật trang live. Trên lớp, cả lớp brainstorm agent và skill trên board Figma, mỗi bạn dựng một agent rồi push lên repo `batch-1`.
+Trước buổi 2, bạn dựng folder, push lên Git và bật trang live. Trên lớp, cả lớp brainstorm agent và skill trên board Figma, mỗi bạn dựng một agent rồi push lên repo của mình.
 
 | Phần | Làm ở đâu |
 |---|---|
@@ -25,12 +25,12 @@ Trước buổi 2, bạn dựng folder, push lên Git và bật trang live. Trê
 | 4. Brainstorm skill cho mỗi agent | In class |
 | 5. Dựng skill cho agent bạn chọn | In class |
 | 6. Dựng agent | In class |
-| 7. Pull và push lên repo batch-1 | In class |
+| 7. Push lên repo và hub của bạn | In class |
 
 ## Trước khi bắt đầu
 
 - Đọc [project brief](../../../course/project/brief.md) và [project context](../../../course/project/context.md).
-- Mở được [board Figma của lớp](https://www.figma.com/board/Mm9vghSGlC2a7a8OJmoeOV/Batch-1---AI-Design-Workflow?node-id=0-1&t=OGOInPWCINOjQtbF-1) và [repo batch-1](https://github.com/vannguyen2910/batch-1).
+- Mở được [board Figma của lớp](https://www.figma.com/board/Mm9vghSGlC2a7a8OJmoeOV/Batch-1---AI-Design-Workflow?node-id=0-1&t=OGOInPWCINOjQtbF-1).
 - Chuẩn bị tài khoản GitHub, [GitHub Desktop](https://desktop.github.com) và một AI coding tool.
 - **Chỉ dùng dữ liệu giả hoặc đã ẩn danh.** Ẩn danh ngay trên máy, rồi mới đưa cho AI. P1, P2 chưa phải là ẩn danh hoàn toàn: bỏ cả vai trò, tuổi và nơi ở nếu chúng đủ để nhận ra người đó.
 
@@ -73,12 +73,11 @@ Cách sắp xếp folder và cách làm việc với AI là do bạn chọn.
 - Nhờ AI viết agent thành một file markdown (ví dụ `agents/ui-ux-designer.md`): vai, skill, các bước và nơi ghi kết quả. Bạn đọc lại. Đây chỉ là ví dụ: bạn nào là PO hay PM thì chọn vai và việc lặp lại của chính mình.
 - Mở session mới, gọi agent, chạy thử và lưu kết quả vào file `.md`. Đối chiếu với nguồn rồi chỉnh file agent.
 
-### 7. Pull và push lên repo batch-1 (In class)
+### 7. Push lên repo và hub của bạn (In class)
 
-- Pull repo `batch-1` để có bản mới nhất.
-- Thêm skill và agent của bạn theo hướng dẫn trong README của repo, rồi commit và push.
-- Cả lớp cùng thấy repo này, nên file skill và agent chỉ ghi cách làm, không có dữ liệu thật của project.
-- Cuối buổi, mentor lấy vài agent trong repo để demo một full flow.
+- Thêm skill và agent vào project folder, rồi commit và push lên repo của bạn.
+- Trang hub là công khai, nên file skill và agent chỉ ghi cách làm, không có dữ liệu thật của project.
+- Cuối buổi, mentor lấy vài agent các bạn vừa push để demo một full flow.
 
 ## Ví dụ tham khảo
 
@@ -103,7 +102,7 @@ Cách sắp xếp folder và cách làm việc với AI là do bạn chọn.
 - [ ] Bạn đã đối chiếu từng dòng README với folder.
 - [ ] Điều chưa biết đã được ghi thành câu hỏi còn mở.
 - [ ] Skill và agent đã chạy thử, và bạn đã đối chiếu kết quả với nguồn.
-- [ ] Skill và agent của bạn đã nằm trong repo `batch-1`.
+- [ ] Skill và agent của bạn đã được push lên repo của bạn.
 - [ ] Trang live mở được trên browser và chỉ có dữ liệu giả.
 - [ ] Mở chat mới, đưa folder vào, AI nói đúng về project.
 
