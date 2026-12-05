@@ -1,12 +1,12 @@
 ---
 title: "Build Your First Agent"
-lesson_file: "your-first-agent-lesson.md"
+lesson_file: "design-process-with-ai-lesson.md"
 level: ""
-slide_count: 15
+slide_count: 14
 duration: "90 min (nửa lý thuyết, nửa practice)"
 status: draft
 built_deck: "https://claude.ai/artifact/RVnNdxjpRYLFYYQn8RS6qk"
-last_synced: 2026-12-03
+last_synced: 2026-12-05
 ---
 
 ## Slides
@@ -16,7 +16,7 @@ last_synced: 2026-12-03
 - Title: Build Your\nFirst\n*Agent*
 - Subtitle: What an agent is, then hands-on: your first skill and agent
 - Speaker notes:
-  - Đầu buổi, chúng ta chữa nhanh bài về nhà dựng project folder, khoảng năm phút.
+  - Đầu buổi, chúng ta chữa nhanh bài về nhà: project folder và trang live, khoảng năm phút.
   - Sau đó nửa đầu chúng ta học agent là gì. Nửa sau cả lớp dựng một đội AI trên board Figma, mỗi bạn dựng skill và agent cho một vai, rồi push lên repo chung batch-1.
 
 ---
@@ -361,34 +361,19 @@ last_synced: 2026-12-03
 
 ---
 
-### PRACTICE · Homework
-- Kicker: Homework
-- Title: Your own folder,\n*live*
-- On-slide:
-  - Push to Git and go live (Homework)
-    - Create a repository for your project folder
-    - Push the folder to it
-    - Turn on GitHub Pages and share the link
-- Speaker notes:
-  - Về nhà, bạn làm với project folder của riêng mình, không phải repo batch-1: tạo repository, push folder lên, bật GitHub Pages rồi share link trong chat.
-  - Cách làm giống slide publish ở Lesson 1.1. Chỉ push và bật trang live khi folder toàn dữ liệu giả; bạn nào làm project thật và không muốn công khai thì báo mentor.
-- 🎨 Visual hint: Một card có icon, nhãn pill Homework, tiêu đề lớn và các dòng bắt đầu bằng chấm tím.
-
----
-
 ### Q&A · Q&A
 - Kicker: Q&A
 - Title: Q&A
 - On-slide:
   - What would you like to ask about?
-  - Today’s content
-  - Career paths
-  - The course
+  - Skills
+  - Agent
+  - AI Design Workflow
 - Speaker notes:
   - Rồi đến các câu hỏi đã ghi trong chat suốt buổi; chọn câu được nhiều người quan tâm nhất trước
+  - Ba phần để hỏi: Skills (cách viết và gọi một skill), Agent (khi nào nên tạo agent, file agent gồm những gì), AI Design Workflow (bước nào trong quy trình giao được cho agent, bạn duyệt ở đâu)
   - Câu nào cần số liệu hoặc cần nghĩ thêm: trả lời ngắn và hẹn trả lời bằng văn bản sau buổi
   - Nếu hỏi đáp kết thúc sớm: để học viên hỏi về hướng đi nghề nghiệp, và ai cần giúp cài công cụ AI thì ở lại làm cùng
-  - Sau đó là bài về nhà: push lên Git và bật trang live
   - Câu hỏi cho lớp: Skill hay agent bạn vừa tạo còn vướng ở đâu?
 
 ---

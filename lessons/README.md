@@ -11,6 +11,7 @@ Mỗi lesson là một thư mục `<NN>-<slug>`, NN là số lesson (00 là ph�
                 <slug>-slide-outline.md  tài liệu dạy, không hiện trên hub (source of truth của slide)
   slides/       chỉ chứa deck đã build
   assets/       ảnh chỉ dùng cho lesson này
+  demo/         video làm mẫu, mỗi video một folder (file quay gốc và video xuất ra không commit)
   _archive/     bản nháp đã thay thế
 ```
 

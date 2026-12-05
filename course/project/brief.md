@@ -27,8 +27,8 @@ Muốn hiểu thêm về đề tài? Đọc [Project context](context.md): bối
 
 | Tuần | Lesson                 | Practice   | Việc trên đề tài                                                                                                                                      |
 | ---- | ---------------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1    | Set Up Your AI Workspace | Không có buổi riêng | Dựng project folder. Viết bản nháp đầu tiên về sản phẩm, người dùng và job chính. Viết data rules bằng lời của bạn.                                             |
-| 1    | Build Your First Agent | Nửa sau của buổi | Tạo một skill và một agent trong project folder. Sau buổi, push lên Git và bật trang live. |
+| 1    | Set Up Your AI Workspace, buổi 1 | Không có buổi riêng | Dựng project folder. Viết bản nháp đầu tiên về sản phẩm, người dùng và job chính. Viết data rules bằng lời của bạn. Push lên Git và bật trang live trước buổi 2.                                             |
+| 1    | Set Up Your AI Workspace, buổi 2 | Nửa sau của buổi | Tạo một skill và một agent trong project folder. |
 | 2    | Discover the problem   | Practice 2 | Viết bộ nguyên tắc và business question. Phỏng vấn 2 đến 3 người đã từng đi chơi nhóm. Rút insight có source ID.                                      |
 | 3    | Research you can trust | Practice 3 | Làm persona, journey map từ lúc ứng tiền đến lúc chốt tiền, và opportunity. Viết problem brief.                                                       |
 | 4    | Explore ideas          | Practice 4 | Viết ít nhất ba solution cho một opportunity. Sketch hai concept khác nhau về giả định, chọn một hướng và viết lý do. Làm user flow 5 đến 7 màn hình. |
