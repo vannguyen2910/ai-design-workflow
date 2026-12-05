@@ -17,7 +17,7 @@ last_synced: 2026-12-03
 | Track / session | Buổi 1 (tuần 1) của series: Lesson 1.1, một buổi 90 phút, online, 7 đến 8 người (designer, PO, PM). Trước Lesson 1.2 (Chủ nhật), học viên dựng project folder ở nhà |
 | Stage | Foundation |
 | Prior session | Không có (mở đầu series) |
-| Next session | Lesson 1.2: Build Your First Agent |
+| Next session | Buổi 2 của Lesson 1: Build Your First Agent (`design-process-with-ai-session-2-slide-outline.md`) |
 | Timing note | Outline sắp xếp lại 2026-11-21 theo thứ tự phụ thuộc: file/folder/rules, skills/connector, agent, hub, GitHub, Data Safety. Luồng chính có 60 slide; deck thật trên Slides đã sắp xếp lại theo thứ tự này, phần ảnh GitHub Pages dùng ảnh từ thư mục assets của Lesson 5. Ngày 2026-11-25, mục UI/UX (số liệu, hướng nghề, hướng tiếp cận brief, “trông đã xong”) chuyển sang intro (`program-intro-slide-outline.md`), còn Context and grounding và Hallucination đứng đầu mục 1 (File, folder và rules). Ngày 2026-12-02, slide Hallucination chuyển sang Lesson 0 (sau slide `context-2`); bản ở Lesson 1 ẩn trong Appendix; thời lượng giảm tương ứng, chưa ước lại |
 | Running example | App giao đồ ăn (project mẫu hư cấu cho phần demo); học viên áp dụng các bước vào một project cụ thể |
 

@@ -59,6 +59,6 @@ test('playback routes: overview, video, slides and notes of one class', () => {
 
 test('lesson 0 is the program intro, with theory and slides only', () => {
 	const [intro, first] = listLessons();
-	assert.deepEqual([intro.num, intro.slug, first.num], [0, 'program-intro', 1.1]);
+	assert.deepEqual([intro.num, intro.slug, first.num], [0, 'program-intro', 1]);
 	assert.deepEqual(lessonPages(intro).map(([page]) => page), ['lesson', 'slides']);
 });

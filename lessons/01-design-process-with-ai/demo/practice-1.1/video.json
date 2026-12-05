@@ -1,0 +1,956 @@
+{
+ "type": "walkthrough",
+ "kicker": "Practice 1.1",
+ "title": "Set up your project folder and publish it",
+ "highlight": [
+  "publish",
+  "it"
+ ],
+ "subtitle": "Watch one part, then do it on your computer",
+ "outro": {
+  "title": "Is your page live?",
+  "highlight": [
+   "live?"
+  ],
+  "lines": [
+   "Check that your folder has a README",
+   "GitHub Pages is public, so only publish fake data"
+  ]
+ },
+ "sources": {
+  "screen": "raw/practice-1.1-full.mp4"
+ },
+ "blurRegions": {
+  "finder": [
+   535,
+   250,
+   760,
+   715
+  ],
+  "picker": [
+   555,
+   322,
+   718,
+   782
+  ],
+  "greyed": [
+   718,
+   556,
+   950,
+   666
+  ],
+  "account": [
+   0,
+   1030,
+   270,
+   1080
+  ],
+  "dash": [
+   0,
+   180,
+   430,
+   720
+  ]
+ },
+ "blurs": [
+  [
+   "finder",
+   44.05,
+   66.5
+  ],
+  [
+   "picker",
+   80.5,
+   92.5
+  ],
+  [
+   "greyed",
+   80.5,
+   92.5
+  ],
+  [
+   "finder",
+   108,
+   122.5
+  ],
+  [
+   "finder",
+   262,
+   307
+  ],
+  [
+   "account",
+   70,
+   76
+  ],
+  [
+   "account",
+   80.5,
+   142
+  ],
+  [
+   "account",
+   150,
+   215
+  ],
+  [
+   "account",
+   270,
+   700
+  ],
+  [
+   "account",
+   825,
+   882
+  ],
+  [
+   "dash",
+   752,
+   753.8
+  ]
+ ],
+ "banned": [
+  [
+   76,
+   81.5
+  ],
+  [
+   720,
+   750
+  ],
+  [
+   960,
+   1200
+  ]
+ ],
+ "privacyNote": "Vùng mờ: cột bên Finder, hộp chọn folder và tên file credentials, tên tài khoản, danh sách repo trên trang chủ GitHub. Đoạn cấm: menu hiện tên folder mentoring, plugin và dashboard có repo private, GitHub Desktop có tên mentee.",
+ "items": [
+  {
+   "part": "Set up the project folder"
+  },
+  {
+   "id": "s01",
+   "caption": "Download the project brief and context",
+   "ranges": [
+    [
+     10,
+     40
+    ]
+   ],
+   "out": 12,
+   "zoom": [
+    [
+     7.8,
+     11.6,
+     1.7,
+     640,
+     380
+    ]
+   ],
+   "marks": [
+    [
+     "click",
+     2.2,
+     135,
+     714,
+     "Open Project context"
+    ],
+    [
+     "box",
+     8.2,
+     3.2,
+     262,
+     284,
+     240,
+     58,
+     "Download brief & context (.zip)"
+    ]
+   ]
+  },
+  {
+   "id": "s02",
+   "caption": "Create a new folder for your project",
+   "ranges": [
+    [
+     40,
+     66
+    ]
+   ],
+   "out": 10,
+   "zoom": [
+    [
+     2.9,
+     7.4,
+     1.7,
+     990,
+     500
+    ],
+    [
+     7.8,
+     9.9,
+     1.5,
+     990,
+     470
+    ]
+   ],
+   "marks": [
+    [
+     "click",
+     1.2,
+     702,
+     1015,
+     "Open Finder"
+    ],
+    [
+     "click",
+     4.0,
+     968,
+     550,
+     "Right-click → New Folder"
+    ],
+    [
+     "type",
+     5.0,
+     1.8,
+     905,
+     424,
+     "Name it project-demo"
+    ],
+    [
+     "click",
+     7.2,
+     920,
+     424,
+     "Open the folder"
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "caption": "Open that folder in your AI tool",
+   "ranges": [
+    [
+     70,
+     76
+    ],
+    [
+     81.5,
+     92
+    ]
+   ],
+   "out": 10,
+   "zoom": [
+    [
+     1.8,
+     3.7,
+     1.8,
+     950,
+     960
+    ],
+    [
+     4.1,
+     7.7,
+     1.6,
+     1060,
+     580
+    ],
+    [
+     8.2,
+     10,
+     1.9,
+     960,
+     990
+    ]
+   ],
+   "marks": [
+    [
+     "click",
+     3.0,
+     945,
+     1063,
+     "Choose folder"
+    ],
+    [
+     "click",
+     5.3,
+     1000,
+     466,
+     "Select project-demo"
+    ],
+    [
+     "click",
+     7.2,
+     1296,
+     750,
+     "Open"
+    ],
+    [
+     "box",
+     8.6,
+     1.4,
+     893,
+     1043,
+     116,
+     38,
+     "Folder is set"
+    ]
+   ]
+  },
+  {
+   "id": "s04",
+   "caption": "Attach the brief and context, then ask for a folder structure",
+   "ranges": [
+    [
+     108,
+     142
+    ]
+   ],
+   "out": 14,
+   "zoom": [
+    [
+     5.8,
+     11.4,
+     1.9,
+     1060,
+     980
+    ]
+   ],
+   "marks": [
+    [
+     "click",
+     4.2,
+     1062,
+     364,
+     "Drag both files into the chat"
+    ],
+    [
+     "box",
+     5.4,
+     1.5,
+     750,
+     946,
+     500,
+     42,
+     "2 files attached"
+    ],
+    [
+     "type",
+     7.2,
+     4.2,
+     900,
+     1017,
+     "Type your request"
+    ],
+    [
+     "click",
+     10.95,
+     1485,
+     1017,
+     "Send"
+    ]
+   ]
+  },
+  {
+   "id": "s05",
+   "caption": "Read the proposal carefully before you accept it",
+   "ranges": [
+    [
+     150,
+     215
+    ]
+   ],
+   "out": 16,
+   "zoom": [
+    [
+     4.2,
+     10.8,
+     1.55,
+     940,
+     560
+    ]
+   ],
+   "marks": [
+    [
+     "tag",
+     5.0,
+     3.5,
+     760,
+     330,
+     "The proposed structure"
+    ]
+   ]
+  },
+  {
+   "id": "s06",
+   "caption": "AI builds the folders. Open them and check",
+   "ranges": [
+    [
+     270,
+     330
+    ]
+   ],
+   "out": 16,
+   "zoom": [
+    [
+     1.0,
+     8.6,
+     1.6,
+     990,
+     480
+    ],
+    [
+     9.1,
+     11.2,
+     1.8,
+     1180,
+     480
+    ],
+    [
+     13.0,
+     16,
+     1.7,
+     1500,
+     380
+    ]
+   ],
+   "marks": [
+    [
+     "tag",
+     2.0,
+     3.0,
+     810,
+     340,
+     "Check the real files in Finder"
+    ],
+    [
+     "box",
+     9.4,
+     1.6,
+     1248,
+     440,
+     108,
+     44,
+     "You reply: build it"
+    ],
+    [
+     "click",
+     12.0,
+     1470,
+     582,
+     "Open Files"
+    ],
+    [
+     "tag",
+     13.8,
+     2.0,
+     1660,
+     190,
+     "Same folders, in the app"
+    ]
+   ]
+  },
+  {
+   "id": "s07",
+   "caption": "Ask AI to write the README, then read it yourself",
+   "ranges": [
+    [
+     380,
+     400
+    ],
+    [
+     440,
+     500
+    ]
+   ],
+   "out": 18,
+   "zoom": [
+    [
+     0.2,
+     4.8,
+     2.0,
+     520,
+     990
+    ],
+    [
+     5.2,
+     7.6,
+     1.7,
+     640,
+     660
+    ],
+    [
+     8.4,
+     16.6,
+     1.45,
+     1230,
+     480
+    ]
+   ],
+   "marks": [
+    [
+     "type",
+     0.4,
+     4.2,
+     440,
+     1017,
+     "Mention README.md, say what you need"
+    ],
+    [
+     "tag",
+     5.6,
+     1.8,
+     480,
+     560,
+     "Your full request"
+    ],
+    [
+     "tag",
+     9.2,
+     3.0,
+     1060,
+     180,
+     "Read what AI wrote"
+    ],
+    [
+     "click",
+     17.2,
+     1706,
+     456,
+     "Open CLAUDE.md"
+    ]
+   ]
+  },
+  {
+   "id": "s08",
+   "caption": "Ask AI to draft the product notes and data rules",
+   "ranges": [
+    [
+     510,
+     570
+    ]
+   ],
+   "out": 12,
+   "zoom": [
+    [
+     0.9,
+     3.4,
+     1.7,
+     720,
+     760
+    ],
+    [
+     4.4,
+     8.8,
+     1.6,
+     650,
+     620
+    ],
+    [
+     9.4,
+     12,
+     2.0,
+     620,
+     990
+    ]
+   ],
+   "marks": [
+    [
+     "tag",
+     1.2,
+     2.0,
+     640,
+     700,
+     "Ask for two drafts"
+    ],
+    [
+     "tag",
+     5.2,
+     3.2,
+     420,
+     830,
+     "3 decisions are still yours"
+    ],
+    [
+     "click",
+     9.9,
+     495,
+     1036,
+     "Drag CLAUDE.md into the box"
+    ]
+   ]
+  },
+  {
+   "id": "s09",
+   "caption": "Add a rules file that AI reads before it works",
+   "ranges": [
+    [
+     600,
+     700
+    ]
+   ],
+   "out": 18,
+   "zoom": [
+    [
+     0.2,
+     3.0,
+     2.0,
+     560,
+     990
+    ],
+    [
+     3.9,
+     7.4,
+     1.6,
+     650,
+     540
+    ],
+    [
+     7.9,
+     9.4,
+     1.8,
+     720,
+     760
+    ],
+    [
+     10.0,
+     15.2,
+     1.55,
+     1270,
+     480
+    ]
+   ],
+   "marks": [
+    [
+     "type",
+     0.4,
+     2.4,
+     480,
+     1017,
+     "Ask AI to suggest rules"
+    ],
+    [
+     "tag",
+     4.6,
+     2.6,
+     420,
+     330,
+     "Read the suggested rules"
+    ],
+    [
+     "box",
+     8.1,
+     1.3,
+     618,
+     702,
+     300,
+     50,
+     "Approve the full version"
+    ],
+    [
+     "tag",
+     10.8,
+     3.4,
+     1040,
+     200,
+     "CLAUDE.md is updated"
+    ]
+   ]
+  },
+  {
+   "part": "Push to GitHub"
+  },
+  {
+   "id": "s10",
+   "caption": "Create a new GitHub repository with Add README off",
+   "ranges": [
+    [
+     752,
+     800
+    ]
+   ],
+   "out": 20,
+   "zoom": [
+    [
+     1.9,
+     6.4,
+     1.7,
+     1060,
+     420
+    ],
+    [
+     7.0,
+     14.8,
+     1.7,
+     1100,
+     640
+    ],
+    [
+     15.2,
+     18.4,
+     1.7,
+     1140,
+     880
+    ],
+    [
+     19.0,
+     20,
+     1.5,
+     1180,
+     640
+    ]
+   ],
+   "marks": [
+    [
+     "type",
+     2.9,
+     2.6,
+     1060,
+     378,
+     "Name: project-demo"
+    ],
+    [
+     "box",
+     8.6,
+     5.6,
+     1180,
+     648,
+     120,
+     54,
+     "Keep Add README off"
+    ],
+    [
+     "click",
+     16.4,
+     1252,
+     942,
+     "Create repository"
+    ],
+    [
+     "click",
+     19.3,
+     1533,
+     630,
+     "Copy the repo URL"
+    ]
+   ]
+  },
+  {
+   "id": "s11",
+   "caption": "Paste the repo link, ask AI to push, then check GitHub",
+   "ranges": [
+    [
+     825,
+     932
+    ]
+   ],
+   "out": 22,
+   "zoom": [
+    [
+     0.5,
+     3.9,
+     2.0,
+     640,
+     990
+    ],
+    [
+     7.9,
+     11.7,
+     1.6,
+     650,
+     620
+    ],
+    [
+     13.1,
+     15.8,
+     1.55,
+     760,
+     560
+    ],
+    [
+     16.2,
+     20.4,
+     1.45,
+     900,
+     600
+    ]
+   ],
+   "marks": [
+    [
+     "type",
+     1.1,
+     2.7,
+     600,
+     975,
+     "Paste the URL, ask: push to main"
+    ],
+    [
+     "tag",
+     8.6,
+     3.0,
+     430,
+     480,
+     "Read what was pushed"
+    ],
+    [
+     "tag",
+     13.6,
+     2.2,
+     420,
+     390,
+     "Check the files on GitHub"
+    ],
+    [
+     "tag",
+     16.8,
+     3.0,
+     560,
+     420,
+     "README shows on the repo page"
+    ]
+   ]
+  },
+  {
+   "part": "Turn on your live page"
+  },
+  {
+   "id": "s12",
+   "caption": "Settings → Pages: choose branch main and folder / (root)",
+   "ranges": [
+    [
+     1222,
+     1262
+    ]
+   ],
+   "out": 14,
+   "zoom": [
+    [
+     2.6,
+     4.2,
+     1.7,
+     1040,
+     300
+    ],
+    [
+     5.4,
+     6.7,
+     1.7,
+     540,
+     700
+    ],
+    [
+     7.1,
+     11.4,
+     1.9,
+     760,
+     620
+    ],
+    [
+     11.9,
+     14,
+     1.5,
+     700,
+     360
+    ]
+   ],
+   "marks": [
+    [
+     "click",
+     3.5,
+     1050,
+     196,
+     "Settings"
+    ],
+    [
+     "click",
+     6.2,
+     399,
+     747,
+     "Pages"
+    ],
+    [
+     "click",
+     7.7,
+     690,
+     540,
+     "Branch"
+    ],
+    [
+     "click",
+     8.5,
+     702,
+     674,
+     "main"
+    ],
+    [
+     "box",
+     9.2,
+     0.9,
+     758,
+     520,
+     100,
+     40,
+     "Folder: / (root)"
+    ],
+    [
+     "click",
+     10.3,
+     915,
+     540,
+     "Save"
+    ]
+   ]
+  },
+  {
+   "id": "s13",
+   "caption": "Wait for the deploy, then open your live page",
+   "ranges": [
+    [
+     1305,
+     1335
+    ]
+   ],
+   "out": 10,
+   "zoom": [
+    [
+     3.0,
+     4.8,
+     1.7,
+     900,
+     380
+    ],
+    [
+     5.6,
+     10,
+     2.0,
+     480,
+     280
+    ]
+   ],
+   "marks": [
+    [
+     "click",
+     1.7,
+     99,
+     93,
+     "Reload"
+    ],
+    [
+     "click",
+     4.3,
+     880,
+     362,
+     "Open the live link"
+    ],
+    [
+     "tag",
+     6.6,
+     3.2,
+     480,
+     250,
+     "Your page is online"
+    ]
+   ]
+  }
+ ],
+ "themeVersion": 1
+}
