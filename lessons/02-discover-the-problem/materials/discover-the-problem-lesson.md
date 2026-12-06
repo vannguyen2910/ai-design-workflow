@@ -167,6 +167,8 @@ Có hai cách package, dùng cùng nhau:
 
 Rules file là ngữ cảnh cho AI, không phải ràng buộc cứng, nên bạn vẫn kiểm output.
 
+**Trách nhiệm khi dùng AI.** AI giúp bạn làm được nhiều việc hơn, nhưng sản phẩm đến tay người dùng vẫn là trách nhiệm của team. Ví dụ, AI tóm tắt sai một buổi phỏng vấn và team thiết kế theo bản tóm tắt đó, thì team vẫn là bên chịu trách nhiệm. Ý này lấy cảm hứng từ [bài của Dan Saffer trên UX Planet](https://uxplanet.org/10-principles-for-using-ai-in-design-650489ebadd8).
+
 ---
 
 ## 3. Break the brief
@@ -303,6 +305,8 @@ AI giúp rõ nhất ở khâu chuẩn bị. Trước khi viết câu hỏi, cầ
 
 Hai điều bắt buộc. **Chạy thử với một đồng nghiệp hoặc người quen** trước buổi thật, vì AI yếu ở bước thử trước (pretest). **Xin phép người tham gia** ở ba điểm: ghi hình, dùng cho bài tập hoặc nghiên cứu nội bộ, không chia sẻ ra ngoài; người từ chối ghi hình thì ghi chú tay. Chương trình không thay tư vấn pháp lý. Bạn giữ vai moderator; nếu cả buổi chỉ đi theo thứ tự câu hỏi thì script đã thành bảng khảo sát.
 
+**AI viết nháp, bạn validate.** Plan, câu hỏi và script AI soạn đều cần hai câu hỏi trước khi dùng: nó có đúng format chúng ta đã học không, và từng câu có link về một research question hoặc một assumption không. Câu nào không link được thì cắt, hoặc quay lại sửa research question. Bạn chỉ validate được khi nắm method, nên chúng ta học method trước rồi mới nhờ AI.
+
 AI dễ trả lời theo cách bạn hỏi, nên hãy nhờ nó phản biện thay vì hỏi "đúng không?", và chỉ cho nó dùng tài liệu bạn đã đưa, thiếu thì ghi unknown. Bằng chứng riêng về AI ở ba bước assumption, research question và interview question còn mỏng.
 
 Hai ví dụ dưới đây từ một project khác (phỏng vấn mentor), để học cấu trúc chứ không để chép nội dung. **Research plan** có cột Why gắn với research question, nên nhóm người nào không gắn với câu nào thì không cần tuyển.
@@ -359,6 +363,8 @@ Sau phỏng vấn bạn có recording và bản phiên âm. Bản đó chưa nê
 - **Chỗ nghi phiên âm sai:** công cụ phiên âm có thể nghe nhầm tên riêng, từ chuyên ngành hoặc từ tiếng Anh xen trong câu tiếng Việt. AI không tự sửa mà đánh dấu `[?]`. Bạn nghe lại recording, sửa chữ ở bản đã ẩn danh trước (bản mốc của phép so), rồi sửa cùng chỗ ở bản sạch.
 - **Không có theme, không có kết luận.** Gắn chủ đề là bắt đầu tổng hợp, nên để Lesson 3.
 
+
+**Nhập transcript mới vào hub.** Khi một buổi phỏng vấn mới có sẵn, chúng ta gộp nó vào hub theo mã transcript. Nếu mã đã có, chúng ta cập nhật đúng dòng đó; nếu mã chưa có, chúng ta thêm mới. Chạy lại cùng một quy trình cho kết quả như cũ, không có dòng trùng. Cách nghĩ này giống lệnh `MERGE` của Delta Lake (khớp thì cập nhật, không khớp thì thêm), nhưng ở đây chúng ta chỉ mượn ý, không viết lệnh.
 
 ### 5.3 Dạng của bản sạch
 
