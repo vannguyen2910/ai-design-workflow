@@ -1,20 +1,21 @@
 ---
 title: "Set Up Your AI Workspace"
-summary: "Nền file, folder và rules, skill và connector, One shared brain, GitHub và publish hub thành live site, data safety."
-subtitle: "The files, folders and rules AI works from, skills and connectors, the hub every later lesson builds on, and how to publish it with GitHub"
+summary: "Nền file, folder và rules, skill và connector, One shared brain, GitHub và publish hub thành live site, data safety, agent và đội AI."
+subtitle: "The files, folders and rules AI works from, skills and connectors, the hub every later lesson builds on, how to publish it with GitHub, and your first agent"
 type: lesson
 program: ai-design-workflow
-tags: [ai, design-process, terminology, context, markdown, rules, skills, github, data-safety, hub, schema, foundational]
+tags: [ai, design-process, terminology, context, markdown, rules, skills, agents, github, data-safety, hub, schema, foundational]
 level: foundational
-duration: "90 min"
-number: "1.1"
+duration: "2 buổi, mỗi buổi 90 min"
 date: 2026-10-06
 draft: true
 slides: "https://claude.ai/artifact/Dmc6zgaZrHQYunwHCeCVXa"
 previous-session: ""
-next-session: "Build Your First Agent"
+next-session: "Discover the Problem"
 ---
-Buổi này đi theo thứ tự phụ thuộc, mỗi phần dùng thứ đã học ở phần trước: khái niệm làm việc với AI, file, folder và rules, skill và connector, hub, GitHub và publish, và dữ liệu nào được đưa cho AI.
+Buổi này đi theo thứ tự phụ thuộc, mỗi phần dùng thứ đã học ở phần trước: khái niệm làm việc với AI, file, folder và rules, skill và connector, hub, GitHub và publish, dữ liệu nào được đưa cho AI, rồi agent.
+
+Bài học trong hai buổi. Buổi 1 đi mục 1 đến 7. Buổi 2, vào Chủ nhật, đầu buổi chữa nhanh bài về nhà (project folder và trang live); nửa đầu là mục 8 về agent; nửa sau cả lớp dựng một đội AI trên board Figma, mỗi bạn dựng skill và agent cho một vai rồi push lên repo của mình ([bài practice](design-process-with-ai-practice.md)).
 
 > **AI-assisted, không phải AI-generated.** AI soạn nháp. Bạn kiểm tra. Bạn quyết định. Lập trường của chương trình: bạn là partner cùng business và product xác định vấn đề cần giải quyết trước khi build.
 
@@ -27,8 +28,9 @@ Buổi này đi theo thứ tự phụ thuộc, mỗi phần dùng thứ đã h�
 5. One hub or many: nhiều hub nối nhau bằng ID chung
 6. GitHub and publishing: từ vựng, repo, publish hub thành live site
 7. Data safety: ba nhóm tài liệu
+8. Agents and an AI team: agent, skill và tool, khi nào nên automate, đội AI
 
-## Sau buổi học, bạn có thể
+## Sau hai buổi, bạn có thể
 
 1. Giải thích bốn khái niệm: context, grounding, hallucination, và AI-assisted so với AI-generated
 2. Phân biệt markdown và HTML, và mô tả một project folder cùng README
@@ -38,6 +40,9 @@ Buổi này đi theo thứ tự phụ thuộc, mỗi phần dùng thứ đã h�
 6. Giải thích vì sao một công ty có thể giữ mỗi chức năng một hub, và nêu ba quy tắc cho ID chung
 7. Đọc sáu từ vựng GitHub, và publish hub thành live site hoặc chọn không publish khi dữ liệu chưa được phép công khai
 8. Phân loại tài liệu thành ba nhóm (safe, ask first, never in a public tool) và viết bản đầu data rules
+9. Mô tả agent khác một lượt hỏi đáp ở điểm nào, phân biệt agent, skill và tool, và phác một đội AI cho product design
+10. Đánh giá một workflow có đáng automate hay chưa bằng ba câu hỏi
+11. Tạo skill và agent cho một vai trong đội AI, chạy thử, đối chiếu kết quả với nguồn và push lên repo của mình.
 
 ---
 
@@ -194,7 +199,7 @@ Hai loại việc: đọc (file Figma, tài liệu Drive hay Notion, ticket Jira
 
 ### 3.6 Plugin
 
-Plugin giống một hộp đồ nghề: gom skill, agent (học ở Lesson 1.2), connector (MCP) và hook (việc tự chạy theo mốc) vào một gói, cài vào là dùng được ở nhiều repo. Có bản mới thì bạn cập nhật, không phải copy từng file. Đóng kèm rules được hay không là tuỳ công cụ AI, nên luật riêng của từng project vẫn nằm trong `AGENTS.md` của repo đó.
+Plugin giống một hộp đồ nghề: gom skill, agent (mục 8), connector (MCP) và hook (việc tự chạy theo mốc) vào một gói, cài vào là dùng được ở nhiều repo. Có bản mới thì bạn cập nhật, không phải copy từng file. Đóng kèm rules được hay không là tuỳ công cụ AI, nên luật riêng của từng project vẫn nằm trong `AGENTS.md` của repo đó.
 
 Cách set up: gom đồ nghề vào một folder, rồi nhờ AI đóng gói folder đó thành plugin dùng được ở nhiều repo. Bạn kiểm lại kết quả: folder có `plugin.json` cùng `skills/` và `agents/`, nằm trên một repo Git kèm file danh mục (marketplace). Sau đó thêm repo đó vào công cụ AI và cài. Tên file và cách cài khác nhau theo công cụ.
 
@@ -296,14 +301,14 @@ GitHub là website lưu folder project của bạn trên mạng, kèm lịch s�
 | **Commit** | Một lần chốt phiên bản, kèm lời nhắn |
 | **Push** | Gửi các commit từ máy lên GitHub. Trước khi push, mọi thứ chỉ nằm trên máy bạn |
 | **Branch** | Bản nháp chạy song song, bản chính vẫn nguyên |
-| **Pull request** | Đề nghị ghép bản nháp vào bản chính; chỗ designer review output của AI |
+| **Pull request** | Đề nghị ghép bản nháp vào bản chính; chỗ bạn review output của AI |
 | **Run localhost** | Chạy và xem phiên bản trên máy ở địa chỉ dạng `localhost:3000`, chỉ bạn thấy được |
 
 ### 6.2 How a repo works
 
 Bạn chỉ đạo AI coding tool; AI sửa file trong folder project trên máy bạn. Bạn xem thử bằng run localhost; chưa ổn thì bảo AI sửa tiếp. Chỉ khi ổn bạn mới push lên repo. AI không tự push, nên bạn là điểm dừng kiểm tra duy nhất giữa AI và những người khác. Teammate pull về để dùng, hoặc gửi pull request để review.
 
-Khi AI mở một repo, nó đọc ba file đầu tiên: `README.md`, `AGENTS.md` và `SKILL.md`, đều là markdown mà bạn nhờ AI viết rồi đọc lại. Với designer, cần biết: repo là folder của project, commit là một lần chốt, pull request là chỗ review output của AI, và đọc được `README.md` và `AGENTS.md`. Chưa cần gõ lệnh terminal hay giải xung đột branch.
+Khi AI mở một repo, nó đọc ba file đầu tiên: `README.md`, `AGENTS.md` và `SKILL.md`, đều là markdown mà bạn nhờ AI viết rồi đọc lại. Điều bạn cần biết: repo là folder của project, commit là một lần chốt, pull request là chỗ review output của AI, và đọc được `README.md` và `AGENTS.md`. Chưa cần gõ lệnh terminal hay giải xung đột branch.
 
 ### 6.3 Why folder and GitHub, not Notion
 
@@ -374,6 +379,43 @@ Với một số công cụ, bấm like hoặc dislike có thể gửi cả cu�
 
 ---
 
+## 8. Agents and an AI team
+
+Agent dùng ba thứ đã học ở các mục trước: file và folder, rules, và skill cùng connector. Ở nửa sau buổi 2, cả lớp brainstorm agent cho từng milestone và skill cho mỗi agent, rồi mỗi bạn dựng một agent cùng các skill của nó và push lên repo của mình ([bài practice](design-process-with-ai-practice.md)).
+
+**Workflow làm product với agent (What, Why, When).** What: mỗi quy trình giao cho một agent; mỗi agent có instruction, input và output riêng, ghi vào một design memory dùng chung (file markdown), và bạn duyệt trước mỗi lần chuyển phase. Why: AI soạn nháp nhanh phần lặp lại, mỗi bước để lại file và nguồn để truy vết, và quyết định vẫn ở bạn. When: workflow truyền thống đã ổn và đầu ra kiểm tra được nhanh; chưa dùng khi vấn đề còn mơ hồ hoặc cần người thật. Bắt đầu đơn giản, tăng độ phức tạp khi cần, và chọn mức tự chủ theo chi phí khi sai và khả năng hoàn tác.
+
+**Agent.** Theo cách phân loại của Anthropic, workflow là hệ thống mà mô hình và tool được điều phối theo đường đi định sẵn trong code, còn agent là hệ thống trong đó mô hình tự quyết định quy trình và việc dùng tool khi chạy, đến khi xong hoặc cần hỏi người. Một lượt hỏi đáp trong AI chat tool không phải agent. Câu trả lời của agent chỉ là bản tóm tắt, kết quả thật nằm ở các file nó đã sửa, nên việc kiểm tra là kiểm tra file.
+
+**Agent, skill và tool.** Agent là nhân viên: nhận việc và tự quyết các bước (ai làm). Skill là kỹ năng được dạy: cách làm một loại việc (làm thế nào). Tool là công cụ được giao: đọc file, tìm web, kết nối Figma qua MCP (có gì trong tay). Làm sai cách thì sửa skill, không với tới dữ liệu thì sửa tool hoặc kết nối, giao sai việc thì sửa agent.
+
+**Skill hay agent?** Skill là cách làm một loại việc, AI làm theo ngay trong cuộc chat đang mở. Agent giống một nhân viên nhận cả một việc, làm trong phiên riêng rồi gửi kết quả về, và vẫn dùng được skill. Agent đáng tạo khi việc lặp lại, phải đọc nhiều hoặc cần giới hạn quyền. Một hai buổi user interview thì skill là đủ; vài chục buổi thì tạo agent. Agent chạy thêm một phiên nên tốn thêm hạn mức, nên bạn thử bằng skill trước.
+
+**Agent đầu tiên, năm bước** (ví dụ agent UI/UX designer, đi từ research đến validation). (1) Chọn vai và một việc lặp lại đã làm tay ổn; ví dụ ở đây là designer, còn PO hay PM chọn vai của mình. (2) Liệt kê các skill cần dùng, ví dụ user research, user flow, prototype, validation. (3) Nhờ công cụ AI viết thành một file markdown, ví dụ `agents/ui-ux-designer.md`: tên và mô tả ở đầu, thân file ghi vai, skill, các bước và nơi ghi kết quả; rồi bạn đọc lại. (4) Mở session mới và gọi agent theo tên; cả session đóng vai đó. (5) Chạy thử trên project, ghi kết quả vào file `.md`, đối chiếu với nguồn rồi chỉnh file agent. Mỗi session giống một bàn làm việc: agent mở folder, dùng skill, ghi kết quả ra file; đóng session thì nó không nhớ gì. Agent không tự chạy, chỉ vào việc khi bạn gọi. Cấu trúc này theo tài liệu subagents của Claude Code; định dạng, cách gọi và chỗ đặt file khác nhau theo công cụ, và tên skill trong ví dụ là tên minh hoạ.
+
+
+**Before automating a workflow.** Trước khi giao một workflow cho agent, hỏi nó có đáng được tăng tốc hay không. Báo cáo DORA 2025 (khảo sát gần 5.000 người làm công nghệ) mô tả AI như một bộ khuếch đại: AI phóng đại cả điểm mạnh lẫn điểm yếu của team. Số liệu đến từ phát triển phần mềm; với công việc làm product, đây là suy luận: AI làm output rẻ đi thì chi phí chuyển sang bước kiểm tra, và workflow thiếu gate (bước kiểm tra trước khi công việc đi tiếp) chuyển lỗi sang bước sau nhanh hơn.
+
+![Software trước và sau AI: trước AI, nút thắt nằm ở implementation; sau AI, implementation nở ra còn verification vẫn là ống hẹp](../assets/software-before-after-ai.webp)
+
+*Hình minh hoạ, không phải số liệu; áp vào design là suy luận.*
+
+**Quy tắc của chương trình:** sửa hoặc bỏ workflow trước, rồi mới dùng AI. Ba câu hỏi trước khi automate:
+
+1. Workflow này nhằm đạt điều gì, và thế nào là kết quả tốt, trong một câu?
+2. Khi làm tay, workflow cho kết quả ổn định không?
+3. Ai kiểm tra output, và dựa trên cái gì?
+
+Trả lời "không" ở câu 1 hoặc 2: sửa hoặc bỏ workflow trước. Trả lời "không" ở câu 3: thêm một gate và một người chịu trách nhiệm. Checklist đầy đủ tám câu nằm ở handout `before-you-automate.md`.
+
+**Đội AI cho product design.** Mỗi agent là một instruction, một input riêng và một output ghi vào file. Sơ đồ đặt hai agent vào mỗi phase của Double Diamond (Discover, Define, Develop, Deliver), tám agent cùng đọc và ghi một design memory chung, và bạn duyệt ở mỗi lần chuyển phase. Design memory chung này chính là hub ở mục 4.
+
+![Double Diamond với hai agent cho mỗi phase: Discover có Desk research agent và Interview agent, Define có Synthesis agent và Framing agent, Develop có Ideation agent và Prototype agent, Deliver có Test agent và Handoff agent; tất cả cùng ghi vào một Design memory, và bạn duyệt ở mỗi mũi tên REVIEW](../assets/designer-agents-double-diamond.png)
+
+*Cấu trúc đội, tên và scope agent là mô hình của chương trình.* Hai vai không giao cho AI: người dùng thật và người phía product và business. Không agent nào duyệt thay bạn. Hiệu quả của đội tám agent này chưa được kiểm chứng.
+
+---
+
 ## Practice: đề tài chung của khoá
 
 Cả khoá làm practice trên một đề tài chung. Bạn tự chọn người dùng, tình huống và giải pháp, miễn là giải thích được vì sao chọn. Đọc [project brief](../../../course/project/brief.md) trước, rồi [project context](../../../course/project/context.md). Khung folder tham khảo ở [repo template](https://github.com/vannguyen2910/ai-design-workflow-template). Bạn làm trên project thật của mình cũng được; đề tài chung chỉ dùng dữ liệu giả.
@@ -414,3 +456,5 @@ Nhận định "AI mạnh hay yếu" chỉ đúng với một loại task và m�
 - **Đọc và publish file markdown.** Nội dung về README (2.2) và bốn cách đưa markdown lên web (7.4) lấy từ tìm kiếm web, chưa đọc toàn văn từng nguồn.
 - **Giới hạn của chương trình.** Chương trình không dạy thiết kế sản phẩm AI.
 - **Skill, connector và GitHub.** Mục 3 và mục 6 dựa trên tài liệu của Anthropic (Agent Skills, MCP) và của GitHub; cách gọi và vị trí đặt skill khác nhau theo công cụ. Chưa có nghiên cứu đo hiệu quả của rules file, skill hay hub trong công việc design.
+- **Giới hạn của evidence về agent.** Evidence về AI như bộ khuếch đại đến từ phát triển phần mềm, áp vào design là suy luận.
+- **Giới hạn của cách chia agent.** Cách chia agent là phương pháp của chương trình, chưa có nguồn đo hiệu quả.

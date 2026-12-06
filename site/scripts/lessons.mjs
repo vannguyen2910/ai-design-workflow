@@ -67,6 +67,17 @@ export function parseWeekTasks(text) {
 	});
 }
 
+// The groups of the week card. Thursday is theory and Sunday is practice; in Lesson 1 the Sunday class also covers agent theory.
+export function weekGroups(slug, tasks) {
+	const of = (kind) => tasks.filter((t) => t.kind === kind).map((t) => t.title);
+	return [
+		{ kind: 'theory', title: 'Lý thuyết', when: slug === 'design-process-with-ai' ? 'Thứ 5 và Chủ nhật' : 'Thứ 5', tasks: ['Học lý thuyết'] },
+		{ kind: 'homework', title: 'Practice ở nhà (Homework)', when: 'Trước Chủ nhật', tasks: of('homework') },
+		{ kind: 'inclass', title: 'Practice trên lớp (In class)', when: 'Chủ nhật', tasks: of('inclass') },
+		{ kind: 'other', title: 'Practice', when: '', tasks: of(null) },
+	].filter((g) => g.tasks.length);
+}
+
 // route ids of the pages of one lesson
 export const LESSON_ROUTE = /^lessons\/([^/]+)\/(overview|lesson|slides|practice|reference)$/;
 

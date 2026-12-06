@@ -13,7 +13,11 @@ export default defineConfig({
 	site: 'https://vannguyen2910.github.io',
 	base: '/ai-design-workflow',
 	// the Project context page used to live at /project/topic-primer/
-	redirects: { '/project/topic-primer': '/ai-design-workflow/project/context' },
+	redirects: {
+		'/project/topic-primer': '/ai-design-workflow/project/context',
+		// Lesson 1.2 was merged into Lesson 1
+		...Object.fromEntries(['overview', 'lesson', 'practice', 'reference'].map((p) => [`/lessons/your-first-agent/${p}`, `/ai-design-workflow/lessons/design-process-with-ai/${p}`])),
+	},
 	markdown: { remarkPlugins: [remarkLinks] },
 	integrations: [
 		starlight({

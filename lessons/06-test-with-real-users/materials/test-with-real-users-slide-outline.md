@@ -14,7 +14,7 @@ last_synced: 2026-11-27
 | Field | Value |
 |---|---|
 | Program | AI Design Workflow |
-| Track / session | Buổi 11 của series, 90 phút, online, 7 đến 8 designer; sau đó là buổi practice |
+| Track / session | Buổi 11 của series, 90 phút, online, 7 đến 8 người (designer, PO, PM); sau đó là buổi practice |
 | Stage | Deliver |
 | Prior session | Buổi 9: AI Prototyping |
 | Next session | Buổi practice, rồi buổi 12: reflection và wrap-up |
@@ -97,7 +97,7 @@ last_synced: 2026-11-27
   > AI làm cho việc build sản phẩm và tính năng nhanh hơn, ít tốn effort hơn. Nhưng việc kiểm tra thì không giảm effort theo.
 
   - Hình này so sánh trước và sau AI: nút thắt dời từ implementation sang verification.
-  - Với designer, AI tạo mười hướng trong vài phút, nhưng chọn hướng đúng và kiểm tra với người dùng thật thì không nhanh theo.
+  - Với chúng ta, AI tạo mười hướng trong vài phút, nhưng chọn hướng đúng và kiểm tra với người dùng thật thì không nhanh theo.
   - Khi làm ra đầu ra ít tốn effort hơn, phần effort dồn sang bước kiểm tra.
 
   > Ở project của bạn, ai đang kiểm tra những gì AI hoặc team dựng ra?
@@ -187,7 +187,7 @@ last_synced: 2026-11-27
   - UX Audit khác heuristic evaluation ở đâu? Heuristic evaluation là một method nằm trong audit. Audit còn xét cả accessibility, design system, state, nội dung và flow.
 - Speaker notes:
 
-  > Một designer ở team product mở prototype ra và thấy nút Confirm nằm ngoài Design System. Đó là một finding của audit chứ không phải ý kiến cá nhân.
+  > Một người ở team product mở prototype ra và thấy nút Confirm nằm ngoài Design System. Đó là một finding của audit chứ không phải ý kiến cá nhân.
 
   - Heuristic evaluation chấm experience theo cái design standard phổ biết của thế giới. Bảng mười heuristic nằm ở tài liệu tham khảo.
   - UX Audit rộng hơn. AI đối chiếu màn hình với bốn bộ tiêu chí, còn các bộ tiêu chí nằm trong rules files mà bạn và team set up
@@ -760,7 +760,7 @@ last_synced: 2026-11-27
   - Moderated và unmoderated khác nhau ở đâu? Với moderated, bạn ngồi cùng và hỏi ngay. Với unmoderated, người dùng tự làm và không có bạn bên cạnh.
 - Speaker notes:
 
-  > Một designer nhờ một người hay đặt đồ ăn thử đặt đơn trên prototype. Người đó dừng năm giây trước nút Thanh toán. Năm giây đó chính là dữ liệu.
+  > Một bạn nhờ một người hay đặt đồ ăn thử đặt đơn trên prototype. Người đó dừng năm giây trước nút Thanh toán. Năm giây đó chính là dữ liệu.
 
   - Buổi này dạy moderated test: bạn ngồi cùng hoặc gọi video với từng participant.
   - Mục tiêu của buổi test là hiểu thực tế của người dùng, chứ không để họ xác nhận ý tưởng của bạn.
@@ -786,7 +786,7 @@ last_synced: 2026-11-27
   - HEART là gì? Đây là khung của Google gồm Happiness, Engagement, Adoption, Retention, Task success. Trong test ngắn trên prototype, bạn chủ yếu dùng Task success và Happiness.
 - Speaker notes:
 
-  > Có designer viết “người dùng thấy dễ dùng”. Câu đó không đo được. Goal, signal, metric là ba bước để biến nó thành câu đo được.
+  > Có người viết “người dùng thấy dễ dùng”. Câu đó không đo được. Goal, signal, metric là ba bước để biến nó thành câu đo được.
 
   - Goal lấy từ hypothesis ở buổi 4 và business question ở buổi 2.
   - Signal là thứ bạn nhìn thấy khi quan sát: họ dừng ở đâu, hỏi gì, làm gì.
@@ -1324,9 +1324,9 @@ last_synced: 2026-11-27
 - Title: Q&A
 - On-slide:
   - Nội dung hôm nay
-  - Hướng đi nghề nghiệp của design
+  - Hướng đi nghề nghiệp
   - Khoá học
-- Ví dụ: Không cần. Câu hỏi đến từ designer.
+- Ví dụ: Không cần. Câu hỏi đến từ học viên.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
@@ -1335,7 +1335,7 @@ last_synced: 2026-11-27
   - Phần hỏi đáp dài sáu phút.
   - Những câu hay gặp: không tìm được người test thì phải làm sao, AI chấm severity khác mình thì giữ bên nào, và có audit được bản developer build không.
   - Câu hỏi nào mở ra một chủ đề mới thì mình ghi vào parking lot và trả lời sau buổi học.
-- 🎨 Visual hint: SPLIT. Q&A layout cố định: panel trái nền tím chữ trắng với "Q&A" cỡ lớn; panel phải có kicker và ba card (Nội dung hôm nay, Hướng đi nghề nghiệp của design, Khoá học).
+- 🎨 Visual hint: SPLIT. Q&A layout cố định: panel trái nền tím chữ trắng với "Q&A" cỡ lớn; panel phải có kicker và ba card (Nội dung hôm nay, Hướng đi nghề nghiệp, Khoá học).
 
 ---
 

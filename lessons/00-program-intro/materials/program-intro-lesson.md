@@ -1,6 +1,6 @@
 ---
-title: "AI và nghề thiết kế"
-summary: "Số liệu có nguồn về tác động của AI lên nghề thiết kế, ba hướng đi nghề nghiệp, năm theme từ AI Outlook 2026, cách bắt đầu từ một brief và việc kiểm tra kết quả AI."
+title: "AI và nghề làm product"
+summary: "Số liệu có nguồn về tác động của AI lên nghề làm product, ba hướng đi nghề nghiệp, năm theme từ AI Outlook 2026, cách bắt đầu từ một brief và việc kiểm tra kết quả AI."
 type: lesson
 program: ai-design-workflow
 tags: [ai, design-careers, evidence, foundational]
@@ -12,7 +12,7 @@ slides: "https://claude.ai/artifact/BYtzp6vESoihpueYu8PZEk"
 previous-session: ""
 next-session: "Set Up Your AI Workspace"
 ---
-Phần này mở đầu chương trình: AI đang tác động thế nào lên nghề thiết kế theo các nguồn kiểm chứng được, bạn có thể nghiêng về hướng nào, một hội nghị trong ngành nhìn sự thay đổi ra sao, và vì sao bước làm rõ vấn đề và bước kiểm tra vẫn cần bạn. Lesson 1 tiếp theo dạy cách làm việc với AI.
+Phần này mở đầu chương trình: AI đang tác động thế nào lên nghề làm product theo các nguồn kiểm chứng được, bạn có thể nghiêng về hướng nào, một hội nghị trong ngành nhìn sự thay đổi ra sao, và vì sao bước làm rõ vấn đề và bước kiểm tra vẫn cần bạn. Lesson 1 tiếp theo dạy cách làm việc với AI.
 
 ## 1. Background: AI and the design profession
 
@@ -82,7 +82,7 @@ Brief từ Product thường là điểm bắt đầu tốt, và không phải b
 | **Từ brief có sẵn** | Design nhận brief từ Product rồi thực hiện | Nhanh, nhưng có rủi ro giải sai vấn đề |
 | **Cùng định hình** | Design cùng Product làm rõ vấn đề trước khi thiết kế | Chậm hơn, nhưng đúng vấn đề |
 
-Mức làm việc chung giữa các designer rất khác nhau: có người làm sát Product mỗi ngày, có người chỉ liên lạc qua người trung gian, và có người chưa có cơ hội trao đổi. Dù mức phối hợp hiện tại thế nào, bạn vẫn áp dụng được cách làm này; các buổi sau đi vào cách thực hiện cụ thể.
+Mức làm việc chung giữa các team rất khác nhau: có người làm sát Product mỗi ngày, có người chỉ liên lạc qua người trung gian, và có người chưa có cơ hội trao đổi. Dù mức phối hợp hiện tại thế nào, bạn vẫn áp dụng được cách làm này; các buổi sau đi vào cách thực hiện cụ thể.
 
 ---
 
@@ -90,7 +90,7 @@ Mức làm việc chung giữa các designer rất khác nhau: có người làm
 
 Một khảo sát 1.150 desk worker toàn thời gian ở Mỹ (BetterUp Labs và Stanford Social Media Lab, 2025) cho thấy 40% đã nhận sản phẩm AI trông như đã xong nhưng thiếu nội dung trong tháng qua, mỗi lần mất trung bình khoảng hai giờ xử lý. Khảo sát không tách riêng designer.
 
-Với designer, đó có thể là UX yếu được làm cho trông chỉn chu, prototype nhìn đúng thương hiệu nhưng lệch design system, hoặc bản tổng hợp nghe như insight nhưng không trả lời được gì. Vì vậy bước kiểm tra là việc của bạn.
+Với team product, đó có thể là UX yếu được làm cho trông chỉn chu, prototype nhìn đúng thương hiệu nhưng lệch design system, hoặc bản tổng hợp nghe như insight nhưng không trả lời được gì. Vì vậy bước kiểm tra là việc của bạn.
 
 ---
 

@@ -2,9 +2,7 @@
 
 ## IN-01 · Khung giờ giao
 
-**Decision:** có nên thêm bước đổi khung giờ sau thanh toán không?
-
-**Insight:** Khách mới chọn khung giờ giao mà không biết nó bị khoá sau thanh toán, và khi đơn đến lúc họ vắng nhà thì đồ ăn nguội. Điều này quan trọng với quyết định có nên thêm bước đổi khung giờ sau thanh toán.
+**Insight:** Khách mới chọn khung giờ giao mà không biết nó bị khoá sau thanh toán, và khi đơn đến lúc họ vắng nhà thì đồ ăn nguội.
 
 **Mức mạnh:** mạnh. 4 note từ 4 nguồn, 3 loại nguồn (review, forum, phỏng vấn). Riêng ý "khách mới" chỉ có một note đỡ (xem Challenge).
 
@@ -37,6 +35,10 @@
 **Điều làm đổi ý:** giữ insight, nhưng ghi phần "khách mới" ở mức yếu, và đưa F02, R02 vào danh sách cần xem lại.
 
 **Ý kiến trái chiều giữ lại:** ba cách giải thích khác ở trên. Chưa có dữ liệu để loại cách nào.
+
+### Decision (viết sau Challenge)
+
+Insight này ảnh hưởng quyết định: có nên thêm bước đổi khung giờ sau thanh toán không?
 
 ### Assumption map
 

@@ -1,7 +1,7 @@
 // node --test site/scripts
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { listLessons, PLAYBACK_PAGES, PLAYBACK_ROUTE, lessonPages, parseMentees, parseWeekTasks, youtubeEmbed } from './lessons.mjs';
+import { listLessons, PLAYBACK_PAGES, PLAYBACK_ROUTE, lessonPages, parseMentees, parseWeekTasks, weekGroups, youtubeEmbed } from './lessons.mjs';
 
 test('youtubeEmbed', () => {
 	const want = 'https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ';
@@ -42,6 +42,19 @@ test('parseWeekTasks: no practice text, CRLF line endings', () => {
 	assert.deepEqual(parseWeekTasks('## Việc cần làm\r\n### 1. A (homework)\r\n'), [{ title: 'A', kind: 'homework' }]);
 });
 
+test('weekGroups: theory, homework, in class; empty groups are left out', () => {
+	const tasks = [{ title: 'A', kind: 'homework' }, { title: 'B', kind: 'inclass' }, { title: 'C', kind: null }];
+	assert.deepEqual(weekGroups('design-process-with-ai', tasks), [
+		{ kind: 'theory', title: 'Lý thuyết', when: 'Thứ 5 và Chủ nhật', tasks: ['Học lý thuyết'] },
+		{ kind: 'homework', title: 'Practice ở nhà (Homework)', when: 'Trước Chủ nhật', tasks: ['A'] },
+		{ kind: 'inclass', title: 'Practice trên lớp (In class)', when: 'Chủ nhật', tasks: ['B'] },
+		{ kind: 'other', title: 'Practice', when: '', tasks: ['C'] },
+	]);
+	assert.deepEqual(weekGroups('discover-the-problem', []), [
+		{ kind: 'theory', title: 'Lý thuyết', when: 'Thứ 5', tasks: ['Học lý thuyết'] },
+	]);
+});
+
 test('lessonPages: slides sit next to theory; pages without a source are hidden', () => {
 	assert.deepEqual(
 		lessonPages({ lesson: { slides: 'https://s.dev' }, practice: {}, reference: true }).map(([page]) => page),
@@ -59,6 +72,6 @@ test('playback routes: overview, video, slides and notes of one class', () => {
 
 test('lesson 0 is the program intro, with theory and slides only', () => {
 	const [intro, first] = listLessons();
-	assert.deepEqual([intro.num, intro.slug, first.num], [0, 'program-intro', 1.1]);
+	assert.deepEqual([intro.num, intro.slug, first.num], [0, 'program-intro', 1]);
 	assert.deepEqual(lessonPages(intro).map(([page]) => page), ['lesson', 'slides']);
 });

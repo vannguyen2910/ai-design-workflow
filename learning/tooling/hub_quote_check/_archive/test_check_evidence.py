@@ -6,7 +6,7 @@ import unittest
 
 from check_evidence import check_dir
 
-CASE = pathlib.Path(os.path.dirname(__file__)) / ".." / ".." / ".." / "assets" / "starter-files" / "course-case"
+CASE = pathlib.Path(os.path.dirname(__file__)) / ".." / ".." / "assets" / "starter-files" / "course-case"
 
 
 class EvidenceCheck(unittest.TestCase):

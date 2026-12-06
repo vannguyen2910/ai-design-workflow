@@ -14,7 +14,7 @@ last_synced: 2026-11-27
 | Field | Value |
 |---|---|
 | Program | AI Design Workflow |
-| Track / session | Buổi 4 của series, 100 phút, online, 7 đến 8 designer; sau đó là buổi practice |
+| Track / session | Buổi 4 của series, 100 phút, online, 7 đến 8 người (designer, PO, PM); sau đó là buổi practice |
 | Stage | Develop |
 | Prior session | Buổi 3: Turn Research into Insights You Can Trust |
 | Next session | Buổi practice, rồi buổi 5: AI Prototyping |
@@ -342,7 +342,7 @@ last_synced: 2026-11-27
 - Kicker: Activity
 - Title: Thêm solution\n*vào map*
 - Sub: Chọn một nhánh opportunity, thêm solution: bạn nghĩ trước, AI hỗ trợ sau
-- Ví dụ: có (map của designer, hoặc Delivery App)
+- Ví dụ: có (map của bạn, hoặc Delivery App)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
@@ -769,7 +769,7 @@ last_synced: 2026-11-27
   > Một quy trình chạy ổn hai lần thì đáng đóng gói. Mới một lần thì chưa.
 
   - Thứ tự: làm thật trước, viết quy trình sau, đưa lên hub cuối cùng; chưa hài lòng với kết quả thì chưa đóng gói
-  - Trong skill, ghi rõ phần designer vẫn tự làm: kiểm tra bảng và quyết định fix
+  - Trong skill, ghi rõ phần bạn vẫn tự làm: kiểm tra bảng và quyết định fix
   - Đặt skill và output trong One shared brain để buổi sau dùng lại
   - Khoảng 7 phút cho slide này
 
@@ -786,9 +786,9 @@ last_synced: 2026-11-27
 - Title: Q&A
 - On-slide:
   - Nội dung hôm nay
-  - Hướng đi nghề nghiệp của design
+  - Hướng đi nghề nghiệp
   - Khoá học
-- Ví dụ: Không cần. Câu hỏi đến từ designer.
+- Ví dụ: Không cần. Câu hỏi đến từ học viên.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
@@ -797,7 +797,7 @@ last_synced: 2026-11-27
   - Tám phút cho phần hỏi đáp
   - Câu hay gặp: solution của AI hay hơn thì giữ thế nào, sketch khi không biết vẽ, khi nào cần process map
   - Câu hỏi mở ra một chủ đề mới được ghi vào parking lot và trả lời sau buổi
-- 🎨 Visual hint: SPLIT. Q&A layout cố định: panel trái nền tím chữ trắng với "Q&A" cỡ lớn; panel phải có kicker và ba card (Nội dung hôm nay, Hướng đi nghề nghiệp của design, Khoá học).
+- 🎨 Visual hint: SPLIT. Q&A layout cố định: panel trái nền tím chữ trắng với "Q&A" cỡ lớn; panel phải có kicker và ba card (Nội dung hôm nay, Hướng đi nghề nghiệp, Khoá học).
 
 ---
 
@@ -832,7 +832,7 @@ last_synced: 2026-11-27
 
 ### STATEMENT · Closing line
 - Kicker: Kết lại
-- Title: AI soạn nháp.\nBạn kiểm tra.\n*Designer quyết định.*
+- Title: AI soạn nháp.\nBạn kiểm tra.\n*Bạn quyết định.*
 - On-slide: Solution nào cũng dẫn về một opportunity, và flow nào cũng bắt đầu từ bảng đã kiểm tra
 - Ví dụ: Không cần. Slide kết.
 - Câu hỏi hay gặp: None.
@@ -840,7 +840,7 @@ last_synced: 2026-11-27
   - Ba điều để mang về: solution dẫn về opportunity, concept người khác đọc được trong 30 giây, và flow bắt đầu từ bảng
   - Bạn nghĩ trước, AI đến sau
 
-  > **AI soạn nháp. Designer kiểm tra. Designer quyết định.**
+  > **AI soạn nháp. Bạn kiểm tra. Bạn quyết định.**
 - 🎨 Visual hint: TYPOGRAPHIC. Statement layout; accent ở dòng cuối.
 
 ---
@@ -874,7 +874,7 @@ last_synced: 2026-11-27
 
   > Quy tắc của buổi 3 vẫn áp dụng ở đây: không có ID thì không vào chuỗi.
 
-  - Một số nghiên cứu về agent trong design workflow mô tả AI đọc tài liệu của designer qua retrieval hoặc MCP. Mình chỉ nhắc như một hướng đi, chưa phải quy trình đã thử `[to confirm]`
+  - Một số nghiên cứu về agent trong design workflow mô tả AI đọc tài liệu của bạn qua retrieval hoặc MCP. Mình chỉ nhắc như một hướng đi, chưa phải quy trình đã thử `[to confirm]`
   - Số solution AI đề xuất đã giữ và số đã loại được đếm
   - Khoảng 2 phút cho slide này
 

@@ -47,7 +47,7 @@ test('search results name the lesson page, not only the lesson', { skip }, () =>
 
 test('the week card starts with learning the theory in class', { skip }, () => {
 	const html = readFileSync(join(DIST, 'lessons/research-you-can-trust/overview/index.html'), 'utf8');
-	assert.match(html, /Học lý thuyết<\/span>\s*<span class="chip inclass[ "]/);
+	assert.match(html, /<h3 class="theory[ "][\s\S]*?Lý thuyết[\s\S]*?Học lý thuyết[\s\S]*?<h3 class="homework[ "][\s\S]*?<h3 class="inclass[ "]/);
 	assert.doesNotMatch(html, /Trước buổi học/);
 });
 

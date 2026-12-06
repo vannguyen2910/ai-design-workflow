@@ -76,6 +76,10 @@ lesson: design-process-with-ai
 - [Install and manage plugins](https://code.claude.com/docs/en/plugins/install)
 - [Create a marketplace](https://code.claude.com/docs/en/plugins/create-marketplace)
 
+## Agents
+
+- [Create custom subagents](https://code.claude.com/docs/en/sub-agents)
+
 ## Examples
 
 - [Outcome Examples](../../../learning/examples/outcome-examples/README.md)

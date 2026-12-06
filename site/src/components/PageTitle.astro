@@ -22,6 +22,9 @@ const tabs = !lesson
 {/* search shows the page's own name ("Thực hành · Lesson 3"), because the heading is the same on every tab */}
 <h1 id="_top" data-pagefind-meta={tabs ? `title:${entry.data.title}` : undefined}>{title}</h1>
 {lead && <p class="lead">{lead}</p>}
+{id === 'project/brief' && (
+	<p class="hub-deck not-content"><a href={`${base}/project-brief.zip`} download>Tải brief và context (.zip)</a></p>
+)}
 {tabs && <Tabs tabs={tabs} label={m ? 'Lesson' : 'Playback'} />}
 
 <style>
