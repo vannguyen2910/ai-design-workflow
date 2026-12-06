@@ -177,7 +177,7 @@ last_synced: 2026-11-30
 - Kicker: Quy trình
 - Title: Hai bước từ transcript *đến insight*
 - On-slide:
-  - 01 Theme: nhóm các lượt của participant theo nội dung, chưa kết luận. Bên trong: AI tự group theme từ dữ liệu, kèm mục “chưa vào theme”; bạn validate (có từ hai người nói? ai bị bỏ sót?; ba câu soát đầy đủ nói bằng lời). AI nhóm, bạn validate.
+  - 01 Theme (affinity map bản đầu): nhóm các lượt của participant theo nội dung, chưa kết luận. Bên trong: AI tự group theme từ dữ liệu, kèm mục “chưa vào theme”; bạn validate (có từ hai người nói? ai bị bỏ sót?; ba câu soát đầy đủ nói bằng lời). AI nhóm, bạn validate.
   - 02 Insight: một phát hiện từ một theme, có mã quote dẫn về nguồn. Bên trong: AI viết insight statement; AI tự phản biện bằng năm câu; bạn validate và viết lại. AI viết và phản biện, bạn validate.
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
@@ -189,6 +189,7 @@ last_synced: 2026-11-30
   - Vì sao không có bước viết note: ở công ty người đọc là file synthesis và insight hub; với 100 buổi phỏng vấn bộ note có thể lên hàng nghìn mục. Bốn rủi ro khi bỏ lớp note: AI bỏ sót, ý kiến thiểu số bị làm phẳng, nhiều buổi thì AI đọc kém, quote bịa. Mỗi rủi ro có cách chặn ngay trong hai bước (mục "chưa vào theme", ghi người nói, chạy theo lô rồi gộp, kiểm quote bằng chương trình). Chạy theo lô là suy luận của chương trình, chưa có nguồn công ty làm đúng như vậy
   - Với nghiên cứu nhỏ, gộp phần AI viết và AI phản biện vào một lượt, nhưng không bỏ validate
   - Chương trình mới đọc bản tóm tắt của các nguồn này; bằng chứng cho việc AI nhóm theme còn mỏng nên phần validate là bắt buộc
+  - Thẻ Theme chính là affinity mapping: gom quote theo nghĩa từ dưới lên, nhóm xong mới đặt tên; AI làm bản đầu (mức L2, AI soạn, người kiểm tra), chúng ta sắp xếp lại và đặt tên. Bảng theme là bằng chứng trong research report, chỉ thành sản phẩm riêng khi team cần workshop để đồng thuận
   - Thẻ Theme nói nhanh bằng lời, gồm ba câu validate: có quote của ít nhất hai người không, pattern hay nhãn chủ đề, có quote nào ghép lệch không; thêm một câu: có ai bị bỏ sót không. Bảng theme thật và cách soát theme nằm ở Appendix nếu lớp muốn xem
 
   > Team của chúng ta hiện bắt đầu synthesis từ dữ liệu hay từ quyết định?
@@ -2013,7 +2014,7 @@ last_synced: 2026-11-30
 
 ### DIAGRAM · Step 1 Theme
 - Kicker: Bước 1 · Theme (AI nhóm)
-- Title: Nhóm lượt theo nội dung, *chưa kết luận*
+- Title: Affinity map *bản đầu* do AI gom
 - On-slide:
   - Bảng AI tự group theme từ dữ liệu, mỗi dòng ghi số quote và ai nói: Khung giờ giao (4 quote); Huỷ hoặc đổi đơn (3); Thời gian chờ (2); Giá và phí giao (2); Chưa vào theme nào (4)
   - Không gợi ý trước: chỉ có transcript và câu hỏi nghiên cứu, chưa đưa hypothesis của team
