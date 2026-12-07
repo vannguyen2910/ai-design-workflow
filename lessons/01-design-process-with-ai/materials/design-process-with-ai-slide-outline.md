@@ -2148,18 +2148,18 @@ last_synced: 2026-12-03
   - Nội quy, thứ tự đọc, qua gate nào
   - LUẬT CHUNG
   - AGENT 01
-  - Desk research
-  - việc: summarize reviews
+  - Product Owner
+  - việc: define goals, scope
   - AGENT 02
-  - Tổng hợp
-  - việc: cluster themes
+  - User Researcher
+  - việc: summarize interviews
   - AGENT 03
-  - Prototype
-  - việc: build screens
+  - UI Designer
+  - việc: design screens
   - GHI FILE
-  - learnings/ · hub/
+  - work/ · hub/
   - File chung, gate duyệt rồi mới đi tiếp
-- Ví dụ: Ba agent Desk research, Tổng hợp, Prototype nhận việc từ AGENTS.md và ghi kết quả vào learnings.
+- Ví dụ: Ba agent Product Owner, User Researcher, UI Designer nhận việc từ AGENTS.md và ghi kết quả vào work.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - AGENTS.md là file markdown ghi luật chung. Nhiều công cụ AI tự load file này khi mở folder, nhưng tuỳ công cụ, nên kiểm tra trước.
@@ -2169,7 +2169,7 @@ last_synced: 2026-12-03
   - Đóng gói một agent nghĩa là viết vai và quy trình của nó vào một file, mỗi agent một file. Ví dụ ở đây dùng markdown; có công cụ dùng định dạng khác.
   - File đó ghi rõ agent đọc file nào và ghi vào đâu. Skill, tức cách làm một loại việc, chúng ta đã học ở phần Skills.
   - Tên agent trên sơ đồ chỉ là ví dụ. Đội đầy đủ có tám agent, mình sẽ xem ở sơ đồ đội phía sau.
-- 🎨 Visual hint: Sơ đồ dọc: khối AGENTS.md màu tím ở trên, ba ô agent ở giữa, khối learnings/ hub/ ở dưới, nối bằng mũi tên "giao việc" và "ghi file".
+- 🎨 Visual hint: Sơ đồ dọc: khối AGENTS.md màu tím ở trên, ba ô agent ở giữa, khối work/ hub/ ở dưới, nối bằng mũi tên "giao việc" và "ghi file".
 
 ---
 
