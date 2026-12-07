@@ -1817,6 +1817,7 @@ last_synced: 2026-11-30
     - Chạy Theme và Insight trên transcript sạch
     - Blind synthesis trên transcript của bạn
     - Chạy hai bước Theme và Insight (kèm phản biện Challenge)
+    - Outcome: one research report
   - Card 2, Persona, journey map, opportunity (In class):
     - Cùng AI dựng từ insight đã kiểm tra
     - Mỗi dòng dẫn về insight ID
@@ -1831,7 +1832,7 @@ last_synced: 2026-11-30
   - Hôm nay chúng ta đã đi từ transcript đến insight, rồi đến ba đầu ra. Bạn chạy đúng chuỗi đó trên transcript của project của bạn. Practice có ba phần: phần A làm ở nhà, phần B và C làm trên lớp.
   - 1. Phần A: synthesis (ở nhà)
     - Đầu vào là transcript sạch từ Practice 2 và bộ nguyên tắc.
-    - Bạn chạy hai bước Theme và Insight, ghi vào một file synthesis, mỗi insight dẫn về mã quote. Đây là đầu vào cho phần B.
+    - Bạn chạy hai bước Theme và Insight, ghi vào một research report, mỗi insight dẫn về mã quote. Đây là đầu vào cho phần B.
   - 2. Phần B (trên lớp)
     - Dựng persona, journey map và opportunity từ insight đã kiểm tra, rồi write the design challenge và ghi trạng thái đồng ý với Product và Business. Mỗi dòng dẫn về insight ID.
   - 3. Phần C (trên lớp)
