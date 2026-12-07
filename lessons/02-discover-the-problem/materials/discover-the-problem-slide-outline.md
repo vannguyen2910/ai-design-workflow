@@ -733,7 +733,7 @@ last_synced: 2026-12-06
 - Speaker notes:
   - Đây là ba việc để kiểm tra brief trước khi thiết kế. Ví dụ xuyên suốt của chúng ta là team app giao đồ ăn nhận brief “cải thiện onboarding”.
   - Thứ tự đi từ điều quan sát được đến điều cần học:
-    - Scope quyết business question và thế nào là thành công.
+    - Scope quyết câu hỏi cần trả lời và thế nào là thành công.
     - Challenge assumptions liệt kê những điều team đang tin và xếp theo mức cần kiểm chứng.
     - Research questions biến các giả định hàng đầu thành câu hỏi để hỏi user.
   - Việc nào cũng đi theo cùng một nhịp ba pha: chúng ta nhắc lại method, AI soạn nháp theo method đó, rồi chúng ta kiểm tra từng dòng và quyết định. Mỗi việc ra một file trong hub, như hàng chip tím ở phía dưới slide.
@@ -840,7 +840,7 @@ last_synced: 2026-12-06
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Để viết được scope, chúng ta cần câu trả lời từ business, và mọi việc sau đều dựa vào bản scope này. Ví dụ, business question của app giao đồ ăn là “vì sao new customer không đặt lại sau đơn đầu tiên, và những gì có thể giữ họ lại?”.
+  - Để viết được scope, chúng ta cần câu trả lời từ business, và mọi việc sau đều dựa vào bản scope này. Ví dụ, câu hỏi cần trả lời của app giao đồ ăn là “vì sao new customer không đặt lại sau đơn đầu tiên, và những gì có thể giữ họ lại?”.
   - Câu hỏi có hai tầng. Tầng cao nói về vision và mission, tức là sản phẩm tồn tại để giải quyết việc gì cho người dùng. Tầng thấp hơn là những câu gửi cho business, gồm năm câu trên slide.
   - 1. Outcome
     - Chúng ta hỏi business muốn đạt kết quả gì. Không hỏi thì mỗi người hiểu mục tiêu một kiểu, và team dễ thiết kế cho điều mình tự đoán.
@@ -936,7 +936,7 @@ last_synced: 2026-12-06
 - Kicker: Example scope · Markdown file
 - Title: Travel Buddy
 - On-slide:
-  - Hình: File scope.md của Travel Buddy: bảng thuộc tính, business question, outcome và success metric, trạng thái assumed
+  - Hình: File scope.md của Travel Buddy: bảng thuộc tính, câu hỏi cần trả lời, outcome và success metric, trạng thái assumed
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -945,9 +945,9 @@ last_synced: 2026-12-06
   - 1. Bảng thuộc tính ở đầu file
     - Gồm Type, Title, Stage, Status, Summary và Supports.
     - Status ở đây cho biết đây là bản nháp vì chưa ai xác nhận.
-  - 2. Câu hướng dẫn và business question
+  - 2. Câu hướng dẫn và câu hỏi cần trả lời
     - Sau bảng là một câu hướng dẫn cho người viết.
-    - Business question đi kèm nguồn trích. Ở đây là câu hỏi của đề tài thesis, ghi rõ lấy từ file nào.
+    - Câu hỏi cần trả lời đi kèm nguồn trích. Ở đây là câu hỏi của đề tài thesis, ghi rõ lấy từ file nào.
   - 3. Mục tiêu trong một dòng
     - Tiếp theo là mục tiêu, viết trong một dòng.
   - 4. Outcome và success metric
@@ -1808,7 +1808,7 @@ last_synced: 2026-12-06
   - 1. Principles
     - Bộ nguyên tắc design và business, viết trước khi AI chạy.
   - 2. Scope
-    - Gồm business question, outcome, metric và agreement status.
+    - Gồm câu hỏi cần trả lời, outcome, metric và agreement status.
   - 3. Assumption map
     - Gồm ba giả định hàng đầu và mức bằng chứng của chúng.
   - 4. Research questions
@@ -1893,7 +1893,7 @@ last_synced: 2026-12-06
   - Practice 2 có bốn việc. Hai việc đầu bạn làm ở nhà, hai việc sau bạn làm trên lớp.
   - 1. Break the brief (Homework)
     - Bạn bổ sung tài liệu vào context library, rồi đặt nguyên tắc.
-    - Sau đó bạn chốt business question và scope, rồi liệt kê assumption và research question.
+    - Sau đó bạn chốt câu hỏi cần trả lời và scope, rồi liệt kê assumption và research question.
   - 2. Prepare for interviews (Homework)
     - Bạn dùng AI soạn research plan và interview script, rồi sửa lại.
     - Sau đó bạn bắt đầu phỏng vấn user. Phỏng vấn cần hẹn lịch và xin consent, nên bạn hẹn người ngay hôm nay.
