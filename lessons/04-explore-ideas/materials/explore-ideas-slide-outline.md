@@ -654,7 +654,7 @@ last_synced: 2026-11-27
 
   > Mình gom workflow tám bước thành bốn bước: thu thập, bảng, phân tích, diagram.
 
-  - Bản nháp của workflow nằm ở `learning/examples/user-flow-process-map/`, chưa chạy với lớp thật `[to confirm]`
+  - Bản nháp của workflow nằm ở `docs/research/examples/user-flow-process-map/`, chưa chạy với lớp thật `[to confirm]`
   - Ở mỗi bước, AI chỉ trả đúng phần của mình. Bản AI soạn nháp và bản bạn đã kiểm tra được giữ riêng
   - Gate nào không đạt thì quay lại bước trước: bảng sai thì đi lại sản phẩm, fix không bảo vệ được thì hỏi AI lại, diagram không khớp thì sửa code hoặc sửa bảng
   - Khoảng 4 phút cho slide này
@@ -697,7 +697,7 @@ last_synced: 2026-11-27
 - On-slide:
   - Bốn lane: Khách, App, Nhà hàng, Shipper
   - Chuyển giao và chờ được đánh dấu
-- Ví dụ: có (ảnh `learning/examples/outcome-examples/user-flow-swimlane.webp` của repo; hoặc slide trên board, `[to confirm]` chọn ảnh)
+- Ví dụ: có (ảnh `docs/research/examples/outcome-examples/user-flow-swimlane.webp` của repo; hoặc slide trên board, `[to confirm]` chọn ảnh)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 

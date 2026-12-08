@@ -386,7 +386,7 @@ Bạn nhờ AI coding tool viết một script nhỏ và chạy nó. Script ghé
 
 Đây là phép so khớp chuỗi do chương trình làm, không phải một AI khác đánh giá, vì một AI duyệt giúp có thể bỏ qua chỗ bị đổi theo cùng cách AI đầu tiên đã đổi.
 
-Một script tham chiếu (`learning/tooling/hub_quote_check/check_clean.py`, có mười bảy test) đạt trên bản mẫu I01 (16 lượt). Khi cố ý đổi, bỏ một chữ, đổi người nói, bỏ một lượt, để lại `[?]` hoặc để sót tên, script báo không đạt đúng lượt đó. Chưa thử với một AI coding tool tự viết script từ instruction `[to confirm]`.
+Một script tham chiếu (`docs/research/tooling/hub_quote_check/check_clean.py`, có mười bảy test) đạt trên bản mẫu I01 (16 lượt). Khi cố ý đổi, bỏ một chữ, đổi người nói, bỏ một lượt, để lại `[?]` hoặc để sót tên, script báo không đạt đúng lượt đó. Chưa thử với một AI coding tool tự viết script từ instruction `[to confirm]`.
 
 **Phép kiểm tra này chứng minh:** AI không đổi, thêm hay bớt chữ nào ngoài các chữ đệm bạn đã khai báo, và không còn tên trong danh sách bạn đưa.
 

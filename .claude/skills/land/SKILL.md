@@ -12,7 +12,7 @@ Winnie gõ `/land` nghĩa là cô ấy cho phép cả bốn bước dưới đâ
 
 1. **Xem trạng thái.** Chạy `git status --short` và `git branch --show-current`. Nếu đang ở `main`, dừng và báo; không commit thẳng lên `main`.
 2. **Lint tiếng Việt.** Với mỗi file `.md` hoặc `.mdx` đã đổi, chạy `scripts/lint_vi.py` của skill `vi-edit`. Có ERROR mới so với `main` thì dừng. ERROR cũ đã có trên `main` thì bỏ qua và nêu trong báo cáo.
-3. **Kiểm tra chỗ đặt file.** Chạy `sh scripts/check-layout.sh`. Script báo lỗi thì dừng.
+3. **Kiểm tra chỗ đặt file.** Chạy `sh .claude/skills/land/check-layout.sh`. Script báo lỗi thì dừng.
 4. **Commit.** Chỉ `git add` các file Winnie đã sửa trong lượt làm việc này (tên file cụ thể, không dùng `git add -A`). File đang sửa dở hoặc chưa rõ thì để lại và hỏi. Thông điệp commit ngắn, nêu thay đổi chính, kết thúc bằng dòng Co-Authored-By theo hướng dẫn attribution của phiên.
 5. **Push.** `git push -u origin <nhánh>`. Lỗi mạng thì dừng và báo, không thử cách khác.
 6. **Mở PR nếu chưa có.** Kiểm tra bằng `gh pr view --json number,state`. Chưa có thì `gh pr create --base main` với tiêu đề và mô tả tóm tắt các thay đổi, mô tả kết thúc bằng dòng `🤖 Generated with [Claude Code](https://claude.com/claude-code)`.
@@ -24,7 +24,7 @@ Winnie gõ `/land` nghĩa là cô ấy cho phép cả bốn bước dưới đâ
 
 - Đang ở `main`.
 - Lint có ERROR mới.
-- `scripts/check-layout.sh` báo lỗi.
+- `.claude/skills/land/check-layout.sh` báo lỗi.
 - Có file sửa dở chưa rõ có nên đưa vào commit không.
 - Push lỗi, PR có conflict, hoặc check chưa xanh.
 

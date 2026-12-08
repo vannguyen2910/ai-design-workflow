@@ -1765,7 +1765,7 @@ last_synced: 2026-12-06
 - Kicker: Ingest data
 - Title: The check *program*
 - On-slide:
-  - Trái, A correct clean version: output of running `learning/tooling/hub_quote_check/check_clean.py` on sample I01, turns 01 to 06 and a combined line for 07 to 16, all OK
+  - Trái, A correct clean version: output of running `docs/research/tooling/hub_quote_check/check_clean.py` on sample I01, turns 01 to 06 and a combined line for 07 to 16, all OK
   - Phải, After deliberately editing one sentence in turn 04: turn 04 reports `NOT OK turn 04: words differ at word 15: draft 'did not think', clean 'didn't think about'`
   - Cuối slide: The sentence changed for the test: “I did not think about whether I would be at my desk.” became “I didn’t think about being at my desk.”
 - Ví dụ: có (trên slide)

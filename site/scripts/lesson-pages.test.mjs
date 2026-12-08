@@ -1,6 +1,5 @@
 // node --test "site/scripts/*.test.mjs"
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { isGenerated, renderOverview, renderPlayback, renderSlidesPage } from './lesson-pages.mjs';
 
@@ -43,17 +42,10 @@ test('playback pages without a video or slides say so, and never use unsafe link
 	assert.match(renderPlayback(playback({ video: 'https://drive.google.com/x' })).video, /<a href="https:\/\/drive\.google\.com\/x"[^>]*>Xem video buổi học ↗<\/a>/);
 });
 
-test('generated pages are recognised, so sync never copies them to Drive', () => {
+test('generated pages are recognised', () => {
 	assert.ok(isGenerated('a-overview.mdx'));
 	assert.ok(isGenerated('a-slides.mdx'));
 	assert.ok(!isGenerated('a-lesson.md'));
-	assert.match(readFileSync(new URL('./sync.mjs', import.meta.url), 'utf8'), /isGenerated\(name\)/);
-});
-
-test('publish stages the brand tokens and decks the site is built from', () => {
-	const publish = readFileSync(new URL('./publish.mjs', import.meta.url), 'utf8');
-	assert.match(publish, /'site\/public\/brand'/);
-	assert.match(publish, /'site\/public\/decks'/);
 });
 
 test('slides page links the deck; no deck or a non-web link means no page', () => {

@@ -130,7 +130,7 @@ Synthesis đi thẳng từ transcript sạch qua hai bước: **Theme → Insigh
 
 **Affinity mapping và bước Theme.** Affinity mapping là gom các quan sát theo nghĩa, từ dưới lên, rồi đặt tên từng nhóm. Theo [NN/g](https://www.nngroup.com/articles/affinity-diagram/), mỗi note là một quan sát, bạn gom những note thấy liên quan, nhóm xong mới đặt tên, rồi xem lại và xếp ưu tiên. Đừng ép note vào nhóm: khi phân vân thì nhân đôi note. Ở khoá này, bước Theme chính là affinity mapping trên các lượt của participant.
 
-- **AI làm được gì:** gom bản đầu. Trong [bảng việc AI làm được](../../../learning/reference/ai-strengths-and-limits.md) của chương trình, đây là việc mức L2 (AI soạn, người kiểm tra), ước tính tiết kiệm 40 đến 60% thời gian. Đây là ước tính của chương trình, chưa đo trên lớp.
+- **AI làm được gì:** gom bản đầu. Trong [bảng việc AI làm được](../../../docs/research/reference/ai-strengths-and-limits.md) của chương trình, đây là việc mức L2 (AI soạn, người kiểm tra), ước tính tiết kiệm 40 đến 60% thời gian. Đây là ước tính của chương trình, chưa đo trên lớp.
 - **Bạn vẫn làm:** sắp xếp lại, đặt tên nhóm bằng lời của mình, và giữ những quote chưa vào nhóm nào.
 - **Ba lỗi hay gặp của AI:** gom theo cách diễn đạt bề mặt, đặt tên chung chung ("vấn đề usability"), và gộp những thứ nghe giống nhưng khác nghĩa. Bước validate ở trên chặn cả ba.
 - **Còn cần làm tay hay làm workshop không?** Việc tìm pattern thì AI làm được bản đầu. Việc cả team cùng đọc dữ liệu để đồng thuận thì vẫn là workshop do người làm.
