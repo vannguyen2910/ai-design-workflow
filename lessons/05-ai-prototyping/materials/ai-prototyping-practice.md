@@ -38,6 +38,7 @@ Cách dựng và cách làm việc với AI là do bạn chọn.
 
 - Có một bộ design system trong Figma, của bạn hoặc bộ có sẵn. Bạn chưa có (ví dụ PO, PM) thì dùng bộ của team hoặc của giảng viên, không cần tự dựng từ đầu.
 - Chọn một flow muốn develop từ user flow hoặc process map đó, vừa đủ để một người đi hết trong một lượt.
+- Viết một dòng: prototype trả lời câu hỏi nào, ai xem, họ sẽ làm gì.
 - Dựng concept design cho flow đó bằng Figma hoặc AI-generated, tối đa 5 màn, với nội dung thật.
 
 ### 2. Build one view (Homework)
@@ -51,7 +52,7 @@ Design system sai thì mọi màn sau sai theo, nên bạn kiểm trên browser 
 ### 3. Build prototype (In class)
 
 - Dựng journey prototype và tự bấm thử từng màn, ở hai độ rộng và bằng bàn phím.
-- Lỗi lặp ở nhiều màn thì sửa ở token, component, shell hoặc template.
+- Lỗi lặp ở nhiều màn thì sửa ở token, component hoặc template.
 - Đóng gói skill và quy trình tiềm năng.
 - Publish prototype lên GitHub, rồi share link trong chat.
 
@@ -64,7 +65,7 @@ Dùng, đổi hoặc bỏ.
 | Bạn đang cần | Xem |
 |---|---|
 | Bộ khởi đầu có sẵn | [Prototype starter](../../../assets/starter-files/prototype-starter/README.md), [trang chạy thử](https://vannguyen2910.github.io/ai-design-workflow-template/skills/prototype/starter/index.html) |
-| Rules file | [Mười quy tắc mẫu](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/skills/prototype/starter/project-rules.md) |
+| Rules file | [Rules mẫu](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/skills/prototype/starter/project-rules.md) |
 | Ghi chú design system cho AI đọc | [Design system notes](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/context/design-system-notes.md) |
 | Prototype đã hoàn thiện | [Prototype Travel Buddy](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/final-prototype/travel-buddy-final-prototype.html) |
 | Publish và share | [GitHub và cách share](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/guides/02-github-sharing-and-obsidian.md) |
@@ -74,7 +75,7 @@ Dùng, đổi hoặc bỏ.
 
 - [ ] Một người đi hết flow được trong một lượt.
 - [ ] Màu và cỡ đều lấy từ token.
-- [ ] Shell chỉ dựng một lần.
+- [ ] Template gốc (shell) chỉ dựng một lần.
 - [ ] Mỗi màn theo một template đã liệt kê.
 - [ ] Bạn đã dùng từng màn ở hai độ rộng và bằng bàn phím.
 - [ ] Prototype trên GitHub chỉ có dữ liệu giả.
