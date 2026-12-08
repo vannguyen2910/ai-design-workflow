@@ -10,7 +10,7 @@ draft: true
 
 ## Bạn sẽ có gì
 
-- Principles, business question, scope, assumption và research question
+- Principles, câu hỏi cần trả lời, scope, assumption và research question
 - Research plan, interview script và raw transcript
 - Transcript sạch và một skill đóng gói từ cách bạn làm
 
@@ -39,7 +39,7 @@ Cách làm và cách sắp xếp file là do bạn chọn.
 
 - Bổ sung tài liệu vào context library: PRD, research cũ, review, ticket. Chưa có gì thêm thì product context là đủ.
 - Thiết lập principles cho project.
-- Quyết định business question và scope. Câu hỏi không nhắc sẵn một giải pháp.
+- Quyết định câu hỏi cần trả lời và scope. Câu hỏi không nhắc sẵn một giải pháp.
 - Liệt kê assumption và research question, rồi đưa lên hub. Điều chưa có nguồn thì ghi "chưa có nguồn".
 
 ### 2. Chuẩn bị interview (Homework)
@@ -80,7 +80,7 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, một phần dữ li�
 ## Tự kiểm trước khi nộp
 
 - [ ] Tài liệu trong context library đã ẩn danh và ghi nguồn.
-- [ ] Business question tách khỏi giải pháp.
+- [ ] Câu hỏi cần trả lời tách khỏi giải pháp.
 - [ ] Mỗi research question gắn với một assumption và một quyết định.
 - [ ] Raw transcript ghi rõ người trả lời là user thật hay bạn cùng lớp.
 - [ ] AI chỉ thấy bản transcript đã ẩn danh.

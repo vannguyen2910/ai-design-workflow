@@ -175,7 +175,7 @@ Rules file là ngữ cảnh cho AI, không phải ràng buộc cứng, nên bạ
 
 ### 3.1 Three steps, three files
 
-Break the brief là kiểm tra brief trước khi chấp nhận nó, bắt đầu từ vài file bạn chọn trong context library. Thứ tự: quyết business question và scope, liệt kê điều đang tin mà chưa có evidence, biến chúng thành research question. Phần mới là **ba cách dùng AI**, mỗi cách có phần bạn kiểm tra và một chỗ để ghi vào hub.
+Break the brief là kiểm tra brief trước khi chấp nhận nó, bắt đầu từ vài file bạn chọn trong context library. Thứ tự: quyết câu hỏi cần trả lời và scope, liệt kê điều đang tin mà chưa có evidence, biến chúng thành research question. Phần mới là **ba cách dùng AI**, mỗi cách có phần bạn kiểm tra và một chỗ để ghi vào hub.
 
 | # | Cách dùng AI | AI làm | Bạn kiểm tra và ghi vào hub |
 |---|---|---|---|
@@ -185,7 +185,7 @@ Break the brief là kiểm tra brief trước khi chấp nhận nó, bắt đầ
 
 Ba hoạt động vẫn là ba file: scope, assumption map, research question. Dữ liệu mẫu nằm ở `break-the-brief-moves.md` trong course case. Tên file chỉ là gợi ý, miễn là mỗi bước có một output lưu lại được.
 
-### 3.2 Business question và scope
+### 3.2 Câu hỏi cần trả lời và scope
 
 | | |
 |---|---|
@@ -405,7 +405,7 @@ Năm thứ bạn đưa vào hub sau buổi này, cũng là input cho chuỗi vi�
 | Thứ | Nội dung |
 |---|---|
 | Principles | Bộ principles design và business, viết trước khi AI chạy |
-| Scope | Business question, outcome, metric và trạng thái confirmed hoặc assumed |
+| Scope | Câu hỏi cần trả lời, outcome, metric và trạng thái confirmed hoặc assumed |
 | Assumption map | Ba assumption hàng đầu và mức evidence của chúng |
 | Research questions | Câu hỏi điều tra được, mỗi câu gắn với một assumption và một quyết định |
 | Transcript sạch | Mỗi buổi phỏng vấn một file đã ẩn danh, có mã (`I01`), số lượt và nhãn người nói, kèm kết quả kiểm bản sạch không còn lượt không đạt |
@@ -419,7 +419,7 @@ Mỗi thứ có nguồn hoặc nhãn "chưa có nguồn", để người sau kh�
 Project mẫu (hư cấu): Delivery App, nhiều khách mới không đặt lại sau đơn đầu tiên, team nghi ngờ giá là lý do, chưa có research nào.
 
 - **Brief:** "Cải thiện onboarding."
-- **Business question:** "Vì sao khách mới không đặt lại sau đơn đầu tiên, và điều gì giữ họ lại?"
+- **Câu hỏi cần trả lời:** "Vì sao khách mới không đặt lại sau đơn đầu tiên, và điều gì giữ họ lại?"
 - **Principles:** UX principle riêng: "đổi ý phải dễ hơn cam kết, và điều này không đồng nghĩa với việc bỏ bước xác nhận thanh toán". Business principle: không tăng tỷ lệ huỷ đơn sau đơn đầu tiên (assumed).
 - **Điều đang tin** (AI soạn nháp, bạn đối chiếu): giá là lý do chính; khách không hiểu cách đổi khung giờ giao; bước thanh toán làm khách ngại cam kết. Mục thứ hai và thứ ba chưa có nguồn trong project mẫu, nên đánh dấu "chưa có nguồn".
 - **Metric:** tỷ lệ đặt đơn thứ hai trong 30 ngày; baseline chưa biết, ghi assumed, người xác nhận là business.
