@@ -289,6 +289,8 @@ Bộ quy tắc mẫu đến từ kinh nghiệm của người khác. Nó chỉ t
 
 ### 3.8 Biến pattern thành định luật thiết kế
 
+**Design pattern** là cách giải một vấn đề cứ lặp lại, ví dụ tìm một món, chọn khung giờ, hay màn chưa có gì để hiện. Component là một mảnh, pattern là cách các mảnh làm việc cùng nhau. Nghĩa này khác tên Design Pattern của ba layer ở phần 2.
+
 Nếu chỉ đưa AI một đoạn HTML mẫu của danh sách khung giờ, AI biết nó trông thế nào nhưng không biết khi nào dùng, và khi không chắc thì quay về default. Viết thành một dòng bốn phần thì AI có lý do để chọn. Ví dụ ở màn Chọn thời gian giao:
 
 | Phần | Ví dụ |
