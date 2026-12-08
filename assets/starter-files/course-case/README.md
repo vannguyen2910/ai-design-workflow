@@ -30,4 +30,4 @@ Use it when:
 | `define-moves.md` | Week 3, cách dùng AI | Prompt và kết quả đã lưu của sáu cách dùng AI (persona, journey map, opportunity), kèm giới hạn |
 | `source-notes-answer-key.md` | Instructor only | The intended themes, the traps, and what a good answer looks like. **Do not share with students before the exercise** |
 
-Old note files (the `evidence/` folder with RET-01 to RET-10, `check-evidence-instruction.md`) moved to `_archive/` on 2026-11-30, when Lesson 3 dropped the separate note layer.
+Old note files (the `evidence/` folder with RET-01 to RET-10, `check-evidence-instruction.md`) were archived on 2026-11-30, when Lesson 3 dropped the separate note layer. Bản cũ ở git, tag `pre-cleanup-2026-12-08`.

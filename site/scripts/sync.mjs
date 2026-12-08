@@ -4,7 +4,7 @@
 //   one side changed        -> copy it to the other side
 //   both sides changed      -> conflict: nothing is overwritten, the file is listed and the run exits with code 2
 //   missing on one side     -> never deleted or re-created, only reported
-// Synced: lessons/NN-*/materials, assets, _archive, references and notes, and learning/lesson-*-details.md.
+// Synced: lessons/NN-*/materials, assets, references and notes, and learning/lesson-*-details.md.
 // Generated lesson pages are skipped. Set DRIVE_PROGRAM to point at another copy of the program folder.
 import { createHash } from 'node:crypto';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
@@ -22,7 +22,7 @@ if (!existsSync(DRIVE)) {
 	process.exit(1);
 }
 
-const skip = (name) => name === '.DS_Store' || isGenerated(name);
+const skip = (name) => name === '.DS_Store' || name === '_archive' || isGenerated(name);
 
 function walk(base, rel, out) {
 	const dir = join(base, rel);
@@ -42,7 +42,7 @@ function list(base) {
 	if (existsSync(lessons)) {
 		for (const d of readdirSync(lessons)) {
 			if (!/^\d+-/.test(d)) continue;
-			for (const sub of ['materials', 'assets', '_archive', 'references', 'notes']) walk(base, `lessons/${d}/${sub}`, out);
+			for (const sub of ['materials', 'assets', 'references', 'notes']) walk(base, `lessons/${d}/${sub}`, out);
 		}
 	}
 	const learning = join(base, 'learning');

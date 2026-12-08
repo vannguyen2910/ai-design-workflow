@@ -1,6 +1,6 @@
 # Lesson 5: chi tiết đã dời khỏi lesson
 
-File làm việc riêng, không lên site. Các phần dưới đây được dời nguyên văn từ `lessons/05-ai-prototyping/materials/ai-prototyping-lesson.md` ngày 2026-10-30 để lesson gọn hơn: bảng câu hỏi 30 giây ở cuối mỗi phần theory, và kịch bản ice breaker, bridge và Activity của mục 5. Lesson vẫn giữ bản tóm tắt cùng số mục. Bản lesson đầy đủ trước khi rút gọn nằm ở `materials/_archive/ai-prototyping-lesson-pre-condense-2026-10-30.md`.
+File làm việc riêng, không lên site. Các phần dưới đây được dời nguyên văn từ `lessons/05-ai-prototyping/materials/ai-prototyping-lesson.md` ngày 2026-10-30 để lesson gọn hơn: bảng câu hỏi 30 giây ở cuối mỗi phần theory, và kịch bản ice breaker, bridge và Activity của mục 5. Lesson vẫn giữ bản tóm tắt cùng số mục. Bản lesson đầy đủ trước khi rút gọn (`lessons/05-ai-prototyping/_archive/ai-prototyping-lesson-pre-condense-2026-10-30.md`): bản cũ ở git, tag `pre-cleanup-2026-12-08`.
 
 ---
 

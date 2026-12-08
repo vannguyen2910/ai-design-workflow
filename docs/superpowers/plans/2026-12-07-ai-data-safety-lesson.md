@@ -8,7 +8,7 @@
 
 **Tech Stack:** Markdown trong `lessons/`, Artifact Slides cho deck.
 
-**Spec:** `research/reports/AI an toàn cho non tech.md`, `research/ai-data-safety.md`, `research/ai-data-safety-activity.md`
+**Spec:** `learning/reference/data-safety/AI an toàn cho non tech.md`, `learning/reference/data-safety/ai-data-safety.md`, `learning/reference/data-safety/ai-data-safety-activity.md`
 
 ## Global Constraints
 
