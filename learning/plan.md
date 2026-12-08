@@ -1,6 +1,6 @@
 # AI Design Workflow: Plan
 
-*Cập nhật 2026-10-26: cấu trúc 12 buổi xen kẽ theory và practice, không còn Check point. Bản trước ở git; bản 14 session ở `_archive/plan-2026-10-22-14-session.md`; bản cũ hơn ở `_archive/00-plan-full-2026-10-07.md`.*
+*Cập nhật 2026-10-26: cấu trúc 12 buổi xen kẽ theory và practice, không còn Check point. Bản trước ở git; bản 14 session (`_archive/plan-2026-10-22-14-session.md`) và bản cũ hơn (`_archive/00-plan-full-2026-10-07.md`): bản cũ ở git, tag `pre-cleanup-2026-12-08`.*
 
 *Cập nhật 2026-11-28: trạng thái lesson 1 đến 6 và các hàng tuần 2 đến 4 theo repo hiện tại (lesson, slide outline, practice và deck đều đã có cho cả sáu lesson).*
 
@@ -134,4 +134,3 @@ Thư mục `learning/` (riêng tư, không lên site trừ các file có trong `
 | `../workspace-template/` (repo riêng, ngoài repo này) | Repo mẫu cho học viên (GitHub: `ai-design-workflow-template`) |
 | `examples/` | Hai ví dụ làm sẵn: competitor analysis, user-voice synthesis |
 | `README.md` | Thứ tự lesson, trạng thái, cách thêm lesson. Các lesson nằm ở `programs/ai-design-workflow/lessons/` |
-| `_archive/` | Bản thay thế và bản trước khi dọn (có hậu tố ngày) |

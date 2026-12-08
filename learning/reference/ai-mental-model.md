@@ -2,7 +2,7 @@
 
 18/10/2026
 
-> **Nguồn duy nhất của report này là file `.md`.** Bản HTML có sơ đồ vẽ sẵn (2026-10-18) đã chuyển vào `_archive/ai-mental-model-desk-research-2026-10-18-html.html`; sơ đồ ở đây dùng mermaid. Phần Harness và agent mở rộng ở phần bổ sung cuối file này; định nghĩa kỹ thuật về agent, harness, MCP, skills ở `agentic-ai-concepts.md`.
+> **Nguồn duy nhất của report này là file `.md`.** Bản HTML có sơ đồ vẽ sẵn (2026-10-18) (`_archive/ai-mental-model-desk-research-2026-10-18-html.html`): bản cũ ở git, tag `pre-cleanup-2026-12-08`; sơ đồ ở đây dùng mermaid. Phần Harness và agent mở rộng ở phần bổ sung cuối file này; định nghĩa kỹ thuật về agent, harness, MCP, skills ở `agentic-ai-concepts.md`.
 
 ## 1. AI mental model là gì
 

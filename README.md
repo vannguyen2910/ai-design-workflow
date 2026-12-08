@@ -35,11 +35,12 @@ Tuần 6 còn một buổi test trong một ngày và buổi 12 reflection và w
 ```
 README.md  CLAUDE.md
 course/          phần chung của khoá: introduction, preparation, project/, landing/ (trang đăng ký), classes/ (từng đợt học)
-learning/        kế hoạch, research, method, brief từng lesson, voice sample, workflow-design-log; examples/ (ví dụ làm sẵn), plans/, tooling/ (có hub_quote_check)
-lessons/         các lesson (xem bên dưới); hub/ giải thích cách hub hoạt động
+learning/        kế hoạch, research, method, brief từng lesson, voice sample, workflow-design-log; examples/ (ví dụ làm sẵn), reference/ (desk research, report), tooling/ (có hub_quote_check)
+lessons/         các lesson (xem bên dưới)
 assets/          starter-files, method-cards, templates, diagrams, ảnh, tài liệu tham khảo dùng từ hai lesson trở lên
 site/            website Astro dựng từ nội dung lesson
-_archive/        bản nháp, plan và spec đã thay thế
+docs/            plan và spec (docs/superpowers/plans/, specs/)
+scripts/         script của repo (check-layout.sh)
 .claude/         settings của project (plugin teaching và vietnamese-writing từ repo skills)
 
 lessons/<NN>-<slug>/
@@ -47,7 +48,6 @@ lessons/<NN>-<slug>/
                  <slug>-overview.mdx (source of truth)
   assets/        ảnh và file chỉ dùng cho lesson này
   slides/        deck đã build (chỉ lesson 1; các deck còn lại là Artifact Slides, link ở bảng trên)
-  _archive/      bản nháp đã thay thế
 ```
 
 Quy ước:
@@ -78,7 +78,7 @@ Deck của mỗi lesson là một Artifact Slides (link ở bảng Lessons). S�
 
 ## Thêm một lesson
 
-1. Tạo `lessons/<NN>-<slug>/{materials,assets,_archive}` (NN là số lesson, hai chữ số). Chỉ tạo thư mục khi bắt đầu lesson: build site liệt kê mọi thư mục tìm thấy, nên thư mục rỗng sẽ hiện thành lesson trống.
+1. Tạo `lessons/<NN>-<slug>/{materials,assets}` (NN là số lesson, hai chữ số). Chỉ tạo thư mục khi bắt đầu lesson: build site liệt kê mọi thư mục tìm thấy, nên thư mục rỗng sẽ hiện thành lesson trống.
 2. Tạo `<slug>-lesson.md` và `<slug>-slide-outline.md` trong `materials/`, đặt `program: ai-design-workflow` và `draft: true` trong front matter.
 3. Cập nhật bảng Lessons ở trên.
 4. Tạo deck Artifact Slides và ghi link vào trường `slides:` trong front matter của lesson.

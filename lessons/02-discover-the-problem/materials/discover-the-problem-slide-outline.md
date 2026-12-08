@@ -829,7 +829,7 @@ last_synced: 2026-12-06
 
 ### NUMBERED · Five questions for business
 - Kicker: Scope
-- Title: Five questions *for the business*
+- Title: Key *questions*
 - On-slide:
   - To write the scope, we ask the business five questions.
   - 01 · Outcome: What result does the business want?

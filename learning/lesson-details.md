@@ -11,7 +11,7 @@ Cập nhật 2026-10-22: lộ trình đi theo Notion, 12 buổi trong 6 tuần. 
 - Ba Check point (buổi 5, 9, 12)
 - Optional: Build Your Own AI Workflow (workflow lab)
 
-Bản 14 session trước khi đồng bộ với Notion nằm ở `_archive/lesson-details-2026-10-22-14-session.md`. Bản tiếng Anh trước khi dọn (có bảng cân đối timing, bảng mapping lesson cũ và danh sách lỗi đã sửa) nằm ở `_archive/lesson-details-2026-10-15-en.md`.
+Bản 14 session trước khi đồng bộ với Notion (`_archive/lesson-details-2026-10-22-14-session.md`): bản cũ ở git, tag `pre-cleanup-2026-12-08`. Bản tiếng Anh trước khi dọn (có bảng cân đối timing, bảng mapping lesson cũ và danh sách lỗi đã sửa) (`_archive/lesson-details-2026-10-15-en.md`): bản cũ ở git, tag `pre-cleanup-2026-12-08`.
 
 ---
 
@@ -157,8 +157,7 @@ Layout dưới đây theo lesson file (mục 6.2). Đây là layout mặc địn
 
 ### Tình trạng
 
-- Lesson file và slide outline đã đồng bộ và đã gộp thành một buổi (69 slide: 39 slide luồng dạy, 3 slide Homework reference, 27 slide Appendix). **Deck HTML chưa được dựng lại.** Bản hai buổi cũ lưu ở `_archive/` của lesson.
-- Bản deck cũ nằm ở `slides/_archive/`, nên không hiện như một link deck.
+- Lesson file và slide outline đã đồng bộ và đã gộp thành một buổi (69 slide: 39 slide luồng dạy, 3 slide Homework reference, 27 slide Appendix). **Deck HTML chưa được dựng lại.** Bản hai buổi cũ ở git, tag `pre-cleanup-2026-12-08`.
 
 ---
 

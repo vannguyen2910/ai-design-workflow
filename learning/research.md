@@ -117,7 +117,7 @@ Key lessons: set fidelity expectations early; keep a **shared component library*
 *This section held my first six-stage draft diagram. It is replaced by the single gate list in `method.md` Part 3, §2 (the stage map diagram that stood beside it has since been removed). Removed 2026-10-05 so there is only one version of the workflow.*
 
 ### 7. Open questions from this first pass (answered)
-| Question | Answer (see `plan.md`; the full dated decisions are in `_archive/00-plan-full-2026-10-07.md`) |
+| Question | Answer (see `plan.md`; the full dated decisions are in `_archive/00-plan-full-2026-10-07.md`, in git at tag `pre-cleanup-2026-12-08`) |
 |---|---|
 | Student profile | Mid and senior designers |
 | Tool-agnostic? | Yes: generic labels only |

@@ -12,52 +12,9 @@ slides: "https://claude.ai/artifact/BYtzp6vESoihpueYu8PZEk"
 previous-session: ""
 next-session: "Set Up Your AI Workspace"
 ---
-Phần này mở đầu chương trình: AI đang tác động thế nào lên nghề làm product theo các nguồn kiểm chứng được, bạn có thể nghiêng về hướng nào, một hội nghị trong ngành nhìn sự thay đổi ra sao, và vì sao bước làm rõ vấn đề và bước kiểm tra vẫn cần bạn. Lesson 1 tiếp theo dạy cách làm việc với AI.
+Phần này mở đầu chương trình: một hội nghị trong ngành nhìn sự thay đổi ra sao, và vì sao bước làm rõ vấn đề và bước kiểm tra vẫn cần bạn. Phần phụ lục cuối bài tóm tắt tác động của AI lên nghề làm product theo các nguồn kiểm chứng được và ba hướng đi bạn có thể cân nhắc. Lesson 1 tiếp theo dạy cách làm việc với AI.
 
-## 1. Background: AI and the design profession
-
-Mục này tóm tắt những gì các nguồn kiểm chứng được cho biết về tác động của AI lên nghề. Mỗi con số ghi nguồn ngay trong câu.
-
-### 1.1 Findings
-
-| # | Phát hiện | Nguồn |
-|---|---|---|
-| 1 | **Mức dùng AI rất cao.** Khảo sát hơn 900 designer tại hơn 60 quốc gia (2026): 91% dùng AI ít nhất mỗi tuần (54% một năm trước), trung bình mỗi người dùng 7 công cụ AI (3 một năm trước) | Designer Fund và Foundation Capital, *AI in Design 2026* |
-| 2 | **Ranh giới giữa các vai trò mờ đi.** Một nửa số người trả lời đã đưa code do AI tạo lên production; 40% cho biết PM và engineer làm nhiều việc design hơn | Designer Fund và Foundation Capital |
-| 3 | **Số liệu dự báo chưa cho thấy nghề co lại.** BLS dự báo web và digital interface designer tăng 7,0% trong giai đoạn 2024 đến 2034, so với 3,1% của mọi ngành | U.S. Bureau of Labor Statistics |
-| 4 | **Áp lực lộ ra ở entry level.** NN/g nhận định vị trí entry-level vẫn "scarce and highly competitive" còn vị trí senior phục hồi nhanh hơn | Nielsen Norman Group, *State of UX 2026* |
-| 5 | **Cơ chế tác động.** Người đi làm sớm (22 đến 25 tuổi) ở các nghề chịu tác động mạnh nhất của AI có việc làm thấp hơn khoảng 19% so với nhóm cùng tuổi ở nghề ít chịu tác động. Nhóm có kinh nghiệm không có khoảng cách tương tự. Nghiên cứu xét mọi nghề, không tách riêng designer | Brynjolfsson, Chandar và Chen, Stanford Digital Economy Lab |
-
-### 1.2 Interpretation
-
-Hai nhận định dưới đây là **suy luận**, không phải kết quả đo trực tiếp.
-
-- **Phần việc bị nén nhanh nhất là từ brief sang screen.** Không nguồn nào đo riêng nhóm "nhận brief rồi làm screen"; nhận định suy ra từ phát hiện 4 và 5.
-- **Phần AI chưa làm thay được là xác định vấn đề cần giải quyết, thống nhất thế nào là thành công, và kiểm tra những gì AI soạn nháp.** NN/g mô tả practitioner thành công là "adaptable generalists".
-
-### 1.3 Limitations of the evidence
-
-- Khảo sát designer là tự khai báo, không dùng mẫu ngẫu nhiên, do bên có lợi ích trong lĩnh vực design và AI tooling thực hiện.
-- Dự báo của BLS tính tác động của AI còn hạn chế, và bản 2024 đến 2034 có trước phần lớn thay đổi gần đây.
-- Chưa có nguồn cho thị trường Việt Nam ở cấp designer. Số liệu chủ yếu về Mỹ và toàn cầu.
-
----
-
-## 2. Career directions
-
-Ba hướng đi không loại trừ nhau, mô tả xu hướng chứ không phải bảo đảm. Mức evidence ghi kèm để bạn cân nhắc.
-
-| Hướng | Công việc chính | Kỹ năng trọng tâm | Evidence và giới hạn | Chương trình hỗ trợ |
-|---|---|---|---|---|
-| **Strategic designer** (senior generalist) | Cùng Product và Business xác định vấn đề cần giải quyết | Research, framing, stakeholder management, judgment | Vị trí senior và generalist phục hồi nhanh hơn (NN/g); nhóm có kinh nghiệm ổn định (Stanford). **Mức vừa** | Buổi 3 đến 8 (Discover, Define); hub làm evidence cho lập luận |
-| **Design builder** (design engineer) | Dựng prototype chạy được và đưa lên production bằng AI coding tool | Design system, kiểm tra file AI đã sửa, đọc output | Một nửa designer được khảo sát đã đưa code do AI tạo lên production. **Mức vừa** về xu hướng; số liệu tuyển dụng yếu | Buổi 9 và 10 (AI Prototyping) |
-| **AI product designer** | Thiết kế sản phẩm có AI bên trong: hành vi, ranh giới, lỗi, niềm tin | Hiểu hallucination và grounding, đánh giá output, conversation design | NN/g nêu đây là chuyên môn đang lên; số liệu tăng trưởng chưa đáng tin. **Mức yếu** | **Chỉ nền tảng.** Chương trình dạy dùng AI để làm việc, không dạy thiết kế sản phẩm AI |
-
-Hướng thiên về execution ở entry level chịu áp lực nhiều nhất theo các nguồn trên, và là lý do để chọn hướng sớm.
-
----
-
-## 3. AI Outlook 2026: five themes
+## 1. AI Outlook 2026: five themes
 
 Năm theme dưới đây lấy từ bản recap của AI Outlook conference ở Australia, 2026, do một người khác tổng hợp. Đây là góc nhìn của hội nghị, chưa phải số liệu đo được. Các câu trích là câu in trong bản recap, chưa đối chiếu với bài nói gốc.
 
@@ -73,7 +30,7 @@ Năm theme dưới đây lấy từ bản recap của AI Outlook conference ở 
 
 ---
 
-## 4. Start from a finished brief, or shape it together
+## 2. Start from a finished brief, or shape it together
 
 Brief từ Product thường là điểm bắt đầu tốt, và không phải brief nào cũng có vấn đề. AI có thể biến một brief thành màn hình rất nhanh, nhưng xác định vấn đề cần giải quyết và thống nhất thế nào là thành công vẫn cần designer, Product và Business cùng trao đổi.
 
@@ -86,7 +43,7 @@ Mức làm việc chung giữa các team rất khác nhau: có người làm sá
 
 ---
 
-## 5. Looks finished, is it right
+## 3. Looks finished, is it right
 
 Một khảo sát 1.150 desk worker toàn thời gian ở Mỹ (BetterUp Labs và Stanford Social Media Lab, 2025) cho thấy 40% đã nhận sản phẩm AI trông như đã xong nhưng thiếu nội dung trong tháng qua, mỗi lần mất trung bình khoảng hai giờ xử lý. Khảo sát không tách riêng designer.
 
@@ -94,9 +51,52 @@ Với team product, đó có thể là UX yếu được làm cho trông chỉn 
 
 ---
 
+## Appendix A. Background: AI and the design profession
+
+Mục này tóm tắt những gì các nguồn kiểm chứng được cho biết về tác động của AI lên nghề. Mỗi con số ghi nguồn ngay trong câu.
+
+### A.1 Findings
+
+| # | Phát hiện | Nguồn |
+|---|---|---|
+| 1 | **Mức dùng AI rất cao.** Khảo sát hơn 900 designer tại hơn 60 quốc gia (2026): 91% dùng AI ít nhất mỗi tuần (54% một năm trước), trung bình mỗi người dùng 7 công cụ AI (3 một năm trước) | Designer Fund và Foundation Capital, *AI in Design 2026* |
+| 2 | **Ranh giới giữa các vai trò mờ đi.** Một nửa số người trả lời đã đưa code do AI tạo lên production; 40% cho biết PM và engineer làm nhiều việc design hơn | Designer Fund và Foundation Capital |
+| 3 | **Số liệu dự báo chưa cho thấy nghề co lại.** BLS dự báo web và digital interface designer tăng 7,0% trong giai đoạn 2024 đến 2034, so với 3,1% của mọi ngành | U.S. Bureau of Labor Statistics |
+| 4 | **Áp lực lộ ra ở entry level.** NN/g nhận định vị trí entry-level vẫn "scarce and highly competitive" còn vị trí senior phục hồi nhanh hơn | Nielsen Norman Group, *State of UX 2026* |
+| 5 | **Cơ chế tác động.** Người đi làm sớm (22 đến 25 tuổi) ở các nghề chịu tác động mạnh nhất của AI có việc làm thấp hơn khoảng 19% so với nhóm cùng tuổi ở nghề ít chịu tác động. Nhóm có kinh nghiệm không có khoảng cách tương tự. Nghiên cứu xét mọi nghề, không tách riêng designer | Brynjolfsson, Chandar và Chen, Stanford Digital Economy Lab |
+
+### A.2 Interpretation
+
+Hai nhận định dưới đây là **suy luận**, không phải kết quả đo trực tiếp.
+
+- **Phần việc bị nén nhanh nhất là từ brief sang screen.** Không nguồn nào đo riêng nhóm "nhận brief rồi làm screen"; nhận định suy ra từ phát hiện 4 và 5.
+- **Phần AI chưa làm thay được là xác định vấn đề cần giải quyết, thống nhất thế nào là thành công, và kiểm tra những gì AI soạn nháp.** NN/g mô tả practitioner thành công là "adaptable generalists".
+
+### A.3 Limitations of the evidence
+
+- Khảo sát designer là tự khai báo, không dùng mẫu ngẫu nhiên, do bên có lợi ích trong lĩnh vực design và AI tooling thực hiện.
+- Dự báo của BLS tính tác động của AI còn hạn chế, và bản 2024 đến 2034 có trước phần lớn thay đổi gần đây.
+- Chưa có nguồn cho thị trường Việt Nam ở cấp designer. Số liệu chủ yếu về Mỹ và toàn cầu.
+
+---
+
+## Appendix B. Career directions
+
+Ba hướng đi không loại trừ nhau, mô tả xu hướng chứ không phải bảo đảm. Mức evidence ghi kèm để bạn cân nhắc.
+
+| Hướng | Công việc chính | Kỹ năng trọng tâm | Evidence và giới hạn | Chương trình hỗ trợ |
+|---|---|---|---|---|
+| **Strategic designer** (senior generalist) | Cùng Product và Business xác định vấn đề cần giải quyết | Research, framing, stakeholder management, judgment | Vị trí senior và generalist phục hồi nhanh hơn (NN/g); nhóm có kinh nghiệm ổn định (Stanford). **Mức vừa** | Buổi 3 đến 8 (Discover, Define); hub làm evidence cho lập luận |
+| **Design builder** (design engineer) | Dựng prototype chạy được và đưa lên production bằng AI coding tool | Design system, kiểm tra file AI đã sửa, đọc output | Một nửa designer được khảo sát đã đưa code do AI tạo lên production. **Mức vừa** về xu hướng; số liệu tuyển dụng yếu | Buổi 9 và 10 (AI Prototyping) |
+| **AI product designer** | Thiết kế sản phẩm có AI bên trong: hành vi, ranh giới, lỗi, niềm tin | Hiểu hallucination và grounding, đánh giá output, conversation design | NN/g nêu đây là chuyên môn đang lên; số liệu tăng trưởng chưa đáng tin. **Mức yếu** | **Chỉ nền tảng.** Chương trình dạy dùng AI để làm việc, không dạy thiết kế sản phẩm AI |
+
+Hướng thiên về execution ở entry level chịu áp lực nhiều nhất theo các nguồn trên, và là lý do để chọn hướng sớm.
+
+---
+
 ## Giới hạn của bài học
 
-- **Giới hạn của evidence.** Evidence nghề nghiệp xem 1.3; các hướng đi ở mục 2 là xu hướng, không phải dự báo cá nhân.
+- **Giới hạn của evidence.** Evidence nghề nghiệp xem A.3; các hướng đi ở Appendix B là xu hướng, không phải dự báo cá nhân.
 - **Bản recap AI Outlook.** Mục 3 là nguồn thứ cấp, chưa đối chiếu với bài nói gốc.
-- **Khảo sát ở mục 5** là tự khai báo của người lao động ở Mỹ; áp vào design là suy luận.
+- **Khảo sát ở mục 3** là tự khai báo của người lao động ở Mỹ; áp vào design là suy luận.
 - **Giới hạn của chương trình.** Chương trình không dạy thiết kế sản phẩm AI.

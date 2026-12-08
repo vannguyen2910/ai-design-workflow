@@ -1,6 +1,6 @@
 # Lesson 1: chi tiết đã dời khỏi lesson
 
-File làm việc riêng, không lên site. Các phần dưới đây được dời nguyên văn từ `lessons/01-design-process-with-ai/materials/design-process-with-ai-lesson.md` ngày 2026-10-30 để lesson gọn hơn: chi tiết của mục 4.4, toàn bộ mục 6 và mục 7. Lesson vẫn giữ bản tóm tắt cùng số mục. Bản lesson đầy đủ trước khi rút gọn nằm ở `materials/_archive/design-process-with-ai-lesson-pre-condense-2026-10-30.md`.
+File làm việc riêng, không lên site. Các phần dưới đây được dời nguyên văn từ `lessons/01-design-process-with-ai/materials/design-process-with-ai-lesson.md` ngày 2026-10-30 để lesson gọn hơn: chi tiết của mục 4.4, toàn bộ mục 6 và mục 7. Lesson vẫn giữ bản tóm tắt cùng số mục. Bản lesson đầy đủ trước khi rút gọn (`lessons/01-design-process-with-ai/_archive/design-process-with-ai-lesson-pre-condense-2026-10-30.md`): bản cũ ở git, tag `pre-cleanup-2026-12-08`.
 
 ---
 

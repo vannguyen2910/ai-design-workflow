@@ -143,56 +143,6 @@ last_synced: 2026-12-05
 
 ---
 
-### DIAGRAM · The project folder
-- Kicker: Analogy
-- Title: Project folder *as a small company*
-- On-slide:
-  - Analogy
-  - Project folder as a small company
-  - Company
-  - →
-  - Project folder
-  - One place for everything in a project
-  - EMPLOYEES
-  - →
-  - Agent
-  - One role per agent. It only starts when you call /agent-name
-  - Skill set
-  - →
-  - Skill
-  - SKILL.md folders that teach agents how to do a task
-  - Job description
-  - →
-  - Step-by-step guide
-  - One markdown file per agent
-  - Handbook and org chart
-  - →
-  - AGENTS.md
-  - Who does what, reads what first, passes which gate
-  - Shared archive
-  - →
-  - context and learnings/ folders
-  - Every agent reads and writes in the same place
-- Ví dụ: Delivery App: mỗi agent là một nhân viên có vai và kỹ năng riêng, project folder là văn phòng chung.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Project folder đã học ở Lesson 1.1. Slide này dùng nó as a small company, với agent, skill và rules đã học.
-  - Khi mở AI agent trong folder này, agent đọc được cả folder thay vì chỉ một đoạn chúng ta dán vào chat.
-  - Cái lợi là chúng ta không phải dán lại ngữ cảnh mỗi lần. Ngữ cảnh nằm sẵn trong folder, và mọi agent dùng chung một bản.
-  - Hình dung project folder như một công ty nhỏ: mỗi agent là một nhân viên có vai và kỹ năng riêng, folder là văn phòng chung nơi mọi người đọc và ghi tài liệu
-  - One role per agent, và nhân viên này không tự chạy. Agent chỉ vào việc khi chúng ta gọi tên nó, ví dụ /tên-agent. Cú pháp gọi tuỳ công cụ: trong Claude Code, claude --agent tên-agent mở cả session ở vai agent đó, @agent-tên-agent gọi agent cho một việc, còn /tên thường dùng để gọi skill hoặc command. Một số công cụ còn tự giao việc cho agent dựa trên phần mô tả, nên kiểm tra công cụ chúng ta dùng trước khi dạy lớp một cú pháp.
-  - Nhắc lại skill (Lesson 1.1): skill là một thư mục dạy agent cách làm một loại việc, tối thiểu có SKILL.md (tên, mô tả, chỉ dẫn); agent chỉ load chỉ dẫn khi thấy skill liên quan (theo tài liệu Anthropic)
-  - Trong folder thường có bốn nhóm:
-    - File hướng dẫn chung như AGENTS.md: ai làm gì, đọc gì trước, qua gate nào
-    - Mô tả từng agent và các skill, mỗi thứ là một file markdown
-    - Folder context: tài liệu nền của project như research, brief, design system
-    - Thư mục learnings/: nơi agent ghi lại điều đã học để lần sau đọc lại
-  - Giới hạn của phép ví von: nhân viên này không tự nhớ phiên trước. Một số công cụ có memory riêng, nhưng thứ chúng ta cần giữ chắc thì ghi vào file
-  - Câu hỏi cho lớp: Nếu project của chúng ta là một công ty nhỏ, chúng ta muốn có những nhân viên agent nào?
-- 🎨 Visual hint: Bảng sáu hàng ẩn dụ: bên trái là thứ trong công ty, mũi tên, bên phải là thứ trong project folder kèm mô tả một dòng.
-
----
-
 ### PROCESS · Your first agent
 - Kicker: How to
 - Title: Build an *Agent*
@@ -385,3 +335,55 @@ last_synced: 2026-12-05
   - Winnie Nguyen
 - Speaker notes:
   - Mời đặt câu hỏi; ở lại với ai cần giúp về skill và agent
+
+## Appendix
+
+### DIAGRAM · The project folder
+- Kicker: Analogy
+- Title: Project folder *as a small company*
+- On-slide:
+  - Analogy
+  - Project folder as a small company
+  - Company
+  - →
+  - Project folder
+  - One place for everything in a project
+  - EMPLOYEES
+  - →
+  - Agent
+  - One role per agent. It only starts when you call /agent-name
+  - Skill set
+  - →
+  - Skill
+  - SKILL.md folders that teach agents how to do a task
+  - Job description
+  - →
+  - Step-by-step guide
+  - One markdown file per agent
+  - Handbook and org chart
+  - →
+  - AGENTS.md
+  - Who does what, reads what first, passes which gate
+  - Shared archive
+  - →
+  - context and learnings/ folders
+  - Every agent reads and writes in the same place
+- Ví dụ: Delivery App: mỗi agent là một nhân viên có vai và kỹ năng riêng, project folder là văn phòng chung.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Project folder đã học ở Lesson 1.1. Slide này dùng nó as a small company, với agent, skill và rules đã học.
+  - Khi mở AI agent trong folder này, agent đọc được cả folder thay vì chỉ một đoạn chúng ta dán vào chat.
+  - Cái lợi là chúng ta không phải dán lại ngữ cảnh mỗi lần. Ngữ cảnh nằm sẵn trong folder, và mọi agent dùng chung một bản.
+  - Hình dung project folder như một công ty nhỏ: mỗi agent là một nhân viên có vai và kỹ năng riêng, folder là văn phòng chung nơi mọi người đọc và ghi tài liệu
+  - One role per agent, và nhân viên này không tự chạy. Agent chỉ vào việc khi chúng ta gọi tên nó, ví dụ /tên-agent. Cú pháp gọi tuỳ công cụ: trong Claude Code, claude --agent tên-agent mở cả session ở vai agent đó, @agent-tên-agent gọi agent cho một việc, còn /tên thường dùng để gọi skill hoặc command. Một số công cụ còn tự giao việc cho agent dựa trên phần mô tả, nên kiểm tra công cụ chúng ta dùng trước khi dạy lớp một cú pháp.
+  - Nhắc lại skill (Lesson 1.1): skill là một thư mục dạy agent cách làm một loại việc, tối thiểu có SKILL.md (tên, mô tả, chỉ dẫn); agent chỉ load chỉ dẫn khi thấy skill liên quan (theo tài liệu Anthropic)
+  - Trong folder thường có bốn nhóm:
+    - File hướng dẫn chung như AGENTS.md: ai làm gì, đọc gì trước, qua gate nào
+    - Mô tả từng agent và các skill, mỗi thứ là một file markdown
+    - Folder context: tài liệu nền của project như research, brief, design system
+    - Thư mục learnings/: nơi agent ghi lại điều đã học để lần sau đọc lại
+  - Giới hạn của phép ví von: nhân viên này không tự nhớ phiên trước. Một số công cụ có memory riêng, nhưng thứ chúng ta cần giữ chắc thì ghi vào file
+  - Câu hỏi cho lớp: Nếu project của chúng ta là một công ty nhỏ, chúng ta muốn có những nhân viên agent nào?
+- 🎨 Visual hint: Bảng sáu hàng ẩn dụ: bên trái là thứ trong công ty, mũi tên, bên phải là thứ trong project folder kèm mô tả một dòng.
+
+---

@@ -1,10 +1,10 @@
 ---
 title: "Set Up Your AI Workspace"
-summary: "Nền file, folder và rules, skill và connector, One shared brain, GitHub và publish hub thành live site, data safety, agent và đội AI."
+summary: "Nền file, folder và rules, skill và connector, One shared brain, GitHub và publish hub thành live site, agent và đội AI."
 subtitle: "The files, folders and rules AI works from, skills and connectors, the hub every later lesson builds on, how to publish it with GitHub, and your first agent"
 type: lesson
 program: ai-design-workflow
-tags: [ai, design-process, terminology, context, markdown, rules, skills, agents, github, data-safety, hub, schema, foundational]
+tags: [ai, design-process, terminology, context, markdown, rules, skills, agents, github, hub, schema, foundational]
 level: foundational
 duration: "2 buổi, mỗi buổi 90 min"
 date: 2026-10-06
@@ -15,7 +15,7 @@ next-session: "Discover the Problem"
 ---
 Buổi này đi theo thứ tự phụ thuộc, mỗi phần dùng thứ đã học ở phần trước: khái niệm làm việc với AI, file, folder và rules, skill và connector, hub, GitHub và publish, dữ liệu nào được đưa cho AI, rồi agent.
 
-Bài học trong hai buổi. Buổi 1 đi mục 1 đến 7. Buổi 2, vào Chủ nhật, đầu buổi chữa nhanh bài về nhà (project folder và trang live); nửa đầu là mục 8 về agent; nửa sau cả lớp dựng một đội AI trên board Figma, mỗi bạn dựng skill và agent cho một vai rồi push lên repo của mình ([bài practice](design-process-with-ai-practice.md)).
+Bài học trong hai buổi. Buổi 1 đi mục 1 đến 6; data safety có một bài riêng. Buổi 2, vào Chủ nhật, đầu buổi chữa nhanh bài về nhà (project folder và trang live); nửa đầu là mục 7 về agent; nửa sau cả lớp dựng một đội AI trên board Figma, mỗi bạn dựng skill và agent cho một vai rồi push lên repo của mình ([bài practice](design-process-with-ai-practice.md)).
 
 > **AI-assisted, không phải AI-generated.** AI soạn nháp. Bạn kiểm tra. Bạn quyết định. Lập trường của chương trình: bạn là partner cùng business và product xác định vấn đề cần giải quyết trước khi build.
 
@@ -27,8 +27,7 @@ Bài học trong hai buổi. Buổi 1 đi mục 1 đến 7. Buổi 2, vào Chủ
 4. One shared brain: ba lớp, ba quy tắc và schema file
 5. One hub or many: nhiều hub nối nhau bằng ID chung
 6. GitHub and publishing: từ vựng, repo, publish hub thành live site
-7. Data safety: ba nhóm tài liệu
-8. Agents and an AI team: agent, skill và tool, khi nào nên automate, đội AI
+7. Agents and an AI team: agent, skill và tool, khi nào nên automate, đội AI
 
 ## Sau hai buổi, bạn có thể
 
@@ -141,7 +140,7 @@ Thử ngay: mở `README.md` của workspace template và trả lời: folder n�
 
 **Rules là lời dặn, không phải rào chắn kỹ thuật.** `AGENTS.md` có thể dặn AI không đọc một folder nhưng không ép được; `.gitignore` cũng chỉ ngăn file lên Git. File confidential thì để ngoài folder.
 
-**Bốn chỗ bạn gặp rules trong buổi này:** `AGENTS.md` (luật cho AI trong project folder, mục này); ba quy tắc của hub (mục 4.3); ba quy tắc cho ID chung giữa các hub (mục 5.3); data rules, luật cho chính bạn về việc được dán gì vào AI (mục 7).
+**Bốn chỗ bạn gặp rules trong buổi này:** `AGENTS.md` (luật cho AI trong project folder, mục này); ba quy tắc của hub (mục 4.3); ba quy tắc cho ID chung giữa các hub (mục 5.3); data rules, luật cho chính bạn về việc được dán gì vào AI (bài Data Safety).
 
 
 **Cách viết rules.**
@@ -149,6 +148,18 @@ Thử ngay: mở `README.md` của workspace template và trả lời: folder n�
 Rules file ngắn và cụ thể. Chỉ ghi điều AI không tự suy ra từ folder: thứ tự đọc, folder nào không đọc, quy tắc cứng (ví dụ ba quy tắc của hub ở mục 4.3). Thêm một dòng khi AI lặp lại cùng một lỗi. Một nghiên cứu arXiv (2026) thấy file ngữ cảnh do người viết chỉ cải thiện khiêm tốn và tăng chi phí xử lý khoảng 20%, nên file dài không tốt hơn file ngắn. Muốn biết file có giúp không, chạy cùng một task có file và không có file rồi so.
 
 Ba bước: ghi điều AI không tự suy ra; để AI soạn nháp rồi bạn viết lại từng rule bằng lời của bạn; thêm dần khi AI lặp lỗi. Bạn làm hai bước đầu ở Practice 1.
+
+**Khi một file không đủ.** Luật nhiều lên thì file rules dài ra và khó rà. Một số team tách thành folder `rules/`, mỗi file một chủ đề, và nếu công cụ hỗ trợ thì ghi file đó chỉ áp dụng cho folder nào. `AGENTS.md` vẫn ngắn: luật chung và đường dẫn tới các file kia. Tên folder và cách khai báo tuỳ công cụ.
+
+| Tầng | Làm gì | Ví dụ trong Delivery App |
+|---|---|---|
+| **Guide** (rules) | Dặn AI làm thế nào; AI có thể bỏ sót | `rules/research.md`: mỗi insight ghi nguồn |
+| **Gate** (permission, hook) | Chương trình chặn hoặc hỏi người trước khi AI làm | Hỏi trước khi gửi tin ra ngoài; chặn đọc folder transcript gốc |
+| **Review** (người duyệt) | Kiểm tra kết quả trước khi dùng | PM duyệt PRD trước khi chia sẻ |
+
+Việc sai mà khó sửa thì đừng chỉ dặn trong rules; đặt gate hoặc người duyệt. Gate không phải công cụ nào cũng có, và cài sai thì không chặn được, nên bạn thử bằng dữ liệu giả.
+
+Nguồn: [rules theo folder](https://code.claude.com/docs/en/memory), [instructions theo đường dẫn](https://docs.github.com/en/copilot/how-tos/configure-custom-instructions/add-repository-instructions), [permissions](https://code.claude.com/docs/en/permissions), [hooks](https://code.claude.com/docs/en/hooks-guide).
 
 ---
 
@@ -195,11 +206,11 @@ Nếu công ty không cho tải skill bên ngoài, đó là chính sách an toà
 
 **Connector** là một kết nối giữa AI và công cụ hay nguồn dữ liệu bên ngoài, như Figma, Drive, Notion, Slack. **MCP** (Model Context Protocol) là chuẩn mở đứng sau, giống một ổ cắm chung: mỗi công cụ làm một lần theo chuẩn này, AI nào hỗ trợ chuẩn cũng nối vào được. Không có connector, AI chỉ thấy những gì bạn dán vào chat.
 
-Hai loại việc: đọc (file Figma, tài liệu Drive hay Notion, ticket Jira hoặc Linear, analytics) và ghi (đăng lên Slack, tạo ticket). Việc ghi tác động ra bên ngoài nên để AI hỏi lại bạn trước khi ghi. Connector nào có sẵn tuỳ công cụ và gói đang dùng. Chỉ nối phần cần thiết và không nối dữ liệu nhạy cảm (mục 7). Bạn vẫn kiểm tra kết quả với nguồn.
+Hai loại việc: đọc (file Figma, tài liệu Drive hay Notion, ticket Jira hoặc Linear, analytics) và ghi (đăng lên Slack, tạo ticket). Việc ghi tác động ra bên ngoài nên để AI hỏi lại bạn trước khi ghi. Connector nào có sẵn tuỳ công cụ và gói đang dùng. Chỉ nối phần cần thiết và không nối dữ liệu nhạy cảm (bài Data Safety). Bạn vẫn kiểm tra kết quả với nguồn.
 
 ### 3.6 Plugin
 
-Plugin giống một hộp đồ nghề: gom skill, agent (mục 8), connector (MCP) và hook (việc tự chạy theo mốc) vào một gói, cài vào là dùng được ở nhiều repo. Có bản mới thì bạn cập nhật, không phải copy từng file. Đóng kèm rules được hay không là tuỳ công cụ AI, nên luật riêng của từng project vẫn nằm trong `AGENTS.md` của repo đó.
+Plugin giống một hộp đồ nghề: gom skill, agent (mục 7), connector (MCP) và hook (việc tự chạy theo mốc) vào một gói, cài vào là dùng được ở nhiều repo. Có bản mới thì bạn cập nhật, không phải copy từng file. Đóng kèm rules được hay không là tuỳ công cụ AI, nên luật riêng của từng project vẫn nằm trong `AGENTS.md` của repo đó.
 
 Cách set up: gom đồ nghề vào một folder, rồi nhờ AI đóng gói folder đó thành plugin dùng được ở nhiều repo. Bạn kiểm lại kết quả: folder có `plugin.json` cùng `skills/` và `agents/`, nằm trên một repo Git kèm file danh mục (marketplace). Sau đó thêm repo đó vào công cụ AI và cài. Tên file và cách cài khác nhau theo công cụ.
 
@@ -337,49 +348,7 @@ Chọn cách nào, câu hỏi đầu tiên vẫn là ai xem được. Bản publ
 
 ---
 
-## 7. Data safety
-
-Mục này là hướng dẫn thực tế, **không phải tư vấn pháp lý**; chính sách của công ty và luật địa phương là căn cứ quyết định.
-
-### 7.1 Why it matters
-
-PRD, design chưa phát hành, user research có tên người, file của client và số liệu tài chính thường là thông tin confidential hoặc nằm dưới NDA. Ở Việt Nam, dữ liệu cá nhân được điều chỉnh bởi Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 (hiệu lực 01/01/2026) và Nghị định 356/2025/NĐ-CP. Tên, email, số điện thoại và bản ghi của người dùng đều là dữ liệu cá nhân.
-
-Cách tool xử lý dữ liệu tuỳ tool và gói sử dụng. Với gói cá nhân, có công cụ dùng hội thoại để cải thiện model cho tới khi bạn tắt; gói business, enterprise và API thường không dùng dữ liệu khách hàng để train theo mặc định. Điều khoản đổi thường xuyên, nên bạn đọc trang data controls của tool đang dùng và không mặc định dữ liệu là private.
-
-### 7.2 Three classes of material
-
-| Nhóm | Ví dụ | Quy tắc |
-|---|---|---|
-| **Safe**: thông tin công khai, suy nghĩ riêng, project hư cấu | Trang phí giao công khai của competitor; project mẫu của chương trình | Dùng được với bất kỳ tool nào đã chấp nhận |
-| **Ask first**: nội bộ nhưng không nhạy cảm | Ghi chú quy trình nội bộ; tóm tắt research chưa công bố, không có tên người | Chỉ dùng trong tool mà bạn đã chọn dùng cho việc đó |
-| **Never in a public tool**: dữ liệu cá nhân, kế hoạch chưa phát hành, tài chính, tài liệu NDA | Transcript phỏng vấn có tên; danh sách khách hàng; spec chưa phát hành | Không dán. Dữ liệu cá nhân phải bỏ hết chi tiết nhận ra người rồi mới dùng; tài liệu confidential xoá tên rồi vẫn để ngoài |
-
-### 7.3 Four habits before pasting
-
-1. **Kiểm tra chính sách.** Chưa có thì hỏi; còn phân vân thì không dán. Hỏi security hoặc IT: dữ liệu lưu ở đâu, lưu bao lâu, có dùng để train model không, và công ty có công cụ AI được duyệt nào. Chưa có thì bạn làm trên project mẫu của chương trình.
-2. **Phân loại tài liệu** theo ba nhóm trên.
-3. **Xoá thông tin định danh trước**, bằng find and replace trên máy cục bộ chứ không nhờ AI làm, vì khi đó dữ liệu đã được gửi đi. Thay tên bằng P1, P2 chưa phải là ẩn danh, vì vai trò, tuổi, nơi ở hay thời điểm vẫn đủ để nhận ra một người; bạn bỏ các chi tiết đó hoặc nói chung hơn, ví dụ "một PM ở thành phố lớn".
-4. **Giữ file confidential ngoài folder của tool**, vì AI coding tool hoặc agent đọc toàn bộ project folder; `AGENTS.md` chỉ là quy tắc, không phải rào chắn kỹ thuật. Cùng nguyên tắc với **connector**: trước khi kết nối, xác định nó đọc và sửa được những gì, và để quyền chỉ đọc khi được.
-
-Nhiều công ty không cho công cụ AI, agent hay skill tự cập nhật, vì phần được load có thể đổi sau khi đã được duyệt. Nếu vậy, bạn cập nhật bằng tay: đọc phần thay đổi, thử trên project mẫu, rồi mới dùng cho việc thật. Hỏi IT: công cụ dùng bản ổn định hay mới nhất, có khoá phiên bản không, skill hay connector lấy từ đâu.
-
-Quyền dùng output của AI cho công việc với client tuỳ công ty và quốc gia; nên ghi những chỗ đã dùng AI vào log của project. Output của mục này là ba dòng bằng lời của bạn: được dán gì, sẽ không dán gì, dùng tool nào cho việc gì.
-
-
-### 7.4 Real user data
-
-Phần này tóm tắt Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15; không phải tư vấn pháp lý, nên bạn hỏi legal trước khi áp dụng.
-
-- **Xin phép theo từng mục đích.** Người tham gia cần đồng ý rõ ràng cho từng mục đích; im lặng không tính là đồng ý. Form phỏng vấn nên ghi bạn dùng AI để làm gì.
-- **Chuyển dữ liệu ra nước ngoài.** Dùng nền tảng đặt ngoài Việt Nam để xử lý dữ liệu cá nhân thu tại Việt Nam được tính là chuyển dữ liệu xuyên biên giới (Điều 20); tổ chức phải lập hồ sơ đánh giá tác động trong 60 ngày kể từ lần chuyển đầu tiên, trừ một số ngoại lệ.
-- **Khử nhận dạng.** Dữ liệu đã khử nhận dạng không còn là dữ liệu cá nhân, nhưng khi đó không thể xác định ai nữa. Thay tên bằng P1, P2 chưa đạt mức này.
-
-Với một số công cụ, bấm like hoặc dislike có thể gửi cả cuộc hội thoại đi để cải thiện model, kể cả khi bạn đã tắt tuỳ chọn train.
-
----
-
-## 8. Agents and an AI team
+## 7. Agents and an AI team
 
 Agent dùng ba thứ đã học ở các mục trước: file và folder, rules, và skill cùng connector. Ở nửa sau buổi 2, cả lớp brainstorm agent cho từng milestone và skill cho mỗi agent, rồi mỗi bạn dựng một agent cùng các skill của nó và push lên repo của mình ([bài practice](design-process-with-ai-practice.md)).
 

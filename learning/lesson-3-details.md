@@ -1,6 +1,6 @@
 # Lesson 3: chi tiết đã dời khỏi lesson
 
-File làm việc riêng, không lên site. Các phần dưới đây được dời nguyên văn từ `lessons/03-research-you-can-trust/materials/research-you-can-trust-lesson.md` ngày 2026-10-30 để lesson gọn hơn: kịch bản ice breaker, Activity và chuỗi việc ở nhà của mục 7. Lesson vẫn giữ bản tóm tắt cùng số mục. Bản lesson đầy đủ trước khi rút gọn nằm ở `materials/_archive/research-you-can-trust-lesson-pre-condense-2026-10-30.md`.
+File làm việc riêng, không lên site. Các phần dưới đây được dời nguyên văn từ `lessons/03-research-you-can-trust/materials/research-you-can-trust-lesson.md` ngày 2026-10-30 để lesson gọn hơn: kịch bản ice breaker, Activity và chuỗi việc ở nhà của mục 7. Lesson vẫn giữ bản tóm tắt cùng số mục. Bản lesson đầy đủ trước khi rút gọn (`lessons/03-research-you-can-trust/_archive/research-you-can-trust-lesson-pre-condense-2026-10-30.md`): bản cũ ở git, tag `pre-cleanup-2026-12-08`.
 
 ---
 

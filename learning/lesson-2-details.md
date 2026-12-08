@@ -1,6 +1,6 @@
 # Lesson 2: chi tiết đã dời khỏi lesson
 
-File làm việc riêng, không lên site. Các phần dưới đây được dời nguyên văn từ `lessons/02-discover-the-problem/materials/discover-the-problem-lesson.md` ngày 2026-10-30 để lesson gọn hơn: kịch bản ice breaker, Activity và chuỗi việc ở nhà của mục 7. Lesson vẫn giữ bản tóm tắt cùng số mục. Bản lesson đầy đủ trước khi rút gọn nằm ở `materials/_archive/discover-the-problem-lesson-pre-condense-2026-10-30.md`.
+File làm việc riêng, không lên site. Các phần dưới đây được dời nguyên văn từ `lessons/02-discover-the-problem/materials/discover-the-problem-lesson.md` ngày 2026-10-30 để lesson gọn hơn: kịch bản ice breaker, Activity và chuỗi việc ở nhà của mục 7. Lesson vẫn giữ bản tóm tắt cùng số mục. Bản lesson đầy đủ trước khi rút gọn (`lessons/02-discover-the-problem/_archive/discover-the-problem-lesson-pre-condense-2026-10-30.md`): bản cũ ở git, tag `pre-cleanup-2026-12-08`.
 
 ---
 
@@ -24,7 +24,7 @@ Ba quy tắc áp dụng cho mọi lesson của chương trình: (1) đoán trư�
 
 **Ice breaker** (5 phút, cả lớp, không có output). Mỗi người nói tên và một câu: brief gần nhất họ nhận nêu vấn đề cần giải hay chỉ nêu giải pháp cần làm. Người hướng dẫn ghi nhanh vào hai cột "vấn đề" và "giải pháp" và quay lại bảng này ở phần Discover.
 
-**Activity: viết insight, phản biện chéo** đã bỏ khỏi Lesson 2 ngày 2026-11-10 (synthesis học ở Lesson 3). Nguyên văn lưu ở `lessons/03-research-you-can-trust/notes/synthesis-from-lesson-2-holding.md`.
+**Activity: viết insight, phản biện chéo** đã bỏ khỏi Lesson 2 ngày 2026-11-10 (synthesis học ở Lesson 3). Nguyên văn lưu ở `learning/reference/synthesis-from-lesson-2-holding.md`.
 
 ### 7.4 Practice at home and in-class session
 
