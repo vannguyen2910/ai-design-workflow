@@ -1,0 +1,15 @@
+<!DOCTYPE html><meta charset="utf-8"><body style="margin:0;font-family:sans-serif;background:#fff"><div id="r"></div>
+<script src="https://cdn.jsdelivr.net/npm/react@18/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/antd@6/dist/antd.min.js"></script>
+<script>
+const h=React.createElement,{ConfigProvider,Button,Input,Card,Switch,Tag,Segmented}=antd;
+const card=(label,theme)=>h('div',{style:{width:420}},h('p',{style:{font:'600 20px sans-serif'}},label),
+ h(ConfigProvider,{theme:{token:theme}},h(Card,{title:'Seed box'},
+  h(Segmented,{block:true,options:['Small','Medium','Large']}),h('div',{style:{height:14}}),
+  h(Input,{placeholder:'Delivery address'}),h('div',{style:{height:14}}),
+  h('div',{style:{display:'flex',justifyContent:'space-between'}},'Gift wrap',h(Switch,{defaultChecked:true})),h('div',{style:{height:14}}),
+  h(Button,{type:'primary',block:true},'Add to cart'),h('div',{style:{height:10}}),h(Button,{block:true},'Save for later'))));
+ReactDOM.createRoot(document.getElementById('r')).render(h('div',{style:{display:'flex',gap:40,padding:20}},card('Ant default',{}),card('After changing tokens',{colorPrimary:'#2f6b3a',borderRadius:20,fontSize:16,controlHeight:40})));
+</script>
