@@ -635,7 +635,7 @@ last_synced: 2026-12-08
 - Kicker: Real project · Urban Farm
 - Title: A real project folder
 - On-slide:
-  - One folder per job: rules, design system, templates, patterns (4 bullet)
+  - One folder per job: rules, design system, templates, patterns (4 ô)
 - Ví dụ: Urban Farm, dự án thật.
 - Speaker notes:
 
@@ -648,7 +648,7 @@ last_synced: 2026-12-08
   - KNOWN-GAPS.md ghi những gì chưa làm, để người xem không tưởng prototype đã đủ.
 
   > Câu hỏi cho lớp: Folder prototype của bạn đang có chỗ nào để ghi rules?
-- 🎨 Visual hint: Cây thư mục thật (rút gọn) bên phải, một câu bên trái.
+- 🎨 Visual hint: Cây thư mục thật (rút gọn) bên phải, bốn ô folder line-art bên trái.
 ---
 
 ### 28 · MILESTONE · Keep or drop?
@@ -686,7 +686,7 @@ last_synced: 2026-12-08
   - Tách nhỏ như vậy thì AI chỉ đọc file cần cho việc đang làm.
 
   > Câu hỏi cho lớp: Rule nào của bạn kiểm tra được bằng một bước cụ thể?
-- 🎨 Visual hint: Hai ảnh file: AGENTS.md và rules/tokens.md.
+- 🎨 Visual hint: Hai khung file chữ mono cùng cỡ: AGENTS.md và rules/tokens.md.
 ---
 
 ### 30 · NUMBERED · Which rules to set up
@@ -724,8 +724,8 @@ last_synced: 2026-12-08
 - On-slide:
   - Rules borrowed from others aren't yours yet
   - rules.md
-  - Use the primary colour for the screen's main button
-  - Use the primary colour for every primary button
+  - Show an error when something goes wrong
+  - Show each error under its field, and say how to fix it
 - Ví dụ: Không cần.
 - Speaker notes:
 
@@ -743,7 +743,35 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Có diagram SVG line-art. Nền tím, chữ trắng.
 ---
 
-### 32 · DIAGRAM · Turn patterns into design laws
+### 32 · DIAGRAM · What is a design pattern?
+- Kicker: Pattern
+- Title: What is a *design pattern*?
+- On-slide:
+  - A way to solve a problem that keeps coming back
+  - Search: How do I find one thing?
+  - Choose a time: How do I pick one slot?
+  - Empty state: Nothing here. What now?
+  - A component is one piece. A pattern is how pieces work together.
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Trước khi viết pattern thành luật, chúng ta thống nhất pattern là gì: cách giải một vấn đề cứ lặp lại.
+
+  1. Search: người dùng cần tìm một thứ. Pattern gồm ô tìm, danh sách kết quả và lúc không có kết quả.
+
+  2. Choose a time: chọn một khung giờ trong nhiều khung.
+
+  3. Empty state: chưa có gì để hiện thì nói cho người dùng bước tiếp theo.
+
+  4. Component là một mảnh, ví dụ một nút. Pattern là cách các mảnh làm việc cùng nhau.
+
+  - Pattern ở đây khác với tên Design Pattern của ba layer ở đầu buổi: đây là cách một tương tác diễn ra.
+
+  > Câu hỏi cho lớp: Trong app của bạn, vấn đề nào lặp lại ở nhiều màn?
+- 🎨 Visual hint: Ba card line-art màn hình, bốn click.
+---
+
+### 33 · DIAGRAM · Turn patterns into design laws
 - Kicker: Use case
 - Title: Turn patterns into *design laws*
 - On-slide:
@@ -786,7 +814,7 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: TYPOGRAPHIC. Tiêu đề, câu mô tả và một thẻ bốn dòng: When, Use, Because, Not for.
 ---
 
-### 33 · DIAGRAM · A real pattern file
+### 34 · DIAGRAM · A real pattern file
 - Kicker: Real project · Urban Farm
 - Title: A real pattern file
 - On-slide:
@@ -806,7 +834,7 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Ảnh bốn dòng đầu của patterns/delivery-choice.md.
 ---
 
-### 34 · NUMBERED · Which skills to build
+### 35 · NUMBERED · Which skills to build
 - Kicker: Skills
 - Title: Which skills to build
 - On-slide:
@@ -834,26 +862,6 @@ last_synced: 2026-12-08
 
   > Câu hỏi cho lớp: Việc nào bạn đã dặn AI lại từ đầu hơn hai lần?
 - 🎨 Visual hint: Trái: bốn card skill có line-art; phải: các bước của Build a screen; dưới: một câu phân biệt.
----
-
-### 35 · DIAGRAM · A skill set for one prototype
-- Kicker: Example
-- Title: A skill set for *one prototype*
-- On-slide:
-  - Design system: ds-audit, ds-extract-tokens, ds-wrap-component, ds-docs-page
-  - Prototype: prototype-setup, prototype-screen, prototype-verify, prototype-test-prep
-- Speaker notes:
-
-  - Đây là một ví dụ về bộ skill cho một prototype. Bạn không cần viết đủ tám cái ngay từ đầu.
-
-  1. Nhóm ds- lo design system: kiểm kê, lấy token, thêm component, làm trang tài liệu.
-
-  2. Nhóm prototype- lo việc làm prototype: dựng folder, thêm màn hình, kiểm tra, chuẩn bị usability test.
-
-  - Mới làm thì bắt đầu với prototype-screen và prototype-verify, tương ứng Build a screen và Review the prototype ở slide trước.
-
-  > Câu hỏi cho lớp: Trong tám skill này, việc nào bạn đang làm tay nhiều nhất?
-- 🎨 Visual hint: Hai ảnh bảng đặt cạnh nhau (assets/skills-ds.png, assets/skills-proto.png), hiện theo hai click.
 ---
 
 ### 36 · SECTION DIVIDER · Build and check
