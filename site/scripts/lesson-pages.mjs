@@ -5,7 +5,7 @@ export const esc = (s = '') => s.replace(/[&<>{}]/g, (c) => ({ '&': '&amp;', '<'
 const attr = (s) => esc(s).replace(/"/g, '&quot;');
 const isWeb = (url) => /^https?:\/\//.test(url);
 
-// sync.mjs skips these: they are built from the lesson files and never go to Drive
+// built from the lesson files, never edited by hand
 export const GENERATED = ['-overview.mdx', '-slides.mdx'];
 export const isGenerated = (name) => GENERATED.some((end) => name.endsWith(end));
 

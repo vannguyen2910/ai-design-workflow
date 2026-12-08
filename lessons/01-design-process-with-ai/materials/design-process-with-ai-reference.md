@@ -82,5 +82,5 @@ lesson: design-process-with-ai
 
 ## Examples
 
-- [Outcome Examples](../../../learning/examples/outcome-examples/README.md)
+- [Outcome Examples](../../../docs/research/examples/outcome-examples/README.md)
 - [Method Cards: tổng quan](../../../assets/method-cards/README.md)

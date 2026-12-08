@@ -2279,7 +2279,7 @@ last_synced: 2026-12-03
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Năm đoạn trích hư cấu của app giao đồ ăn, trong một file phát cho học viên (`assets/five-excerpts.md`)
-  - Đáp án nằm ở `learning/reference/five-excerpts-answer-key.md` (riêng tư); không chiếu và không chép sang file khác
+  - Đáp án nằm ở `docs/research/reference/five-excerpts-answer-key.md` (riêng tư); không chiếu và không chép sang file khác
   - Đoạn D là cái bẫy; nếu không ai bị AI đánh lừa, hỏi: "Một người ngoài có đoán ra người này là ai không?"
   - Debrief ngắn ở bước 4: AI giúp phân loại nhanh, nhưng quyết định nhóm cuối cùng là của bạn
 - 🎨 Visual hint: TYPOGRAPHIC. Practice layout, năm dòng có chữ cái lớn bên trái; ba ô trống "safe", "ask first", "never" ở cột bên phải để chiếu đáp án sau.

@@ -11,7 +11,7 @@ Chương trình 12 buổi trong 6 tuần dành cho designer mid và senior. Mỗ
 
 ## Bắt đầu nhanh
 
-1. Đọc [`learning/plan.md`](learning/plan.md): nguồn chuẩn cho cấu trúc, lịch và quyết định chính.
+1. Đọc [`docs/research/plan.md`](docs/research/plan.md): nguồn chuẩn cho cấu trúc, lịch và quyết định chính.
 2. Đọc [`CLAUDE.md`](CLAUDE.md): quy tắc viết tiếng Việt, đồng bộ file và Git.
 3. Mở lesson cần làm trong bảng bên dưới. Mỗi lesson có sẵn lesson, slide outline, practice và deck.
 
@@ -28,19 +28,18 @@ Mỗi buổi theory là một lesson. Buổi practice đi liền sau mỗi lesso
 | 5 | [`ai-prototyping`](lessons/05-ai-prototyping/materials/ai-prototyping-lesson.md) | Design system, pattern, template, rules file, prototype sẵn sàng test | [Slides](https://claude.ai/artifact/XeNWGZiasHHRgF1Sai5bak) | [Slides](https://claude.ai/artifact/WXz6yTMvjSHV3pT8jx3WLW) | 🚧 Đang soạn |
 | 6 | [`test-with-real-users`](lessons/06-test-with-real-users/materials/test-with-real-users-lesson.md) | UX audit với tiêu chí markdown, accessibility, test plan, SUS, audit report, ticket cho dev, hub | [Slides](https://claude.ai/artifact/XnVV5JPT8DdVUhCyCKop2v) | [Slides](https://claude.ai/artifact/JP7ZHchipQZvPpbCJ5ASdz) | 🚧 Đang soạn |
 
-Tuần 6 còn một buổi test trong một ngày và buổi 12 reflection và wrap-up, đều không có lesson riêng. Chi tiết từng lesson nằm trong [`learning/lesson-details.md`](learning/lesson-details.md) (còn lesson 4 đến 11 cũ, chưa gộp theo bảng trên).
+Tuần 6 còn một buổi test trong một ngày và buổi 12 reflection và wrap-up, đều không có lesson riêng. Chi tiết từng lesson nằm trong [`docs/research/lesson-details.md`](docs/research/lesson-details.md) (còn lesson 4 đến 11 cũ, chưa gộp theo bảng trên).
 
 ## Layout
 
 ```
 README.md  CLAUDE.md
 course/          phần chung của khoá: introduction, preparation, project/, landing/ (trang đăng ký), classes/ (từng đợt học)
-learning/        kế hoạch, research, method, brief từng lesson, voice sample, workflow-design-log; examples/ (ví dụ làm sẵn), reference/ (desk research, report), tooling/ (có hub_quote_check)
 lessons/         các lesson (xem bên dưới)
 assets/          starter-files, method-cards, templates, diagrams, ảnh, tài liệu tham khảo dùng từ hai lesson trở lên
 site/            website Astro dựng từ nội dung lesson
-docs/            plan và spec (docs/superpowers/plans/, specs/)
-scripts/         script của repo (check-layout.sh)
+docs/            research/: kế hoạch, research, method, brief từng lesson, voice sample, workflow-design-log; examples/ (ví dụ làm sẵn), reference/ (desk research, report), tooling/ (có hub_quote_check)
+                 superpowers/: plan và spec (plans/, specs/)
 .claude/         settings của project (plugin teaching và vietnamese-writing từ repo skills)
 
 lessons/<NN>-<slug>/
@@ -60,10 +59,10 @@ Quy ước:
 
 Project mẫu của khoá là **Delivery App** (app giao đồ ăn, hư cấu), nằm ở [`assets/starter-files/course-case/`](assets/starter-files/course-case/README.md): brief, transcript, evidence note, insight, persona, journey map và các instruction kiểm tra. Bộ này là dữ liệu hư cấu, không đại diện cho dữ liệu thật.
 
-Các phép kiểm tra bằng chương trình có script tham chiếu và test trong `learning/tooling/hub_quote_check/`:
+Các phép kiểm tra bằng chương trình có script tham chiếu và test trong `docs/research/tooling/hub_quote_check/`:
 
 ```bash
-cd learning/tooling/hub_quote_check && python3 -m unittest discover
+cd docs/research/tooling/hub_quote_check && python3 -m unittest discover
 ```
 
 Các script này chỉ để chứng minh instruction đủ chính xác cho một công cụ AI coding làm theo, không dùng trong lớp.
