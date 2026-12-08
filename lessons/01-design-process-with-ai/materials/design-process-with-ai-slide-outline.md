@@ -18,7 +18,7 @@ last_synced: 2026-12-03
 | Stage | Foundation |
 | Prior session | Không có (mở đầu series) |
 | Next session | Buổi 2 của Lesson 1: Build Your First Agent (`design-process-with-ai-session-2-slide-outline.md`) |
-| Timing note | Outline sắp xếp lại 2026-11-21 theo thứ tự phụ thuộc: file/folder/rules, skills/connector, agent, hub, GitHub, Data Safety. Luồng chính có 60 slide; deck thật trên Slides đã sắp xếp lại theo thứ tự này, phần ảnh GitHub Pages dùng ảnh từ thư mục assets của Lesson 5. Ngày 2026-11-25, mục UI/UX (số liệu, hướng nghề, hướng tiếp cận brief, “trông đã xong”) chuyển sang intro (`program-intro-slide-outline.md`), còn Context and grounding và Hallucination đứng đầu mục 1 (File, folder và rules). Ngày 2026-12-02, slide Hallucination chuyển sang Lesson 0 (sau slide `context-2`); bản ở Lesson 1 ẩn trong Appendix; thời lượng giảm tương ứng, chưa ước lại |
+| Timing note | Outline sắp xếp lại 2026-11-21 theo thứ tự phụ thuộc: file/folder/rules, skills/connector, agent, hub, GitHub. Data Safety tách thành bài riêng (2026-12-07). Luồng chính có 60 slide; deck thật trên Slides đã sắp xếp lại theo thứ tự này, phần ảnh GitHub Pages dùng ảnh từ thư mục assets của Lesson 5. Ngày 2026-11-25, mục UI/UX (số liệu, hướng nghề, hướng tiếp cận brief, “trông đã xong”) chuyển sang intro (`program-intro-slide-outline.md`), còn Context and grounding và Hallucination đứng đầu mục 1 (File, folder và rules). Ngày 2026-12-02, slide Hallucination chuyển sang Lesson 0 (sau slide `context-2`); bản ở Lesson 1 ẩn trong Appendix; thời lượng giảm tương ứng, chưa ước lại |
 | Running example | App giao đồ ăn (project mẫu hư cấu cho phần demo); học viên áp dụng các bước vào một project cụ thể |
 
 ---
@@ -57,14 +57,12 @@ last_synced: 2026-12-03
   - One shared brain (Knowledge Hub)
   - 04
   - GitHub for product people
-  - 05
-  - Data Safety
-- Ví dụ: Không cần. Slide nêu năm phần của buổi học.
+- Ví dụ: Không cần. Slide nêu bốn phần của buổi học.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Năm phần của buổi học: file và folder, skill và connector, hub, GitHub, Data Safety. Agent để sang buổi Chủ nhật
+  - Bốn phần của buổi học: file và folder, skill và connector, hub, GitHub. Agent để sang buổi Chủ nhật
   - Hỏi đáp để cuối buổi; câu hỏi cứ ghi vào chat
-- 🎨 Visual hint: Agenda hai cột: trái là title hai dòng, phải là năm hàng đánh số 01 đến 05 có đường kẻ ngăn.
+- 🎨 Visual hint: Agenda hai cột: trái là title hai dòng, phải là bốn hàng đánh số 01 đến 04 có đường kẻ ngăn.
 
 ---
 
@@ -312,7 +310,7 @@ last_synced: 2026-12-03
     - AGENTS.md: luật cho AI trong project folder (slide này và slide kế)
     - Ba quy tắc của hub: không sửa file nguồn gốc, mỗi note có ID, quote nguyên văn. Nằm trong AGENTS.md, nói ở phần One shared brain
     - Quy tắc cho ID chung giữa các hub, nói ở phần One shared brain
-    - Data rules: luật cho chính chúng ta về việc được dán gì vào AI, nói ở phần Data Safety và viết khi dựng project folder ở nhà
+    - Data rules: luật cho chính chúng ta về việc được dán gì vào AI, nói ở bài Data Safety và viết khi dựng project folder ở nhà
   - Prompt, rules file và skill hay bị lẫn với nhau. Slide so sánh nằm ở phần Skills, sau khi chúng ta đã biết rules là gì.
   - Câu hỏi cho lớp: Có điều gì chúng ta đã dặn AI nhiều lần mà phiên sau nó vẫn quên?
 - 🎨 Visual hint: SCHEMATIC. Template Method: ba cột What, Why, When dưới title, nhãn tím đậm; icon line-art tờ nội quy có dấu tick ở góc phải trên.
@@ -363,6 +361,42 @@ last_synced: 2026-12-03
   - - Rules là file ngắn ghi những điều AI không tự suy ra được
   - Câu hỏi cho lớp: Có chỗ nào trong bốn ý này bạn muốn xem lại trước khi sang skill và connector?
 - 🎨 Visual hint: Trái: ba card có hình line-art nối bằng mũi tên xuống, hiện theo click; phải: khung ví dụ AGENTS.md hoặc CLAUDE.md với ba rule.
+
+### EXAMPLE · A rules folder
+
+- Kicker: Scaling up
+- Title: When one file isn't enough
+- On-slide:
+  - AGENTS.md: short, shared rules and where to look
+  - rules/research.md: every insight cites its source
+  - rules/content.md: tone, terms, banned claims
+  - rules/privacy.md: what never goes into AI
+  - One topic per file · Load only what the task needs · Each file has an owner who reviews it
+- Speaker notes:
+  - Luật nhiều lên thì một file khó rà, nên một số team tách theo chủ đề thành một folder rules.
+  - AGENTS.md vẫn ngắn: luật chung, và chỗ tìm các file còn lại.
+  - Tên folder và cách khai báo tuỳ công cụ, nên bạn check xem công cụ của mình đọc ở đâu.
+  - Có công cụ cho ghi file nào chỉ áp dụng cho folder nào, để AI chỉ đọc phần cần.
+  - Tách file giúp gọn, chưa làm AI dừng lại. Chuyện đó ở slide sau.
+
+### CARDS · Guide, gate, review
+
+- Kicker: Guide, gate, review
+- Title: Rules guide. Gates stop.
+- On-slide:
+  - Guide · Rules files: AI reads them and may still miss one
+  - Gate · Permissions and hooks: The tool blocks or asks you before AI acts
+  - Review · A person signs off: Nothing ships until someone has checked it
+- Speaker notes:
+  - Câu hỏi để chọn tầng: nếu AI làm sai, bạn sửa lại được không?
+  - 1. Guide
+  - Rules là lời dặn. AI đọc, nhưng vẫn có thể bỏ sót.
+  - 2. Gate
+  - Permission và hook do chương trình thực thi: chặn, hoặc hỏi bạn trước khi AI làm. Không phải công cụ nào cũng có, nên bạn thử bằng dữ liệu giả.
+  - 3. Review
+  - Người duyệt xem kết quả trước khi dùng, ví dụ PM duyệt PRD trước khi chia sẻ.
+  - Việc khó sửa, như gửi tin cho khách hay đụng dữ liệu cá nhân, thì thêm gate hoặc người duyệt.
+  - Câu hỏi cho lớp: Ở chỗ bạn làm, việc nào AI phải dừng lại chờ người duyệt?
 
 ## 2. Skills và connector
 
@@ -685,7 +719,7 @@ last_synced: 2026-12-03
   - Why
   - One shared standard instead of a custom integration per tool
   - AI works on real data, no copy and paste
-  - Grant only what’s needed and keep sensitive data out (see Data Safety)
+  - Grant only what’s needed and keep sensitive data out
   - Use cases
   - Read Figma files directly
   - Read Drive, Notion and Confluence docs
@@ -706,7 +740,7 @@ last_synced: 2026-12-03
     - Chúng ta đăng nhập và cấp quyền một lần, sau đó AI dùng lại
   - Có hai loại việc: đọc và ghi. Đọc là xem file Figma, tài liệu Drive hay Notion, ticket Jira hoặc Linear, hay truy vấn dữ liệu analytics. Ghi là đăng lên Slack hoặc tạo ticket. Việc ghi tác động ra bên ngoài nên cần cẩn thận hơn.
   - Ví dụ trong Delivery App: thay vì chụp từng màn Figma rồi dán, chúng ta nối Figma để AI đọc thẳng file. Ghi chú research nằm ở Notion thì nối Notion để AI đọc cùng lúc, rồi đối chiếu với nhau.
-  - Quyền truy cập: chỉ nối phần cần thiết, không nối dữ liệu nhạy cảm. Với việc ghi, nên để AI hỏi lại chúng ta trước khi làm. Phần này mình nói kỹ ở slide Data Safety phía sau.
+  - Quyền truy cập: chỉ nối phần cần thiết, không nối dữ liệu nhạy cảm. Với việc ghi, nên để AI hỏi lại chúng ta trước khi làm. Phần này chúng ta nói kỹ ở bài Data Safety.
   - Một lưu ý: connector cho AI nhìn thấy nhiều hơn, nhưng không đảm bảo AI hiểu đúng.
   - Chúng ta vẫn kiểm tra kết quả với nguồn.
   - Câu hỏi cho lớp: Công cụ nào chúng ta đang copy và dán sang AI nhiều nhất, và nếu nối connector thì chúng ta muốn AI chỉ đọc hay được ghi?
@@ -1046,7 +1080,7 @@ last_synced: 2026-12-03
     - Ready for reporting: trình bày dựa trên bằng chứng
   - Risk is contained: hub private by default, và ai chia sẻ thì chịu trách nhiệm.
   - Hub không làm thiết kế nhanh hơn. Nó làm cho thiết kế có AI đủ đáng tin để một tổ chức dám dựa vào.
-  - Hub là một folder, và folder cần một nơi để tồn tại, lưu lịch sử và chia sẻ. Đó là phần bốn, GitHub; sau đó là Data Safety để biết tài liệu nào được phép đưa vào.
+  - Hub là một folder, và folder cần một nơi để tồn tại, lưu lịch sử và chia sẻ. Đó là phần bốn, GitHub.
 - 🎨 Visual hint: Lưới năm card giá trị (Kiểm chứng được, Phát hiện chỗ yếu sớm, Giữ tri thức, Dùng để báo cáo, Kiểm soát rủi ro) kèm một sơ đồ decision nhỏ; câu chốt ở đáy.
 
 ---
@@ -1303,118 +1337,7 @@ last_synced: 2026-12-03
 
 ---
 
-## 5. Data Safety, hỏi đáp và kết
-
----
-
-### SECTION DIVIDER · Data Safety
-- Num: 05
-- Title: Data Safety
-- Sub: Classify documents before they go into AI
-- Ví dụ: Không cần. Slide chuyển phần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Phần mới này nói về việc trước khi dán tài liệu vào agent: classify documents before they go into AI, và tập thói quen kiểm tra.
-- 🎨 Visual hint: Nền vàng, số phần rất lớn ở góc trên trái, title ở giữa, dòng mono nhỏ bên dưới.
-
----
-
-### NUMBERED · Three kinds of material
-- Kicker: Definition
-- Title: Data *Safety*
-- On-slide:
-  - WHAT
-  - Participant names and identifying details
-  - Interview quotes and transcripts
-  - Confidential files and customer data
-  - WHY
-  - Data may be stored or used for training, and is hard to take back
-  - It may break company data rules
-  - It may breach Vietnam’s Personal Data Protection Law
-  - WHEN
-  - Before pasting anything into an AI tool, check your company’s AI policy
-  - Swap names for codes and strip identifying details before AI sees a quote
-  - Before connecting a connector, check what it can read and change
-- Ví dụ: Transcript phỏng vấn là loại dễ dán vào AI nhất: thay tên bằng P1, P2, bỏ công ty, số điện thoại và email trước khi AI nhìn thấy.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Data safety là câu hỏi chúng ta phải trả lời trước khi đưa bất kỳ thứ gì cho AI: dữ liệu này có được phép rời khỏi máy của mình không.
-  - Dữ liệu cần cẩn thận gồm ba nhóm: participant names and identifying details, interview quotes and transcripts, và confidential files and customer data.
-  - Với người làm product, transcript phỏng vấn là loại dễ dán vào AI nhất vì nó rất hữu ích để tổng hợp.
-  - Vì sao phải cẩn thận: dữ liệu đã dán vào có thể bị lưu hoặc dùng để train, và gần như không thu hồi được. Nó cũng có thể vi phạm quy định dữ liệu của công ty và Luật Bảo vệ dữ liệu cá nhân, có hiệu lực từ 01/01/2026.
-  - Ba thời điểm cần dừng lại:
-    - Before pasting anything into an AI tool: kiểm tra chính sách AI của công ty và phân loại tài liệu. Chưa có chính sách thì hỏi; còn phân vân thì đừng dán
-    - Before AI sees a quote: thay tên bằng P1, P2, bỏ công ty, số điện thoại và email. Làm bằng find and replace trên máy chúng ta, không nhờ AI làm, vì như vậy dữ liệu đã bị gửi đi
-    - Before connecting a connector: connector cho AI vào app được nối, như Drive, Figma hay Notion. Chúng ta xem nó đọc và sửa được gì, chỉ nối phần cần thiết và để quyền chỉ đọc khi được. Nội dung AI đọc từ đó có thể chứa lệnh cài cắm.
-  - Thay tên bằng P1, P2 chưa phải là ẩn danh: chúng ta vẫn giữ một bảng ghi P1 là ai, nên đó vẫn là dữ liệu cá nhân, và bảng này phải để ngoài vùng AI đọc. Vai trò, tuổi, nơi ở hay thời điểm cũng đủ để nhận ra một người. Ví dụ "giám đốc sản phẩm ở Cần Thơ vừa chuyển nghề" không có tên nhưng người trong ngành vẫn đoán ra được, nên chúng ta bỏ chi tiết đó hoặc nói chung hơn, như "một PM ở thành phố lớn".
-  - Dữ liệu gốc còn tên thật thì để ngoài folder mà AI đọc, vì file rules chỉ là lời dặn chứ không chặn được. File nào không đưa lên repo thì cũng đừng để trong folder agent đọc.
-  - Output AI có được dùng cho công việc với client hay không, và ai sở hữu, tuỳ công ty và quốc gia; ghi trong project log chỗ nào đã dùng AI.
-  - Chúng ta viết data rules của riêng mình ở bài tập về nhà; đến lúc đó đừng dán tài liệu thật vào công cụ AI. Nhắc đọc trang data controls của tool đang dùng; điều khoản đổi thường xuyên.
-- 🎨 Visual hint: Title bên trái, khung icon khiên bên phải; bên dưới ba cột What, Why, When có đường kẻ đậm và gạch đầu dòng tím.
-
----
-
-### FEATURE GRID · Real user data
-- Slide: `user-data`
-- Kicker: Real users
-- Title: Before real data *goes to AI*
-- On-slide:
-  - Ask the participant
-  - Say what you’re using AI for. Silence isn’t consent.
-  - Check with legal before sending data overseas
-  - Overseas tools can trigger legal paperwork.
-  - Careful with the like and dislike buttons
-  - Rating an answer may send the whole chat.
-  - Not legal advice
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Ba việc này dành cho lúc chúng ta làm với dữ liệu của người dùng thật, không phải dữ liệu giả.
-  - Ask the participant: nói rõ với người tham gia chúng ta dùng AI để làm gì, ví dụ chép lời hay tổng hợp. Luật Bảo vệ dữ liệu cá nhân yêu cầu đồng ý theo từng mục đích, và im lặng không tính là đồng ý.
-  - Sending data overseas: dùng nền tảng đặt ngoài Việt Nam để xử lý dữ liệu cá nhân thu ở Việt Nam được luật coi là chuyển dữ liệu xuyên biên giới. Tổ chức phải lập hồ sơ đánh giá tác động trong 60 ngày, trừ một số ngoại lệ. Chúng ta không tự quyết chuyện này, hỏi legal trước.
-  - Like and dislike buttons: với một số công cụ, đánh giá một câu trả lời sẽ gửi cả cuộc chat đi để cải thiện model, kể cả khi đã tắt train.
-  - Nội dung ở slide này is not legal advice.
-  - Câu hỏi cho lớp: Form xin phép phỏng vấn của bạn đã nhắc đến AI chưa?
-- 🎨 Visual hint: Ba card trắng ngang hàng, mỗi card một line-art (tờ đồng ý có chữ ký, quả địa cầu qua đường biên, ngón tay cái và khung chat); dòng nhỏ "Không phải tư vấn pháp lý" ở đáy. Mỗi click hiện một card.
-
----
-
-### FEATURE GRID · When the company restricts AI
-- Status: Tuỳ chọn, bỏ nếu trễ giờ.
-- Kicker: Optional
-- Title: When your company *locks things down*
-- On-slide:
-  - 01
-  - Know your company’s level
-  - Banned outright, approved tools only, or role-based access.
-  - 02
-  - Stay curious about security
-  - Where is data stored, for how long, and is it used for training?
-  - 03
-  - Update by hand
-  - Read the changes, try them on a sample project, then use them for real.
-- Ví dụ: Năm 2023, Samsung cấm công cụ AI công cộng sau khi một số kỹ sư dán mã nguồn nội bộ vào chatbot (tin báo chí).
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide trước nói ba nhóm dữ liệu cần cẩn thận và ba lúc cần dừng lại. Slide này trả lời: nếu công ty hạn chế AI, chúng ta làm gì.
-  - Công ty hạn chế AI thường ở một trong ba mức:
-    - Banned outright: công ty cấm công cụ AI công cộng và chưa có công cụ thay thế. Chúng ta học kỹ năng trên project mẫu và soạn đề xuất xin duyệt
-    - Approved tools only: chúng ta chỉ dùng công cụ đó, với loại dữ liệu được phép
-    - Role-based access: AI chỉ đọc những tài liệu mà người hỏi đã được xem
-  - Năm 2023, Samsung cấm công cụ AI công cộng sau khi một số kỹ sư dán mã nguồn nội bộ vào chatbot, rồi nhiều công ty đưa công cụ dành cho doanh nghiệp vào thay thế. Đây là tin báo chí, chính sách hiện tại của họ có thể đã khác.
-  - Chúng ta hỏi security ba câu: dữ liệu lưu ở đâu, lưu bao lâu, và có dùng để train không. Nhiều công ty cũng không cho công cụ, agent hay skill tự cập nhật, vì skill, plugin hay connector có thể đổi nội dung sau khi đã được duyệt. Nếu công ty chúng ta như vậy:
-    - Gọi agent bằng tay khi cần
-    - Cập nhật bằng tay: đọc phần thay đổi, thử trên project mẫu rồi mới dùng cho việc thật
-    - Hỏi IT ba câu: dùng bản ổn định hay mới nhất, có khoá phiên bản không, skill và connector lấy từ đâu
-  - (tuỳ chọn) Slide này có thể bỏ nếu trễ giờ. Chi tiết nằm trong tài liệu đọc thêm "Data safety khi công ty siết bảo mật".
-  - Câu hỏi cho lớp: Công ty chúng ta đang ở mức nào?
-  - Walkthrough cuối phần, chúng ta điểm lại:
-  - - Phân loại tài liệu trước khi đưa cho AI
-  - - Dữ liệu người thật thì hỏi người tham gia trước, và bỏ thông tin định danh
-  - - Công ty siết thì theo đúng mức được cho phép, và cập nhật công cụ bằng tay
-  - Câu hỏi cho lớp: Trước khi sang phần hỏi đáp, bạn còn băn khoăn gì về dữ liệu của project mình?
-- 🎨 Visual hint: Ba card nền trắng viền đen, mỗi card có minh hoạ line-art (ba ô xếp bậc Cấm hẳn, Được duyệt, Phân quyền; ba dòng có dấu hỏi; ba bước Đọc, Thử, Dùng nối bằng mũi tên), số tím, tiêu đề đậm và một câu mô tả.
-
+## 5. Hỏi đáp và kết
 
 ---
 
@@ -1444,14 +1367,11 @@ last_synced: 2026-12-03
 - Title: Next session
 - On-slide:
   - Homework review
-  - Agents
+  - Agents and Data Safety
   - Agent and skill practice
 - Speaker notes:
-  - Rồi đến các câu hỏi đã ghi trong chat suốt buổi; chọn câu được nhiều người quan tâm nhất trước
-  - Câu nào cần số liệu hoặc cần nghĩ thêm: trả lời ngắn và hẹn trả lời bằng văn bản sau buổi
-  - Nếu hỏi đáp kết thúc sớm: để học viên hỏi về hướng đi nghề nghiệp, và ai cần giúp cài công cụ AI thì ở lại làm cùng
-  - Tám phút; sau đó là phần chuẩn bị cho buổi Chủ nhật và lời kết (sáu phút). Nếu còn thời gian thì nhắc lại việc dựng project folder
-  - Câu hỏi cho lớp: Bạn sẽ giải thích lại thuật ngữ nào theo cách khác, hay chạy stage nào với AI theo cách khác?
+  - Buổi tới chúng ta review homework, rồi học về agent và Data Safety, sau đó thực hành agent và skill.
+  - Bạn nhớ dựng project folder trước, vì skill và agent sẽ nằm trong đó.
 
 ---
 
@@ -1462,12 +1382,12 @@ last_synced: 2026-12-03
   - Build the project folder (Homework)
   - Set up your local project folder
   - Add relevant product context
-  - Have AI draft README and AGENTS.md
+  - Set up README and rules files
   - Push to Git and go live (Homework)
   - Create a repository for your project folder
   - Push the folder to it
   - Turn on GitHub Pages and share the link
-- Ví dụ: Thiết lập local project folder, viết data rules, viết product context, để AI soạn README và AGENTS.md; rồi push lên Git và bật trang live.
+- Ví dụ: Thiết lập local project folder, viết data rules, viết product context, dựng README và các file rules (AI soạn nháp); rồi push lên Git và bật trang live.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Trước buổi Chủ nhật, bạn làm hai việc ở nhà: dựng project folder, rồi push lên Git và bật trang live. Buổi đó chúng ta tạo skill và agent ngay trong folder này.
@@ -1574,16 +1494,17 @@ last_synced: 2026-12-03
 
 ### STATEMENT · Closing thought
 - Kicker: Takeaway
-- Title: Go crazy with AI!
+- Title: Set it up once, build on it every day
 - On-slide:
   - Winnie Nguyen
   - Nguyenphuctuongvan@gmail.com
 - Ví dụ: Không cần. Slide kết.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
+  - Folder, rules và skill dựng một lần thì các buổi sau dùng lại được
   - Nhắc gửi cây folder và file product để nhận feedback sau khi làm xong bước 2 của bài tập (product-and-users)
   - Mời đặt câu hỏi; ở lại với ai cần giúp về project folder
-- 🎨 Visual hint: Nền tím đặc, chữ trắng: kicker, title lớn "Go crazy with AI!", tên và email người dạy.
+- 🎨 Visual hint: Nền tím đặc, chữ trắng: kicker, title lớn "Set it up once, build on it every day", tên và email người dạy.
 
 ---
 
@@ -2065,7 +1986,7 @@ last_synced: 2026-12-03
   - Nhánh công khai: GitHub Pages miễn phí chỉ chạy với repo Public và công khai mọi file trong repo. Vì vậy tạo một repo mới chỉ chứa bản đã làm sạch, không đổi repo Private đang dùng sang Public. Kiểm tra repo mới không có dữ liệu mật, thông tin cá nhân của người dùng, _raw-private/ hay _personal/.
   - Nhánh không công khai: không bật Pages. Gửi file index.html của project hoặc PDF in từ trình duyệt; hoặc mời một người xem repo ở Settings → Collaborators → Add people.
   - Site GitHub Pages có thể công khai dù repository là private; chỉ gói Enterprise Cloud mới cho publish riêng tư.
-  - Hub mặc định là private. Bản publish chỉ nên chứa dữ liệu đã ẩn danh và được phép chia sẻ. Phần Data Safety ngay sau đây nói cách phân loại tài liệu.
+  - Hub mặc định là private. Bản publish chỉ nên chứa dữ liệu đã ẩn danh và được phép chia sẻ. Cách phân loại tài liệu nằm ở bài Data Safety.
   - Ngoài GitHub Pages còn các cách khác để đưa markdown lên web; có một slide tham khảo ở Appendix.
   - Câu hỏi cho lớp: Trong project của chúng ta, phần nào được công khai và phần nào không?
 - 🎨 Visual hint: TWO CARDS. Hai card: trái nền trắng "Được công khai", phải nền tối "Chưa chắc, hoặc không"; mỗi card hai đến ba dòng; câu cảnh báo Pages ở đáy.

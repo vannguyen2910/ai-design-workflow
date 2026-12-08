@@ -12,16 +12,15 @@ last_synced: 2026-12-03
 
 Ba mươi lăm slide, xếp đúng theo thứ tự trong deck; dòng `Slide:` ghi tên file của từng slide. Chữ trên slide và speaker notes lấy từ deck, nên sửa deck thì sửa file này theo.
 
-Deck chia sáu phần, mỗi phần mở bằng một section page nền vàng:
+Deck chia năm phần, mỗi phần mở bằng một section page nền vàng:
 
 0. Trước khi bắt đầu: mentor, ground rules, logistics
-1. Nghề làm product đang đổi thế nào: số liệu, áp lực, ba hướng đi
-2. Chương trình giải quyết điều gì: hai câu hỏi, Mission và Vision
-3. Góc nhìn hiện tại về AI: năm theme và hallucination
-4. Chi tiết nội dung giáo trình
-5. Cách chúng ta học cùng nhau: công cụ, nhịp học, theo dõi tiến bộ
+1. Chương trình giải quyết điều gì: Mission và Vision
+2. Góc nhìn hiện tại về AI: năm theme
+3. Chi tiết nội dung giáo trình
+4. Cách chúng ta học cùng nhau: công cụ, nhịp học, theo dõi tiến bộ
 
-Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm theo brief hay cùng định hình vấn đề?”, “Dành cho ai” và “Nhìn có vẻ hoàn chỉnh”. Deck hiện 30 slide.
+Deck kết bằng Takeaway. Các slide đứng sau Takeaway đang ẩn: phần phụ lục A “Nghề làm product đang đổi thế nào” (số liệu, áp lực, ba hướng đi), Hallucination, và các slide dự phòng. Deck hiện 26 slide.
 
 **Cần Winnie xác nhận:** Mission và Vision là bản nháp, soạn từ `introduction.md` vì repo chưa có câu chốt nào.
 
@@ -178,103 +177,13 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
 
 ---
 
-### SECTION DIVIDER · 01 Nghề làm product đang đổi thế nào
-- Slide: `divider-01`
-- Num: 01
-- Title: How product work\n*is changing*
-- Sub: The numbers, the pressure and three paths
-- Speaker notes:
-  - Trước khi nói về khoá học, chúng ta xem product work đang thay đổi ra sao.
-  - Có vài con số, một chỗ pressure cho người mới vào nghề, và ba paths để bạn cân nhắc.
-- 🎨 Visual hint: Section page nền vàng, số Syne lớn ở góc trên trái, tiêu đề hai dòng căn giữa.
-
----
-
-### NUMBERED · What the data says
-- Slide: `findings`
-- Kicker: Findings
-- Title: What the numbers\n*are telling us*
-- On-slide:
-  - 91%
-  - of designers use AI weekly, up from 54% a year earlier
-  - Survey of 900+ designers, 2026
-  - Entry level
-  - roles are scarce, while senior roles are bouncing back faster as AI grows
-  - NN/g, 2026
-  - 1/2
-  - of surveyed designers have shipped AI-generated code to production
-  - Survey of 900+ designers, 2026
-- Ví dụ: Một ngày làm việc bắt đầu bằng một brief: AI dựng màn hình trong vài phút, còn lại là kiểm tra màn hình có giải đúng vấn đề khách tạm dừng hay không.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Số nào chúng ta đọc ở đây cũng kèm nguồn, năm và cỡ mẫu.
-  - 91% là từ khảo sát AI in Design 2026 của Designer Fund và Foundation Capital. Hơn 900 designer trả lời, tự khai báo, không phải mẫu ngẫu nhiên. Vì vậy nói “trong khảo sát”, đừng nói “cả nghề”.
-  - Chuyện entry level roles are scarce là từ State of UX 2026 của Nielsen Norman Group. Đây là phân tích của chuyên gia, không phải khảo sát.
-  - Con số 1/2 đã shipped code do AI tạo cũng nằm trong khảo sát hơn 900 designer kia.
-  - Nếu có người hỏi về số việc làm: BLS dự báo web và digital interface designer +7,0% (2024 đến 2034), và ở bảng 2025 đến 2035 nói AI “may soften” mức tăng. Hai bảng gộp khác nhau nên đừng so trực tiếp (xem mục 1.1 trong bài học).
-  - Còn thị trường Việt Nam thì chưa có nguồn nào ở cấp designer.
-  - Slide này khoảng một phút rưỡi.
-- 🎨 Visual hint: Ba card trắng cùng cấp: con số hoặc nhãn tím lớn cùng cỡ ở trên, một câu tiếp theo, nguồn là dòng mono xám ở đáy với đường kẻ thẳng hàng.
-
----
-
-### COMPARE · Where the pressure is
-- Slide: `pressure`
-- Kicker: Challenges
-- Title: Which work\n*is changing?*
-- On-slide:
-  - AI is quickest at producing screens
-  - From a one-line brief to an onboarding screen: this is where AI moves fastest.
-  - Newcomers feel the most pressure
-  - Entry-level roles are scarcer, so newcomers find it harder to break in than experienced people.
-  - Role boundaries are blurring
-  - Each role’s work overlaps more than it used to.
-  - Sources: NN/g 2026; Stanford, data to June 2026
-- Ví dụ: Dựng màn hình onboarding Delivery App từ một brief một dòng.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide này là suy luận của người soạn, dựa trên hai nguồn.
-  - Ý đầu: AI is quickest at producing screens. Chưa có nguồn nào đo riêng nhóm “designer nhận brief rồi làm screen”, nên đừng nói đây là phát hiện, cũng đừng dùng nó để doạ học viên.
-  - Newcomers feel the most pressure: NN/g 2026 nói entry level khan hiếm, senior phục hồi nhanh hơn. Nghiên cứu của Stanford thấy người 22 đến 25 tuổi ở các nghề chịu tác động mạnh của AI có việc làm thấp hơn khoảng 19% so với mức lẽ ra có nếu theo kịp nhóm cùng tuổi ở nghề ít chịu tác động (dữ liệu đến 06/2026). Người có kinh nghiệm không bị khoảng cách tương tự. Nghiên cứu này không tách riêng designer.
-  - Role boundaries are blurring: việc của các vai trò chồng lên nhau nhiều hơn. Còn chọn đúng vấn đề và kiểm tra những gì AI soạn thì AI chưa làm thay được. Chương trình này dạy đúng phần đó.
-  - Một phút cho slide này.
-- 🎨 Visual hint: Ba card nền trắng viền đen, mỗi card có icon line-art, tiêu đề đậm và một câu; dòng nguồn nhỏ ở dưới cùng.
-
----
-
-### NUMBERED · Three paths
-- Slide: `career-paths`
-- Kicker: Where to next
-- Title: Three paths\n*in design*
-- On-slide:
-  - 01
-  - Strategic designer
-  - Works with Product and Business to define the problem worth solving
-  - 02
-  - Design builder
-  - Uses AI to build working prototypes, then ships them to production
-  - 03
-  - AI product designer
-  - Designs how AI products behave, handle mistakes and earn trust
-- Ví dụ: Delivery App: Strategic designer cùng Product tìm lý do khách đặt đơn đầu rồi không quay lại; Design builder dựng prototype onboarding ba bước; AI product designer thiết kế tính năng gợi ý món.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Ba paths này không loại trừ nhau. Đây là xu hướng, không ai bảo đảm cả. Mỗi hướng nói một câu thôi, tổng khoảng một phút.
-  - Strategic designer, người cùng Product và Business define the problem worth solving: bằng chứng ở mức vừa (NN/g 2026 cộng một nghiên cứu gián tiếp). Chúng ta học phần này ở buổi 3 đến 8.
-  - Design builder, build working prototypes rồi ship to production: một nửa designer được khảo sát đã đưa code do AI tạo lên production. Phần này ở buổi 9 và 10. Khoá không biến bạn thành engineer, bạn chỉ đạo AI coding tool rồi check lại những gì nó làm.
-  - AI product designer, thiết kế cách AI products earn trust: bằng chứng về tăng trưởng còn yếu. Nói thẳng luôn, khoá này dạy dùng AI để làm việc, không dạy thiết kế sản phẩm AI.
-  - Câu hỏi cho lớp: Bạn nghiêng về hướng 01, 02 hay 03? Bỏ phiếu trong chat.
-- 🎨 Visual hint: Ba card, mỗi card có hình line-art ở trên (sơ đồ cây, cửa sổ code, hai bong bóng chat), số 01 đến 03 màu tím, tên hướng và một câu.
-
----
-
-### SECTION DIVIDER · 02 Chương trình giải quyết điều gì
+### SECTION DIVIDER · 01 Chương trình giải quyết điều gì
 - Slide: `divider-02`
-- Num: 02
+- Num: 01
 - Title: What this program\n*solves*
 - Sub: Mission and Vision
 - Speaker notes:
-  - Nói chuyện nghề xong, giờ tới câu hỏi: what this program solves, khoá học này giải quyết điều gì.
+  - Làm quen xong, giờ tới câu hỏi: what this program solves, khoá học này giải quyết điều gì.
   - Câu trả lời nằm ở Mission và Vision.
 - 🎨 Visual hint: Section page nền vàng, số Syne lớn ở góc trên trái, tiêu đề hai dòng căn giữa.
 
@@ -296,14 +205,14 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
 
 ---
 
-### SECTION DIVIDER · 03 Góc nhìn hiện tại về AI
+### SECTION DIVIDER · 02 Góc nhìn hiện tại về AI
 - Slide: `divider-03`
-- Num: 03
-- Title: The current view on AI
+- Num: 02
+- Title: Mindset shift
 - Sub: Takeaways from the AI Outlook conference in Australia
 - Speaker notes:
-  - Giờ chúng ta nghe thêm góc nhìn bên ngoài, từ AI Outlook conference ở Australia, 2026.
-  - Có năm theme, lấy từ bản recap do một người khác tổng hợp. Đây là góc nhìn của hội nghị, không phải số liệu đo được.
+  - Giờ chúng ta nghe thêm góc nhìn bên ngoài, ở thời đại AI này chúng ta sẽ không giữ lại cái mindset cũ
+  - từ AI Outlook conference ở Australia, 2026.ổng hợp. Đây là góc nhìn của hội nghị, không phải số liệu đo được.
 - 🎨 Visual hint: Section page nền vàng, số Syne lớn ở góc trên trái, tiêu đề hai dòng căn giữa.
 
 ---
@@ -378,34 +287,9 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
 
 ---
 
-### STATEMENT · Hallucination
-- Slide: `hallucination`
-- Kicker: Hallucination
-- Title: Sounds very sure,\n*but can be wrong.*
-- On-slide:
-  - When there isn’t enough information, let AI answer “unknown”.
-  - 3-13%
-  - of URL citations from deep research agents don’t exist
-  - Reference Hallucinations in LLMs and Deep Research Agents, 2026
-  - 14-95%
-  - fabricated citations depending on the model, measured across 13 models
-  - GhostCite, 2026
-- Ví dụ: AI trích một câu của khách mà trong 20 review không hề có.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Hai con số trên slide là từ hai nghiên cứu, bạn đọc kèm tên nguồn.
-  - Ví dụ: một đối thủ không tồn tại, một câu quote chưa user nào nói, một con số không có nguồn
-  - Sounds very sure, but can be wrong: AI có xu hướng luôn trả lời. Nếu không được phép nói “unknown”, nó sẽ lấp chỗ trống bằng một câu nghe rất hợp lý
-  - Cách giải quyết là let AI answer “unknown” như một rule và yêu cầu nguồn cho từng claim
-  - Từ Lesson 1, chúng ta tập thói quen này trong từng buổi
-  - Câu hỏi cho lớp: Bạn đã bao giờ thấy AI bịa ra thứ gì mà mãi sau bạn mới nhận ra chưa?
-- 🎨 Visual hint: Nền đen, chữ trắng, phần nhấn tím nhạt. Title lớn hai dòng kèm dòng phụ nhỏ; hai card số liệu trắng nằm ngang ở đáy (3-13% và 14-95%) kèm nguồn nghiên cứu.
-
----
-
-### SECTION DIVIDER · 04 Chi tiết nội dung giáo trình
+### SECTION DIVIDER · 03 Chi tiết nội dung giáo trình
 - Slide: `divider-04`
-- Num: 04
+- Num: 03
 - Title: What’s in the curriculum
 - Sub: What you’ll learn each week
 - Speaker notes:
@@ -530,9 +414,9 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
 
 ---
 
-### SECTION DIVIDER · 05 Cách chúng ta học cùng nhau
+### SECTION DIVIDER · 04 Cách chúng ta học cùng nhau
 - Slide: `divider-05`
-- Num: 05
+- Num: 04
 - Title: How we\n*learn together*
 - Sub: Tools, weekly rhythm and tracking progress
 - Speaker notes:
@@ -622,6 +506,124 @@ Deck kết bằng Takeaway. Ba slide đứng sau Takeaway đang ẩn: “Làm th
   - Ai cần giúp dựng project folder thì ở lại.
   - Giờ chúng ta vào Lesson 1, bắt đầu bằng ice breaker sáu phút.
 - 🎨 Visual hint: Nền tím, một hình line-art và tiêu đề căn giữa.
+
+---
+
+### SECTION DIVIDER · A Nghề làm product đang đổi thế nào
+- Slide: `divider-01` (đang ẩn trong deck)
+- Num: A
+- Title: How product work\n*is changing*
+- Sub: The numbers, the pressure and three paths
+- Speaker notes:
+  - Phần phụ lục: mở khi lớp muốn biết product work đang thay đổi ra sao.
+  - Có vài con số, một chỗ pressure cho người mới vào nghề, và ba paths để bạn cân nhắc.
+- 🎨 Visual hint: Section page nền vàng, số Syne lớn ở góc trên trái, tiêu đề hai dòng căn giữa.
+
+---
+
+### NUMBERED · What the data says
+- Slide: `findings` (đang ẩn trong deck)
+- Kicker: Findings
+- Title: What the numbers\n*are telling us*
+- On-slide:
+  - 91%
+  - of designers use AI weekly, up from 54% a year earlier
+  - Survey of 900+ designers, 2026
+  - Entry level
+  - roles are scarce, while senior roles are bouncing back faster as AI grows
+  - NN/g, 2026
+  - 1/2
+  - of surveyed designers have shipped AI-generated code to production
+  - Survey of 900+ designers, 2026
+- Ví dụ: Một ngày làm việc bắt đầu bằng một brief: AI dựng màn hình trong vài phút, còn lại là kiểm tra màn hình có giải đúng vấn đề khách tạm dừng hay không.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Số nào chúng ta đọc ở đây cũng kèm nguồn, năm và cỡ mẫu.
+  - 91% là từ khảo sát AI in Design 2026 của Designer Fund và Foundation Capital. Hơn 900 designer trả lời, tự khai báo, không phải mẫu ngẫu nhiên. Vì vậy nói “trong khảo sát”, đừng nói “cả nghề”.
+  - Chuyện entry level roles are scarce là từ State of UX 2026 của Nielsen Norman Group. Đây là phân tích của chuyên gia, không phải khảo sát.
+  - Con số 1/2 đã shipped code do AI tạo cũng nằm trong khảo sát hơn 900 designer kia.
+  - Nếu có người hỏi về số việc làm: BLS dự báo web và digital interface designer +7,0% (2024 đến 2034), và ở bảng 2025 đến 2035 nói AI “may soften” mức tăng. Hai bảng gộp khác nhau nên đừng so trực tiếp (xem mục A.1 trong bài học).
+  - Còn thị trường Việt Nam thì chưa có nguồn nào ở cấp designer.
+  - Slide này khoảng một phút rưỡi.
+- 🎨 Visual hint: Ba card trắng cùng cấp: con số hoặc nhãn tím lớn cùng cỡ ở trên, một câu tiếp theo, nguồn là dòng mono xám ở đáy với đường kẻ thẳng hàng.
+
+---
+
+### COMPARE · Where the pressure is
+- Slide: `pressure` (đang ẩn trong deck)
+- Kicker: Challenges
+- Title: Which work\n*is changing?*
+- On-slide:
+  - AI is quickest at producing screens
+  - From a one-line brief to an onboarding screen: this is where AI moves fastest.
+  - Newcomers feel the most pressure
+  - Entry-level roles are scarcer, so newcomers find it harder to break in than experienced people.
+  - Role boundaries are blurring
+  - Each role’s work overlaps more than it used to.
+  - Sources: NN/g 2026; Stanford, data to June 2026
+- Ví dụ: Dựng màn hình onboarding Delivery App từ một brief một dòng.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Những cái gì đang diễn ra trong thời đại AI
+  - 1. AI is quickest at producing screens.
+  - 2. Newcomers feel the most pressure:
+  - NN/g 2026 nói entry level khan hiếm, senior phục hồi nhanh hơn.
+  - Nghiên cứu của Stanford thấy người 22 đến 25 tuổi ở các nghề chịu tác động mạnh của AI có việc làm thấp hơn khoảng 19% so với mức lẽ ra có nếu theo kịp nhóm cùng tuổi ở nghề ít chịu tác động (dữ liệu đến 06/2026).
+  - Người có kinh nghiệm không bị khoảng cách tương tự. Nhưng mà làm cho chúng ta cảm thấy mơ hồ về hướng đi của nghề nghiệp
+  - 3. Role boundaries are blurring: việc của các vai trò chồng lên nhau nhiều hơn.
+  - Một phút cho slide này.
+- 🎨 Visual hint: Ba card nền trắng viền đen, mỗi card có icon line-art, tiêu đề đậm và một câu; dòng nguồn nhỏ ở dưới cùng.
+
+---
+
+### NUMBERED · Three paths
+- Slide: `career-paths` (đang ẩn trong deck)
+- Kicker: Where to next
+- Title: Three paths\n*in design*
+- On-slide:
+  - 01
+  - Strategic designer
+  - Works with Product and Business to define the problem worth solving
+  - 02
+  - Design builder
+  - Uses AI to build working prototypes, then ships them to production
+  - 03
+  - AI product designer
+  - Designs how AI products behave, handle mistakes and earn trust
+- Ví dụ: Delivery App: Strategic designer cùng Product tìm lý do khách đặt đơn đầu rồi không quay lại; Design builder dựng prototype onboarding ba bước; AI product designer thiết kế tính năng gợi ý món.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Ba paths này không loại trừ nhau. Đây là xu hướng, không ai bảo đảm cả. Mỗi hướng nói một câu thôi, tổng khoảng một phút.
+  - Strategic designer, người cùng Product và Business define the problem worth solving: bằng chứng ở mức vừa (NN/g 2026 cộng một nghiên cứu gián tiếp). Chúng ta học phần này ở buổi 3 đến 8.
+  - Design builder, build working prototypes rồi ship to production: một nửa designer được khảo sát đã đưa code do AI tạo lên production. Phần này ở buổi 9 và 10. Khoá không biến bạn thành engineer, bạn chỉ đạo AI coding tool rồi check lại những gì nó làm.
+  - AI product designer, thiết kế cách AI products earn trust: bằng chứng về tăng trưởng còn yếu. Nói thẳng luôn, khoá này dạy dùng AI để làm việc, không dạy thiết kế sản phẩm AI.
+  - Câu hỏi cho lớp: Bạn nghiêng về hướng 01, 02 hay 03? Bỏ phiếu trong chat.
+- 🎨 Visual hint: Ba card, mỗi card có hình line-art ở trên (sơ đồ cây, cửa sổ code, hai bong bóng chat), số 01 đến 03 màu tím, tên hướng và một câu.
+
+---
+
+### STATEMENT · Hallucination
+- Slide: `hallucination` (đang ẩn trong deck)
+- Kicker: Hallucination
+- Title: Sounds very sure,\n*but can be wrong.*
+- On-slide:
+  - When there isn’t enough information, let AI answer “unknown”.
+  - 3-13%
+  - of URL citations from deep research agents don’t exist
+  - Reference Hallucinations in LLMs and Deep Research Agents, 2026
+  - 14-95%
+  - fabricated citations depending on the model, measured across 13 models
+  - GhostCite, 2026
+- Ví dụ: AI trích một câu của khách mà trong 20 review không hề có.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Hai con số trên slide là từ hai nghiên cứu, bạn đọc kèm tên nguồn.
+  - Ví dụ: một đối thủ không tồn tại, một câu quote chưa user nào nói, một con số không có nguồn
+  - Sounds very sure, but can be wrong: AI có xu hướng luôn trả lời. Nếu không được phép nói “unknown”, nó sẽ lấp chỗ trống bằng một câu nghe rất hợp lý
+  - Cách giải quyết là let AI answer “unknown” như một rule và yêu cầu nguồn cho từng claim
+  - Từ Lesson 1, chúng ta tập thói quen này trong từng buổi
+  - Câu hỏi cho lớp: Bạn đã bao giờ thấy AI bịa ra thứ gì mà mãi sau bạn mới nhận ra chưa?
+- 🎨 Visual hint: Nền đen, chữ trắng, phần nhấn tím nhạt. Title lớn hai dòng kèm dòng phụ nhỏ; hai card số liệu trắng nằm ngang ở đáy (3-13% và 14-95%) kèm nguồn nghiên cứu.
 
 ---
 

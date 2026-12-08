@@ -70,7 +70,7 @@ test('lesson 1 theory shows the lesson; the program intro is lesson 0 with theor
 	assert.doesNotMatch(lessonPage, /<h2 id="2-career-directions"/);
 	assert.match(lessonPage, /href="\/ai-design-workflow\/lessons\/program-intro\/lesson\/"[^>]*>(?:\s*<svg[\s\S]*?<\/svg>)?\s*Lesson 0/);
 	const theory = readFileSync(join(DIST, 'lessons/program-intro/lesson/index.html'), 'utf8');
-	assert.match(theory, /<h2 id="2-career-directions"/);
+	assert.match(theory, /<h2 id="appendix-b-career-directions"/);
 	assert.equal((theory.match(/<nav class="tabs[^"]*"[\s\S]*?<\/nav>/)[0].match(/<a /g) || []).length, 2);
 	assert.match(readFileSync(join(DIST, 'lessons/program-intro/slides/index.html'), 'utf8'), /<iframe class="hub-slides" src="..\/..\/..\/decks\/program-intro\/index.html"/);
 	assert.ok(!exists('lessons/program-intro/overview/'));
