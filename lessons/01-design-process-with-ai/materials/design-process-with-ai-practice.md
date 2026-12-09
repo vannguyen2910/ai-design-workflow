@@ -48,6 +48,7 @@ Cách sắp xếp folder và cách làm việc với AI là do bạn chọn.
 - Viết **data rules** trước tiên: được đưa gì cho AI, không đưa gì.
 - Viết **product context**: ai dùng, trong tình huống nào, bạn muốn giải điều gì. Chỗ chưa biết thì ghi "chưa biết".
 - Cùng AI soạn **README** và **rules cho AI** (ví dụ `AGENTS.md`), thêm skill nếu cần. Bạn đọc lại và sửa trước khi giữ.
+- Trang trí **hub** của bạn (`index.html`) cho đẹp.
 
 ### 2. Push project folder lên Git và bật trang live (Homework)
 
