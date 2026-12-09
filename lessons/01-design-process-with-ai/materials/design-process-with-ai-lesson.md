@@ -111,7 +111,7 @@ Khi mở một file `.md`, bạn gặp sáu thứ. Bạn chỉ cần nhìn ra fi
 2. Đưa file `.md` cho AI, kèm yêu cầu "dựng thành một file HTML".
 3. Mở file HTML trong trình duyệt. Muốn đổi thì sửa file `.md` hoặc nói với AI rồi dựng lại, không sửa tay trong HTML.
 
-Markdown là nguồn sự thật, dễ đọc và dễ sửa; HTML là bản xuất ra và dựng lại được bất cứ lúc nào. Ví dụ trong Delivery App: bạn viết brief và danh sách năm màn hình bằng markdown, đưa cho AI, nhận lại một file HTML bấm qua được từng màn; muốn đổi thứ tự màn, bạn sửa dòng trong `.md` rồi dựng lại. File HTML do AI viết vẫn có thể sai hoặc bịa, nên bạn đối chiếu với file `.md` trước khi gửi cho người khác. Cùng mô hình này cho phép xem một hub như một trang web (mục 6.4).
+Markdown là nguồn sự thật, dễ đọc và dễ sửa; HTML là bản xuất ra và dựng lại được bất cứ lúc nào. Ví dụ trong công việc product: bạn viết PRD của một tính năng bằng markdown (vấn đề, người dùng, yêu cầu, câu hỏi còn mở), rồi nhờ AI dựng thành một trang HTML để gửi stakeholder đọc; file `.md` là nguồn, trang HTML chỉ là bản để người khác xem. Ví dụ trong Delivery App: bạn viết brief và danh sách năm màn hình bằng markdown, đưa cho AI, nhận lại một file HTML bấm qua được từng màn; muốn đổi thứ tự màn, bạn sửa dòng trong `.md` rồi dựng lại. File HTML do AI viết vẫn có thể sai hoặc bịa, nên bạn đối chiếu với file `.md` trước khi gửi cho người khác. Cùng mô hình này cho phép xem một hub như một trang web (mục 6.4).
 
 ### 2.2 The project folder
 

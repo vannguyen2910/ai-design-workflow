@@ -56,17 +56,18 @@ Deck kết bằng Takeaway. Các slide đứng sau Takeaway đang ẩn: phần p
 - Kicker: Mentor
 - Title: Winnie *Nguyễn*
 - On-slide:
-  - 11+ years in user research, product design and service design
+  - Service Design Manager @ ACB
+  - Senior Product Designer @ NAB, Go1, CodeLink
+  - 12+ years in user research, product design and service design
   - Master of UX & Service Design
-  - ADPList 2025: top 30% of mentors in 3 countries
-  - Senior Product Designer at NAB
-  - Former Senior Product Designer at Go1
+  - ADPList 2025: top 30% of mentors
   - Former Product Design Instructor at StayLab
   - Former UI/UX Design Instructor at Coderschool
 - Speaker notes:
-  - Mình giới thiệu kỹ hơn một chút. Mình có hơn 11 năm làm user research, product design và service design, và có bằng Master of UX & Service Design.
-  - Hiện mình là Senior Product Designer ở NAB, trước đó ở Go1. Mình cũng từng dạy product design ở StayLab và UI/UX design ở Coderschool.
+  - Mình giới thiệu kỹ hơn một chút. Hiện mình là Service Design Manager ở ACB, trước đó là Senior Product Designer ở NAB, Go1 và CodeLink.
+  - Mình có hơn 12 năm làm user research, product design và service design, và có bằng Master of UX & Service Design.
   - Mình đang mentor trên ADPList. Năm 2025, mình nằm trong top 30% mentor ở 3 nước.
+  - Mình cũng từng dạy product design ở StayLab và UI/UX design ở Coderschool.
 - 🎨 Visual hint: Bên trái là tên và danh sách dòng ngăn bằng đường kẻ mảnh, bên phải là ảnh chân dung tràn hết chiều cao.
 
 ---

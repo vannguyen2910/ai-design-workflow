@@ -237,14 +237,29 @@ last_synced: 2026-12-03
   - Chúng ta vừa xem markdown và HTML là gì.Slide này cho thấy cách dùng chung: hai lớp, mỗi lớp một việc.
   - Ba bước:
     - Write in markdown: brief, rules file, research notes, screen list
+    - Ví dụ trong công việc product: chúng ta viết PRD của một tính năng bằng markdown (vấn đề, người dùng, yêu cầu, câu hỏi còn mở), rồi nhờ AI dựng thành một trang HTML để gửi stakeholder đọc. File .md là nguồn, trang HTML chỉ là bản để người khác xem
     - Ask AI to build the HTML: đưa file .md đó cho AI, kèm yêu cầu “build this into one HTML file”
     - Review, then edit the source: mở file HTML trong trình duyệt để xem, rồi sửa bằng cách chỉnh file .md hoặc nói với AI, thay vì sửa tay trong HTML
   - Nên tách hai lớp vì markdown is the source of truth, dễ đọc, dễ sửa. HTML là bản xuất ra từ nguồn đó và có thể dựng lại bất cứ lúc nào. Khi nội dung đổi, chúng ta sửa .md rồi bảo AI dựng lại HTML.
   - Ví dụ trong Delivery App: chúng ta viết brief và danh sách năm màn hình bằng markdown, đưa cho AI, nhận lại một file HTML bấm qua được từng màn. Muốn đổi thứ tự màn, chúng ta sửa dòng trong .md và dựng lại, không cần mở HTML.
   - Một lưu ý: file HTML do AI viết vẫn có thể sai hoặc bịa nội dung. Chúng ta xem kết quả trong trình duyệt và đối chiếu lại với file .md trước khi gửi cho người khác.
   - Cùng mô hình này là cách One shared brain được xem như một trang web: markdown trong folder, HTML để người khác mở. Phần One shared brain và phần GitHub nói tiếp.
-  - Câu hỏi cho lớp: Trong công việc của chúng ta, tài liệu nào nên là markdown làm nguồn, và kết quả nào nên là HTML?
+  - Slide sau là một activity: chúng ta thử áp cách làm này vào công việc của mình.
 - 🎨 Visual hint: Trái: ba card có hình line-art nối bằng mũi tên xuống, hiện theo click; phải: khung line-art file .md thành trang .html, câu chốt ở dưới.
+
+---
+
+### ACTIVITY · Markdown as source
+- Slide: `activity-md-html`
+- Title: Activity
+- On-slide:
+  - In your own work, which document should be the markdown source, and which result should be the HTML?
+- Speaker notes:
+  - Bạn dừng lại một chút và nghĩ về công việc của mình.
+  - Tài liệu nào bạn nên viết bằng markdown làm nguồn, và kết quả nào nên là một trang HTML? Ví dụ: PRD làm nguồn, trang HTML để gửi stakeholder; ghi chú research làm nguồn, trang tóm tắt cho cả team.
+  - Bạn ghi câu trả lời vào chat hoặc nói với lớp.
+  - Bây giờ đảo chiều lại: AI cũng cần một file markdown của riêng nó, để nhớ cách làm việc với bạn khi mở một cuộc chat mới. Đó là rules.
+- 🎨 Visual hint: Nền tím, line-art file .md thành trang .html, title Activity và câu hỏi; cả khối căn giữa theo chiều dọc.
 
 ---
 
@@ -339,7 +354,7 @@ last_synced: 2026-12-03
   - AI drafts, you check
   - Rewrite each rule in your own words and keep the file short
   - Add a line when AI repeats a mistake
-  - Same mistake again? Add one line. Compare the same task with and without the file
+  - Same mistake again? Add one line
   - Example: AGENTS.md or CLAUDE.md
   - Read README.md first.
   - Don’t read _raw-private/.
@@ -373,10 +388,12 @@ last_synced: 2026-12-03
   - rules/privacy.md: what never goes into AI
   - One topic per file · Load only what the task needs · Each file has an owner who reviews it
 - Speaker notes:
-  - Luật nhiều lên thì một file khó rà, nên một số team tách theo chủ đề thành một folder rules.
-  - AGENTS.md vẫn ngắn: luật chung, và chỗ tìm các file còn lại.
-  - Tên folder và cách khai báo tuỳ công cụ, nên bạn check xem công cụ của mình đọc ở đâu.
-  - Có công cụ cho ghi file nào chỉ áp dụng cho folder nào, để AI chỉ đọc phần cần.
+  - Luật nhiều lên thì một file khó rà, nên một số team tách thành một folder rules. Bên trái là cây folder.
+  - AGENTS.md vẫn ngắn: luật chung và chỗ tìm các file còn lại.
+  - Trong rules/ mỗi file một chủ đề. research.md bắt mọi insight phải ghi nguồn. content.md giữ giọng văn, thuật ngữ và những điều không được tuyên bố. privacy.md nói dữ liệu nào không bao giờ đưa vào AI.
+  - One topic per file: cần sửa luật nào thì mở đúng file đó, không phải lục trong một file dài.
+  - Load only what the task needs: làm research thì AI đọc research.md, không cần đọc cả content.md. Một số công cụ cho khai báo file nào áp dụng cho folder nào. Tên folder và cách khai báo tuỳ công cụ, bạn check xem công cụ của mình đọc ở đâu.
+  - Each file has an owner who reviews it: mỗi file có một người chịu trách nhiệm đọc lại, ví dụ người làm research giữ research.md.
   - Tách file giúp gọn, chưa làm AI dừng lại. Chuyện đó ở slide sau.
 
 ### CARDS · Guide, gate, review
@@ -388,14 +405,13 @@ last_synced: 2026-12-03
   - Gate · Permissions and hooks: The tool blocks or asks you before AI acts
   - Review · A person signs off: Nothing ships until someone has checked it
 - Speaker notes:
-  - Câu hỏi để chọn tầng: nếu AI làm sai, bạn sửa lại được không?
   - 1. Guide
   - Rules là lời dặn. AI đọc, nhưng vẫn có thể bỏ sót.
   - 2. Gate
   - Permission và hook do chương trình thực thi: chặn, hoặc hỏi bạn trước khi AI làm. Không phải công cụ nào cũng có, nên bạn thử bằng dữ liệu giả.
   - 3. Review
   - Người duyệt xem kết quả trước khi dùng, ví dụ PM duyệt PRD trước khi chia sẻ.
-  - Việc khó sửa, như gửi tin cho khách hay đụng dữ liệu cá nhân, thì thêm gate hoặc người duyệt.
+  - Để chọn tầng, bạn tự hỏi: nếu AI làm sai, bạn sửa lại được không? Việc khó sửa, như gửi tin cho khách hay đụng dữ liệu cá nhân, thì thêm gate hoặc người duyệt.
   - Câu hỏi cho lớp: Ở chỗ bạn làm, việc nào AI phải dừng lại chờ người duyệt?
 
 ## 2. Skills và connector
