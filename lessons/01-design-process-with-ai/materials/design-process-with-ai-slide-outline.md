@@ -1399,15 +1399,17 @@ last_synced: 2026-12-03
   - Set up your local project folder
   - Add relevant product context
   - Set up README and rules files
+  - Decorate your hub (index.html)
   - Push to Git and go live (Homework)
   - Create a repository for your project folder
   - Push the folder to it
   - Turn on GitHub Pages and share the link
-- Ví dụ: Thiết lập local project folder, viết data rules, viết product context, dựng README và các file rules (AI soạn nháp); rồi push lên Git và bật trang live.
+- Ví dụ: Thiết lập local project folder, viết data rules, viết product context, dựng README và các file rules (AI soạn nháp), trang trí hub (index.html); rồi push lên Git và bật trang live.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Trước buổi Chủ nhật, bạn làm hai việc ở nhà: dựng project folder, rồi push lên Git và bật trang live. Buổi đó chúng ta tạo skill và agent ngay trong folder này.
   - Viết data rules trước, rồi mới đưa tài liệu thật của project cho AI. Ai chưa chắc thì dùng dữ liệu giả.
+  - Cuối cùng bạn trang trí hub của mình (index.html) cho đẹp.
   - Cách push và bật trang live giống slide publish lúc nãy. Chỉ push và bật trang live khi folder toàn dữ liệu giả; bạn nào làm project thật và không muốn công khai thì báo mentor.
 - 🎨 Visual hint: Hai card ngang hàng, mỗi card có icon, nhãn pill Homework, tiêu đề lớn và các dòng bắt đầu bằng chấm tím. Mỗi click hiện một card.
 
