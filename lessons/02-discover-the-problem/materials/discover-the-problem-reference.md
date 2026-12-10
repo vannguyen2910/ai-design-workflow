@@ -9,6 +9,7 @@ lesson: discover-the-problem
 ## Method cards
 
 - [Research questions](../../../assets/method-cards/01-discover/research-questions.md)
+- [Research plan](../../../assets/method-cards/01-discover/research-plan.md)
 - [Stakeholder meetings](../../../assets/method-cards/01-discover/stakeholder-meetings.md)
 - [User interviews](../../../assets/method-cards/01-discover/user-interviews.md)
 - [Questionnaire (survey)](../../../assets/method-cards/01-discover/questionnaire.md)

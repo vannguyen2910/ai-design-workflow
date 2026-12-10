@@ -2,11 +2,11 @@
 title: "Discover the Problem"
 lesson_file: "discover-the-problem-lesson.md"
 level: ""
-slide_count: 82
+slide_count: 88
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/5imC8V6rhuh6XrztMw32F6"
-last_synced: 2026-12-06
+last_synced: 2026-12-10
 ---
 
 ## Session metadata
@@ -18,7 +18,7 @@ last_synced: 2026-12-06
 | Stage           | Discover                                                                                                                                 |
 | Prior session   | Buổi 1: Set Up Your AI Workspace                                                                                                     |
 | Next session    | Practice 2                                                                                                                               |
-| Timing note      | Ingest data (bốn bước, kiểm bản sạch) thêm khoảng 8 phút, năm slide cách dùng AI của Break the brief (một sơ đồ chuỗi, ba cách dùng và một slide ví dụ assumption) thêm khoảng 8 phút. Đã bớt khoảng 16 phút ở Understand our users: sáu slide nền tảng phỏng vấn (User interview, Research plan, một trang research plan, Interview fundamentals, Avoid and probe, Pilot with a colleague) và ba slide method recap của Break the brief chuyển sang Appendix, không xoá. Lớp cần ôn thì mở lại từ Appendix. Hai câu Quick check (sau Principles for AI và trước Q&A) thêm khoảng 5 phút, chưa bớt phần nào để bù. Evidence notes và blind synthesis đã chuyển sang Lesson 3 |
+| Timing note      | Ingest data (bốn bước, kiểm bản sạch) thêm khoảng 8 phút, năm slide cách dùng AI của Break the brief (một sơ đồ chuỗi, ba cách dùng và một slide ví dụ assumption) thêm khoảng 8 phút. Đã bớt khoảng 16 phút ở Understand our users: sáu slide nền tảng phỏng vấn (User interview, Research plan, một trang research plan, Interview fundamentals, Avoid and probe, Pilot with a colleague) và ba slide method recap của Break the brief chuyển sang Appendix, không xoá. Lớp cần ôn thì mở lại từ Appendix. Hai câu Quick check (sau Principles for AI và trước Q&A) thêm khoảng 5 phút, chưa bớt phần nào để bù. Evidence notes và blind synthesis đã chuyển sang Lesson 3. Phần Research plan (2026-12-10) thêm năm slide; bảy slide của Break the brief chuyển sang Appendix để bù, chưa đo thời lượng thật `[to confirm]` |
 | Running example | App giao đồ ăn                                                                                                                           |
 
 ---
@@ -58,28 +58,31 @@ last_synced: 2026-12-06
 - Title: What we’ll cover\n*today*
 - On-slide:
   - 01 · Context Library
-  - 02 · Principles for AI
-  - 03 · Break the brief
+  - 02 · Break the brief
+  - 03 · Research plan
   - 04 · Understand our users
   - 05 · Ingest data
+  - 06 · Principles for AI
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là lộ trình của buổi hôm nay, gồm năm phần. Mỗi phần trả lời một câu hỏi.
+  - Đây là lộ trình của buổi hôm nay, gồm sáu phần. Mỗi phần trả lời một câu hỏi.
   - 1. Context Library
     - Vì sao đây là bước đầu tiên, team đang có tài liệu nào và mỗi nguồn còn thiếu gì.
     - Cách gom chúng thành context library, và phải làm gì khi project chưa có gì.
-  - 2. Principles for AI
-    - AI sẽ đối chiếu theo chuẩn nào, ai viết chuẩn đó và viết lúc nào.
-  - 3. Break the brief
+  - 2. Break the brief
     - Ba việc để kiểm tra một brief: scope, assumption và research question. Mỗi việc tạo ra một file.
+  - 3. Research plan
+    - Mỗi research question chọn cách trả lời riêng, và ba cách dùng AI để lập plan.
   - 4. Understand our users
     - Đi từ research question đến câu hỏi phỏng vấn, rồi chuẩn bị plan và script với AI, kèm các quy tắc dữ liệu. Phần nền tảng phỏng vấn nằm ở Appendix.
   - 5. Ingest data
     - Đi từ recording đến transcript sạch. Chúng ta ẩn danh trên máy trước, nhờ AI làm sạch sau, rồi chạy chương trình để chắc rằng AI không đổi lời người nói.
-  - Thứ tự này đi từ điều quan sát được đến điều cần học. Vì vậy chúng ta bắt đầu từ những gì đang có, đặt chuẩn, kiểm tra brief, rồi mới hỏi người thật. Cuối buổi có phần Q&A và một slide practice cho chuỗi việc làm ở nhà.
+  - 6. Principles for AI
+    - AI sẽ đối chiếu theo chuẩn nào, ai viết chuẩn đó và viết lúc nào.
+  - Thứ tự này đi từ điều đã biết đến điều cần học. Vì vậy chúng ta bắt đầu từ những gì đang có, kiểm tra brief, lập plan, hỏi người thật, đưa điều nghe được về library, rồi đặt chuẩn cho AI trước khi nó phân tích. Cuối buổi có phần Q&A và một slide practice cho chuỗi việc làm ở nhà.
 
-  > trong năm phần này, phần nào bạn đang làm nhiều nhất trong công việc hiện tại?
+  > trong sáu phần này, phần nào bạn đang làm nhiều nhất trong công việc hiện tại?
 - 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
 
 ---
@@ -242,6 +245,23 @@ last_synced: 2026-12-06
 
 ---
 
+### IMAGE · Context comes in many formats
+- Kicker: None
+- Title: None (slide chỉ có hình)
+- On-slide:
+  - Năm ảnh, không chữ: bản PRD in ra giấy, support ticket, tường sticky note sau buổi họp, hai dashboard
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Context không chỉ là tài liệu viết. Trên slide có bản PRD in ra giấy, một support ticket, bức tường sticky note sau buổi họp và hai dashboard.
+  - Chúng ta đưa được tất cả những thứ này cho AI: chụp ảnh, xuất file hoặc chép chữ. Dữ liệu thật thì ẩn danh trước khi đưa.
+  - Nguồn ảnh (Wikimedia Commons): `Product Requirements Document.jpg` (CC BY-SA 4.0), `Ticket zoom with text module.png` (AGPL), `Wikipedia-Affinity.jpg` (CC BY-SA 3.0), `Matomo-v5-3-1-screenshot.png` (GPL), `Reading metrics dashboard in Superset.png` (CC BY-SA 4.0).
+
+  > team bạn đang có thông tin nào nằm ở dạng không phải văn bản?
+- 🎨 Visual hint: REAL. Collage năm ảnh, hiện lần lượt theo click; ảnh PRD lớn bên trái, bốn ảnh còn lại xếp lưới 2×2. Ảnh: ../assets/context-formats/.
+
+---
+
 ### PROCESS · Build the context library
 - Kicker: How
 - Title: Bring your sources together in a\n*context library*
@@ -317,389 +337,12 @@ last_synced: 2026-12-06
 
 ---
 
-### MILESTONE · Discussion: Ai quyết định
-- Title: Who decides?
-- On-slide:
-  - Sub: At your company, when two people pick two different directions, who decides, and on what basis?
-- Kiểu thảo luận: So với thực tế
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Trước khi sang phần Principles, chúng ta nghe vài bạn kể. Designer, PM hay dev đều có chuyện để kể. Bạn nào muốn nói thì bật mic hoặc gõ vào chat.
-  - Câu trả lời hay gặp:
-    - Người có chức cao nhất quyết.
-    - Ai thuyết phục hơn thì thắng.
-    - Xem data, hoặc chạy A/B test.
-    - Không ai quyết, chuyện cứ kéo dài.
-  - Nếu lớp còn hứng, hỏi tiếp: lần đó, nếu team có sẵn một câu chuẩn mà ai cũng đã đồng ý, chuyện có xong nhanh hơn không?
-  - Câu chuẩn đó chính là principle. Con người còn cần nó để chọn, thì AI càng cần, vì AI không biết team ưu tiên điều gì. Đó là phần tiếp theo: Principles cho AI.
-
-  > ở công ty bạn, khi hai người chọn hai hướng khác nhau, ai quyết định và dựa vào đâu?
-- 🎨 Visual hint: Nền tím như slide Activity; line-art trắng hai người đang trò chuyện, hai bong bóng có ký hiệu theo nội dung; tiêu đề lớn và một câu căn giữa.
-
----
-
-## 3. Principles for AI
-
----
-
-### SECTION DIVIDER · Principles for AI
-- Num: 02
-- Kicker: Part two
-- Title: Principles for AI
-- On-slide:
-  - Sub: Set the standard before AI runs
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Phần một cho thấy AI làm được nhiều việc ở Discover, nhưng xác định vấn đề cần giải quyết vẫn là việc của team product. Muốn kiểm tra được AI, chúng ta cần một chuẩn để đối chiếu.
-  - Phần này trả lời ba câu: chuẩn đó là gì, ai viết, và viết lúc nào. Nói ngắn gọn thì team product là người viết, và viết trước khi AI chạy.
-
-  > Khi chúng ta nhờ AI đánh giá một màn hình, AI đang so với chuẩn nào?
-- 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
-
----
-
-### COMPARE · Principles first
-- Kicker: Rules
-- Title: Principles first,\n*then use AI to keep later research consistent*
-- On-slide:
-  - Trái, Without principles: run 1 gives ten findings, nine of them “make it clearer”; run 2 gives a completely different set; no one knows which set is right
-  - Phải, With principles: every finding ties to a principle; run it again and the results are close; checking a finding takes a few dozen seconds
-  - Cuối slide: Once you have a standard, use it to check the brief itself. Part three: Break the brief
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide này cho thấy chuyện gì xảy ra khi chúng ta nhờ AI làm research mà chưa có principles.
-  - 1. Without principles
-    - Thử hình dung chúng ta nhờ AI đánh giá cùng một màn hình thanh toán hai lần, nhưng không đưa principle hay tiêu chuẩn thiết kế nào.
-    - Lần đầu, AI đưa ra 10 findings, trong đó có 9 ý chỉ xoay quanh việc “làm cho rõ ràng hơn”. Lần thứ hai, kết quả lại khác hẳn. Vậy chúng ta nên tin lần nào?
-  - 2. With principles
-    - Nếu đưa file principles.md trước, AI có một bộ tiêu chuẩn nhất quán để dựa vào, nên kết quả giữa các lần chạy gần nhau hơn.
-    - Mỗi khi kiểm tra một finding, chúng ta hỏi: finding này đang vi phạm principle nào? Với feature mới thì hỏi feature đó thoả hay đi ngược các principles đã đặt.
-    - Nếu không gắn được finding với principle nào, có thể đó chỉ là nhận xét chung chung, chưa đủ cơ sở để ưu tiên. Kiểm tra từng finding cũng nhanh hơn, vài chục giây thay vì vài phút đánh giá lại từ đầu.
-    - Bộ principles này không chỉ dùng một lần. Team có thể dùng nó làm chuẩn tham chiếu cho các hoạt động research và đánh giá experience về sau.
-- 🎨 Visual hint: SCHEMATIC. Hai cột; cột trái trơn, cột phải nền ink với chữ trắng.
-
----
-
-### NUMBERED · AI principles
-- Kicker: Definition
-- Title: AI\n*principles*
-- On-slide:
-  - What: a rule for choosing when every direction sounds reasonable, true only for the product being designed; a good principle is specific and ordered by priority
-  - Why: AI and people check against the same standard, not gut feel; “Simple and easy to use” is true of every product, so it helps you choose nothing
-  - When: written before AI runs any step; saved as a markdown file AI can work from
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - 1. WHAT
-    - Principle là quy tắc giúp chúng ta chọn khi mọi direction đều hợp lý, và nó chỉ đúng với sản phẩm này. “Đơn giản và dễ dùng” đúng với gần như mọi sản phẩm nên không giúp chọn gì.
-    - “Đổi ý phải dễ hơn cam kết” thì giúp, vì nó đảo ngược được quyết định “không đổi được khung giờ giao sau khi thanh toán”.
-  - 2. WHY
-    - AI và chúng ta cùng đối chiếu theo một chuẩn, thay vì dựa vào cảm giác hay kiến thức riêng của mỗi người.
-  - 3. WHEN
-    - Chúng ta viết trước khi AI chạy bất kỳ bước nào, rồi lưu thành file markdown để AI dựa vào.
-  - Một principle tốt có ba đặc điểm. Nó cụ thể, tức là kiểm tra được bằng một câu hỏi có hoặc không. Nó có thứ tự ưu tiên, nói rõ cái nào thắng khi có nhiều ý kiến trái chiều. Và số lượng ít: khoảng ba đến năm cái cho một case, tối đa bảy đến mười cái cho mỗi loại. Càng nhiều principles thì product và decision của chúng ta càng kém linh hoạt.
-  - Principle khác design system ở chỗ design system là thành phần và quy tắc hình thức, còn principle là cách chọn khi hai hướng đều hợp lệ.
-  - Slide tiếp theo cho thấy các loại AI principles phổ biến.
-- 🎨 Visual hint: TYPOGRAPHIC. Ba cột What, Why, When, mỗi cột hai dòng; kicker Định nghĩa, tiêu đề có accent ở dòng 2.
-
----
-
-### COMPARE · Two kinds of standard
-- Kicker: Framework
-- Title: *Standard* for AI
-- On-slide:
-  - Trái, Design principles: design rules specific to your product, written and agreed by you and your team
-  - Phải, Business principles: constraints and priorities the design must not break (mission, brand values, compliance, KPIs, guardrails)
-  - Mỗi card có hai ví dụ mẫu bằng tiếng Anh
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide trước nói principle là gì. Có hai loại chuẩn mà chúng ta cho AI.
-  - 1. Design principles
-    - Là các principle riêng của sản phẩm, do chúng ta và team viết và thống nhất.
-    - Trong đó có service principles: những gì sản phẩm hứa với người dùng về cách phục vụ họ. Hai ví dụ trên slide, “Be open about your actions and decisions” và “Help me know what to expect and when”, là hai service principle. Ở slide ví dụ sau, chúng ta sẽ thấy file service-principles.md của Travel Buddy.
-  - 2. Business principles
-    - Là những ràng buộc và ưu tiên của business mà thiết kế không được vi phạm, như mission, brand value, compliance, KPI và guardrail.
-    - Chúng ta lấy business principle từ high level business hoặc PRD, vision và mission của product.
-  - Hai loại này đôi lúc conflict với nhau, ví dụ thanh toán đơn hàng dễ hơn thì tỷ lệ huỷ đơn có thể tăng. Ở những conflict như vậy, chúng ta cho AI chỉ ra, rồi chính chúng ta kiểm tra lại.
-- 🎨 Visual hint: SCHEMATIC. Hai cột; cột trái trơn, cột phải nền ink với chữ trắng.
-
----
-
-### NUMBERED · Design principles at large companies
-- Kicker: Reference
-- Title: Design principles at *large companies*
-- On-slide:
-  - 1 · Clear and simple: Apple “Clarity” · Google “Simplicity is powerful” · IBM “Carefully considered”
-  - 2 · Focused: Apple “Deference to content” · Microsoft “Built for focus”
-  - 3 · Consistent: Apple “Consistency” · IBM “Uniquely unified” · Airbnb “Unified”
-  - 4 · Inclusive: Microsoft “One for all, all for one” · Airbnb “Universal” · Google “Design for the world”
-  - 5 · Trustworthy: Google “Be worthy of people’s trust” · Atlassian “Build trust in every interaction”
-- Ví dụ: có (xem on-slide)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide trước chia chuẩn thành design principles và business principles. Slide này cho thấy các công ty lớn đã công bố những design principles nào, để chúng ta có chỗ tham khảo khi tự viết.
-  - Năm chủ đề lặp lại nhiều nhất nằm ở đây. Phần giải thích là cách hiểu của khoá, còn câu trong ngoặc kép là lời công ty công bố. Câu “Với AI” là cách khoá gắn principle vào output của AI, chưa phải kết quả đo.
-  - 1. Clear and simple
-    - Người dùng nhìn vào là hiểu màn hình này cho họ làm gì, không phải đọc những thứ thừa.
-    - Với AI: làm tiêu chí để AI chỉ ra màn hình thừa chữ, thừa bước.
-  - 2. Focused
-    - Mỗi màn hình phục vụ một việc chính, và giao diện nhường chỗ cho nội dung.
-    - Với AI: AI kiểm mỗi màn hình có một việc chính không và gợi ý bỏ phần phụ.
-  - 3. Consistent
-    - Cùng một hành động thì trông và hoạt động giống nhau ở mọi nơi, nên người dùng không phải học lại.
-    - Với AI: AI so các màn hình với pattern đã có, đánh dấu chỗ cùng hành động mà làm khác nhau.
-  - 4. Inclusive
-    - Thiết kế dùng được cho nhiều người khác nhau, kể cả khi họ khác về khả năng, ngôn ngữ hay thiết bị.
-    - Với AI: AI thêm các trường hợp ít gặp (ngôn ngữ, thiết bị, khả năng) khi soạn hoặc kiểm thiết kế.
-  - 5. Trustworthy
-    - Người dùng tin được rằng sản phẩm nói đúng, giữ an toàn dữ liệu và làm đúng điều đã hứa.
-    - Với AI: AI chỉ ra chỗ nói quá, thiếu thông tin hoặc đòi dữ liệu không cần thiết.
-  - Ở slide AI principles, chúng ta đã thấy “đơn giản và dễ dùng” đúng với gần như mọi sản phẩm nên không giúp chọn gì. Năm chủ đề này cũng vậy: nhiều công ty cùng có, nên chúng chỉ là điểm xuất phát. Principle của chúng ta phải cụ thể cho sản phẩm và có thứ tự ưu tiên, đủ để chọn giữa hai hướng đều hợp lý.
-- 🎨 Visual hint: TYPOGRAPHIC. Năm hàng đánh số, mỗi hàng một nhóm và lời các công ty.
-
----
-
-### NUMBERED · How large companies decide
-- Kicker: Reference
-- Title: How large companies *make decisions*
-- On-slide:
-  - 1 · Start with the customer: Amazon “Customer Obsession” · Google “Focus on the user” · Shopify “Build what most merchants need”
-  - 2 · Do less, do it well: Google “One thing really, really well” · Amazon “Invent and Simplify”
-  - 3 · Fast, but reversible: Amazon “Bias for Action” · Google “Fast is better than slow”
-  - 4 · Data informs, judgment decides: Shopify “Data informed, not data driven” · Netflix “Judgment”
-  - 5 · High quality bar: Amazon “Insist on the Highest Standards” · Shopify “Great UX and polish”
-- Ví dụ: có (xem on-slide)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide này là phần tham khảo các business principles mà các công ty lớn đang hướng tới.
-  - Năm chủ đề lặp lại nhiều nhất nằm ở đây. Phần giải thích là cách hiểu của khoá, còn câu trong ngoặc kép là lời công ty công bố. Các câu “Với AI” là cách chúng ta gắn mỗi principle vào output của AI khi viết vào prompt hoặc rules file. Đây là suy luận của khoá, chưa phải kết quả đo.
-  - 1. Start with the customer
-    - Bắt đầu từ vấn đề của khách hàng rồi mới đi ngược về giải pháp.
-    - Với AI: khi principle này nằm trong prompt, AI phải bắt đầu từ vấn đề của khách và nêu nguồn. Brief thành vấn đề hay research question gắn với một hành vi khách có thật, thay vì nhảy sang tính năng.
-  - 2. Do less, do it well
-    - Chọn ít việc hơn và làm cho thật tốt, thay vì cứ thêm tính năng.
-    - Với AI: principle này cho AI mindset cải thiện những gì đang có, hơn là nghĩ thêm nhiều problem hay solution mới. Khi phản biện scope hay gợi ý hướng làm, AI ưu tiên chỉ ra chỗ scope quá rộng và chỗ đang hỏng cần sửa.
-  - 3. Fast, but reversible
-    - Với quyết định đảo ngược được, chúng ta làm nhanh. Với quyết định khó đảo ngược, chúng ta cân nhắc kỹ.
-    - Với AI: principle này giúp AI phân loại quyết định đảo ngược được hay không. Việc đảo ngược được thì AI đề xuất thử nhanh. Việc khó đảo ngược thì AI nêu rủi ro và đưa thành câu hỏi để hỏi người thật trước. Nó ảnh hưởng tới cách AI phản biện scope và đánh dấu việc cần xác nhận.
-  - 4. Data informs, judgment decides
-    - Dữ liệu giúp hiểu tình hình, còn người vẫn là bên đưa ra quyết định.
-    - Với AI: AI đưa bằng chứng và nói rõ chỗ dữ liệu còn thiếu, nhưng không tự chốt quyết định. Output của AI là danh sách giả thuyết kèm nguồn để chúng ta quyết, và chỗ chưa có nguồn thì ghi “chưa có nguồn”.
-  - 5. High quality bar
-    - Đặt chuẩn chất lượng cao và không phát hành thứ chưa đạt chuẩn.
-    - Với AI: principle này là tiêu chí để kiểm bản AI soạn. Nội dung nào không có nguồn hoặc chưa đạt chuẩn thì bị đánh dấu để sửa, chứ không đi thẳng vào hub.
-  - Phần lớn trong số này là giá trị văn hoá và leadership, chỉ Shopify viết thẳng thành quy tắc ra quyết định sản phẩm. Vì vậy chúng ta không nên chép nguyên văn principle của công ty khác vào project, mà chọn điều chúng ta cần rồi viết lại cho sản phẩm.
-- 🎨 Visual hint: TYPOGRAPHIC. Năm hàng đánh số, cùng kiểu với slide trước.
-
----
-
-### IMAGE · Product principles at Box
-- Kicker: Example
-- Title: Product principles *at Box*
-- On-slide:
-  - Hình bảng bảy product principle của Box, có cột Versus
-  - Nguồn: Hustle Badger, https://www.hustlebadger.com/what-do-product-teams-do/product-principles/
-- Ví dụ: có (hình)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đây là product principles của Box, lấy từ bài tổng hợp của Hustle Badger.
-  - Điểm đáng học là mỗi principle đi kèm cột Versus, nói rõ điều gì bị xếp sau. Ví dụ, bảo vệ dữ liệu khách hàng được đặt trên việc tập trung kiếm doanh thu, và sự đơn giản được đặt trên việc có thật nhiều tính năng.
-  - Nhờ viết như vậy, khi hai hướng đều hợp lý, team biết nên chọn hướng nào. Đây cũng là điều chúng ta đã nói ở slide AI principles: một principle tốt có thứ tự ưu tiên.
-  - Lưu ý: chúng ta lấy nội dung từ bài của Hustle Badger và chưa kiểm tra với trang của Box xem hiện nay còn dùng bản này hay không.
-
-  > nếu thêm cột Versus cho một principle của sản phẩm bạn đang làm, bạn sẽ ghi gì?
-- 🎨 Visual hint: IMAGE. Một hình lớn ở giữa, dòng nguồn bên dưới.
-
----
-
-### IMAGE · Product principles at Airbnb
-- Kicker: Example
-- Title: Product principles *at Airbnb*
-- On-slide:
-  - Hình bảng năm product principle của Airbnb, có cột Explainer
-  - Nguồn: Hustle Badger, https://www.hustlebadger.com/what-do-product-teams-do/product-principles/
-- Ví dụ: có (hình)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đây là product principles của Airbnb, cũng lấy từ bài tổng hợp của Hustle Badger. Bản này viết theo kiểu khác: mỗi principle đi kèm phần giải thích cách làm.
-  - Chúng ta xem hai ví dụ. “Start with the ideal end state” là bắt đầu từ trải nghiệm tốt nhất có thể hình dung rồi đi ngược về. “Metrics chase strategy” là đi từ vấn đề đến chiến lược trước, rồi mới dùng metric để xem chiến lược có hiệu quả không.
-  - Một principle hợp với công ty này vẫn có thể không hợp với sản phẩm khác. Ví dụ, “Stack the bricks” khuyên gom lại phát hành một lần thay vì cải tiến từng chút, trong khi nhiều team lại chọn làm ngược lại.
-  - Lưu ý: chúng ta lấy nội dung từ bài của Hustle Badger và chưa kiểm tra với trang của Airbnb xem hiện nay còn dùng bản này hay không.
-
-  > trong hai cách viết, kèm cột Versus hay kèm phần giải thích, cách nào giúp team của bạn chọn nhanh hơn?
-- 🎨 Visual hint: IMAGE. Một hình lớn ở giữa, dòng nguồn bên dưới.
-
----
-
-### IMAGE · Principles as markdown files
-- Kicker: Example
-- Title: Principles saved as *markdown files*
-- On-slide:
-  - Trái: ảnh file business-principles.md (`../assets/example-principles-business.png`)
-  - Phải: ảnh file service-principles.md (`../assets/example-principles-service.png`)
-- Ví dụ: có (hình)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đây là hai file principles của dự án mẫu Travel Buddy, mỗi file là một file markdown trong folder standards.
-  - 1. Business principles
-    - Bên trái là business principles: quyết định sản phẩm làm gì, thu tiền cho cái gì và từ chối cái gì.
-  - 2. Service principles
-    - Bên phải là service principles: những gì sản phẩm hứa với người đi du lịch và người địa phương.
-  - Chúng ta chú ý ba điểm ở cả hai file.
-    - Mỗi principle đi kèm một câu hỏi có hoặc không, nên AI và chúng ta kiểm tra được.
-    - Bảng có thứ tự. Phần hướng dẫn trong file ghi: khi hai principle va nhau, cái nằm trên thắng, trừ khi product owner quyết khác.
-    - Hai file này còn là bản nháp đề xuất, product owner chưa đồng ý.
-
-  > principle nào của sản phẩm bạn đang làm viết được thành câu hỏi có hoặc không?
-- 🎨 Visual hint: IMAGE. Hai ảnh chụp đặt cạnh nhau, tên file ở trên; mỗi click hiện một ảnh.
-
----
-
-### IMAGE · AI responsibility
-- Kicker: AI responsibility
-- Title: AI helps us make more. *We’re still responsible for what we ship.*
-- On-slide:
-  - Ảnh nền: A yellow measuring tape stretched across a pale wall (`../assets/ai-responsibility-measure.jpg`)
-  - Cuối slide: Inspired by Dan Saffer, UX Planet
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Chúng ta vừa xem principles của sản phẩm. Còn một điều áp dụng cho chính cách chúng ta dùng AI.
-  - AI giúp chúng ta làm được nhiều việc hơn, nhưng sản phẩm đến tay người dùng vẫn là trách nhiệm của team. Ví dụ, AI tóm tắt sai một buổi phỏng vấn và chúng ta thiết kế theo bản tóm tắt đó, thì người chịu trách nhiệm vẫn là chúng ta.
-  - Ý này lấy cảm hứng từ bài của Dan Saffer trên UX Planet về nguyên tắc dùng AI trong design. Chúng ta đã có design principles và business principles, nên ở đây chỉ cần nhớ một dòng này.
-
-  > output nào của AI bạn từng dùng trong project mà chưa đọc lại?
-- 🎨 Visual hint: IMAGE. Ảnh thước dây phủ kín slide, chữ nằm ở khoảng trống phía trên bên trái.
-
----
-
-### NUMBERED · What AI does with principles
-- Kicker: Where AI helps
-- Title: What AI can do with *your principles*
-- On-slide:
-  - 01 · Write principles. AI does: drafts principles from research and scope, vision, mission, or how AI understands our product; points out principles that conflict. You do: choose and decide each principle
-  - 02 · Cross-check. AI does: checks findings against principles. You do: double-check, because AI often pins the wrong principle on a finding
-  - 03 · Review. AI does: scores AI output against a rubric built from the principles. You do: write observable criteria and run a few rounds before you trust it
-- Trạng thái: đang ẩn trên deck
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Khi đã có principles, AI làm được nhiều việc hơn là chỉ đọc. Slide này trả lời ở từng bước, AI làm phần nào và chúng ta làm phần nào.
-  - 1. Write principles
-    - AI soạn nháp từ research và scope, rồi chỉ ra hai principle đang mâu thuẫn nhau.
-    - Chúng ta có thể nhờ AI chấm lại theo bốn tiêu chí của một principle tốt, sau đó tự chọn và quyết từng cái.
-  - 2. Cross-check
-    - AI cross-check finding với principle, ví dụ so finding “khách không tìm thấy nút đổi khung giờ” với principle “đổi ý phải dễ hơn cam kết”.
-    - Chúng ta kiểm tra lại, vì AI dễ gán sai principle cho finding.
-  - 3. Review
-    - AI chấm output của chính nó hoặc của AI khác theo rubric viết từ bộ principles.
-    - Chúng ta viết tiêu chí sao cho quan sát được, và chạy thử vài vòng trước khi tin.
-  - Lưu ý: AI rất giỏi biến principle thành những nhận xét nghe chắc chắn, như “vi phạm nhất quán”, mà không hỏi sự không nhất quán đó có giải quyết một vấn đề thật hay không. Principle giúp AI bám chuẩn, còn quyết định vẫn là của chúng ta.
-  - Cách đóng gói bộ principles để dùng lại nằm ở slide kế tiếp.
-
-  > trong những việc này, việc nào bạn đang tự làm tay mỗi lần?
-- 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink. Nền tím, chữ trắng, card trắng.
-
----
-
-### DIAGRAM · Principles to rules and skill
-- Kicker: Package it
-- Title: From *principles.md* to rules and a skill
-- On-slide:
-  - principles.md becomes a Rules file (loaded at the start of every step) and a Skill (loaded only when the task needs it), used in every later research step
-- Trạng thái: đang ẩn trên deck
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide trước cho biết AI làm được gì với principles. Slide này trả lời làm sao để AI dùng lại bộ principles mà chúng ta không phải dán lại mỗi lần.
-  - 1. principles.md
-    - Đây là file gốc. Chúng ta đóng gói nó theo hai cách, và dùng cả hai cùng nhau.
-  - 2. Rules file
-    - Là file ngắn, được nạp ở đầu mỗi bước, chứa những điều luôn đúng như principle và ràng buộc business.
-    - Chúng ta giữ file dưới khoảng 200 dòng và viết đủ cụ thể để kiểm chứng được.
-  - 3. Skill
-    - Là một thư mục gói một quy trình lặp lại, ví dụ “đối chiếu một flow với principles.md”.
-    - Tên và mô tả của skill luôn có sẵn, còn nội dung đầy đủ chỉ được nạp khi cần, nên không chiếm chỗ khi không dùng.
-  - 4. Every later research step
-    - Cả hai đều phục vụ các bước research về sau. Cách chọn khá đơn giản: điều luôn đúng đặt vào rules file, còn việc lặp lại nhiều bước làm thành skill.
-  - Khi viết, chúng ta lưu ý ba điều. Câu chữ phải đủ cụ thể để kiểm chứng, ví dụ “đổi ý phải dễ hơn cam kết” thì kiểm tra được, còn “dễ dùng” thì không. Không để hai quy tắc mâu thuẫn nhau. Và rà lại định kỳ để bỏ những quy tắc đã cũ.
-  - Tất nhiên, rules file chỉ là ngữ cảnh cho AI chứ không phải ràng buộc cứng, nên chúng ta vẫn kiểm tra output ở các bước sau.
-  - Khi đã có bộ nguyên tắc, chúng ta dùng nó để kiểm tra chính cái brief trước khi chấp nhận. Phần ba là Break the brief.
-
-  > bộ principles của bạn nên là rules luôn được nạp, hay là skill chỉ nạp khi cần đối chiếu?
-- 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
-
-### IMAGE · Rules file and skill example
-- Kicker: Example
-- Title: What a rules file and a skill *look like*
-- On-slide:
-  - Trái, Rules file: CLAUDE.md (`../../01-design-process-with-ai/assets/example-claude-md.webp`)
-  - Phải, Skill: một folder có SKILL.md (`../../01-design-process-with-ai/assets/example-skill-md.webp`)
-- Trạng thái: đang ẩn trên deck
-- Ví dụ: có (hình)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide trước nói principles.md được đóng gói thành rules file và skill. Slide này cho thấy hai thứ đó ngoài thực tế.
-  - 1. Rules file: CLAUDE.md
-    - Đây là một file CLAUDE.md đặt ở gốc folder, chứa loại điều luôn đúng. Ví dụ: sửa lesson thì phải kiểm tra slide outline.
-    - Công cụ AI load file này ở đầu mỗi session.
-  - 2. Skill: a folder with a SKILL.md
-    - Đây là skill competitor-research. Mỗi skill là một folder có file SKILL.md, đầu file ghi name và description, bên dưới là các bước làm.
-    - Tên và mô tả luôn có sẵn, còn nội dung đầy đủ chỉ load khi cần đến.
-
-  > điều nào trong principles của bạn nên nằm trong rules file, và việc nào nên thành skill?
-- 🎨 Visual hint: IMAGE. Hai ảnh chụp đặt cạnh nhau, tên loại ở trên; mỗi click hiện một ảnh.
-
----
-
-### MILESTONE · Quick check
-- Title: Quick check
-- On-slide: Không có câu phụ.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Chúng ta dừng lại một chút để xem còn nhớ gì từ phần Principles. Quiz này không chấm điểm, nên chọn sai cũng không sao.
-  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
-- 🎨 Visual hint: Nền tím; line-art trắng hai người đang trò chuyện (một bong bóng có tia sáng, một bong bóng có đường rối) phía trên tiêu đề.
-
----
-
-### NUMBERED · Quick check principles
-- Kicker: Quick check
-- Title: What do product principles *help you do?*
-- On-slide:
-  - A · AI and the team check output against the same standard
-  - B · You have a basis for choosing when several directions sound reasonable
-  - C · You no longer need a design system because principles cover the UI
-  - D · AI will stop producing wrong findings
-  - E · When two principles conflict, AI decides for the team
-  - Hiện sau một click: Answer: A, B. Principles help you choose a direction, while components and visual rules still live in the design system.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Câu này có hơn một đáp án đúng, nên mỗi người gõ các chữ cái vào chat. Cho lớp khoảng 1 phút.
-  - Đáp án hiện ở lần click kế tiếp, đó là A và B.
-    - A đúng vì AI và cả team cùng đối chiếu output theo một chuẩn.
-    - B đúng vì khi nhiều direction đều ổn, principles cho chúng ta lý do để chọn.
-    - C sai vì design system mới là nơi lo component và quy tắc hình thức, còn principles là cách chọn khi hai hướng đều hợp lệ.
-    - D sai vì AI vẫn dễ gán sai principle, nên chúng ta vẫn kiểm tra lại.
-    - E sai vì chỗ xung đột do team quyết, AI chỉ nêu nó ra.
-
-  > set principles cho product giúp chúng ta làm được gì?
-- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
-
----
-
-## 4. Break the brief
+## 3. Break the brief
 
 ---
 
 ### SECTION DIVIDER · Break the brief
-- Num: 03
+- Num: 02
 - Kicker: Part three
 - Title: Break the\n*brief*
 - On-slide:
@@ -717,30 +360,6 @@ last_synced: 2026-12-06
 
   > Lần gần nhất chúng ta nhận một brief, chúng ta đã hỏi lại điều gì?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
-
----
-
-### DIAGRAM · Three tasks before accepting a brief
-- Trạng thái deck: slide này không còn trong deck từ 2026-11-28 (deck đi thẳng từ divider Break the brief sang Three ways to use AI in a chain). Giữ trong outline cho tới khi xác nhận bỏ có chủ ý hay không `[to confirm]`
-- Kicker: Overview
-- Title: What to do *before accepting a brief*
-- On-slide:
-  - Scope, ra file Scope
-  - Challenge assumptions, ra file Assumption map
-  - Research questions, ra file Research questions
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đây là ba việc để kiểm tra brief trước khi thiết kế. Ví dụ xuyên suốt của chúng ta là team app giao đồ ăn nhận brief “cải thiện onboarding”.
-  - Thứ tự đi từ điều quan sát được đến điều cần học:
-    - Scope quyết câu hỏi cần trả lời và thế nào là thành công.
-    - Challenge assumptions liệt kê những điều team đang tin và xếp theo mức cần kiểm chứng.
-    - Research questions biến các giả định hàng đầu thành câu hỏi để hỏi user.
-  - Việc nào cũng đi theo cùng một nhịp ba pha: chúng ta nhắc lại method, AI soạn nháp theo method đó, rồi chúng ta kiểm tra từng dòng và quyết định. Mỗi việc ra một file trong hub, như hàng chip tím ở phía dưới slide.
-  - Cả ba việc đều bắt đầu từ các file context chúng ta đã chuẩn bị ở Practice 1. Hôm nay chúng ta demo challenge assumptions và research questions. Vì ba việc nối nhau, chúng ta nên làm đúng thứ tự.
-
-  > Chúng ta đang làm bước nào rồi, dù chưa gọi tên?
-- 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
 
 ---
 
@@ -860,56 +479,6 @@ last_synced: 2026-12-06
 - 🎨 Visual hint: SCHEMATIC. Năm card line-art cùng cấp: hình ở trên, số tím, tên mục, một câu hỏi.
 ---
 
-### IMAGE · A project timeline example
-- Kicker: Example project timeline · Discovery stage
-- Title: None (ảnh gần full bleed, nhãn nhỏ ở góc dưới)
-- On-slide:
-  - Hình: bảng timeline giai đoạn Discovery của một project: các method, ngày dự kiến, ngày bắt đầu, status
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Năm câu hỏi vừa rồi có câu 05 về timeline. Trước khi đi vào chi tiết từng việc, chúng ta dựng khung timeline của cả project. Đây là một ví dụ từ một project thật.
-  - 1. Goal của giai đoạn
-    - Một câu nói chúng ta cần biết gì trước khi định nghĩa bất cứ điều gì.
-  - 2. Các method
-    - Mỗi dòng một method, ví dụ desk research, Lean UX Canvas, competitor analysis, phỏng vấn chuyên gia và khảo sát.
-  - 3. Các cột Planned, Started, Done và Status
-    - Planned là kế hoạch đặt trước. Ngày bắt đầu và ngày xong ghi khi làm, còn status cho biết việc đang ở đâu.
-    - Có việc chạy song song, như 1.4 và 1.5.
-  - 4. Phần bên dưới
-    - Là chi tiết của từng method, ví dụ 1.1 Desk research có checklist các việc cần làm.
-  - Có khung này trước, cả nhóm biết chúng ta làm gì, theo thứ tự nào và đang ở đâu. Nếu business đã ấn định thời hạn, chúng ta ghi nó là constraint trong scope.
-
-  > trong project của bạn, giai đoạn Discovery cần bao nhiêu tuần, và việc nào chạy song song được?
-- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; nhãn nhỏ ở góc dưới; chữ trong ảnh giữ nguyên tiếng Anh. Ảnh: assets/project-timeline-example.png.
-
----
-
-### NUMBERED · Three access levels
-- Kicker: Business access
-- Title: Three levels of *access*
-- On-slide:
-  - 1 · Full: you can meet the PO and business (agreed)
-  - 2 · Limited: indirect access (pending)
-  - 3 · No access: build the scope from PRDs and public information (not available)
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Scope viết được ở cả ba mức access. Điểm khác nhau là ai trả lời và scope mang trạng thái nào. Ở mức nào thì gửi câu hỏi bằng văn bản vẫn là đường chính, còn buổi họp chỉ là phần thêm.
-  - 1. Full access
-    - Chúng ta gặp được PO và business. Chúng ta gửi câu hỏi, họp nếu được mời, và chia sẻ lại bản scope nháp. Status là agreed.
-  - 2. Limited access
-    - Chúng ta chỉ tiếp cận gián tiếp, qua lead, PM hoặc account manager. Chúng ta gửi câu hỏi và danh sách điều đang tin kèm ngày cần trả lời, rồi xin chỉnh sửa thay vì xin họp.
-    - Status là pending cho đến khi có trả lời. Ví dụ, bạn chỉ nói chuyện được với PM: bạn gửi câu hỏi qua PM kèm một ngày cần trả lời và ghi pending vào scope. Nếu không có trả lời, chúng ta đi tiếp với assumption đã gắn nhãn.
-  - 3. No access
-    - Chúng ta dựng scope từ PRD, thông tin công khai và dữ liệu nhìn thấy được, và ghi mọi outcome, metric là assumed. Status là not available.
-  - Không có access là một vị thế yếu hơn. Quy trình này chỉ giảm nhẹ chứ không che đi điều đó.
-
-  > với project của bạn, bạn đang ở access level nào?
-- 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
-
----
-
 ### IMAGE · A scope example
 - Kicker: Example
 - Title: A sample *scope*
@@ -929,33 +498,6 @@ last_synced: 2026-12-06
 
   > trong trang scope này, bạn sẽ hỏi lại business dòng nào đầu tiên?
 - 🎨 Visual hint: REAL. Một ảnh, gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
-
----
-
-### IMAGE · A scope example as a file
-- Kicker: Example scope · Markdown file
-- Title: Travel Buddy
-- On-slide:
-  - Hình: File scope.md của Travel Buddy: bảng thuộc tính, câu hỏi cần trả lời, outcome và success metric, trạng thái assumed
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide trước là bản scope trong hub. Đây là cùng nội dung đó, nhưng dưới dạng file markdown tên scope.md.
-  - Nếu team có hub thì chúng ta nhập vào hub. Nếu không có, một file markdown trong thư mục dự án làm được đúng việc đó, và AI đọc được trực tiếp. Điều quan trọng là scope có chỗ ghi người xác nhận và trạng thái, còn dùng công cụ nào thì không quan trọng.
-  - 1. Bảng thuộc tính ở đầu file
-    - Gồm Type, Title, Stage, Status, Summary và Supports.
-    - Status ở đây cho biết đây là bản nháp vì chưa ai xác nhận.
-  - 2. Câu hướng dẫn và câu hỏi cần trả lời
-    - Sau bảng là một câu hướng dẫn cho người viết.
-    - Câu hỏi cần trả lời đi kèm nguồn trích. Ở đây là câu hỏi của đề tài thesis, ghi rõ lấy từ file nào.
-  - 3. Mục tiêu trong một dòng
-    - Tiếp theo là mục tiêu, viết trong một dòng.
-  - 4. Outcome và success metric
-    - Metric và baseline ghi “unknown”, người xác nhận ghi “chưa có” và status là “assumed”. Chưa có số thì chúng ta không bịa số.
-  - Khi không gặp được PO và business, chúng ta viết thành assumptions và ghi rõ như vậy.
-
-  > nếu project của bạn chỉ có một file như thế này, ai sẽ là người xác nhận nó?
-- 🎨 Visual hint: IMAGE. Một ảnh gần full bleed, nhãn nhỏ ở góc dưới.
 
 ---
 
@@ -1007,34 +549,6 @@ last_synced: 2026-12-06
 
 ---
 
-### NUMBERED · Challenge assumptions
-- Kicker: Definition
-- Title: Challenge\n*assumptions*
-- On-slide:
-  - What: something you believe about users, the problem or the product, without evidence yet
-  - Why: every brief holds assumptions, the problem is the hidden ones; know what to test first; avoid designing on what sounds right but has no source
-  - When: after shaping the scope, before research questions; before designing to the brief; before committing to a big feature; when the team disagrees
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Scope đã cho chúng ta biết thế nào là thành công. Bước tiếp theo là kiểm tra những điều team đang tin về cách đạt được nó.
-  - 1. WHAT
-    - Giả định là điều chúng ta đang tin về người dùng, vấn đề, giải pháp hoặc business mà chưa có bằng chứng.
-    - Ví dụ với app giao đồ ăn: “khách bỏ đơn vì không đổi được khung giờ giao”.
-  - 2. WHY
-    - Brief nào hay conversation nào cũng chứa giả định. Vấn đề nằm ở những giả định mà chúng ta không biết mình đang có.
-    - Biết cái cần test trước khi tốn công research, và tránh thiết kế theo điều nghe có vẻ đúng nhưng không có nguồn.
-  - 3. WHEN
-    - Sau khi chốt scope, trước khi viết research question.
-    - Dừng lại kiểm tra giả định trước khi thiết kế theo brief, trước khi cam kết một tính năng lớn, và khi team bất đồng ý kiến.
-  - Về chia việc, AI liệt kê giả định theo công thức, gắn loại, tìm giả định ẩn và hỏi lại bằng chứng của từng cái (“dựa vào file nào? Nếu không có, ghi unknown”). AI đề xuất vị trí trên ma trận và nêu lý do. Chúng ta chốt, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh mà AI không có, rồi sửa ít nhất hai giả định cho cụ thể với project.
-  - Việc cập nhật bản đồ (Confirmed, Unconfirmed, Unknown) chúng ta làm ở nhà, sau khi phỏng vấn.
-
-  > trong project của bạn, điều nào nghe rất hợp lý nhưng chúng ta chưa từng thấy bằng chứng?
-- 🎨 Visual hint: TYPOGRAPHIC. Ba cột What, Why, When, mỗi cột hai dòng; kicker Định nghĩa, tiêu đề có accent ở dòng 2.
-
----
-
 ### PROCESS · Cách dùng AI 3: mine assumptions
 - Kicker: AI use 3
 - Title: Find assumptions\n*in documents*
@@ -1074,22 +588,22 @@ last_synced: 2026-12-06
 - On-slide:
   - Four Delivery App assumptions, three check results
   - A four-column table: Assumption, Type, Evidence, Validation
-  - Customers struggle to pick or change a delivery slot | Problem | picked the wrong slot, order arrived mid-meeting (R01, RET-01); couldn’t change the slot after ordering (F02, RET-05) | Passed
-  - Price is the main reason customers leave | Problem | too pricey, half the price at the restaurant (F07); against: the wait bothers more than the price (RET-08) | Failed
+  - Customers struggle to pick or change a delivery slot | Problem | picked the wrong slot, order arrived mid-meeting (R01, I01 turn 04); couldn’t change the slot after ordering (F02, I02 turn 04) | Passed
+  - Price is the main reason customers leave | Problem | too pricey, half the price at the restaurant (F07); against: the wait bothers more than the price (I02 turn 10) | Failed
   - New customers turn on push notifications and read them | User | “Send a push notification to prompt a reorder” (B04); no source from users yet | Not yet tested, needs user interview
   - The reorder rate rises 9 points in one quarter | Business | “from 41% to 50%” (B01); no source for the one-quarter timeframe | Not yet tested, ask stakeholders
-  - Source code key: B brief, R review, F forum, RET interview note
+  - Source code key: B brief, R review, F forum, I01 and I02 interview transcript
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Slide trước nói bốn bước. Slide này cho thấy bước 2, 3 và 4 qua bốn assumption của Delivery App, mỗi cái có loại (user, business, problem hoặc solution), evidence và một trong ba kết quả kiểm tra. Một assumption có thể có nhiều evidence từ các nguồn khác nhau. Mã ở cuối mỗi evidence cho biết nguồn: B là dòng của brief, R là review công khai, F là bài trên diễn đàn, RET là ghi chú phỏng vấn.
+  - Slide trước nói bốn bước. Slide này cho thấy bước 2, 3 và 4 qua bốn assumption của Delivery App, mỗi cái có loại (user, business, problem hoặc solution), evidence và một trong ba kết quả kiểm tra. Một assumption có thể có nhiều evidence từ các nguồn khác nhau. Mã ở cuối mỗi evidence cho biết nguồn: B là dòng của brief, R là review công khai, F là bài trên diễn đàn, I01, I02 là transcript phỏng vấn, kèm số lượt.
   - Ba kết quả kiểm tra là Passed, Failed và Not yet tested. Passed là có evidence ủng hộ và không có gì đi ngược. Failed là evidence đi ngược, hoặc AI trích sai nguồn. Not yet tested là chưa có nguồn nào ngoài brief, nên chúng ta cần thêm một buổi hỏi stakeholder hoặc một buổi phỏng vấn user.
   - 1. Khách gặp vấn đề ở bước chọn hoặc đổi khung giờ giao (problem)
-    - Có hai nguồn nói chọn nhầm khung giờ: một review và một ghi chú phỏng vấn (R01, RET-01). Có thêm một bài diễn đàn và một ghi chú phỏng vấn nói không đổi được khung giờ (F02, RET-05).
+    - Có hai nguồn nói chọn nhầm khung giờ: một review và một lượt phỏng vấn (R01, I01 turn 04). Có thêm một bài diễn đàn và một lượt phỏng vấn nói không đổi được khung giờ (F02, I02 turn 04).
     - Không nguồn nào đi ngược, nên Passed.
   - 2. Giá là lý do chính khiến khách rời đi (problem)
     - Brief nói thẳng điều này, và trên diễn đàn có người chê giá cao (F07).
-    - Nhưng một ghi chú phỏng vấn nói thời gian chờ làm phiền hơn giá (RET-08), đi ngược. Dòng này Failed.
+    - Nhưng một lượt phỏng vấn nói thời gian chờ làm phiền hơn giá (I02 turn 10), đi ngược. Dòng này Failed.
   - 3. Khách mới bật thông báo đẩy và sẽ đọc nó (user)
     - Brief không nói điều này, nhưng giải pháp ở B04 chỉ chạy được nếu nó đúng. Đây là assumption ngầm trong giải pháp, và chưa có nguồn nào từ người dùng.
     - Chúng ta cần user interview.
@@ -1133,34 +647,10 @@ last_synced: 2026-12-06
   - 4. Ô 04: Safe to proceed
     - Quan trọng thấp, bằng chứng mạnh. An toàn để đi tiếp.
   - Chúng ta là người chốt vị trí, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh mà AI không có. AI đề xuất và nêu lý do, rồi hỏi lại bằng chứng.
-  - Lưu ý, ở slide này bằng chứng yếu nằm bên trái. Một số bản ma trận đảo trục, như ví dụ ở slide kế tiếp, nên chúng ta luôn đọc nhãn trục trước khi đọc vị trí.
+  - Lưu ý, ở slide này bằng chứng yếu nằm bên trái. Một số bản ma trận đảo trục, như ví dụ ở Appendix, nên chúng ta luôn đọc nhãn trục trước khi đọc vị trí.
 
   > trong project của bạn, giả định nào nằm ở ô 01, và vì sao bạn chắc rằng bằng chứng của nó còn yếu?
 - 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
-
----
-
-### IMAGE · Assumptions on a 2x2
-- Kicker: Traditional example
-- Title: Assumptions on a *traditional 2x2 matrix*
-- On-slide:
-  - Ảnh ma trận 2x2 thật, của một học viên
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide trước nói cách đọc bản đồ giả định. Slide này cho thấy cách xếp giả định lên ma trận Importance × Evidence, qua một ví dụ thật của một học viên. Đây là cách traditional hồi trước: team tự dán sticky lên ma trận, chưa có AI đề xuất vị trí.
-  - 1. Trục dọc
-    - Là mức quan trọng, càng ở trên càng quan trọng.
-  - 2. Trục ngang
-    - Là bằng chứng, strong evidence nằm bên trái và weak evidence nằm bên phải.
-  - 3. Sticky note
-    - Mỗi sticky là một giả định, màu của sticky cho biết mức risk.
-  - Trên ma trận này, quan trọng cao mà bằng chứng thấp nằm ở góc trên bên phải, nên đó là chỗ phải kiểm chứng trước. Chúng ta chọn ba giả định hàng đầu ở góc đó để đưa vào research question. Vì một số bản ma trận đảo trục ngang khiến góc này nằm bên trái, chúng ta đọc nhãn trục trước khi đọc vị trí.
-  - AI có thể đề xuất vị trí và nêu lý do, nhưng chúng ta chốt, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh AI không có.
-  - Cách xếp này còn dùng được cho những việc ưu tiên khác, chỉ cần đổi trục. Ví dụ, khi muốn biết nên làm gì trước, chúng ta xếp theo impact và effort, còn việc nào bằng chứng yếu thì nên kiểm chứng trước khi làm. Sau vài lần làm tay, chúng ta có thể gói các trục và cách xếp thành một skill: AI tìm bằng chứng, còn chúng ta chấm mức quan trọng, impact và effort.
-
-  > trong project của bạn, bạn sẽ đặt giả định nào vào góc cần kiểm chứng trước?
-- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
 
 ---
 
@@ -1187,56 +677,6 @@ last_synced: 2026-12-06
 
 ---
 
-### DIAGRAM · From assumption to interview guide
-- Kicker: Framework
-- Title: From assumption to *interview guide*
-- On-slide:
-  - Assumption, then Research question, then 5 to 8 interview questions
-- Ví dụ: có (Delivery App, xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Bây giờ chúng ta biến mỗi assumption thành câu hỏi để đi tìm câu trả lời. Sơ đồ này là bản đồ của cả phần: một giả định dẫn đến một research question, và một research question tách ra thành 5 đến 8 interview question. Mỗi tầng trả lời một câu khác nhau, ví dụ trong Delivery App.
-  - 1. Assumption
-    - Là điều chúng ta tin: “khách bỏ đơn vì không đổi được khung giờ giao”.
-  - 2. Research question
-    - Là điều nhóm cần học để xác nhận hoặc bác giả định đó: “khách làm gì và nghĩ gì khi cần dời khung giờ giao?”.
-  - 3. Interview question
-    - Là câu mồi đặt cho người tham gia, được viết sau ở bước research plan: “Kể cho tôi nghe lần gần nhất bạn muốn đổi giờ giao của một đơn đã đặt.”
-    - Chúng ta không bao giờ hỏi thẳng người dùng bằng research question. Họ kể chuyện của họ, và câu trả lời nằm trong những câu chuyện đó.
-  - Nếu một interview question không xuất phát từ research question nào thì đó là câu thừa. Còn nếu một research question không có assumption phía trên thì đó là câu hỏi lan man.
-
-  > trong project của bạn, có interview question nào mà bạn không biết nó đang kiểm chứng giả định nào không?
-- 🎨 Visual hint: SCHEMATIC. Sơ đồ cây line-art đen trắng, accent purple ở phần được nhấn: Assumption, Research question chính, Q1 đến Q7.
-
----
-
-### NUMBERED · Research question
-- Kicker: Definition
-- Title: Research\n*Question*
-- On-slide:
-  - What: a question the team needs users or stakeholders to answer, to confirm or reject an assumption; for example “What do customers do and think when they need to move a delivery slot?”
-  - Why: keeps interviews focused on what we need to learn; each question ties to one assumption and one decision
-  - When: after picking the top three assumptions; before writing the interview guide
-- Ví dụ: có (Delivery App)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide trước cho thấy chuỗi từ assumption đến interview guide. Slide này nói tầng giữa của chuỗi đó: research question.
-  - 1. WHAT
-    - Research question là câu hỏi nhóm cần trả lời từ user hoặc stakeholder, để xác nhận hoặc bác một assumption.
-    - Ví dụ, assumption “khách bỏ đơn vì không đổi được khung giờ giao” thành “khách làm gì và nghĩ gì khi cần dời khung giờ giao?”. Đây là câu của nhóm, không đặt thẳng cho người tham gia.
-  - 2. WHY
-    - Nó giữ buổi phỏng vấn bám vào điều cần học.
-    - Mỗi research question gắn với một assumption và một quyết định, nên câu trả lời dùng được ngay.
-  - 3. WHEN
-    - Chúng ta viết sau khi chọn ba assumption hàng đầu.
-    - Và viết trước khi viết interview guide.
-  - Hai slide sau là công thức để viết, rồi các kiểu câu chưa tốt và cách viết lại.
-
-  > assumption hàng đầu trong project của bạn sẽ thành câu hỏi nào?
-- 🎨 Visual hint: TYPOGRAPHIC. Ba cột What, Why, When, mỗi cột hai dòng; kicker Định nghĩa, tiêu đề có accent ở dòng 2.
-
----
-
 ### FORMULA · Research question formula
 - Kicker: Formula
 - Title: Write a *research question*
@@ -1246,7 +686,7 @@ last_synced: 2026-12-06
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Slide trước định nghĩa research question. Slide này là cách viết. Công thức có hai chỗ trống: điều cần hiểu về hành vi, vấn đề hay bối cảnh, và quyết định mà câu trả lời sẽ phục vụ.
+  - Research question là câu hỏi chúng ta cần trả lời để xác nhận hoặc bác một giả định. Slide này là cách viết. Công thức có hai chỗ trống: điều cần hiểu về hành vi, vấn đề hay bối cảnh, và quyết định mà câu trả lời sẽ phục vụ.
   - 1. Assumption
     - Ví dụ, giả định “Customers abandon orders because they can’t change the delivery slot”.
   - 2. Research question
@@ -1294,10 +734,6 @@ last_synced: 2026-12-06
 
 ---
 
-## 5. Understand our users
-
----
-
 ### STATEMENT · Takeaway: AI viết câu hỏi, chúng ta kiểm tra
 - Kicker: Takeaway
 - Title: AI writes the questions,\n*you check them*
@@ -1321,9 +757,143 @@ last_synced: 2026-12-06
 
 ---
 
+## 4. Research plan
+
+---
+
+### SECTION DIVIDER · Research plan
+- Kicker: None
+- Title: Research\n*plan*
+- On-slide:
+  - Num: 03
+  - Sub: Every open question gets its own way to answer it
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta đã có research question. Trước khi hẹn bất kỳ ai, chúng ta lập research plan cho cả giai đoạn Discover.
+  - Ý chính của phần này là mỗi câu hỏi chọn cách trả lời riêng. Phỏng vấn là một trong các cách, không phải lựa chọn mặc định.
+
+  > lần gần nhất team bạn cần tìm hiểu một điều, ai chọn method và chọn dựa trên gì?
+- 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
+
+---
+
+### TABLE · Match the question to a source
+- Kicker: Pick the source
+- Title: Match the question *to a source*
+- On-slide:
+  - A three-column table: You need to know, Look here first, It won’t tell you
+  - What the team already knows | Context library: past research, tickets, reviews | What nobody wrote down
+  - What the market and rivals do | Desk research, competitor analysis | Your own users
+  - What users do, and how much | Analytics, logs, tickets | Why
+  - Why, and in what context | Interview, observation | How many people
+  - How many hit it or think it | Survey, once you know what to ask | What you don’t know to ask
+  - Limits, and who decides | Stakeholders | How users behave
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Mỗi research question hỏi một loại điều khác nhau, nên nguồn trả lời cũng khác nhau. Chúng ta đọc từng dòng: cần biết gì, xem ở đâu trước, và nguồn đó không trả lời được gì.
+  - Điều người ta làm là evidence mạnh hơn điều người ta nói. Bảng này là tổng hợp của khoá, dựa trên hai trục của NN/g: nói và làm, vì sao và bao nhiêu.
+
+  > trong project của bạn, câu nào đang được đem đi phỏng vấn mà thật ra analytics đã trả lời được?
+- 🎨 Visual hint: TABLE. Sáu hàng, hiện từng hàng theo click.
+
+---
+
+### PROCESS · Three ways to use AI on the plan
+- Kicker: Three ways to use AI
+- Title: AI drafts the options, *you choose*
+- On-slide:
+  - 01 · What do we already know? AI: checks each question against the context library and cites source IDs. You: open every ID.
+  - 02 · Pick a method per question. AI: proposes two different methods and what each one cannot answer. You: choose one and estimate the effort.
+  - 03 · Challenge the plan. AI: finds rows where no result would change the decision. You: cut rows and set the order.
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - 1. Đã có gì rồi
+    - AI đối chiếu từng research question với context library, kèm ID nguồn và quote. Chỗ chưa có nguồn thì ghi “chưa có nguồn”. Chúng ta mở từng ID để kiểm.
+  - 2. Chọn method cho từng câu
+    - AI đề xuất hai method khác loại và nói mỗi cái không trả lời được gì. Chúng ta chọn một và ước công sức.
+  - 3. Phản biện plan
+    - AI tìm những dòng mà kết quả nào cũng ra cùng một quyết định. Chúng ta cắt dòng và xếp thứ tự, rồi thống nhất với stakeholder.
+
+  > trong ba cách này, cách nào giúp bạn tiết kiệm nhiều nhất?
+- 🎨 Visual hint: Ba card trắng line-art ngang hàng, hiện theo click.
+
+---
+
+### SPLIT · Prompt to pick a method
+- Kicker: Prompt
+- Title: One question *at a time*
+- On-slide:
+  - Prompt: For this research question: [paste one question]. Propose two different kinds of method. For each: what it answers, what it cannot, who or what data it needs, and the effort. At least one is not an interview. Do not suggest running both.
+  - Skip “write a research plan”: a broad prompt tends to return a template.
+  - Watch the default: AI often suggests interviews even when behaviour data fits better.
+  - Give it context first: brief, scope and what is already in the library.
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là prompt cho cách dùng thứ hai. Chúng ta đưa từng research question vào, không nhờ AI viết cả research plan.
+  - AI hay gợi ý phỏng vấn cả khi câu hỏi cần dữ liệu hành vi. NN/g ghi nhận điều này từ kinh nghiệm của tác giả, không phải từ một nghiên cứu đo lường.
+
+  > nếu bạn chỉ được chạy một method cho câu hỏi quan trọng nhất, bạn chọn gì?
+- 🎨 Visual hint: Khung prompt tối bên trái, ba ghi chú bên phải.
+
+---
+
+### TABLE · Delivery App research plan
+- Kicker: Example
+- Title: Delivery App *research plan*
+- On-slide:
+  - A four-column table: Research question, Already have, Method, Changes the decision if
+  - What do customers do when they need to move a slot? | R01, F02; I01 turn 04; I02 turn 04 | Support tickets and change or cancel events, then interviews | Most cancellations are not about the slot
+  - Where does price sit in why they don’t order again? | I01 turn 16; I02 turns 10 and 14, in conflict | Interview customers who stopped; survey once reasons are listed | Price ranks below waiting time
+  - When do customers order again? | No source yet | Analytics on when the second order happens | Day 7 is not when they come back
+  - Also in the plan: Assumption · Decision · Who or data · Effort and date · Status
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Khung giờ giao đã có review, diễn đàn và hai transcript. Chúng ta xem ticket và event trước, rồi mới phỏng vấn.
+  - Giá thì nguồn đang đi ngược nhau, nên chúng ta phỏng vấn những khách đã dừng.
+  - Thời điểm đặt lại chưa có nguồn. Dòng này không cần phỏng vấn ai, chỉ cần analytics. Analytics cho biết thời điểm, nhưng chưa cho biết gửi nhắc có tác dụng không; muốn biết phải thử có nhóm đối chứng.
+
+  > trong plan của chúng ta, câu nào trả lời được mà không cần phỏng vấn ai?
+- 🎨 Visual hint: TABLE. Ba hàng, hiện từng hàng theo click.
+
+---
+
+### IMAGE · A project timeline example
+- Kicker: Example project timeline · Discovery stage
+- Title: None (ảnh gần full bleed, nhãn nhỏ ở góc dưới)
+- On-slide:
+  - Hình: bảng timeline giai đoạn Discovery của một project: các method, ngày dự kiến, ngày bắt đầu, status
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Cột Effort and date của research plan gom lại thành một timeline cho cả project. Đây là một ví dụ từ một project thật.
+  - 1. Goal của giai đoạn
+    - Một câu nói chúng ta cần biết gì trước khi định nghĩa bất cứ điều gì.
+  - 2. Các method
+    - Mỗi dòng một method, ví dụ desk research, Lean UX Canvas, competitor analysis, phỏng vấn chuyên gia và khảo sát.
+  - 3. Các cột Planned, Started, Done và Status
+    - Planned là kế hoạch đặt trước. Ngày bắt đầu và ngày xong ghi khi làm, còn status cho biết việc đang ở đâu.
+    - Có việc chạy song song, như 1.4 và 1.5.
+  - 4. Phần bên dưới
+    - Là chi tiết của từng method, ví dụ 1.1 Desk research có checklist các việc cần làm.
+  - Có khung này trước, cả nhóm biết chúng ta làm gì, theo thứ tự nào và đang ở đâu. Nếu business đã ấn định thời hạn, chúng ta ghi nó là constraint trong scope.
+
+  > trong project của bạn, giai đoạn Discovery cần bao nhiêu tuần, và việc nào chạy song song được?
+- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; nhãn nhỏ ở góc dưới; chữ trong ảnh giữ nguyên tiếng Anh. Ảnh: assets/project-timeline-example.png.
+
+---
+
+## 5. Understand our users
+
+---
+
 ### SECTION DIVIDER · Understand our users
 - Num: 04
-- Kicker: Part four
+- Kicker: Part five
 - Title: Understand\n*our users*
 - On-slide:
   - Sub: From research question to interview
@@ -1333,9 +903,9 @@ last_synced: 2026-12-06
   - Chúng ta chuyển sang phần Understand our users, đi từ research question đến cuộc phỏng vấn.
   - Phần này đi qua ba việc:
     - Đầu tiên, chúng ta tách một research question thành các câu hỏi phỏng vấn.
-    - Tiếp theo, chúng ta lên plan và script với AI, rồi chốt lại AI làm gì ở bước này và chúng ta kiểm tra gì.
+    - Tiếp theo, chúng ta lên interview plan và script với AI, rồi chốt lại AI làm gì ở bước này và chúng ta kiểm tra gì.
     - Cuối cùng là quy tắc dữ liệu trước khi đưa transcript cho AI.
-  - Phần nền tảng phỏng vấn (user interview, research plan, thói quen khi phỏng vấn, chạy thử) nằm ở Appendix, khi nào lớp cần ôn thì chúng ta mở ra.
+  - Phần nền tảng phỏng vấn (user interview, interview plan, thói quen khi phỏng vấn, chạy thử) nằm ở Appendix, khi nào lớp cần ôn thì chúng ta mở ra.
   - Phần này nối trực tiếp từ phần trước, vì mỗi interview question phải xuất phát từ một research question.
 
   > Chúng ta đã có research question nào để mang vào phỏng vấn chưa?
@@ -1374,7 +944,7 @@ last_synced: 2026-12-06
 - Kicker: How to
 - Title: Planning *with AI*
 - On-slide:
-  - Research plan: AI suggests the goal wording, participant profile and screener questions
+  - Interview plan: AI suggests the goal wording, participant profile and screener questions
   - Interview questions: AI drafts 8 to 10 open questions; you cut at least half and fix leading ones
   - Interview script: AI drafts the opening, questions, follow-ups and close; you trial-run it
   - Ví dụ bên phải: research question "why do users move their delivery slot after ordering?" với ba câu AI soạn, hai câu Keep, một câu Cut: leading
@@ -1383,7 +953,7 @@ last_synced: 2026-12-06
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Slide trước tách research question thành câu hỏi phỏng vấn. Slide này trả lời: trước khi phỏng vấn, chúng ta chuẩn bị plan và script với AI thế nào?
-  - 1. Research plan
+  - 1. Interview plan
     - AI gợi ý cách viết goal, profile người tham gia và câu hỏi lọc.
     - Bạn chốt goal, vì chỉ bạn biết team đang cần quyết định chuyện gì.
   - 2. Interview questions
@@ -1396,7 +966,7 @@ last_synced: 2026-12-06
   - Cả ba bước AI chỉ ra bản nháp. Chúng ta vẫn là moderator, còn công cụ chỉ giữ cấu trúc.
 
   > Trong ba bước này, bước nào bạn đang làm tay lâu nhất?
-- 🎨 Visual hint: Card bước line-art và ví dụ (steps-with-example). Ba card trắng bên trái (Research plan, Interview questions, Interview script) hiện theo click, bên phải khung ví dụ câu hỏi AI soạn, câu chốt hiện cuối.
+- 🎨 Visual hint: Card bước line-art và ví dụ (steps-with-example). Ba card trắng bên trái (Interview plan, Interview questions, Interview script) hiện theo click, bên phải khung ví dụ câu hỏi AI soạn, câu chốt hiện cuối.
 ---
 
 ### IMAGE · Research plan example
@@ -1787,6 +1357,345 @@ last_synced: 2026-12-06
 
 ---
 
+## 6. Principles for AI
+
+---
+
+### MILESTONE · Discussion: Ai quyết định
+- Title: Who decides?
+- On-slide:
+  - Sub: At your company, when two people pick two different directions, who decides, and on what basis?
+- Kiểu thảo luận: So với thực tế
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Trước khi sang phần Principles, chúng ta nghe vài bạn kể. Designer, PM hay dev đều có chuyện để kể. Bạn nào muốn nói thì bật mic hoặc gõ vào chat.
+  - Câu trả lời hay gặp:
+    - Người có chức cao nhất quyết.
+    - Ai thuyết phục hơn thì thắng.
+    - Xem data, hoặc chạy A/B test.
+    - Không ai quyết, chuyện cứ kéo dài.
+  - Nếu lớp còn hứng, hỏi tiếp: lần đó, nếu team có sẵn một câu chuẩn mà ai cũng đã đồng ý, chuyện có xong nhanh hơn không?
+  - Câu chuẩn đó chính là principle. Con người còn cần nó để chọn, thì AI càng cần, vì AI không biết team ưu tiên điều gì. Đó là phần tiếp theo: Principles cho AI.
+
+  > ở công ty bạn, khi hai người chọn hai hướng khác nhau, ai quyết định và dựa vào đâu?
+- 🎨 Visual hint: Nền tím như slide Activity; line-art trắng hai người đang trò chuyện, hai bong bóng có ký hiệu theo nội dung; tiêu đề lớn và một câu căn giữa.
+
+---
+
+### SECTION DIVIDER · Principles for AI
+- Num: 06
+- Kicker: Part two
+- Title: Principles for AI
+- On-slide:
+  - Sub: Set the standard before AI runs
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đến đây chúng ta đã có tài liệu, scope và transcript sạch. Bước tiếp theo ở Lesson 3 là nhờ AI phân tích chúng, còn xác định vấn đề cần giải quyết vẫn là việc của team product. Muốn kiểm tra được AI, chúng ta cần một chuẩn để đối chiếu.
+  - Phần này trả lời ba câu: chuẩn đó là gì, ai viết, và viết lúc nào. Nói ngắn gọn thì team product là người viết, và viết trước khi AI chạy.
+
+  > Khi chúng ta nhờ AI đánh giá một màn hình, AI đang so với chuẩn nào?
+- 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
+
+---
+
+### COMPARE · Principles first
+- Kicker: Rules
+- Title: Principles first,\n*then use AI to keep later research consistent*
+- On-slide:
+  - Trái, Without principles: run 1 gives ten findings, nine of them “make it clearer”; run 2 gives a completely different set; no one knows which set is right
+  - Phải, With principles: every finding ties to a principle; run it again and the results are close; checking a finding takes a few dozen seconds
+  - Cuối slide: Once you have a standard, use it to check the brief itself. Part three: Break the brief
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide này cho thấy chuyện gì xảy ra khi chúng ta nhờ AI làm research mà chưa có principles.
+  - 1. Without principles
+    - Thử hình dung chúng ta nhờ AI đánh giá cùng một màn hình thanh toán hai lần, nhưng không đưa principle hay tiêu chuẩn thiết kế nào.
+    - Lần đầu, AI đưa ra 10 findings, trong đó có 9 ý chỉ xoay quanh việc “làm cho rõ ràng hơn”. Lần thứ hai, kết quả lại khác hẳn. Vậy chúng ta nên tin lần nào?
+  - 2. With principles
+    - Nếu đưa file principles.md trước, AI có một bộ tiêu chuẩn nhất quán để dựa vào, nên kết quả giữa các lần chạy gần nhau hơn.
+    - Mỗi khi kiểm tra một finding, chúng ta hỏi: finding này đang vi phạm principle nào? Với feature mới thì hỏi feature đó thoả hay đi ngược các principles đã đặt.
+    - Nếu không gắn được finding với principle nào, có thể đó chỉ là nhận xét chung chung, chưa đủ cơ sở để ưu tiên. Kiểm tra từng finding cũng nhanh hơn, vài chục giây thay vì vài phút đánh giá lại từ đầu.
+    - Bộ principles này không chỉ dùng một lần. Team có thể dùng nó làm chuẩn tham chiếu cho các hoạt động research và đánh giá experience về sau.
+- 🎨 Visual hint: SCHEMATIC. Hai cột; cột trái trơn, cột phải nền ink với chữ trắng.
+
+---
+
+### NUMBERED · AI principles
+- Kicker: Definition
+- Title: AI\n*principles*
+- On-slide:
+  - What: a rule for choosing when every direction sounds reasonable, true only for the product being designed; a good principle is specific and ordered by priority
+  - Why: AI and people check against the same standard, not gut feel; “Simple and easy to use” is true of every product, so it helps you choose nothing
+  - When: written before AI runs any step; saved as a markdown file AI can work from
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - 1. WHAT
+    - Principle là quy tắc giúp chúng ta chọn khi mọi direction đều hợp lý, và nó chỉ đúng với sản phẩm này. “Đơn giản và dễ dùng” đúng với gần như mọi sản phẩm nên không giúp chọn gì.
+    - “Đổi ý phải dễ hơn cam kết” thì giúp, vì nó đảo ngược được quyết định “không đổi được khung giờ giao sau khi thanh toán”.
+  - 2. WHY
+    - AI và chúng ta cùng đối chiếu theo một chuẩn, thay vì dựa vào cảm giác hay kiến thức riêng của mỗi người.
+  - 3. WHEN
+    - Chúng ta viết trước khi AI chạy bất kỳ bước nào, rồi lưu thành file markdown để AI dựa vào.
+  - Một principle tốt có ba đặc điểm. Nó cụ thể, tức là kiểm tra được bằng một câu hỏi có hoặc không. Nó có thứ tự ưu tiên, nói rõ cái nào thắng khi có nhiều ý kiến trái chiều. Và số lượng ít: khoảng ba đến năm cái cho một case, tối đa bảy đến mười cái cho mỗi loại. Càng nhiều principles thì product và decision của chúng ta càng kém linh hoạt.
+  - Principle khác design system ở chỗ design system là thành phần và quy tắc hình thức, còn principle là cách chọn khi hai hướng đều hợp lệ.
+  - Slide tiếp theo cho thấy các loại AI principles phổ biến.
+- 🎨 Visual hint: TYPOGRAPHIC. Ba cột What, Why, When, mỗi cột hai dòng; kicker Định nghĩa, tiêu đề có accent ở dòng 2.
+
+---
+
+### COMPARE · Two kinds of standard
+- Kicker: Framework
+- Title: *Standard* for AI
+- On-slide:
+  - Trái, Design principles: design rules specific to your product, written and agreed by you and your team
+  - Phải, Business principles: constraints and priorities the design must not break (mission, brand values, compliance, KPIs, guardrails)
+  - Mỗi card có hai ví dụ mẫu bằng tiếng Anh
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước nói principle là gì. Có hai loại chuẩn mà chúng ta cho AI.
+  - 1. Design principles
+    - Là các principle riêng của sản phẩm, do chúng ta và team viết và thống nhất.
+    - Trong đó có service principles: những gì sản phẩm hứa với người dùng về cách phục vụ họ. Hai ví dụ trên slide, “Be open about your actions and decisions” và “Help me know what to expect and when”, là hai service principle. Ở slide ví dụ sau, chúng ta sẽ thấy file service-principles.md của Travel Buddy.
+  - 2. Business principles
+    - Là những ràng buộc và ưu tiên của business mà thiết kế không được vi phạm, như mission, brand value, compliance, KPI và guardrail.
+    - Chúng ta lấy business principle từ high level business hoặc PRD, vision và mission của product.
+  - Hai loại này đôi lúc conflict với nhau, ví dụ thanh toán đơn hàng dễ hơn thì tỷ lệ huỷ đơn có thể tăng. Ở những conflict như vậy, chúng ta cho AI chỉ ra, rồi chính chúng ta kiểm tra lại.
+- 🎨 Visual hint: SCHEMATIC. Hai cột; cột trái trơn, cột phải nền ink với chữ trắng.
+
+---
+
+### NUMBERED · Design principles at large companies
+- Kicker: Reference
+- Title: Design principles at *large companies*
+- On-slide:
+  - 1 · Clear and simple: Apple “Clarity” · Google “Simplicity is powerful” · IBM “Carefully considered”
+  - 2 · Focused: Apple “Deference to content” · Microsoft “Built for focus”
+  - 3 · Consistent: Apple “Consistency” · IBM “Uniquely unified” · Airbnb “Unified”
+  - 4 · Inclusive: Microsoft “One for all, all for one” · Airbnb “Universal” · Google “Design for the world”
+  - 5 · Trustworthy: Google “Be worthy of people’s trust” · Atlassian “Build trust in every interaction”
+- Ví dụ: có (xem on-slide)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước chia chuẩn thành design principles và business principles. Slide này cho thấy các công ty lớn đã công bố những design principles nào, để chúng ta có chỗ tham khảo khi tự viết.
+  - Năm chủ đề lặp lại nhiều nhất nằm ở đây. Phần giải thích là cách hiểu của khoá, còn câu trong ngoặc kép là lời công ty công bố. Câu “Với AI” là cách khoá gắn principle vào output của AI, chưa phải kết quả đo.
+  - 1. Clear and simple
+    - Người dùng nhìn vào là hiểu màn hình này cho họ làm gì, không phải đọc những thứ thừa.
+    - Với AI: làm tiêu chí để AI chỉ ra màn hình thừa chữ, thừa bước.
+  - 2. Focused
+    - Mỗi màn hình phục vụ một việc chính, và giao diện nhường chỗ cho nội dung.
+    - Với AI: AI kiểm mỗi màn hình có một việc chính không và gợi ý bỏ phần phụ.
+  - 3. Consistent
+    - Cùng một hành động thì trông và hoạt động giống nhau ở mọi nơi, nên người dùng không phải học lại.
+    - Với AI: AI so các màn hình với pattern đã có, đánh dấu chỗ cùng hành động mà làm khác nhau.
+  - 4. Inclusive
+    - Thiết kế dùng được cho nhiều người khác nhau, kể cả khi họ khác về khả năng, ngôn ngữ hay thiết bị.
+    - Với AI: AI thêm các trường hợp ít gặp (ngôn ngữ, thiết bị, khả năng) khi soạn hoặc kiểm thiết kế.
+  - 5. Trustworthy
+    - Người dùng tin được rằng sản phẩm nói đúng, giữ an toàn dữ liệu và làm đúng điều đã hứa.
+    - Với AI: AI chỉ ra chỗ nói quá, thiếu thông tin hoặc đòi dữ liệu không cần thiết.
+  - Ở slide AI principles, chúng ta đã thấy “đơn giản và dễ dùng” đúng với gần như mọi sản phẩm nên không giúp chọn gì. Năm chủ đề này cũng vậy: nhiều công ty cùng có, nên chúng chỉ là điểm xuất phát. Principle của chúng ta phải cụ thể cho sản phẩm và có thứ tự ưu tiên, đủ để chọn giữa hai hướng đều hợp lý.
+- 🎨 Visual hint: TYPOGRAPHIC. Năm hàng đánh số, mỗi hàng một nhóm và lời các công ty.
+
+---
+
+### NUMBERED · How large companies decide
+- Kicker: Reference
+- Title: How large companies *make decisions*
+- On-slide:
+  - 1 · Start with the customer: Amazon “Customer Obsession” · Google “Focus on the user” · Shopify “Build what most merchants need”
+  - 2 · Do less, do it well: Google “One thing really, really well” · Amazon “Invent and Simplify”
+  - 3 · Fast, but reversible: Amazon “Bias for Action” · Google “Fast is better than slow”
+  - 4 · Data informs, judgment decides: Shopify “Data informed, not data driven” · Netflix “Judgment”
+  - 5 · High quality bar: Amazon “Insist on the Highest Standards” · Shopify “Great UX and polish”
+- Ví dụ: có (xem on-slide)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide này là phần tham khảo các business principles mà các công ty lớn đang hướng tới.
+  - Năm chủ đề lặp lại nhiều nhất nằm ở đây. Phần giải thích là cách hiểu của khoá, còn câu trong ngoặc kép là lời công ty công bố. Các câu “Với AI” là cách chúng ta gắn mỗi principle vào output của AI khi viết vào prompt hoặc rules file. Đây là suy luận của khoá, chưa phải kết quả đo.
+  - 1. Start with the customer
+    - Bắt đầu từ vấn đề của khách hàng rồi mới đi ngược về giải pháp.
+    - Với AI: khi principle này nằm trong prompt, AI phải bắt đầu từ vấn đề của khách và nêu nguồn. Brief thành vấn đề hay research question gắn với một hành vi khách có thật, thay vì nhảy sang tính năng.
+  - 2. Do less, do it well
+    - Chọn ít việc hơn và làm cho thật tốt, thay vì cứ thêm tính năng.
+    - Với AI: principle này cho AI mindset cải thiện những gì đang có, hơn là nghĩ thêm nhiều problem hay solution mới. Khi phản biện scope hay gợi ý hướng làm, AI ưu tiên chỉ ra chỗ scope quá rộng và chỗ đang hỏng cần sửa.
+  - 3. Fast, but reversible
+    - Với quyết định đảo ngược được, chúng ta làm nhanh. Với quyết định khó đảo ngược, chúng ta cân nhắc kỹ.
+    - Với AI: principle này giúp AI phân loại quyết định đảo ngược được hay không. Việc đảo ngược được thì AI đề xuất thử nhanh. Việc khó đảo ngược thì AI nêu rủi ro và đưa thành câu hỏi để hỏi người thật trước. Nó ảnh hưởng tới cách AI phản biện scope và đánh dấu việc cần xác nhận.
+  - 4. Data informs, judgment decides
+    - Dữ liệu giúp hiểu tình hình, còn người vẫn là bên đưa ra quyết định.
+    - Với AI: AI đưa bằng chứng và nói rõ chỗ dữ liệu còn thiếu, nhưng không tự chốt quyết định. Output của AI là danh sách giả thuyết kèm nguồn để chúng ta quyết, và chỗ chưa có nguồn thì ghi “chưa có nguồn”.
+  - 5. High quality bar
+    - Đặt chuẩn chất lượng cao và không phát hành thứ chưa đạt chuẩn.
+    - Với AI: principle này là tiêu chí để kiểm bản AI soạn. Nội dung nào không có nguồn hoặc chưa đạt chuẩn thì bị đánh dấu để sửa, chứ không đi thẳng vào hub.
+  - Phần lớn trong số này là giá trị văn hoá và leadership, chỉ Shopify viết thẳng thành quy tắc ra quyết định sản phẩm. Vì vậy chúng ta không nên chép nguyên văn principle của công ty khác vào project, mà chọn điều chúng ta cần rồi viết lại cho sản phẩm.
+- 🎨 Visual hint: TYPOGRAPHIC. Năm hàng đánh số, cùng kiểu với slide trước.
+
+---
+
+### IMAGE · Product principles at Box
+- Kicker: Example
+- Title: Product principles *at Box*
+- On-slide:
+  - Hình bảng bảy product principle của Box, có cột Versus
+  - Nguồn: Hustle Badger, https://www.hustlebadger.com/what-do-product-teams-do/product-principles/
+- Ví dụ: có (hình)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là product principles của Box, lấy từ bài tổng hợp của Hustle Badger.
+  - Điểm đáng học là mỗi principle đi kèm cột Versus, nói rõ điều gì bị xếp sau. Ví dụ, bảo vệ dữ liệu khách hàng được đặt trên việc tập trung kiếm doanh thu, và sự đơn giản được đặt trên việc có thật nhiều tính năng.
+  - Nhờ viết như vậy, khi hai hướng đều hợp lý, team biết nên chọn hướng nào. Đây cũng là điều chúng ta đã nói ở slide AI principles: một principle tốt có thứ tự ưu tiên.
+  - Lưu ý: chúng ta lấy nội dung từ bài của Hustle Badger và chưa kiểm tra với trang của Box xem hiện nay còn dùng bản này hay không.
+
+  > nếu thêm cột Versus cho một principle của sản phẩm bạn đang làm, bạn sẽ ghi gì?
+- 🎨 Visual hint: IMAGE. Một hình lớn ở giữa, dòng nguồn bên dưới.
+
+---
+
+### IMAGE · Product principles at Airbnb
+- Kicker: Example
+- Title: Product principles *at Airbnb*
+- On-slide:
+  - Hình bảng năm product principle của Airbnb, có cột Explainer
+  - Nguồn: Hustle Badger, https://www.hustlebadger.com/what-do-product-teams-do/product-principles/
+- Ví dụ: có (hình)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là product principles của Airbnb, cũng lấy từ bài tổng hợp của Hustle Badger. Bản này viết theo kiểu khác: mỗi principle đi kèm phần giải thích cách làm.
+  - Chúng ta xem hai ví dụ. “Start with the ideal end state” là bắt đầu từ trải nghiệm tốt nhất có thể hình dung rồi đi ngược về. “Metrics chase strategy” là đi từ vấn đề đến chiến lược trước, rồi mới dùng metric để xem chiến lược có hiệu quả không.
+  - Một principle hợp với công ty này vẫn có thể không hợp với sản phẩm khác. Ví dụ, “Stack the bricks” khuyên gom lại phát hành một lần thay vì cải tiến từng chút, trong khi nhiều team lại chọn làm ngược lại.
+  - Lưu ý: chúng ta lấy nội dung từ bài của Hustle Badger và chưa kiểm tra với trang của Airbnb xem hiện nay còn dùng bản này hay không.
+
+  > trong hai cách viết, kèm cột Versus hay kèm phần giải thích, cách nào giúp team của bạn chọn nhanh hơn?
+- 🎨 Visual hint: IMAGE. Một hình lớn ở giữa, dòng nguồn bên dưới.
+
+---
+
+### IMAGE · Principles as markdown files
+- Kicker: Example
+- Title: Principles saved as *markdown files*
+- On-slide:
+  - Trái: ảnh file business-principles.md (`../assets/example-principles-business.png`)
+  - Phải: ảnh file service-principles.md (`../assets/example-principles-service.png`)
+- Ví dụ: có (hình)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là hai file principles của dự án mẫu Travel Buddy, mỗi file là một file markdown trong folder standards.
+  - 1. Business principles
+    - Bên trái là business principles: quyết định sản phẩm làm gì, thu tiền cho cái gì và từ chối cái gì.
+  - 2. Service principles
+    - Bên phải là service principles: những gì sản phẩm hứa với người đi du lịch và người địa phương.
+  - Chúng ta chú ý ba điểm ở cả hai file.
+    - Mỗi principle đi kèm một câu hỏi có hoặc không, nên AI và chúng ta kiểm tra được.
+    - Bảng có thứ tự. Phần hướng dẫn trong file ghi: khi hai principle va nhau, cái nằm trên thắng, trừ khi product owner quyết khác.
+    - Hai file này còn là bản nháp đề xuất, product owner chưa đồng ý.
+
+  > principle nào của sản phẩm bạn đang làm viết được thành câu hỏi có hoặc không?
+- 🎨 Visual hint: IMAGE. Hai ảnh chụp đặt cạnh nhau, tên file ở trên; mỗi click hiện một ảnh.
+
+---
+
+### IMAGE · AI responsibility
+- Kicker: AI responsibility
+- Title: AI helps us make more. *We’re still responsible for what we ship.*
+- On-slide:
+  - Ảnh nền: A yellow measuring tape stretched across a pale wall (`../assets/ai-responsibility-measure.jpg`)
+  - Cuối slide: Inspired by Dan Saffer, UX Planet
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta vừa xem principles của sản phẩm. Còn một điều áp dụng cho chính cách chúng ta dùng AI.
+  - AI giúp chúng ta làm được nhiều việc hơn, nhưng sản phẩm đến tay người dùng vẫn là trách nhiệm của team. Ví dụ, AI tóm tắt sai một buổi phỏng vấn và chúng ta thiết kế theo bản tóm tắt đó, thì người chịu trách nhiệm vẫn là chúng ta.
+  - Ý này lấy cảm hứng từ bài của Dan Saffer trên UX Planet về nguyên tắc dùng AI trong design. Chúng ta đã có design principles và business principles, nên ở đây chỉ cần nhớ một dòng này.
+
+  > output nào của AI bạn từng dùng trong project mà chưa đọc lại?
+- 🎨 Visual hint: IMAGE. Ảnh thước dây phủ kín slide, chữ nằm ở khoảng trống phía trên bên trái.
+
+---
+
+### NUMBERED · What AI does with principles
+- Kicker: Where AI helps
+- Title: What AI can do with *your principles*
+- On-slide:
+  - 01 · Write principles. AI does: drafts principles from research and scope, vision, mission, or how AI understands our product; points out principles that conflict. You do: choose and decide each principle
+  - 02 · Cross-check. AI does: checks findings against principles. You do: double-check, because AI often pins the wrong principle on a finding
+  - 03 · Review. AI does: scores AI output against a rubric built from the principles. You do: write observable criteria and run a few rounds before you trust it
+- Trạng thái: đang ẩn trên deck
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Khi đã có principles, AI làm được nhiều việc hơn là chỉ đọc. Slide này trả lời ở từng bước, AI làm phần nào và chúng ta làm phần nào.
+  - 1. Write principles
+    - AI soạn nháp từ research và scope, rồi chỉ ra hai principle đang mâu thuẫn nhau.
+    - Chúng ta có thể nhờ AI chấm lại theo bốn tiêu chí của một principle tốt, sau đó tự chọn và quyết từng cái.
+  - 2. Cross-check
+    - AI cross-check finding với principle, ví dụ so finding “khách không tìm thấy nút đổi khung giờ” với principle “đổi ý phải dễ hơn cam kết”.
+    - Chúng ta kiểm tra lại, vì AI dễ gán sai principle cho finding.
+  - 3. Review
+    - AI chấm output của chính nó hoặc của AI khác theo rubric viết từ bộ principles.
+    - Chúng ta viết tiêu chí sao cho quan sát được, và chạy thử vài vòng trước khi tin.
+  - Lưu ý: AI rất giỏi biến principle thành những nhận xét nghe chắc chắn, như “vi phạm nhất quán”, mà không hỏi sự không nhất quán đó có giải quyết một vấn đề thật hay không. Principle giúp AI bám chuẩn, còn quyết định vẫn là của chúng ta.
+  - Cách đóng gói bộ principles để dùng lại nằm ở slide kế tiếp.
+
+  > trong những việc này, việc nào bạn đang tự làm tay mỗi lần?
+- 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink. Nền tím, chữ trắng, card trắng.
+
+---
+
+### DIAGRAM · Principles to rules and skill
+- Kicker: Package it
+- Title: From *principles.md* to rules and a skill
+- On-slide:
+  - principles.md becomes a Rules file (loaded at the start of every step) and a Skill (loaded only when the task needs it), used in every later research step
+- Trạng thái: đang ẩn trên deck
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước cho biết AI làm được gì với principles. Slide này trả lời làm sao để AI dùng lại bộ principles mà chúng ta không phải dán lại mỗi lần.
+  - 1. principles.md
+    - Đây là file gốc. Chúng ta đóng gói nó theo hai cách, và dùng cả hai cùng nhau.
+  - 2. Rules file
+    - Là file ngắn, được nạp ở đầu mỗi bước, chứa những điều luôn đúng như principle và ràng buộc business.
+    - Chúng ta giữ file dưới khoảng 200 dòng và viết đủ cụ thể để kiểm chứng được.
+  - 3. Skill
+    - Là một thư mục gói một quy trình lặp lại, ví dụ “đối chiếu một flow với principles.md”.
+    - Tên và mô tả của skill luôn có sẵn, còn nội dung đầy đủ chỉ được nạp khi cần, nên không chiếm chỗ khi không dùng.
+  - 4. Every later research step
+    - Cả hai đều phục vụ các bước research về sau. Cách chọn khá đơn giản: điều luôn đúng đặt vào rules file, còn việc lặp lại nhiều bước làm thành skill.
+  - Khi viết, chúng ta lưu ý ba điều. Câu chữ phải đủ cụ thể để kiểm chứng, ví dụ “đổi ý phải dễ hơn cam kết” thì kiểm tra được, còn “dễ dùng” thì không. Không để hai quy tắc mâu thuẫn nhau. Và rà lại định kỳ để bỏ những quy tắc đã cũ.
+  - Tất nhiên, rules file chỉ là ngữ cảnh cho AI chứ không phải ràng buộc cứng, nên chúng ta vẫn kiểm tra output ở các bước sau.
+  - Khi đã có bộ nguyên tắc, chúng ta dùng nó để kiểm tra chính cái brief trước khi chấp nhận. Phần ba là Break the brief.
+
+  > bộ principles của bạn nên là rules luôn được nạp, hay là skill chỉ nạp khi cần đối chiếu?
+- 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
+
+### IMAGE · Rules file and skill example
+- Kicker: Example
+- Title: What a rules file and a skill *look like*
+- On-slide:
+  - Trái, Rules file: CLAUDE.md (`../../01-design-process-with-ai/assets/example-claude-md.webp`)
+  - Phải, Skill: một folder có SKILL.md (`../../01-design-process-with-ai/assets/example-skill-md.webp`)
+- Trạng thái: đang ẩn trên deck
+- Ví dụ: có (hình)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước nói principles.md được đóng gói thành rules file và skill. Slide này cho thấy hai thứ đó ngoài thực tế.
+  - 1. Rules file: CLAUDE.md
+    - Đây là một file CLAUDE.md đặt ở gốc folder, chứa loại điều luôn đúng. Ví dụ: sửa lesson thì phải kiểm tra slide outline.
+    - Công cụ AI load file này ở đầu mỗi session.
+  - 2. Skill: a folder with a SKILL.md
+    - Đây là skill competitor-research. Mỗi skill là một folder có file SKILL.md, đầu file ghi name và description, bên dưới là các bước làm.
+    - Tên và mô tả luôn có sẵn, còn nội dung đầy đủ chỉ load khi cần đến.
+
+  > điều nào trong principles của bạn nên nằm trong rules file, và việc nào nên thành skill?
+- 🎨 Visual hint: IMAGE. Hai ảnh chụp đặt cạnh nhau, tên loại ở trên; mỗi click hiện một ảnh.
+
+---
+
 ## 7. Hub, Q&A, practice and close
 
 ---
@@ -1831,7 +1740,7 @@ last_synced: 2026-12-06
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Trước phần Q&A, chúng ta ôn lại cả buổi bằng một câu hỏi. Quiz này cũng không chấm điểm.
+  - Trước phần Q&A, chúng ta ôn lại cả buổi bằng hai câu hỏi. Quiz này cũng không chấm điểm.
   - Mỗi người gõ đáp án vào chat.
 - 🎨 Visual hint: Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
 
@@ -1855,6 +1764,32 @@ last_synced: 2026-12-06
     - A, C và E đều làm trên tài liệu chúng ta đưa vào, nên chúng ta mở nguồn ra kiểm tra lại được.
     - B sai vì câu AI trả lời khi đóng vai user không phải evidence.
     - D sai vì khi không có tài liệu, AI sẽ lấp chỗ trống bằng những câu nghe có vẻ hợp lý.
+- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
+
+---
+
+### NUMBERED · Quick check principles
+- Kicker: Quick check
+- Title: What do product principles *help you do?*
+- On-slide:
+  - A · AI and the team check output against the same standard
+  - B · You have a basis for choosing when several directions sound reasonable
+  - C · You no longer need a design system because principles cover the UI
+  - D · AI will stop producing wrong findings
+  - E · When two principles conflict, AI decides for the team
+  - Hiện sau một click: Answer: A, B. Principles help you choose a direction, while components and visual rules still live in the design system.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Câu này có hơn một đáp án đúng, nên mỗi người gõ các chữ cái vào chat. Cho lớp khoảng 1 phút.
+  - Đáp án hiện ở lần click kế tiếp, đó là A và B.
+    - A đúng vì AI và cả team cùng đối chiếu output theo một chuẩn.
+    - B đúng vì khi nhiều direction đều ổn, principles cho chúng ta lý do để chọn.
+    - C sai vì design system mới là nơi lo component và quy tắc hình thức, còn principles là cách chọn khi hai hướng đều hợp lệ.
+    - D sai vì AI vẫn dễ gán sai principle, nên chúng ta vẫn kiểm tra lại.
+    - E sai vì chỗ xung đột do team quyết, AI chỉ nêu nó ra.
+
+  > set principles cho product giúp chúng ta làm được gì?
 - 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
 
 ---
@@ -2266,3 +2201,191 @@ last_synced: 2026-12-06
 
   > hãy chọn một câu weak bạn từng viết hoặc từng nghe. Bạn sẽ viết lại thành câu strong thế nào? (2 phút)
 - 🎨 Visual hint: SCHEMATIC. Hai cột; cột trái trơn, cột phải nền ink với chữ trắng.
+
+### DIAGRAM · Three tasks before accepting a brief
+- Trạng thái deck: slide này không còn trong deck từ 2026-11-28 (deck đi thẳng từ divider Break the brief sang Three ways to use AI in a chain). Giữ trong outline cho tới khi xác nhận bỏ có chủ ý hay không `[to confirm]`
+- Kicker: Overview
+- Title: What to do *before accepting a brief*
+- On-slide:
+  - Scope, ra file Scope
+  - Challenge assumptions, ra file Assumption map
+  - Research questions, ra file Research questions
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là ba việc để kiểm tra brief trước khi thiết kế. Ví dụ xuyên suốt của chúng ta là team app giao đồ ăn nhận brief “cải thiện onboarding”.
+  - Thứ tự đi từ điều quan sát được đến điều cần học:
+    - Scope quyết câu hỏi cần trả lời và thế nào là thành công.
+    - Challenge assumptions liệt kê những điều team đang tin và xếp theo mức cần kiểm chứng.
+    - Research questions biến các giả định hàng đầu thành câu hỏi để hỏi user.
+  - Việc nào cũng đi theo cùng một nhịp ba pha: chúng ta nhắc lại method, AI soạn nháp theo method đó, rồi chúng ta kiểm tra từng dòng và quyết định. Mỗi việc ra một file trong hub, như hàng chip tím ở phía dưới slide.
+  - Cả ba việc đều bắt đầu từ các file context chúng ta đã chuẩn bị ở Practice 1. Hôm nay chúng ta demo challenge assumptions và research questions. Vì ba việc nối nhau, chúng ta nên làm đúng thứ tự.
+
+  > Chúng ta đang làm bước nào rồi, dù chưa gọi tên?
+- 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
+
+---
+
+### NUMBERED · Three access levels
+- Kicker: Business access
+- Title: Three levels of *access*
+- On-slide:
+  - 1 · Full: you can meet the PO and business (agreed)
+  - 2 · Limited: indirect access (pending)
+  - 3 · No access: build the scope from PRDs and public information (not available)
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Scope viết được ở cả ba mức access. Điểm khác nhau là ai trả lời và scope mang trạng thái nào. Ở mức nào thì gửi câu hỏi bằng văn bản vẫn là đường chính, còn buổi họp chỉ là phần thêm.
+  - 1. Full access
+    - Chúng ta gặp được PO và business. Chúng ta gửi câu hỏi, họp nếu được mời, và chia sẻ lại bản scope nháp. Status là agreed.
+  - 2. Limited access
+    - Chúng ta chỉ tiếp cận gián tiếp, qua lead, PM hoặc account manager. Chúng ta gửi câu hỏi và danh sách điều đang tin kèm ngày cần trả lời, rồi xin chỉnh sửa thay vì xin họp.
+    - Status là pending cho đến khi có trả lời. Ví dụ, bạn chỉ nói chuyện được với PM: bạn gửi câu hỏi qua PM kèm một ngày cần trả lời và ghi pending vào scope. Nếu không có trả lời, chúng ta đi tiếp với assumption đã gắn nhãn.
+  - 3. No access
+    - Chúng ta dựng scope từ PRD, thông tin công khai và dữ liệu nhìn thấy được, và ghi mọi outcome, metric là assumed. Status là not available.
+  - Không có access là một vị thế yếu hơn. Quy trình này chỉ giảm nhẹ chứ không che đi điều đó.
+
+  > với project của bạn, bạn đang ở access level nào?
+- 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
+
+---
+
+### IMAGE · A scope example as a file
+- Kicker: Example scope · Markdown file
+- Title: Travel Buddy
+- On-slide:
+  - Hình: File scope.md của Travel Buddy: bảng thuộc tính, câu hỏi cần trả lời, outcome và success metric, trạng thái assumed
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước là bản scope trong hub. Đây là cùng nội dung đó, nhưng dưới dạng file markdown tên scope.md.
+  - Nếu team có hub thì chúng ta nhập vào hub. Nếu không có, một file markdown trong thư mục dự án làm được đúng việc đó, và AI đọc được trực tiếp. Điều quan trọng là scope có chỗ ghi người xác nhận và trạng thái, còn dùng công cụ nào thì không quan trọng.
+  - 1. Bảng thuộc tính ở đầu file
+    - Gồm Type, Title, Stage, Status, Summary và Supports.
+    - Status ở đây cho biết đây là bản nháp vì chưa ai xác nhận.
+  - 2. Câu hướng dẫn và câu hỏi cần trả lời
+    - Sau bảng là một câu hướng dẫn cho người viết.
+    - Câu hỏi cần trả lời đi kèm nguồn trích. Ở đây là câu hỏi của đề tài thesis, ghi rõ lấy từ file nào.
+  - 3. Mục tiêu trong một dòng
+    - Tiếp theo là mục tiêu, viết trong một dòng.
+  - 4. Outcome và success metric
+    - Metric và baseline ghi “unknown”, người xác nhận ghi “chưa có” và status là “assumed”. Chưa có số thì chúng ta không bịa số.
+  - Khi không gặp được PO và business, chúng ta viết thành assumptions và ghi rõ như vậy.
+
+  > nếu project của bạn chỉ có một file như thế này, ai sẽ là người xác nhận nó?
+- 🎨 Visual hint: IMAGE. Một ảnh gần full bleed, nhãn nhỏ ở góc dưới.
+
+---
+
+### NUMBERED · Challenge assumptions
+- Kicker: Definition
+- Title: Challenge\n*assumptions*
+- On-slide:
+  - What: something you believe about users, the problem or the product, without evidence yet
+  - Why: every brief holds assumptions, the problem is the hidden ones; know what to test first; avoid designing on what sounds right but has no source
+  - When: after shaping the scope, before research questions; before designing to the brief; before committing to a big feature; when the team disagrees
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Scope đã cho chúng ta biết thế nào là thành công. Bước tiếp theo là kiểm tra những điều team đang tin về cách đạt được nó.
+  - 1. WHAT
+    - Giả định là điều chúng ta đang tin về người dùng, vấn đề, giải pháp hoặc business mà chưa có bằng chứng.
+    - Ví dụ với app giao đồ ăn: “khách bỏ đơn vì không đổi được khung giờ giao”.
+  - 2. WHY
+    - Brief nào hay conversation nào cũng chứa giả định. Vấn đề nằm ở những giả định mà chúng ta không biết mình đang có.
+    - Biết cái cần test trước khi tốn công research, và tránh thiết kế theo điều nghe có vẻ đúng nhưng không có nguồn.
+  - 3. WHEN
+    - Sau khi chốt scope, trước khi viết research question.
+    - Dừng lại kiểm tra giả định trước khi thiết kế theo brief, trước khi cam kết một tính năng lớn, và khi team bất đồng ý kiến.
+  - Về chia việc, AI liệt kê giả định theo công thức, gắn loại, tìm giả định ẩn và hỏi lại bằng chứng của từng cái (“dựa vào file nào? Nếu không có, ghi unknown”). AI đề xuất vị trí trên ma trận và nêu lý do. Chúng ta chốt, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh mà AI không có, rồi sửa ít nhất hai giả định cho cụ thể với project.
+  - Việc cập nhật bản đồ (Confirmed, Unconfirmed, Unknown) chúng ta làm ở nhà, sau khi phỏng vấn.
+
+  > trong project của bạn, điều nào nghe rất hợp lý nhưng chúng ta chưa từng thấy bằng chứng?
+- 🎨 Visual hint: TYPOGRAPHIC. Ba cột What, Why, When, mỗi cột hai dòng; kicker Định nghĩa, tiêu đề có accent ở dòng 2.
+
+---
+
+### IMAGE · Assumptions on a 2x2
+- Kicker: Traditional example
+- Title: Assumptions on a *traditional 2x2 matrix*
+- On-slide:
+  - Ảnh ma trận 2x2 thật, của một học viên
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước nói cách đọc bản đồ giả định. Slide này cho thấy cách xếp giả định lên ma trận Importance × Evidence, qua một ví dụ thật của một học viên. Đây là cách traditional hồi trước: team tự dán sticky lên ma trận, chưa có AI đề xuất vị trí.
+  - 1. Trục dọc
+    - Là mức quan trọng, càng ở trên càng quan trọng.
+  - 2. Trục ngang
+    - Là bằng chứng, strong evidence nằm bên trái và weak evidence nằm bên phải.
+  - 3. Sticky note
+    - Mỗi sticky là một giả định, màu của sticky cho biết mức risk.
+  - Trên ma trận này, quan trọng cao mà bằng chứng thấp nằm ở góc trên bên phải, nên đó là chỗ phải kiểm chứng trước. Chúng ta chọn ba giả định hàng đầu ở góc đó để đưa vào research question. Vì một số bản ma trận đảo trục ngang khiến góc này nằm bên trái, chúng ta đọc nhãn trục trước khi đọc vị trí.
+  - AI có thể đề xuất vị trí và nêu lý do, nhưng chúng ta chốt, vì mức quan trọng và bằng chứng phụ thuộc vào bối cảnh AI không có.
+  - Cách xếp này còn dùng được cho những việc ưu tiên khác, chỉ cần đổi trục. Ví dụ, khi muốn biết nên làm gì trước, chúng ta xếp theo impact và effort, còn việc nào bằng chứng yếu thì nên kiểm chứng trước khi làm. Sau vài lần làm tay, chúng ta có thể gói các trục và cách xếp thành một skill: AI tìm bằng chứng, còn chúng ta chấm mức quan trọng, impact và effort.
+
+  > trong project của bạn, bạn sẽ đặt giả định nào vào góc cần kiểm chứng trước?
+- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
+
+---
+
+### DIAGRAM · From assumption to interview guide
+- Kicker: Framework
+- Title: From assumption to *interview guide*
+- On-slide:
+  - Assumption, then Research question, then 5 to 8 interview questions
+- Ví dụ: có (Delivery App, xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Bây giờ chúng ta biến mỗi assumption thành câu hỏi để đi tìm câu trả lời. Sơ đồ này là bản đồ của cả phần: một giả định dẫn đến một research question, và một research question tách ra thành 5 đến 8 interview question. Mỗi tầng trả lời một câu khác nhau, ví dụ trong Delivery App.
+  - 1. Assumption
+    - Là điều chúng ta tin: “khách bỏ đơn vì không đổi được khung giờ giao”.
+  - 2. Research question
+    - Là điều nhóm cần học để xác nhận hoặc bác giả định đó: “khách làm gì và nghĩ gì khi cần dời khung giờ giao?”.
+  - 3. Interview question
+    - Là câu mồi đặt cho người tham gia, được viết sau ở bước research plan: “Kể cho tôi nghe lần gần nhất bạn muốn đổi giờ giao của một đơn đã đặt.”
+    - Chúng ta không bao giờ hỏi thẳng người dùng bằng research question. Họ kể chuyện của họ, và câu trả lời nằm trong những câu chuyện đó.
+  - Nếu một interview question không xuất phát từ research question nào thì đó là câu thừa. Còn nếu một research question không có assumption phía trên thì đó là câu hỏi lan man.
+
+  > trong project của bạn, có interview question nào mà bạn không biết nó đang kiểm chứng giả định nào không?
+- 🎨 Visual hint: SCHEMATIC. Sơ đồ cây line-art đen trắng, accent purple ở phần được nhấn: Assumption, Research question chính, Q1 đến Q7.
+
+---
+
+### NUMBERED · Research question
+- Kicker: Definition
+- Title: Research\n*Question*
+- On-slide:
+  - What: a question the team needs users or stakeholders to answer, to confirm or reject an assumption; for example “What do customers do and think when they need to move a delivery slot?”
+  - Why: keeps interviews focused on what we need to learn; each question ties to one assumption and one decision
+  - When: after picking the top three assumptions; before writing the interview guide
+- Ví dụ: có (Delivery App)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước cho thấy chuỗi từ assumption đến interview guide. Slide này nói tầng giữa của chuỗi đó: research question.
+  - 1. WHAT
+    - Research question là câu hỏi nhóm cần trả lời từ user hoặc stakeholder, để xác nhận hoặc bác một assumption.
+    - Ví dụ, assumption “khách bỏ đơn vì không đổi được khung giờ giao” thành “khách làm gì và nghĩ gì khi cần dời khung giờ giao?”. Đây là câu của nhóm, không đặt thẳng cho người tham gia.
+  - 2. WHY
+    - Nó giữ buổi phỏng vấn bám vào điều cần học.
+    - Mỗi research question gắn với một assumption và một quyết định, nên câu trả lời dùng được ngay.
+  - 3. WHEN
+    - Chúng ta viết sau khi chọn ba assumption hàng đầu.
+    - Và viết trước khi viết interview guide.
+  - Hai slide sau là công thức để viết, rồi các kiểu câu chưa tốt và cách viết lại.
+
+  > assumption hàng đầu trong project của bạn sẽ thành câu hỏi nào?
+- 🎨 Visual hint: TYPOGRAPHIC. Ba cột What, Why, When, mỗi cột hai dòng; kicker Định nghĩa, tiêu đề có accent ở dòng 2.
+
+---
+
+### MILESTONE · Quick check
+- Title: Quick check
+- On-slide: Không có câu phụ.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta dừng lại một chút để xem còn nhớ gì từ phần Principles. Quiz này không chấm điểm, nên chọn sai cũng không sao.
+  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
+- 🎨 Visual hint: Nền tím; line-art trắng hai người đang trò chuyện (một bong bóng có tia sáng, một bong bóng có đường rối) phía trên tiêu đề.
