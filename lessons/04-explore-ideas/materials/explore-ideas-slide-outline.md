@@ -2,7 +2,7 @@
 title: "Explore Ideas and Pick a Direction"
 lesson_file: "explore-ideas-lesson.md"
 level: ""
-slide_count: 39
+slide_count: 40
 duration: "100 min"
 status: draft
 built_deck: "https://claude.ai/artifact/4w6AdUVyfeuq8A3RJeMV18"
@@ -549,6 +549,30 @@ last_synced: 2026-11-27
   > Nếu AI dựng được phần còn lại, sketch của bạn cần chứa những gì?
 - 🎨 Visual hint: STEPS. Trái: logo Adobe đỏ và tiêu đề căn giữa theo chiều dọc; phải: ba dòng, không số, đường kẻ mảnh giữa các dòng; hiện dần theo click.
 
+
+---
+
+### PROCESS · Concept layer
+- Kicker: (không có)
+- Title: Giữa ý tưởng và prototype *có một lớp nữa*
+- On-slide:
+  - Solution: hướng trả lời một opportunity
+  - Sketch và concept: bản thô để so và chọn hướng
+  - Prototype: bản chạy được để người dùng làm thử
+  - WRI Product Studio: vẽ hàng chục concept thô bằng AI, chọn năm, cho 46 người trong nghề xếp hạng
+  - Adobe Firefly: sketch vài màn chính, rồi dựng trong codebase thật để xem hành vi
+- Speaker notes:
+
+  > Một solution chưa nên nhảy thẳng thành prototype. Ở giữa có lớp sketch và concept, nơi chúng ta so vài hướng khi sửa còn rẻ.
+
+  1. Solution: hướng trả lời một opportunity trên map
+  2. Sketch và concept: bản thô, nhiều bản, chưa cần design system. Người xem phản ứng với ý tưởng
+  3. Prototype: một bản đủ trạng thái, người xem làm thử một việc. Phần này nằm ở buổi 5
+  4. WRI Product Studio (2026-09): một concept được 11 phiếu “giá trị nhất” và không phiếu nào “ít giá trị nhất”. Đây là bản cập nhật dự án, chưa phải nghiên cứu
+  5. Adobe Firefly: sketch ít, dựng thật để thấy timing, trạng thái, accessibility. Một đội, tác giả nói chưa có playbook hoàn chỉnh
+
+  > Ý tưởng của bạn đang ở lớp nào?
+- 🎨 Visual hint: Ba card line-art có mũi tên, hai ví dụ bên dưới.
 
 ---
 

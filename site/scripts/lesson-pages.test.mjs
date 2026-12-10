@@ -63,3 +63,11 @@ test('a lesson with a copy of its deck shows it in the page and still opens the 
 	assert.match(out, /href="https:\/\/claude\.ai\/artifact\/x"/);
 	assert.doesNotMatch(renderSlidesPage({ ...l, deckCopy: false }), /<iframe/);
 });
+
+test('a lesson with two session decks shows both, each with its own button', () => {
+	const l = lesson({ num: 1, slug: 'x', deckCopy: true, deckCopy2: false, lesson: { title: 'T', slides: 'https://claude.ai/artifact/a', 'slides-session-2': 'https://claude.ai/artifact/b' } });
+	const out = renderSlidesPage(l);
+	assert.match(out, /### Buổi 1[\s\S]*decks\/x\/index.html[\s\S]*artifact\/a[\s\S]*### Buổi 2[\s\S]*artifact\/b/);
+	assert.equal((out.match(/<iframe/g) || []).length, 1);
+	assert.equal((renderSlidesPage({ ...l, deckCopy2: true }).match(/<iframe/g) || []).length, 2);
+});

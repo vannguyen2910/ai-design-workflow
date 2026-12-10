@@ -39,9 +39,15 @@ import WeekCard from '../../../site/src/components/WeekCard.astro';
 export function renderSlidesPage(l) {
 	const deck = l.lesson.slides || '';
 	if (!isWeb(deck)) return null;
-	const copy = l.deckCopy
-		? `<iframe class="hub-slides" src="../../../decks/${l.slug}/index.html" title="Slide deck, Lesson ${l.num}" allow="fullscreen" allowfullscreen></iframe>\n\n`
-		: '';
+	const deck2 = l.lesson['slides-session-2'] || '';
+	const frame = (dir, title) => `<iframe class="hub-slides" src="../../../decks/${dir}/index.html" title="${title}" allow="fullscreen" allowfullscreen></iframe>\n\n`;
+	if (isWeb(deck2)) {
+		const part = (heading, dir, copy, url) => `### ${heading}\n\n${copy ? frame(dir, `Slide deck, ${heading}`) : ''}${deckButton(url, `Mở slide deck ${heading.toLowerCase()}`)}\n`;
+		return `${frontmatterBlock('Slides', describe(l))}
+${part('Buổi 1', l.slug, l.deckCopy, deck)}
+${part('Buổi 2', `${l.slug}-session-2`, l.deckCopy2, deck2)}`;
+	}
+	const copy = l.deckCopy ? frame(l.slug, `Slide deck, Lesson ${l.num}`) : '';
 	return `${frontmatterBlock('Slides', describe(l))}
 ${copy}${deckButton(deck, 'Mở slide deck của buổi này')}
 `;

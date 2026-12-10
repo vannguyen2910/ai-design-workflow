@@ -47,7 +47,7 @@ test('search results name the lesson page, not only the lesson', { skip }, () =>
 
 test('the week card starts with learning the theory in class', { skip }, () => {
 	const html = readFileSync(join(DIST, 'lessons/research-you-can-trust/overview/index.html'), 'utf8');
-	assert.match(html, /<h3 class="theory[ "][\s\S]*?Lý thuyết[\s\S]*?Học lý thuyết[\s\S]*?<h3 class="homework[ "][\s\S]*?<h3 class="inclass[ "]/);
+	assert.match(html, /<h3 class="theory[ "][\s\S]*?Buổi 1[\s\S]*?Học lý thuyết[\s\S]*?<h3 class="homework[ "][\s\S]*?<h3 class="inclass[ "]/);
 	assert.doesNotMatch(html, /Trước buổi học/);
 });
 
@@ -68,7 +68,9 @@ test('lesson 1 theory shows the lesson; the program intro is lesson 0 with theor
 	const lessonPage = readFileSync(join(DIST, 'lessons/design-process-with-ai/lesson/index.html'), 'utf8');
 	assert.match(lessonPage, /<h2 id="1-working-with-ai-core-concepts"/);
 	assert.doesNotMatch(lessonPage, /<h2 id="2-career-directions"/);
-	assert.match(lessonPage, /href="\/ai-design-workflow\/lessons\/program-intro\/lesson\/"[^>]*>(?:\s*<svg[\s\S]*?<\/svg>)?\s*Week 0/);
+	// the sidebar starts at Week 1: the program intro is reached from the home link
+	assert.doesNotMatch(lessonPage, /href="\/ai-design-workflow\/lessons\/program-intro\/lesson\/"/);
+	assert.match(lessonPage, />\s*Week 1\s*</);
 	const theory = readFileSync(join(DIST, 'lessons/program-intro/lesson/index.html'), 'utf8');
 	assert.match(theory, /<h2 id="appendix-b-career-directions"/);
 	assert.equal((theory.match(/<nav class="tabs[^"]*"[\s\S]*?<\/nav>/)[0].match(/<a /g) || []).length, 2);
