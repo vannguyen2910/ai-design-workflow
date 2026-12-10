@@ -24,6 +24,7 @@ Use it when:
 | `persona-ai-draft.md` | Week 3 activity | A six-line persona an AI might write; some lines have an insight behind them, some do not. Answer key inside, instructor only |
 | `competitors/` | Week 2 demo | Three fictional competitor pages |
 | `brief-notes-plain.txt` | Week 2, Break the brief | 10 dòng brief của business dạng `ID | text` (B01 đến B10), có giả định ngầm và hai chỗ mâu thuẫn |
+| `research-plan-moves.md` | Week 2, Research plan | Ba prompt và kết quả đã lưu: kiểm library, chọn method, phản biện plan |
 | `break-the-brief-moves.md` | Week 2, Break the brief | Prompt và kết quả đã lưu của bốn cách dùng AI trên brief mẫu, kèm giới hạn |
 | `insights-plain.txt`, `persona-draft-plain.txt`, `journey-map-draft.md`, `opportunities-draft-plain.txt` | Week 3, cách dùng AI | Chín insight có ID (căn cứ là mã lượt `I-02`), sáu dòng persona nháp, một journey map nháp và năm opportunity nháp, dạng `ID | text`, cho bảy cách dùng AI |
 | `quotes-plain.txt` | Week 3, Cách dùng AI 4 | 10 quote chính từ hai transcript, mỗi quote một dòng, có mã lượt |
