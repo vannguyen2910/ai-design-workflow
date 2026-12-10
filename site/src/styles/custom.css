@@ -16,6 +16,9 @@ h3, h4, strong { font-weight: var(--w-strong); }
 .lesson-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); grid-auto-rows: 1fr; gap: 12px; margin: 1.5rem 0; }
 .lesson-card { display: flex; flex-direction: column; gap: 6px; padding: 16px; border-radius: var(--radius-card); box-shadow: var(--shadow-panel); text-decoration: none; color: inherit; }
 .lesson-card:hover { background: var(--surface-hover); }
+.lesson-cards > .lesson-card { margin: 0; }
+.lesson-card--pending, .lesson-card--pending:hover { background: none; box-shadow: none; border: 1px dashed var(--line-strong); }
+.lesson-card--pending .lesson-card__title { color: var(--text-muted); }
 .lesson-card__kicker { font-size: 13px; color: var(--text-faint); }
 .lesson-card__title { font-size: 17px; line-height: 1.3; font-weight: var(--w-strong); color: var(--text); }
 .lesson-card__text { font-size: 14px; line-height: 1.5; color: var(--text-muted); }
