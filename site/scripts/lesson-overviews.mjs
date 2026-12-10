@@ -74,7 +74,13 @@ ${b.playbacks
 		? `Bấm vào tên để mở workspace của bạn đó.
 
 <div class="lesson-cards">
-${b.mentees.map((m) => `  <a class="lesson-card" href="mentees/${m.slug}/"><strong class="lesson-card__title">${esc(m.name)}</strong></a>`).join('\n')}
+${b.mentees
+	.map((m) =>
+		m.url
+			? `  <a class="lesson-card" href="mentees/${m.slug}/"><strong class="lesson-card__title">${esc(m.name)}</strong></a>`
+			: `  <div class="lesson-card lesson-card--pending"><strong class="lesson-card__title">${esc(m.name)}</strong></div>`,
+	)
+	.join('\n')}
 </div>`
 		: 'Chưa có workspace nào được gửi.';
 	// about.md is the mentor's own text (start date, schedule, mentors); the student count is counted, not typed
@@ -100,12 +106,14 @@ ${mentees}`,
 		),
 	);
 
-	b.mentees.forEach((m, i) => {
-		const prev = b.mentees[i - 1];
-		const next = b.mentees[i + 1];
+	// only mentees with a workspace link get a page; prev/next skip the rest
+	const linked = b.mentees.filter((m) => m.url);
+	linked.forEach((m, i) => {
+		const prev = linked[i - 1];
+		const next = linked[i + 1];
 		const nav = [
 			prev && `<a href="../${prev.slug}/">← ${esc(prev.name)}</a>`,
-			`<a href="../../#mentees">Tất cả mentees (${i + 1}/${b.mentees.length})</a>`,
+			`<a href="../../#mentees">Tất cả mentees (${i + 1}/${linked.length})</a>`,
 			next && `<a href="../${next.slug}/">${esc(next.name)} →</a>`,
 			`<a href="${esc(m.url)}" target="_blank" rel="noopener">Mở tab mới ↗</a>`,
 		].filter(Boolean);
