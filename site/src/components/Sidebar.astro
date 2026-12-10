@@ -14,8 +14,20 @@ const ICON = {
 	check: 'M9 11l3 3 8-8M20 12v6a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h9',
 	lesson: 'M7 4h10a3 3 0 013 3v10a3 3 0 01-3 3H7a3 3 0 01-3-3V7a3 3 0 013-3zM8 9h8M8 13h5',
 	doc: 'M6 3h9l3 3v15H6zM9 11h6M9 15h6',
+	video: 'M3 7h12v10H3zM15 10.5l6-3.5v10l-6-3.5',
+	chat: 'M4 5h16v11H9l-5 4z',
+	board: 'M4 4h16v16H4zM8 9h3v3H8zM13 13h3v3h-3z',
+	form: 'M5 3h14v18H5zM9 8h6M9 12h6M9 16h3',
 	users: 'M9 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM3 20c0-3.3 2.7-5 6-5s6 1.7 6 5M16 4.5a3.5 3.5 0 010 6.5M18 15.5c1.9.7 3 2.2 3 4.5',
 };
+
+// shortcuts learners need from any page; Zoom and Discord match the Preparation page
+const links = [
+	{ label: 'Zoom', href: 'https://us06web.zoom.us/j/86858277138', icon: 'video' },
+	{ label: 'Discord', href: 'https://discord.gg/4WnDES9wD', icon: 'chat' },
+	{ label: 'Practice', href: 'https://www.figma.com/board/Mm9vghSGlC2a7a8OJmoeOV/Batch-1---AI-Design-Workflow?node-id=0-1&t=OaD3LjXdOpFteEvA-1', icon: 'board' },
+	{ label: 'Feedback', href: 'https://forms.gle/WtZ21S4cVzdBoTb67', icon: 'form' },
+] as const;
 
 const lessons = listLessons().map((l) => {
 	return { num: l.num, open: l.slug === openSlug, href: `${base}/lessons/${l.slug}/`, pages: lessonPages(l) };
@@ -63,7 +75,7 @@ const lessons = listLessons().map((l) => {
 						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
 							<path d={ICON.lesson} />
 						</svg>
-						Lesson {l.num}
+						Week {l.num}
 					</a>
 					{l.open && (
 						<ul class="sub">
@@ -103,6 +115,22 @@ const lessons = listLessons().map((l) => {
 			</>
 		)
 	}
+
+	<p class="group" id="sb-links">Links</p>
+	<ul class="links" aria-labelledby="sb-links">
+		{
+			links.map((l) => (
+				<li>
+					<a href={l.href} target="_blank" rel="noopener" title={`${l.label} (opens in a new tab)`}>
+						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+							<path d={ICON[l.icon]} />
+						</svg>
+						{l.label}
+					</a>
+				</li>
+			))
+		}
+	</ul>
 
 	<p class="group" id="sb-classes">Classes</p>
 	<ul aria-labelledby="sb-classes">
@@ -192,6 +220,26 @@ const lessons = listLessons().map((l) => {
 		stroke-linecap: round;
 		stroke-linejoin: round;
 	}
+	/* shortcuts: two per row, smaller than the page links */
+	.links {
+		grid-template-columns: 1fr 1fr;
+		gap: 4px;
+	}
+	.links a {
+		gap: 6px;
+		min-height: 30px;
+		padding: 4px 8px;
+		font-size: var(--sl-text-xs);
+		color: var(--text-muted);
+		background: var(--surface-hover);
+	}
+	.links a:hover {
+		color: var(--text);
+	}
+	.links .icon {
+		width: 14px;
+		height: 14px;
+	}
 	.item[aria-current],
 	.item.open {
 		background: var(--surface);
@@ -218,7 +266,8 @@ const lessons = listLessons().map((l) => {
 	}
 	@media (max-width: 49.999rem) {
 		a,
-		.sub a {
+		.sub a,
+		.links a {
 			min-height: 44px;
 		}
 		.item[aria-current],
