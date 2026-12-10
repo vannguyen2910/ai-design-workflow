@@ -51,6 +51,8 @@ export function listLessons() {
 				reference: !!read(slug, 'reference'),
 				// a copy of the deck made with import-deck.mjs, shown inside the Slides tab
 				deckCopy: existsSync(join(ROOT, 'site/public/decks', slug, 'index.html')),
+				// a lesson taught in two sessions can carry a second deck: `slides-session-2` in the lesson file, copy in decks/<slug>-session-2
+				deckCopy2: existsSync(join(ROOT, 'site/public/decks', `${slug}-session-2`, 'index.html')),
 			};
 		})
 		.filter(Boolean);
@@ -67,13 +69,13 @@ export function parseWeekTasks(text) {
 	});
 }
 
-// The groups of the week card. Thursday is theory and Sunday is practice; in Lesson 1 the Sunday class also covers agent theory.
+// The groups of the week card. Session 1 is theory and session 2 is practice; in Lesson 1 session 2 also covers agent theory.
 export function weekGroups(slug, tasks) {
 	const of = (kind) => tasks.filter((t) => t.kind === kind).map((t) => t.title);
 	return [
-		{ kind: 'theory', title: 'Lý thuyết', when: slug === 'design-process-with-ai' ? 'Thứ 5 và Chủ nhật' : 'Thứ 5', tasks: ['Học lý thuyết'] },
-		{ kind: 'homework', title: 'Practice ở nhà (Homework)', when: 'Trước Chủ nhật', tasks: of('homework') },
-		{ kind: 'inclass', title: 'Practice trên lớp (In class)', when: 'Chủ nhật', tasks: of('inclass') },
+		{ kind: 'theory', title: 'Buổi 1', when: '', tasks: ['Học lý thuyết'] },
+		{ kind: 'homework', title: 'Homework', when: 'Trước Buổi 2', tasks: of('homework') },
+		{ kind: 'inclass', title: 'Buổi 2', when: '', tasks: [...(slug === 'design-process-with-ai' ? ['Học lý thuyết'] : []), ...of('inclass')] },
 		{ kind: 'other', title: 'Practice', when: '', tasks: of(null) },
 	].filter((g) => g.tasks.length);
 }

@@ -17,7 +17,7 @@ const ICON = {
 	users: 'M9 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM3 20c0-3.3 2.7-5 6-5s6 1.7 6 5M16 4.5a3.5 3.5 0 010 6.5M18 15.5c1.9.7 3 2.2 3 4.5',
 };
 
-const lessons = listLessons().map((l) => {
+const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
 	return { num: l.num, open: l.slug === openSlug, href: `${base}/lessons/${l.slug}/`, pages: lessonPages(l) };
 });
 ---
@@ -54,7 +54,7 @@ const lessons = listLessons().map((l) => {
 		</li>
 	</ul>
 
-	<p class="group" id="sb-lessons">Lessons</p>
+	<p class="group" id="sb-lessons">Weeks</p>
 	<ul aria-labelledby="sb-lessons">
 		{
 			lessons.map((l) => (
@@ -63,7 +63,7 @@ const lessons = listLessons().map((l) => {
 						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
 							<path d={ICON.lesson} />
 						</svg>
-						Lesson {l.num}
+						Week {l.num}
 					</a>
 					{l.open && (
 						<ul class="sub">

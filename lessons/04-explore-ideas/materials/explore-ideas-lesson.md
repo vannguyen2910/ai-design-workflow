@@ -150,6 +150,15 @@ Solution là hướng trả lời một opportunity; concept là một bản ph�
 
 **Case thật: một team Adobe.** Một designer trong team Adobe Firefly kể lại (Adobe Design, bài tự thuật, chưa phải nghiên cứu độc lập): chỉ sketch vài màn chính, khoảng 20 phút đến một giờ, rồi dựng phần còn lại trong codebase thật. Nhóm 5 người (product manager, ba engineer, một designer) đưa hai tính năng lên production trong 8 ngày làm việc. Dựng thật lộ ra điều mockup tĩnh không thấy: thời gian, chuyển động, phản hồi và trạng thái. Phần dựng prototype nằm ở buổi 5.
 
+**Giữa ý tưởng và prototype có một lớp nữa.** Đi từ solution thẳng sang prototype thì bỏ mất lúc so các hướng khi sửa còn rẻ. Lớp sketch và concept nằm ở giữa:
+
+| Câu hỏi | Cách làm | Người xem làm gì |
+|---|---|---|
+| Nên chọn ý tưởng nào? | Sketch và concept thô, nhiều bản, chưa cần design system | Phản ứng với ý tưởng |
+| Nó hoạt động ra sao? | Một prototype đủ trạng thái (buổi 5) | Làm thử một việc |
+
+*Ví dụ cho câu hỏi đầu:* [WRI Product Studio](https://www.wri.org/update/how-wri-product-studio-using-ai-sharpen-product-discovery) (2026-09) dùng AI vẽ hàng chục concept thô, chọn năm, cho 46 người trong nghề xếp hạng. Một concept được 11 phiếu "giá trị nhất" và không phiếu nào "ít giá trị nhất". Đây là bản cập nhật dự án, không phải nghiên cứu. Case [Adobe Firefly](https://adobe.design/ideas/unexpected-lessons-from-an-ai-assisted-prototyping-experiment) ở trên thuộc câu hỏi thứ hai.
+
 Bạn làm concept sketch cho project của mình ở bài tập về nhà.
 
 ---

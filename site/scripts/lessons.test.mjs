@@ -45,13 +45,13 @@ test('parseWeekTasks: no practice text, CRLF line endings', () => {
 test('weekGroups: theory, homework, in class; empty groups are left out', () => {
 	const tasks = [{ title: 'A', kind: 'homework' }, { title: 'B', kind: 'inclass' }, { title: 'C', kind: null }];
 	assert.deepEqual(weekGroups('design-process-with-ai', tasks), [
-		{ kind: 'theory', title: 'Lý thuyết', when: 'Thứ 5 và Chủ nhật', tasks: ['Học lý thuyết'] },
-		{ kind: 'homework', title: 'Practice ở nhà (Homework)', when: 'Trước Chủ nhật', tasks: ['A'] },
-		{ kind: 'inclass', title: 'Practice trên lớp (In class)', when: 'Chủ nhật', tasks: ['B'] },
+		{ kind: 'theory', title: 'Buổi 1', when: '', tasks: ['Học lý thuyết'] },
+		{ kind: 'homework', title: 'Homework', when: 'Trước Buổi 2', tasks: ['A'] },
+		{ kind: 'inclass', title: 'Buổi 2', when: '', tasks: ['Học lý thuyết', 'B'] },
 		{ kind: 'other', title: 'Practice', when: '', tasks: ['C'] },
 	]);
 	assert.deepEqual(weekGroups('discover-the-problem', []), [
-		{ kind: 'theory', title: 'Lý thuyết', when: 'Thứ 5', tasks: ['Học lý thuyết'] },
+		{ kind: 'theory', title: 'Buổi 1', when: '', tasks: ['Học lý thuyết'] },
 	]);
 });
 
