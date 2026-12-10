@@ -11,10 +11,11 @@ test('youtubeEmbed', () => {
 	assert.equal(youtubeEmbed(''), null);
 });
 
-test('parseMentees keeps only http(s) links and gives each mentee its own slug', () => {
-	assert.deepEqual(parseMentees('- [Nguyễn Đức](https://a.github.io/x/)\n- [Bad](javascript:alert(1))\ntext\n* [Nguyen Duc](http://b.dev)'), [
+test('parseMentees keeps only http(s) links, lists bare names without a link, and gives each mentee its own slug', () => {
+	assert.deepEqual(parseMentees('- [Nguyễn Đức](https://a.github.io/x/)\n- [Bad](javascript:alert(1))\ntext\n* [Nguyen Duc](http://b.dev)\n- Quang LE '), [
 		{ name: 'Nguyễn Đức', url: 'https://a.github.io/x/', slug: 'nguyen-duc' },
 		{ name: 'Nguyen Duc', url: 'http://b.dev', slug: 'nguyen-duc-2' },
+		{ name: 'Quang LE', url: null, slug: 'quang-le' },
 	]);
 });
 

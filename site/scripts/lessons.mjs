@@ -108,12 +108,13 @@ export function youtubeEmbed(url = '') {
 // mentees.md: one `- [Name](https://link)` line per mentee. Only http(s) links count, because they end up in an iframe.
 export function parseMentees(text) {
 	const seen = {};
-	return [...text.matchAll(/^\s*[-*]\s*\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/gm)].map((m) => {
-		const name = m[1].trim();
+	// "- [Name](https://…)" has a workspace; a bare "- Name" is listed without one until its link is added
+	return [...text.matchAll(/^\s*[-*]\s*(?:\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)|([^\s\[].*?))\s*$/gm)].map((m) => {
+		const name = (m[1] || m[3]).trim();
 		// "Nguyễn Đức" -> nguyen-duc; a repeated name gets -2, -3 so every mentee has its own page
 		const base = name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'mentee';
 		seen[base] = (seen[base] || 0) + 1;
-		return { name, url: m[2], slug: seen[base] > 1 ? `${base}-${seen[base]}` : base };
+		return { name, url: m[2] || null, slug: seen[base] > 1 ? `${base}-${seen[base]}` : base };
 	});
 }
 
