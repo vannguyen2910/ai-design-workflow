@@ -58,10 +58,10 @@ test('weekGroups: theory, homework, in class; empty groups are left out', () => 
 
 test('lessonPages: slides sit next to theory; pages without a source are hidden', () => {
 	assert.deepEqual(
-		lessonPages({ lesson: { slides: 'https://s.dev' }, practice: {}, reference: true }).map(([page]) => page),
-		['overview', 'lesson', 'slides', 'practice', 'reference'],
+		lessonPages({ lesson: { slides: 'https://s.dev' }, practice: {}, reference: true, videos: [{}] }).map(([page]) => page),
+		['overview', 'lesson', 'slides', 'video', 'practice', 'reference'],
 	);
-	assert.deepEqual(lessonPages({ lesson: {}, practice: null, reference: false }).map(([page]) => page), ['overview', 'lesson']);
+	assert.deepEqual(lessonPages({ lesson: {}, practice: null, reference: false, videos: [] }).map(([page]) => page), ['overview', 'lesson']);
 });
 
 test('playback routes: overview, video, slides and notes of one class', () => {

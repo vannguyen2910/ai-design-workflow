@@ -78,8 +78,11 @@ test('lesson 1 theory shows the lesson; the program intro is lesson 0 with theor
 	assert.ok(!exists('lessons/program-intro/overview/'));
 });
 
-test('lessons have no video tab; a playback has overview, video, slides, notes and Q&A tabs', { skip }, () => {
-	assert.ok(!exists('lessons/design-process-with-ai/video/'));
+test('a lesson with a recording has a Video tab and shows the video on its overview; a playback has overview, video, slides, notes and Q&A tabs', { skip }, () => {
+	assert.ok(exists('lessons/design-process-with-ai/video/'));
+	assert.ok(!exists('lessons/discover-the-problem/video/'), 'a lesson without a recording has no Video tab');
+	const overview = readFileSync(join(DIST, 'lessons/design-process-with-ai/overview/index.html'), 'utf8');
+	assert.match(overview, /<iframe class="hub-video" src="https:\/\/www\.youtube-nocookie\.com\/embed\//);
 	const playback = 'classes/batch-1/playback/design-process-with-ai';
 	for (const page of ['', 'video/', 'slides/', 'notes/', 'qa/']) {
 		const html = readFileSync(join(DIST, playback, page, 'index.html'), 'utf8');
@@ -87,6 +90,13 @@ test('lessons have no video tab; a playback has overview, video, slides, notes a
 		assert.equal((tabs.match(/<a /g) || []).length, 5, page);
 		assert.match(tabs, new RegExp(`href="/ai-design-workflow/${playback}/${page}" aria-current="page"`), page);
 	}
+});
+
+test('every page links to the batch recordings, which list each playback', { skip }, () => {
+	const videos = readFileSync(join(DIST, 'classes/batch-1/videos/index.html'), 'utf8');
+	assert.match(videos, /href="\.\.\/playback\/design-process-with-ai\/video\/"/);
+	for (const page of ['index.html', 'preparation/index.html', 'lessons/discover-the-problem/overview/index.html'])
+		assert.match(readFileSync(join(DIST, page), 'utf8'), /href="\/ai-design-workflow\/classes\/batch-1\/videos\/"/, page);
 });
 
 test('the batch page shows the class facts', { skip }, () => {

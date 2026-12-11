@@ -53,6 +53,8 @@ export function listLessons() {
 				deckCopy: existsSync(join(ROOT, 'site/public/decks', slug, 'index.html')),
 				// a lesson taught in two sessions can carry a second deck: `slides-session-2` in the lesson file, copy in decks/<slug>-session-2
 				deckCopy2: existsSync(join(ROOT, 'site/public/decks', `${slug}-session-2`, 'index.html')),
+				// class recordings of this lesson, from every batch's playback file
+				videos: lessonVideos(slug),
 			};
 		})
 		.filter(Boolean);
@@ -81,7 +83,7 @@ export function weekGroups(slug, tasks) {
 }
 
 // route ids of the pages of one lesson
-export const LESSON_ROUTE = /^lessons\/([^/]+)\/(overview|lesson|slides|practice|reference)$/;
+export const LESSON_ROUTE = /^lessons\/([^/]+)\/(overview|lesson|slides|video|practice|reference)$/;
 
 // one class of a batch: classes/<batch>/playback/<lesson>, plus its tabs as [page, label]
 export const PLAYBACK_ROUTE = /^classes\/([^/]+)\/playback\/([^/]+?)(?:\/(video|slides|notes|qa))?$/;
@@ -94,15 +96,32 @@ export function lessonPages(l) {
 		l.num !== 0 && ['overview', 'Tổng quan'],
 		['lesson', 'Lý thuyết'],
 		l.lesson.slides && ['slides', 'Slides'],
+		l.videos?.length && ['video', 'Video'],
 		l.practice && ['practice', 'Thực hành'],
 		l.reference && ['reference', 'Tài liệu'],
 	].filter(Boolean);
 }
 
 // A YouTube link in any common form -> its embed URL. Anything else (Drive, Vimeo) returns null and is shown as a plain link.
+export function youtubeId(url = '') {
+	return url.match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/live\/|\/shorts\/)([\w-]{11})(?![\w-])/)?.[1] || null;
+}
 export function youtubeEmbed(url = '') {
-	const m = url.match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/live\/|\/shorts\/)([\w-]{11})(?![\w-])/);
-	return m ? `https://www.youtube-nocookie.com/embed/${m[1]}` : null;
+	const id = youtubeId(url);
+	return id ? `https://www.youtube-nocookie.com/embed/${id}` : null;
+}
+
+// One entry per batch whose playback of this lesson has a video, newest batch first.
+// href is the playback page, from the site root (no base, no leading slash).
+export function lessonVideos(slug, batches = listBatches()) {
+	return batches.flatMap((b) =>
+		b.playbacks
+			.filter((p) => p.slug === slug && /^https?:\/\//.test(p.meta.video || ''))
+			.map((p) => {
+				const id = youtubeId(p.meta.video);
+				return { batch: b.slug, label: b.label, url: p.meta.video, embed: youtubeEmbed(p.meta.video), thumb: id ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : null, href: `classes/${b.slug}/playback/${slug}/` };
+			}),
+	);
 }
 
 // mentees.md: one `- [Name](https://link)` line per mentee. Only http(s) links count, because they end up in an iframe.
