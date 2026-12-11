@@ -1,7 +1,7 @@
 // node --test "site/scripts/*.test.mjs"
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { isGenerated, renderOverview, renderPlayback, renderSlidesPage } from './lesson-pages.mjs';
+import { isGenerated, renderLessonVideo, renderOverview, renderPlayback, renderSlidesPage } from './lesson-pages.mjs';
 
 const lesson = (extra = {}) => ({ num: 3, slug: 'a', lesson: { title: 'Title', summary: 'Tóm tắt' }, practiceText: null, ...extra });
 const playback = (meta = {}) => ({ num: 3, slug: 'a', meta: { description: 'Mô tả', ...meta } });
@@ -14,10 +14,21 @@ test('overview passes practice tasks to the week card as literal strings', () =>
 	assert.deepEqual(tasks, [{ title: 'A {x} <b> & "q"', kind: 'homework' }]);
 });
 
-test('lesson overview has no class video; videos belong to a batch', () => {
-	const out = renderOverview(lesson());
+test('a lesson without a recording has no video on its overview and no Video tab', () => {
+	const out = renderOverview(lesson({ videos: [] }));
 	assert.match(out, /tasks=\{\[\]\}/);
 	assert.doesNotMatch(out, /Video/);
+	assert.equal(renderLessonVideo(lesson({ videos: [] })), null);
+});
+
+test('a lesson with recordings shows them above the week card; the batch is named only when there are two', () => {
+	const v = (label, id) => ({ label, url: `https://youtu.be/${id}`, embed: `https://www.youtube-nocookie.com/embed/${id}` });
+	const one = renderOverview(lesson({ videos: [v('Batch 1', 'aaaaaaaaaaa')] }));
+	assert.ok(one.indexOf('embed/aaaaaaaaaaa') < one.indexOf('<WeekCard '));
+	assert.doesNotMatch(one, /week-video__batch/);
+	const two = renderLessonVideo(lesson({ videos: [v('Batch 2', 'bbbbbbbbbbb'), v('Batch 1', 'aaaaaaaaaaa')] }));
+	assert.ok(two.indexOf('Batch 2') < two.indexOf('Batch 1'));
+	assert.equal((two.match(/<iframe /g) || []).length, 2);
 });
 
 test('page lead keeps &, < and quotes literal (it is shown as text under the title)', () => {

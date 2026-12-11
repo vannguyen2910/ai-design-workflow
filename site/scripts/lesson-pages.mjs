@@ -6,7 +6,7 @@ const attr = (s) => esc(s).replace(/"/g, '&quot;');
 const isWeb = (url) => /^https?:\/\//.test(url);
 
 // built from the lesson files, never edited by hand
-export const GENERATED = ['-overview.mdx', '-slides.mdx'];
+export const GENERATED = ['-overview.mdx', '-slides.mdx', '-video.mdx'];
 export const isGenerated = (name) => GENERATED.some((end) => name.endsWith(end));
 
 // JSON strings are valid YAML; the title block prints them as text, so they must not be HTML-escaped
@@ -23,12 +23,42 @@ tableOfContents: false
 const describe = (l) => l.lesson.summary || l.lesson.subtitle || l.lesson.title;
 const deckButton = (url, label) => `<p class="hub-deck not-content"><a href="${attr(url)}" target="_blank" rel="noopener">${label} ↗</a></p>`;
 
+// the class recordings of a lesson, one per batch; the batch name shows only when there is more than one
+const videoFrames = (l) =>
+	(l.videos || [])
+		.map((v) => {
+			const head = l.videos?.length > 1 ? `<p class="week-video__batch">${esc(v.label)}</p>\n` : '';
+			const body = v.embed
+				? `<iframe class="hub-video" src="${attr(v.embed)}" title="Video buổi học, ${attr(v.label)}" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>`
+				: `<p><a href="${attr(v.url)}" target="_blank" rel="noopener">Xem video buổi học ↗</a></p>`;
+			return head + body;
+		})
+		.join('\n\n');
+
+// Lessons tab "Video": the recordings of this lesson
+export function renderLessonVideo(l) {
+	if (!l.videos?.length) return null;
+	return `${frontmatterBlock('Video', describe(l))}
+<div class="week-videos not-content">
+${videoFrames(l)}
+</div>
+`;
+}
+
 export function renderOverview(l) {
 	// JSON inside a JSX expression: the strings stay literal, Astro escapes them when it renders
+	const videos = l.videos?.length
+		? `<section class="week-videos not-content" aria-labelledby="week-video-title">
+<h2 id="week-video-title">Video buổi học</h2>
+${videoFrames(l)}
+</section>
+
+`
+		: '';
 	return `${frontmatterBlock(`Lesson ${l.num}: ${l.lesson.title}`, describe(l))}
 import WeekCard from '../../../site/src/components/WeekCard.astro';
 
-<div class="hub not-content">
+${videos}<div class="hub not-content">
 <WeekCard lesson={${JSON.stringify(l.slug)}} tasks={${JSON.stringify(parseWeekTasks(l.practiceText))}} />
 </div>
 `;
