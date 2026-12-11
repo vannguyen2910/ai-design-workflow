@@ -1,6 +1,6 @@
 ---
 // Week-based sidebar: every lesson, with the open one expanded to its pages.
-import { lessonPages, listBatches, listLessons } from '../../scripts/lessons.mjs';
+import { lessonPages, listBatches, listLessons, parseWeekTasks } from '../../scripts/lessons.mjs';
 
 const { id, sidebar } = Astro.locals.starlightRoute;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -32,7 +32,9 @@ const links = [
 ].filter((l) => l.href);
 
 const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
-	return { num: l.num, open: l.slug === openSlug, href: `${base}/lessons/${l.slug}/`, pages: lessonPages(l) };
+	// weeks with homework tag their Thực hành page with the deadline
+	const homework = parseWeekTasks(l.practiceText).some((t) => t.kind === 'homework');
+	return { num: l.num, open: l.slug === openSlug, href: `${base}/lessons/${l.slug}/`, pages: lessonPages(l), homework };
 });
 ---
 
@@ -47,6 +49,7 @@ const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
 		</svg>
 		<span><strong>UX Level Up</strong><small>AI Design Workflow</small></span>
 	</a>
+
 
 	<ul>
 		{
@@ -85,6 +88,7 @@ const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
 								<li>
 									<a href={`${l.href}${page}/`} aria-current={page === openPage ? 'page' : undefined}>
 										{label}
+										{page === 'practice' && l.homework && <span class="due-tag" title="Deadline homework: 20:00 Thứ 7 hằng tuần">20:00 Thứ 7</span>}
 									</a>
 								</li>
 							))}
@@ -267,6 +271,20 @@ const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
 		min-height: 32px;
 		color: var(--text-muted);
 		font-weight: var(--w-body);
+	}
+	.sub a {
+		gap: 6px;
+		white-space: nowrap;
+	}
+	.due-tag {
+		margin-inline-start: auto;
+		padding: 1px 6px;
+		border-radius: var(--radius-round);
+		background: var(--deadline-bg);
+		color: var(--deadline-text);
+		font-size: var(--sl-text-2xs);
+		font-weight: var(--w-strong);
+		white-space: nowrap;
 	}
 	.sub a[aria-current] {
 		background: var(--surface-hover);

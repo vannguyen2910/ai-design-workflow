@@ -19,7 +19,7 @@ Video dài 3 phút rưỡi, hướng dẫn phần Homework: dựng project folde
 - Một agent và các skill của nó, đã chạy thử và đã push lên repo của bạn
 - Một trang live, link hub đã share trong chat
 
-Trước buổi 2, bạn dựng folder, push lên Git và bật trang live. Trên lớp, cả lớp brainstorm agent và skill trên board Figma, mỗi bạn dựng một agent rồi push lên repo của mình.
+Trước buổi 2 (hạn 20:00 thứ 7), bạn dựng folder, push lên Git và bật trang live. Trên lớp, cả lớp brainstorm agent và skill trên board Figma, mỗi bạn dựng một agent rồi push lên repo của mình.
 
 | Phần | Làm ở đâu |
 |---|---|

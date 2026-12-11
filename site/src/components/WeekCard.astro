@@ -16,7 +16,7 @@ const { lesson, tasks } = Astro.props;
 			<>
 				<h3 class={group.kind}>
 					<span>{group.title}</span>
-					{group.when && <span class="when">{group.when}</span>}
+					{group.when && <span class:list={['when', { deadline: group.kind === 'homework' }]}>{group.when}</span>}
 				</h3>
 				<ul>
 					{group.tasks.map((title) => (
@@ -127,5 +127,12 @@ const { lesson, tasks } = Astro.props;
 		font-size: var(--sl-text-xs);
 		font-weight: var(--w-medium);
 		color: var(--text-muted);
+	}
+	.when.deadline {
+		padding: 4px 10px;
+		border-radius: var(--radius-round);
+		background: var(--deadline-bg);
+		color: var(--deadline-text);
+		font-weight: var(--w-strong);
 	}
 </style>

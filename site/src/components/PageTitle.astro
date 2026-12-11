@@ -1,6 +1,6 @@
 ---
 // Title block: title, one-line lead, then the tabs of a lesson or of a class playback.
-import { LESSON_ROUTE, PLAYBACK_PAGES, PLAYBACK_ROUTE, lessonPages, listBatches, listLessons } from '../../scripts/lessons.mjs';
+import { HOMEWORK_DUE, LESSON_ROUTE, PLAYBACK_PAGES, PLAYBACK_ROUTE, lessonPages, listBatches, listLessons, parseWeekTasks } from '../../scripts/lessons.mjs';
 import Tabs from './Tabs.astro';
 
 const { id, entry } = Astro.locals.starlightRoute;
@@ -19,6 +19,8 @@ const tabs = !lesson
 	: m
 		? lessonPages(lesson).map(([page, label]) => ({ href: `${base}/lessons/${lesson.slug}/${page}/`, label, current: page === m[2] }))
 		: PLAYBACK_PAGES.filter(([page]) => page !== 'qa' || hasQa).map(([page, label]) => ({ href: `${base}/classes/${p![1]}/playback/${p![2]}/${page ? `${page}/` : ''}`, label, current: page === (p![3] || '') }));
+// the Practice tab of a week with homework repeats the deadline under the tabs
+const deadline = m?.[2] === 'practice' && lesson && parseWeekTasks(lesson.practiceText).some((t) => t.kind === 'homework');
 ---
 
 {/* search shows the page's own name ("Thực hành · Lesson 3"), because the heading is the same on every tab */}
@@ -28,6 +30,14 @@ const tabs = !lesson
 	<p class="hub-deck not-content"><a href={`${base}/project-brief.zip`} download>Tải brief và context (.zip)</a></p>
 )}
 {tabs && <Tabs tabs={tabs} label={m ? 'Lesson' : 'Playback'} />}
+{
+	deadline && (
+		<p class="deadline-band">
+			<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM12 7v5l3 2" /></svg>
+			<span><strong>Deadline homework:</strong> {HOMEWORK_DUE}</span>
+		</p>
+	)
+}
 
 <style>
 	h1 {
@@ -36,6 +46,26 @@ const tabs = !lesson
 		line-height: var(--sl-line-height-headings);
 		font-weight: var(--w-head);
 		color: var(--text);
+	}
+	.deadline-band {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		margin: 1rem 0 0;
+		padding: 12px 16px;
+		border-radius: var(--radius-card);
+		background: var(--deadline-bg);
+		color: var(--deadline-text);
+		font-size: var(--sl-text-base);
+	}
+	.deadline-band svg {
+		flex: none;
+		width: 20px;
+		height: 20px;
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 2;
+		stroke-linecap: round;
 	}
 	.lead {
 		max-width: 40rem;

@@ -20,8 +20,9 @@ Muốn hiểu thêm về đề tài? Đọc [Project context](context.md): bối
 ## Practice flow
 
 - **Thứ Năm:** buổi lý thuyết. Giảng viên đưa đề bài practice của tuần đó.
-- **Thứ Năm đến Chủ nhật:** làm practice ở nhà. Mỗi bước có một file, lưu trong folder project của bạn.
-- **Chủ nhật:** nộp file. Mentor sửa bài và chọn những bài để showcase, để cả lớp cùng học từ các bài hay và các bài nổi bật.
+- **Thứ Năm đến Thứ 7:** làm practice ở nhà. Mỗi bước có một file, lưu trong folder project của bạn.
+- **Trước 20:00 Thứ 7:** nộp file.
+- **Chủ nhật:** Mentor sửa bài và chọn những bài để showcase, để cả lớp cùng học từ các bài hay và các bài nổi bật.
 
 ## Sáu tuần
 
