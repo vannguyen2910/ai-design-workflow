@@ -16,6 +16,7 @@ const ICON = {
 	doc: 'M6 3h9l3 3v15H6zM9 11h6M9 15h6',
 	video: 'M3 7h12v10H3zM15 10.5l6-3.5v10l-6-3.5',
 	chat: 'M4 5h16v11H9l-5 4z',
+	play: 'M12 3a9 9 0 100 18 9 9 0 000-18zM10 8.5l5.5 3.5-5.5 3.5z',
 	board: 'M4 4h16v16H4zM8 9h3v3H8zM13 13h3v3h-3z',
 	form: 'M5 3h14v18H5zM9 8h6M9 12h6M9 16h3',
 	users: 'M9 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM3 20c0-3.3 2.7-5 6-5s6 1.7 6 5M16 4.5a3.5 3.5 0 010 6.5M18 15.5c1.9.7 3 2.2 3 4.5',
@@ -23,11 +24,12 @@ const ICON = {
 
 // shortcuts learners need from any page; Zoom and Discord match the Preparation page
 const links = [
+	{ label: 'Video', href: batches.length ? `${base}/classes/${batches[0].slug}/videos/` : '', icon: 'play', internal: true },
 	{ label: 'Zoom', href: 'https://us06web.zoom.us/j/86858277138', icon: 'video' },
 	{ label: 'Discord', href: 'https://discord.gg/4WnDES9wD', icon: 'chat' },
 	{ label: 'Practice', href: 'https://www.figma.com/board/Mm9vghSGlC2a7a8OJmoeOV/Batch-1---AI-Design-Workflow?node-id=0-1&t=OaD3LjXdOpFteEvA-1', icon: 'board' },
 	{ label: 'Feedback', href: 'https://forms.gle/WtZ21S4cVzdBoTb67', icon: 'form' },
-] as const;
+].filter((l) => l.href);
 
 const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
 	return { num: l.num, open: l.slug === openSlug, href: `${base}/lessons/${l.slug}/`, pages: lessonPages(l) };
@@ -121,7 +123,14 @@ const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
 		{
 			links.map((l) => (
 				<li>
-					<a href={l.href} target="_blank" rel="noopener" title={`${l.label} (opens in a new tab)`}>
+					{/* the internal shortcut (Video) stays in the tab; the others open a new one */}
+					<a
+						href={l.href}
+						target={'internal' in l ? undefined : '_blank'}
+						rel={'internal' in l ? undefined : 'noopener'}
+						title={'internal' in l ? undefined : `${l.label} (opens in a new tab)`}
+						aria-current={'internal' in l && /\/videos$/.test(id) ? 'page' : undefined}
+					>
 						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
 							<path d={ICON[l.icon]} />
 						</svg>

@@ -3,7 +3,7 @@
 import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
 import { LESSON_ROUTE, PLAYBACK_PAGES, PLAYBACK_ROUTE, listBatches, listLessons } from '../scripts/lessons.mjs';
 
-const CARD = { lesson: 'Lý thuyết', practice: 'Thực hành', reference: 'Tài liệu tham khảo', slides: 'Slides' };
+const CARD = { lesson: 'Lý thuyết', practice: 'Thực hành', reference: 'Tài liệu tham khảo', slides: 'Slides', video: 'Video' };
 
 function pageTitle(id) {
 	const m = id.match(LESSON_ROUTE);
