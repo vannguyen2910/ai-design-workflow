@@ -14,7 +14,7 @@ draft: true
 - Research plan, interview plan, interview script và raw transcript
 - Transcript sạch và một skill đóng gói từ cách bạn làm
 
-Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi làm tiếp và sửa trên lớp.
+Bạn làm trước ở nhà, gửi bản nháp trước buổi practice (hạn 20:00 thứ 7), rồi làm tiếp và sửa trên lớp.
 
 | Phần | Làm ở đâu |
 |---|---|

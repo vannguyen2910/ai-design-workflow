@@ -15,7 +15,7 @@ draft: true
 - Rules file, design system dạng code, shell và template
 - Journey prototype đã publish lên GitHub
 
-Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi làm tiếp và sửa trên lớp.
+Bạn làm trước ở nhà, gửi bản nháp trước buổi practice (hạn 20:00 thứ 7), rồi làm tiếp và sửa trên lớp.
 
 | Phần | Làm ở đâu |
 |---|---|

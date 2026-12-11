@@ -47,7 +47,7 @@ test('weekGroups: theory, homework, in class; empty groups are left out', () => 
 	const tasks = [{ title: 'A', kind: 'homework' }, { title: 'B', kind: 'inclass' }, { title: 'C', kind: null }];
 	assert.deepEqual(weekGroups('design-process-with-ai', tasks), [
 		{ kind: 'theory', title: 'Buổi 1', when: '', tasks: ['Học lý thuyết'] },
-		{ kind: 'homework', title: 'Homework', when: 'Trước Buổi 2', tasks: ['A'] },
+		{ kind: 'homework', title: 'Homework', when: 'Deadline: 20:00 Thứ 7 hằng tuần', tasks: ['A'] },
 		{ kind: 'inclass', title: 'Buổi 2', when: '', tasks: ['Học lý thuyết', 'B'] },
 		{ kind: 'other', title: 'Practice', when: '', tasks: ['C'] },
 	]);
