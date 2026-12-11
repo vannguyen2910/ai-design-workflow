@@ -86,8 +86,8 @@ export function weekGroups(slug, tasks) {
 export const LESSON_ROUTE = /^lessons\/([^/]+)\/(overview|lesson|slides|video|practice|reference)$/;
 
 // one class of a batch: classes/<batch>/playback/<lesson>, plus its tabs as [page, label]
-export const PLAYBACK_ROUTE = /^classes\/([^/]+)\/playback\/([^/]+?)(?:\/(video|slides|notes))?$/;
-export const PLAYBACK_PAGES = [['', 'Tổng quan'], ['video', 'Video'], ['slides', 'Slides'], ['notes', 'Ghi chú sau buổi học']];
+export const PLAYBACK_ROUTE = /^classes\/([^/]+)\/playback\/([^/]+?)(?:\/(video|slides|notes|qa))?$/;
+export const PLAYBACK_PAGES = [['', 'Tổng quan'], ['video', 'Video'], ['slides', 'Slides'], ['notes', 'Ghi chú sau buổi học'], ['qa', 'Q&A']];
 
 // the tabs of a lesson, in order, as [page, label]; a page without a source is left out
 export function lessonPages(l) {
@@ -155,7 +155,7 @@ export function listBatches() {
 				playbacks: (existsSync(playbackDir) ? readdirSync(playbackDir) : [])
 					.filter((f) => /^\d+-.+\.md$/.test(f))
 					.sort()
-					.map((f) => ({ num: Number(f.match(/^\d+/)[0]), slug: f.replace(/^\d+-|\.md$/g, ''), meta: frontmatter(join(playbackDir, f)) })),
+					.map((f) => ({ num: Number(f.match(/^\d+/)[0]), slug: f.replace(/^\d+-|\.md$/g, ''), meta: frontmatter(join(playbackDir, f)), qa: existsSync(join(dir, 'qa', f)), deckCopy: existsSync(join(ROOT, 'site/public/decks', f.replace(/^\d+-|\.md$/g, ''), 'index.html')) })),
 			};
 		})
 		.sort((a, b) => b.slug.localeCompare(a.slug, undefined, { numeric: true })); // newest batch first

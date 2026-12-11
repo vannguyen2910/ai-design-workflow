@@ -14,3 +14,4 @@ graphify-out/
 
 # brainstorming mockups and plan ledgers
 .superpowers/
+course/classes/*/private/

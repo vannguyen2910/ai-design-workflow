@@ -1,6 +1,6 @@
 ---
 // Title block: title, one-line lead, then the tabs of a lesson or of a class playback.
-import { LESSON_ROUTE, PLAYBACK_PAGES, PLAYBACK_ROUTE, lessonPages, listLessons } from '../../scripts/lessons.mjs';
+import { LESSON_ROUTE, PLAYBACK_PAGES, PLAYBACK_ROUTE, lessonPages, listBatches, listLessons } from '../../scripts/lessons.mjs';
 import Tabs from './Tabs.astro';
 
 const { id, entry } = Astro.locals.starlightRoute;
@@ -8,6 +8,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const m = id.match(LESSON_ROUTE);
 const p = id.match(PLAYBACK_ROUTE);
 const lesson = listLessons().find((l) => l.slug === (m?.[1] || p?.[2]));
+// a class without a Q&A file gets no Q&A tab
+const hasQa = p && listBatches().find((b) => b.slug === p[1])?.playbacks.find((c) => c.slug === p[2])?.qa;
 // every tab carries the lesson's name; the tabs say which page it is
 const title = lesson ? lesson.lesson.title : entry.data.title;
 // one lead for all tabs of a lesson: a tab with and without a lead would move the tab row up and down
@@ -16,7 +18,7 @@ const tabs = !lesson
 	? null
 	: m
 		? lessonPages(lesson).map(([page, label]) => ({ href: `${base}/lessons/${lesson.slug}/${page}/`, label, current: page === m[2] }))
-		: PLAYBACK_PAGES.map(([page, label]) => ({ href: `${base}/classes/${p![1]}/playback/${p![2]}/${page ? `${page}/` : ''}`, label, current: page === (p![3] || '') }));
+		: PLAYBACK_PAGES.filter(([page]) => page !== 'qa' || hasQa).map(([page, label]) => ({ href: `${base}/classes/${p![1]}/playback/${p![2]}/${page ? `${page}/` : ''}`, label, current: page === (p![3] || '') }));
 ---
 
 {/* search shows the page's own name ("Thực hành · Lesson 3"), because the heading is the same on every tab */}

@@ -78,16 +78,16 @@ test('lesson 1 theory shows the lesson; the program intro is lesson 0 with theor
 	assert.ok(!exists('lessons/program-intro/overview/'));
 });
 
-test('a lesson with a recording has a Video tab and shows the video on its overview; a playback has overview, video, slides and notes tabs', { skip }, () => {
+test('a lesson with a recording has a Video tab and shows the video on its overview; a playback has overview, video, slides, notes and Q&A tabs', { skip }, () => {
 	assert.ok(exists('lessons/design-process-with-ai/video/'));
 	assert.ok(!exists('lessons/discover-the-problem/video/'), 'a lesson without a recording has no Video tab');
 	const overview = readFileSync(join(DIST, 'lessons/design-process-with-ai/overview/index.html'), 'utf8');
 	assert.match(overview, /<iframe class="hub-video" src="https:\/\/www\.youtube-nocookie\.com\/embed\//);
 	const playback = 'classes/batch-1/playback/design-process-with-ai';
-	for (const page of ['', 'video/', 'slides/', 'notes/']) {
+	for (const page of ['', 'video/', 'slides/', 'notes/', 'qa/']) {
 		const html = readFileSync(join(DIST, playback, page, 'index.html'), 'utf8');
 		const tabs = html.match(/<nav class="tabs[^"]*"[\s\S]*?<\/nav>/)[0];
-		assert.equal((tabs.match(/<a /g) || []).length, 4, page);
+		assert.equal((tabs.match(/<a /g) || []).length, 5, page);
 		assert.match(tabs, new RegExp(`href="/ai-design-workflow/${playback}/${page}" aria-current="page"`), page);
 	}
 });
