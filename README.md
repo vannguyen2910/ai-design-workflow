@@ -15,6 +15,27 @@ Chương trình 12 buổi trong 6 tuần dành cho designer mid và senior. Mỗ
 2. Đọc [`CLAUDE.md`](CLAUDE.md): quy tắc viết tiếng Việt, đồng bộ file và Git.
 3. Mở lesson cần làm trong bảng bên dưới. Mỗi lesson có sẵn lesson, slide outline, practice và deck.
 
+## Skill dùng trong repo
+
+Repo này dùng hai plugin `teaching` và `vietnamese-writing` từ repo [`vannguyen2910/skills`](https://github.com/vannguyen2910/skills#readme). Skill của plugin không nằm trong repo này. Bạn set up một lần trên máy bằng ba lệnh, rồi mở phiên Claude Code mới:
+
+```bash
+claude plugin marketplace add vannguyen2910/skills
+claude plugin install teaching@skills
+claude plugin install vietnamese-writing@skills
+```
+
+Một số skill hay dùng:
+
+| Skill | Dùng khi |
+|---|---|
+| `/vietnamese-writing:vi-edit` | Viết hoặc sửa tiếng Việt |
+| `/teaching:build-lesson` | Soạn lesson mới |
+| `/teaching:teaching-slide-deck` | Làm hoặc sửa slide, speaker notes |
+| `/teaching:review` | Rà lesson hoặc slide outline trước khi dạy |
+
+Danh sách đầy đủ nằm trong README của repo `skills`. Bạn cũng có thể gõ `/` trong ô chat để xem, hoặc mô tả việc cần làm để Claude chọn skill.
+
 ## Lessons
 
 Mỗi buổi theory là một lesson. Buổi practice đi liền sau mỗi lesson, không có lesson riêng nhưng có deck riêng (cột Practice). Tên thư mục có tiền tố là số lesson (01 đến 06). Số lesson khác số buổi: lesson 2 là buổi 3 trong dãy 12 buổi.
