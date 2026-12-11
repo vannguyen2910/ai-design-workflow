@@ -14,7 +14,7 @@ Mỗi lesson là một thư mục `<NN>-<slug>`, NN là số lesson (00 là ph�
   demo/         video làm mẫu, mỗi video một folder (file quay gốc và video xuất ra không commit)
 
 ../docs/        plan và spec
-../scripts/     script của repo (check-layout.sh kiểm tra chỗ đặt file)
+../.claude/skills/publish-hub/check-layout.sh  kiểm tra chỗ đặt file
 ```
 
 Trang nào hiện trên site do `site/src/content.config.ts` quyết định: lesson, practice và reference, không có outline. Practice viết cho học viên (xem `_system/learning templates/_template-practice.md`); ghi chú coaching cho giảng viên nằm ở `docs/research/`.
