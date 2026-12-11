@@ -151,7 +151,7 @@ last_synced: 2026-12-10
     - Đây là bước dễ bắt đầu nhất. Chúng ta chưa cần phỏng vấn hay hẹn gặp ai, chỉ cần bắt đầu với tài liệu và thông tin team đang có.
   - 3. Reused in every later step
     - Principles, Break the brief và Ingest đều dùng dữ liệu từ Context Library. Chúng ta chỉ cần tổ chức nguồn context một lần rồi dùng tiếp trong workflow.
-- 🎨 Visual hint: TYPOGRAPHIC. Trái: tiêu đề; phải: ba hàng đánh số lớn, đường kẻ mảnh giữa các hàng.
+- 🎨 Visual hint: TYPOGRAPHIC. Trái: tiêu đề; phải: ba hàng đánh số, mỗi hàng một hình line-art, đường kẻ mảnh giữa các hàng.
 
 ---
 
@@ -333,7 +333,7 @@ last_synced: 2026-12-10
   - AI chỉ giúp được khi chúng ta biết thế nào là tốt. Vì vậy trước khi cho AI chạy bất cứ thứ gì, chúng ta đặt chuẩn trước. Phần hai là Principles cho AI.
 
   > project hiện tại của bạn đã có gì trong library, và phần nào còn là “chưa có nguồn”?
-- 🎨 Visual hint: PROCESS. Ba bước nối nhau bằng mũi tên ngang (số tím, tiêu đề đậm, một câu); một thanh nền vàng bên dưới cho câu chốt.
+- 🎨 Visual hint: PROCESS. Ba bước nối nhau bằng mũi tên, mỗi bước một hình line-art; khung viền ink chứa câu chốt ở dưới.
 
 ---
 
@@ -650,7 +650,7 @@ last_synced: 2026-12-10
   - Lưu ý, ở slide này bằng chứng yếu nằm bên trái. Một số bản ma trận đảo trục, như ví dụ ở Appendix, nên chúng ta luôn đọc nhãn trục trước khi đọc vị trí.
 
   > trong project của bạn, giả định nào nằm ở ô 01, và vì sao bạn chắc rằng bằng chứng của nó còn yếu?
-- 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
+- 🎨 Visual hint: SCHEMATIC. Ma trận 2×2 bên trái, ảnh tay đang xếp sticky note bên phải (../assets/slide-photos/).
 
 ---
 
@@ -792,11 +792,11 @@ last_synced: 2026-12-10
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Mỗi research question hỏi một loại điều khác nhau, nên nguồn trả lời cũng khác nhau. Chúng ta đọc từng dòng: cần biết gì, xem ở đâu trước, và nguồn đó không trả lời được gì.
-  - Điều người ta làm là evidence mạnh hơn điều người ta nói. Bảng này là tổng hợp của khoá, dựa trên hai trục của NN/g: nói và làm, vì sao và bao nhiêu.
+  - Mỗi research question hỏi một loại điều khác nhau, nên nguồn trả lời cũng khác nhau. Chúng ta đọc từng ô: cần biết gì, xem ở đâu trước, và nguồn đó không trả lời được gì.
+  - Điều người ta làm là evidence mạnh hơn điều người ta nói. Sơ đồ này là tổng hợp của khoá, dựa trên hai trục của NN/g: nói và làm, vì sao và bao nhiêu.
 
   > trong project của bạn, câu nào đang được đem đi phỏng vấn mà thật ra analytics đã trả lời được?
-- 🎨 Visual hint: TABLE. Sáu hàng, hiện từng hàng theo click.
+- 🎨 Visual hint: DIAGRAM. Bản đồ hai trục (say / do, why / how many) gồm Interview, Observation, Survey, Analytics; cột trái là ba nguồn xem trước hoặc hỏi.
 
 ---
 
@@ -818,7 +818,7 @@ last_synced: 2026-12-10
     - AI tìm những dòng mà kết quả nào cũng ra cùng một quyết định. Chúng ta cắt dòng và xếp thứ tự, rồi thống nhất với stakeholder.
 
   > trong ba cách này, cách nào giúp bạn tiết kiệm nhiều nhất?
-- 🎨 Visual hint: Ba card trắng line-art ngang hàng, hiện theo click.
+- 🎨 Visual hint: DIAGRAM. Đen trắng. Ba cột đi từ trái sang phải, nối bằng mũi tên; hai làn “AI does” và “You do” cắt ngang ba cột; hiện từng cột theo click.
 
 ---
 
@@ -837,7 +837,7 @@ last_synced: 2026-12-10
   - AI hay gợi ý phỏng vấn cả khi câu hỏi cần dữ liệu hành vi. NN/g ghi nhận điều này từ kinh nghiệm của tác giả, không phải từ một nghiên cứu đo lường.
 
   > nếu bạn chỉ được chạy một method cho câu hỏi quan trọng nhất, bạn chọn gì?
-- 🎨 Visual hint: Khung prompt tối bên trái, ba ghi chú bên phải.
+- 🎨 Visual hint: Prompt vẽ thành ô chat (khung trắng bo góc, hàng icon bên dưới) ở bên trái, ba ghi chú bên phải.
 
 ---
 
@@ -1121,7 +1121,7 @@ last_synced: 2026-12-10
   - 4. Rule
     - Chúng ta tự ẩn danh trên máy, không nhờ AI làm giúp, vì như vậy dữ liệu gốc đã đi qua AI.
     - Dùng công cụ AI đã chọn ở Lesson 1. Nếu chưa chắc ở câu nào, hỏi lead trước.
-- 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink. Nền đen, chữ trắng, card trắng.
+- 🎨 Visual hint: DIAGRAM. Nền trắng. Luồng ba ô: đồng ý → ẩn danh trên máy → AI; bản gốc tên thật ở ô viền đứt bên dưới; câu Rule ở cuối.
 
 ---
 
@@ -1419,7 +1419,7 @@ last_synced: 2026-12-10
     - Mỗi khi kiểm tra một finding, chúng ta hỏi: finding này đang vi phạm principle nào? Với feature mới thì hỏi feature đó thoả hay đi ngược các principles đã đặt.
     - Nếu không gắn được finding với principle nào, có thể đó chỉ là nhận xét chung chung, chưa đủ cơ sở để ưu tiên. Kiểm tra từng finding cũng nhanh hơn, vài chục giây thay vì vài phút đánh giá lại từ đầu.
     - Bộ principles này không chỉ dùng một lần. Team có thể dùng nó làm chuẩn tham chiếu cho các hoạt động research và đánh giá experience về sau.
-- 🎨 Visual hint: SCHEMATIC. Hai cột; cột trái trơn, cột phải nền ink với chữ trắng.
+- 🎨 Visual hint: DIAGRAM. Hai card cùng kiểu: màn hình đưa vào AI hai lần, không có principles thì hai kết quả lệch, có principles.md thì khớp; ba ý chữ bên dưới.
 
 ---
 
