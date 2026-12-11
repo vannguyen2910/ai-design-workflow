@@ -63,12 +63,14 @@ export function renderPlayback(p) {
 			? `<p><a href="${attr(url)}" target="_blank" rel="noopener">Xem video buổi học ↗</a></p>`
 			: '<p>Chưa có video.</p>';
 	const slides = isWeb(p.meta.slides || '') ? deckButton(p.meta.slides, 'Slides của buổi này') : '<p>Chưa có slides.</p>';
+	// five levels up from classes/<batch>/playback/<lesson>/slides/
+	const frame = p.deckCopy ? `<iframe class="hub-slides" src="../../../../../decks/${p.slug}/index.html" title="Slide deck của buổi này" allow="fullscreen" allowfullscreen></iframe>\n\n` : '';
 	const page = (title, body) => `${frontmatterBlock(title, p.meta.description || '')}
 ${body}
 `;
 	return {
 		overview: page('Tổng quan', `${video}\n\n${slides}\n\n<p><a href="notes/">Ghi chú sau buổi học</a></p>`),
 		video: page('Video', video),
-		slides: page('Slides', slides),
+		slides: page('Slides', frame + slides),
 	};
 }

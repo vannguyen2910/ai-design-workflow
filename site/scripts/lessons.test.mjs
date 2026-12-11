@@ -67,8 +67,9 @@ test('lessonPages: slides sit next to theory; pages without a source are hidden'
 test('playback routes: overview, video, slides and notes of one class', () => {
 	assert.deepEqual('classes/batch-1/playback/a-b'.match(PLAYBACK_ROUTE).slice(1), ['batch-1', 'a-b', undefined]);
 	assert.deepEqual('classes/batch-1/playback/a-b/notes'.match(PLAYBACK_ROUTE).slice(1), ['batch-1', 'a-b', 'notes']);
+	assert.deepEqual('classes/batch-1/playback/a-b/qa'.match(PLAYBACK_ROUTE).slice(1), ['batch-1', 'a-b', 'qa']);
 	assert.equal('classes/batch-1/mentees/x'.match(PLAYBACK_ROUTE), null);
-	assert.deepEqual(PLAYBACK_PAGES.map(([, label]) => label), ['Tổng quan', 'Video', 'Slides', 'Ghi chú sau buổi học']);
+	assert.deepEqual(PLAYBACK_PAGES.map(([, label]) => label), ['Tổng quan', 'Video', 'Slides', 'Ghi chú sau buổi học', 'Q&A']);
 });
 
 test('lesson 0 is the program intro, with theory and slides only', () => {

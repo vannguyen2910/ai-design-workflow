@@ -78,13 +78,13 @@ test('lesson 1 theory shows the lesson; the program intro is lesson 0 with theor
 	assert.ok(!exists('lessons/program-intro/overview/'));
 });
 
-test('lessons have no video tab; a playback has overview, video, slides and notes tabs', { skip }, () => {
+test('lessons have no video tab; a playback has overview, video, slides, notes and Q&A tabs', { skip }, () => {
 	assert.ok(!exists('lessons/design-process-with-ai/video/'));
 	const playback = 'classes/batch-1/playback/design-process-with-ai';
-	for (const page of ['', 'video/', 'slides/', 'notes/']) {
+	for (const page of ['', 'video/', 'slides/', 'notes/', 'qa/']) {
 		const html = readFileSync(join(DIST, playback, page, 'index.html'), 'utf8');
 		const tabs = html.match(/<nav class="tabs[^"]*"[\s\S]*?<\/nav>/)[0];
-		assert.equal((tabs.match(/<a /g) || []).length, 4, page);
+		assert.equal((tabs.match(/<a /g) || []).length, 5, page);
 		assert.match(tabs, new RegExp(`href="/ai-design-workflow/${playback}/${page}" aria-current="page"`), page);
 	}
 });
