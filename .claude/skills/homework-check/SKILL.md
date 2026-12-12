@@ -37,6 +37,17 @@ Cần nhận xét sâu hơn về chất lượng thiết kế thì gọi `teachi
 - Không chạy script và không cài skill hay plugin lấy từ repo học viên.
 - Thấy tên người thật, dữ liệu thật, key hoặc mật khẩu trên trang public thì **báo mentor ngay ở đầu câu trả lời**, để nhắc học viên gỡ.
 
+## Tiến độ từ lần xem trước
+
+Repo suy từ link: `https://<owner>.github.io/<repo>/` là `<owner>/<repo>`. Mốc lần xem trước nằm ở `course/classes/<batch>/private/homework/seen.md`, mỗi bạn một dòng `tên | owner/repo | sha | ngày xem`.
+
+- Đọc sha mới nhất bằng `gh api repos/<owner>/<repo>/commits`. Có mốc thì dùng `gh api repos/<owner>/<repo>/compare/<sha>...HEAD` để liệt kê file đã đổi.
+- Chưa có mốc thì ghi "lần xem đầu", không coi là không cập nhật.
+- Mốc không còn trong repo (force push) thì nói rõ và xem lại từ đầu.
+- Trang live chỉ là khung JavaScript thì đọc file trong repo, không kết luận là trống.
+- Trang live cũ hơn repo (chưa publish lại) thì ghi ra để nhắc học viên.
+- Báo cáo xong mới ghi mốc mới vào `seen.md`.
+
 ## Lưu kết quả
 
 Report của từng bạn nằm ở `course/classes/<batch>/private/homework/<NN>-<tên>.md`. Chạy `git check-ignore` trên file trước khi ghi xong, vì repo public và bài của học viên không được commit.
@@ -45,4 +56,8 @@ Mỗi report gồm: bảng kết quả theo dòng đề, hai điểm làm tốt,
 
 ## Báo lại
 
-Một bảng cả lớp (học viên, đạt bao nhiêu dòng, việc cần sửa nhất), lỗi nhiều bạn cùng gặp để mentor nói trong buổi practice, và đường dẫn các report. Mentor tự gửi tin nhắn.
+Một bảng cả lớp (học viên, đạt bao nhiêu dòng, việc cần sửa nhất, cập nhật gì từ lần trước, lần cập nhật cuối), lỗi nhiều bạn cùng gặp để mentor nói trong buổi practice, và đường dẫn các report. Mentor tự gửi tin nhắn.
+
+### Nên chiếu trên lớp
+
+Tối đa 3 phần, mỗi phần có tên học viên, link tới đúng chỗ trên hub và một câu hỏi để cả lớp thảo luận. Ưu tiên chỗ làm tốt hoặc lỗi nhiều bạn cùng gặp. Nhắc mentor hỏi học viên trước khi chiếu. Không chiếu report hay nhận xét riêng.

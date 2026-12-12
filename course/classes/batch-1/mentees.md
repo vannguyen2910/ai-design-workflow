@@ -6,8 +6,8 @@ Mỗi mentee một dòng, theo mẫu `- [Tên](link publish)`. Chưa có link th
 - [Jessica](https://jessica.github.io/chia-tien-nhom/)
 -->
 
-- Thao Chu
+- [Thao Chu](https://rchuttt.github.io/project-demo-ux-level-up/)
 - Quang LE
 - Tracey Chu
-- Giang An
+- [Giang An](https://jiannn94.github.io/UX-Level-Up-Cost-Splitting-App/)
 - Trương Quốc Huy
