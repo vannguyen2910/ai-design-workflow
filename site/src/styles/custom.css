@@ -41,8 +41,6 @@ mobile-starlight-toc li:has(ul a[aria-current='true']) > ul { display: block; }
 starlight-toc a[aria-current='true'], mobile-starlight-toc a[aria-current='true'] { color: var(--text); font-weight: var(--w-strong); background: var(--surface-hover); border-radius: var(--radius-control); }
 
 /* classes: the embedded workspace */
-.workspace-nav { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 15px; }
-.workspace-nav a:last-child { margin-left: auto; }
 .workspace { width: 100%; height: 80vh; margin-top: 1rem; border: 1px solid var(--line-strong); border-radius: var(--radius-card); background: var(--surface); }
 /* a mentee page is mostly the workspace, so let it use the full width */
 .main-pane:has(.workspace) { --sl-content-width: 90rem; }

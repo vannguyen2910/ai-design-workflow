@@ -9,7 +9,13 @@ const m = id.match(LESSON_ROUTE);
 const p = id.match(PLAYBACK_ROUTE);
 const lesson = listLessons().find((l) => l.slug === (m?.[1] || p?.[2]));
 // a class without a Q&A file gets no Q&A tab
-const hasQa = p && listBatches().find((b) => b.slug === p[1])?.playbacks.find((c) => c.slug === p[2])?.qa;
+const playback = p && listBatches().find((b) => b.slug === p[1])?.playbacks.find((c) => c.slug === p[2]);
+const hasQa = playback?.qa;
+// the page's one outbound action, on the title row: the lesson or class deck, or a mentee's project
+const [, batchSlug, menteeSlug] = id.match(/^classes\/([^/]+)\/mentees\/([^/]+)$/) || [];
+const mentee = menteeSlug && listBatches().find((b) => b.slug === batchSlug)?.mentees.find((x) => x.slug === menteeSlug);
+const deck = (m ? lesson?.lesson.slides : playback?.meta.slides) || '';
+const action = /^https?:\/\//.test(deck) ? { href: deck, label: 'Mở slide' } : mentee?.url ? { href: mentee.url, label: 'Mở project' } : null;
 // every tab carries the lesson's name; the tabs say which page it is
 const title = lesson ? lesson.lesson.title : entry.data.title;
 // one lead for all tabs of a lesson: a tab with and without a lead would move the tab row up and down
@@ -24,7 +30,10 @@ const deadline = m?.[2] === 'practice' && lesson && parseWeekTasks(lesson.practi
 ---
 
 {/* search shows the page's own name ("Thực hành · Lesson 3"), because the heading is the same on every tab */}
-<h1 id="_top" data-pagefind-meta={tabs ? `title:${entry.data.title}` : undefined}>{title}</h1>
+<div class="title-row">
+	<h1 id="_top" data-pagefind-meta={tabs ? `title:${entry.data.title}` : undefined}>{title}</h1>
+	{action && <a class="action print:hidden" href={action.href} target="_blank" rel="noopener">{action.label}</a>}
+</div>
 {lead && <p class="lead">{lead}</p>}
 {id === 'project/brief' && (
 	<p class="hub-deck not-content"><a href={`${base}/project-brief.zip`} download>Tải brief và context (.zip)</a></p>
@@ -40,6 +49,30 @@ const deadline = m?.[2] === 'practice' && lesson && parseWeekTasks(lesson.practi
 }
 
 <style>
+	.title-row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 8px 16px;
+	}
+	.action {
+		padding: 7px 14px;
+		border-radius: var(--radius-control);
+		background: var(--primary-bg);
+		color: var(--primary-text);
+		font-size: var(--sl-text-sm);
+		font-weight: var(--w-strong);
+		text-decoration: none;
+		white-space: nowrap;
+	}
+	@media (max-width: 49.999rem) {
+		.action {
+			display: grid;
+			align-items: center;
+			min-height: 44px;
+		}
+	}
 	h1 {
 		margin: 0;
 		font-size: var(--sl-text-2xl);

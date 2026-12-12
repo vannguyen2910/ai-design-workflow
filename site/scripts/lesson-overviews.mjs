@@ -136,27 +136,12 @@ ${b.playbacks
 		),
 	);
 
-	// only mentees with a workspace link get a page; prev/next skip the rest
-	const linked = b.mentees.filter((m) => m.url);
-	linked.forEach((m, i) => {
-		const prev = linked[i - 1];
-		const next = linked[i + 1];
-		const nav = [
-			prev && `<a href="../${prev.slug}/">← ${esc(prev.name)}</a>`,
-			`<a href="../../#mentees">Tất cả mentees (${i + 1}/${linked.length})</a>`,
-			next && `<a href="../${next.slug}/">${esc(next.name)} →</a>`,
-			`<a href="${esc(m.url)}" target="_blank" rel="noopener">Mở tab mới ↗</a>`,
-		].filter(Boolean);
+	// only mentees with a workspace link get a page; its "Mở project" button is on the title row (PageTitle.astro)
+	for (const m of b.mentees.filter((x) => x.url)) {
 		writeFileSync(
 			join(out, 'mentees', `${m.slug}.mdx`),
-			page(
-				m.name,
-				`Workspace của ${m.name}, ${b.label}`,
-				`<nav class="workspace-nav" aria-label="Mentees">${nav.join('')}</nav>
-
-<iframe class="workspace" src="${esc(m.url)}" title="Workspace của ${esc(m.name)}" loading="lazy"></iframe>`,
-			),
+			page(m.name, `Workspace của ${m.name}, ${b.label}`, `<iframe class="workspace" src="${esc(m.url)}" title="Workspace của ${esc(m.name)}" loading="lazy"></iframe>`),
 		);
-	});
+	}
 }
 console.log(`class pages: ${batches.length} batches, ${batches.reduce((n, b) => n + b.mentees.length, 0)} mentees`);
