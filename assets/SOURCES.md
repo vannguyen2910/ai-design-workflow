@@ -19,9 +19,9 @@
 - arXiv 2503.03924 figures: the abstract page links a CC BY 4.0 licence, but whether it covers the figures is **unverified**. Check the PDF before reuse.
 
 ## Our own diagrams (`diagrams/`)
-Original work for this series, drawn by Claude for Winnie. Inspired by the patterns documented in `../learning/research.md` Part 1 and `../learning/method.md` Part 3; no third-party artwork copied. Credit the underlying sources in the notes of any slide that uses them.
+Original work for this series, drawn by Claude for Winnie. Inspired by the patterns documented in `../docs/research/research.md` Part 1 and `../docs/research/method.md` Part 3; no third-party artwork copied. Credit the underlying sources in the notes of any slide that uses them.
 
-## Outcome examples (`learning/examples/outcome-examples/`)
+## Outcome examples (`docs/research/examples/outcome-examples/`)
 Screenshots of the Travel Buddy demo project (Winnie's own project, `workspace-template/demo-project/`), saved 2026-10-23 to show what a finished project looks like. They are used on the program page of the personal website and may be used in promotion material.
 
 | File | Shows | Notes |
@@ -32,3 +32,12 @@ Screenshots of the Travel Buddy demo project (Winnie's own project, `workspace-t
 | `information-architecture.webp` | Information architecture of the app | |
 | `user-flow-swimlane.webp` | User flow (swimlane): on the trip, arrival and Connect | |
 | `prototype-welcome-screen.webp` | First screen of the prototype | **Check the licence of the background photo before wider promotion** |
+
+## Lesson 4 assets (added 2026-12-12)
+
+Sent by Winnie in chat with the caption "Mood board compiled by Tubik designer Ludmila Shevchenko". Original page URL not recorded: ask Winnie for the link.
+
+| File | Shows | Author / owner | Licence status | Reuse verdict |
+|---|---|---|---|---|
+| `lessons/04-explore-ideas/assets/moodboard-tubik-style-1.webp` | Style moodboard: web hero shots, flowers, flat illustrations, magazine covers, colour swatches | Tubik, designer Ludmila Shevchenko (the images inside are third-party works) | Unknown, `[to confirm]` | Teaching slide only with a credit line (Tubik, Ludmila Shevchenko) and link. Check licence before any public page |
+| `lessons/04-explore-ideas/assets/moodboard-tubik-ui-2.webp` | UI moodboard: dashboards, mobile cards, profile and verification screens | Tubik, designer Ludmila Shevchenko | Unknown, `[to confirm]` | Same as above |

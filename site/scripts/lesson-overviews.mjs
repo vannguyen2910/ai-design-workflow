@@ -2,8 +2,8 @@
 // Generated files are gitignored. Edit the lesson, practice and playback files instead.
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { esc, GENERATED, isGenerated, renderOverview, renderPlayback, renderSlidesPage } from './lesson-pages.mjs';
-import { lessonPages, listBatches, listLessons, ROOT } from './lessons.mjs';
+import { esc, GENERATED, isGenerated, renderLessonVideo, renderOverview, renderPlayback, renderSlidesPage } from './lesson-pages.mjs';
+import { lessonPages, listBatches, listLessons, ROOT, youtubeId } from './lessons.mjs';
 
 const lessons = listLessons();
 const batches = listBatches();
@@ -26,6 +26,9 @@ for (const l of lessons) {
 	const slides = renderSlidesPage(l);
 	if (slides) writeFileSync(join(l.materials, `${l.slug}-slides.mdx`), slides);
 	else rmSync(join(l.materials, `${l.slug}-slides.mdx`), { force: true });
+	const video = renderLessonVideo(l);
+	if (video) writeFileSync(join(l.materials, `${l.slug}-video.mdx`), video);
+	else rmSync(join(l.materials, `${l.slug}-video.mdx`), { force: true });
 }
 
 console.log(`lesson pages: ${lessons.length} lessons`);
@@ -57,11 +60,16 @@ for (const b of batches) {
 		writeFileSync(join(out, 'playback', p.slug, 'slides.mdx'), pages.slides);
 	}
 
+	// a YouTube recording shows its thumbnail on the card
+	const thumb = (p) => {
+		const id = youtubeId(p.meta.video || '');
+		return id ? `\n    <img class="lesson-card__thumb" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" />` : '';
+	};
 	const playback = b.playbacks.length
 		? `<div class="lesson-cards">
 ${b.playbacks
 	.map(
-		(p) => `  <a class="lesson-card" href="playback/${p.slug}/">
+		(p) => `  <a class="lesson-card" href="playback/${p.slug}/">${thumb(p)}
     <span class="lesson-card__kicker">Lesson ${p.num}</span>
     <strong class="lesson-card__title">${esc(lessons.find((l) => l.slug === p.slug)?.lesson.title || p.meta.title || p.slug)}</strong>
     <span class="lesson-card__text">${p.meta.video ? 'Video, slides và ghi chú' : 'Chưa có video'}</span>
@@ -74,7 +82,13 @@ ${b.playbacks
 		? `Bấm vào tên để mở workspace của bạn đó.
 
 <div class="lesson-cards">
-${b.mentees.map((m) => `  <a class="lesson-card" href="mentees/${m.slug}/"><strong class="lesson-card__title">${esc(m.name)}</strong></a>`).join('\n')}
+${b.mentees
+	.map((m) =>
+		m.url
+			? `  <a class="lesson-card" href="mentees/${m.slug}/"><strong class="lesson-card__title">${esc(m.name)}</strong></a>`
+			: `  <div class="lesson-card lesson-card--pending"><strong class="lesson-card__title">${esc(m.name)}</strong></div>`,
+	)
+	.join('\n')}
 </div>`
 		: 'Chưa có workspace nào được gửi.';
 	// about.md is the mentor's own text (start date, schedule, mentors); the student count is counted, not typed
@@ -86,13 +100,13 @@ ${b.mentees.map((m) => `  <a class="lesson-card" href="mentees/${m.slug}/"><stro
 		page(
 			b.label,
 			`Tổng quan, playback và workspace của mentee, ${b.label}`,
-			`## Overview
-
-${about}
-
-## Playback
+			`## Playback
 
 ${playback}
+
+## Overview
+
+${about}
 
 ## Mentees
 
@@ -100,12 +114,36 @@ ${mentees}`,
 		),
 	);
 
-	b.mentees.forEach((m, i) => {
-		const prev = b.mentees[i - 1];
-		const next = b.mentees[i + 1];
+	// every recording of the batch on one page, linked from the sidebar
+	writeFileSync(
+		join(out, 'videos.mdx'),
+		page(
+			'Video ghi hình',
+			`Video ghi hình các buổi học, ${b.label}`,
+			b.playbacks.length
+				? `<div class="lesson-cards">
+${b.playbacks
+	.map(
+		(p) => `  <a class="lesson-card" href="../playback/${p.slug}/${p.meta.video ? 'video/' : ''}">${thumb(p)}
+    <span class="lesson-card__kicker">Lesson ${p.num}</span>
+    <strong class="lesson-card__title">${esc(lessons.find((l) => l.slug === p.slug)?.lesson.title || p.meta.title || p.slug)}</strong>
+    <span class="lesson-card__text">${p.meta.video ? 'Xem video' : 'Chưa có video'}</span>
+  </a>`,
+	)
+	.join('\n')}
+</div>`
+				: 'Chưa có video nào.',
+		),
+	);
+
+	// only mentees with a workspace link get a page; prev/next skip the rest
+	const linked = b.mentees.filter((m) => m.url);
+	linked.forEach((m, i) => {
+		const prev = linked[i - 1];
+		const next = linked[i + 1];
 		const nav = [
 			prev && `<a href="../${prev.slug}/">← ${esc(prev.name)}</a>`,
-			`<a href="../../#mentees">Tất cả mentees (${i + 1}/${b.mentees.length})</a>`,
+			`<a href="../../#mentees">Tất cả mentees (${i + 1}/${linked.length})</a>`,
 			next && `<a href="../${next.slug}/">${esc(next.name)} →</a>`,
 			`<a href="${esc(m.url)}" target="_blank" rel="noopener">Mở tab mới ↗</a>`,
 		].filter(Boolean);

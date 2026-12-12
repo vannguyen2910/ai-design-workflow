@@ -20,6 +20,21 @@ Deck, slide outline và lesson của cùng một buổi phải khớp nhau. Sử
 
 Deck practice và file practice `.md` của cùng một buổi cũng phải khớp nhau, nhất là phần nào làm ở nhà và phần nào làm trên lớp. Mỗi mục trong "Việc cần làm" ghi "(Homework)", "(In class)" hoặc "(Homework, sau buổi)" đúng như deck. Đổi cách chia trên deck thì đổi nhãn trong file practice trong cùng lượt.
 
+## File mới để ở đâu
+
+| Loại file | Chỗ |
+|---|---|
+| Lesson, outline, practice, reference của một buổi | `lessons/<NN>-<slug>/materials/` |
+| Ảnh, file chỉ dùng cho một buổi | `lessons/<NN>-<slug>/assets/` |
+| Video demo | `lessons/<NN>-<slug>/demo/` |
+| File dùng từ hai buổi trở lên | `assets/` |
+| Desk research, report, ghi chú nghiên cứu | `docs/research/reference/` |
+| Plan và spec | `docs/superpowers/plans/`, `docs/superpowers/specs/` |
+| Nội dung chung của khoá, đợt học | `course/` |
+
+- Không tạo folder mới ở root. Không chỗ nào hợp thì hỏi Winnie.
+- Không tạo `_archive/` hay bản sao `-pre-...-<ngày>`. Git là lịch sử.
+
 ## Git
 
 Chỉ commit hoặc push khi Winnie yêu cầu. Không đưa các file đang sửa dở của Winnie vào commit nếu chưa được nói.

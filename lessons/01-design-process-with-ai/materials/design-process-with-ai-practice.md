@@ -20,7 +20,7 @@ Video dài 3 phút rưỡi, hướng dẫn phần Homework: dựng project folde
 - Một trang live, link hub đã share trong chat
 - Hub đã lọc, data rules đã thử, và danh sách skill nên đóng gói
 
-Trước buổi 2, bạn dựng folder, push lên Git và bật trang live. Trên lớp, cả lớp brainstorm agent và skill trên board Figma, mỗi bạn dựng một agent rồi push lên repo của mình. Sau buổi, bạn lọc lại hub, viết rules về data safety và tìm skill nên đóng gói.
+Trước buổi 2 (hạn 20:00 thứ 7), bạn dựng folder, push lên Git và bật trang live. Trên lớp, cả lớp brainstorm agent và skill trên board Figma, mỗi bạn dựng một agent rồi push lên repo của mình. Sau buổi, bạn lọc lại hub, viết rules về data safety và tìm skill nên đóng gói.
 
 | Phần | Làm ở đâu |
 |---|---|
@@ -52,6 +52,7 @@ Cách sắp xếp folder và cách làm việc với AI là do bạn chọn.
 - Viết **data rules** trước tiên: được đưa gì cho AI, không đưa gì.
 - Viết **product context**: ai dùng, trong tình huống nào, bạn muốn giải điều gì. Chỗ chưa biết thì ghi "chưa biết".
 - Cùng AI soạn **README** và **rules cho AI** (ví dụ `AGENTS.md`), thêm skill nếu cần. Bạn đọc lại và sửa trước khi giữ.
+- Trang trí **hub** của bạn (`index.html`) cho đẹp.
 
 ### 2. Push project folder lên Git và bật trang live (Homework)
 

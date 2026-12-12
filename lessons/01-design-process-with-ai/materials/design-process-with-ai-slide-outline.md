@@ -2,11 +2,11 @@
 title: "Set Up Your AI Workspace"
 lesson_file: "design-process-with-ai-lesson.md"
 level: ""
-slide_count: 88
+slide_count: 85
 duration: "90 min"
 status: draft
 built_deck: ""
-last_synced: 2026-12-05
+last_synced: 2026-12-03
 ---
 
 ## Session metadata
@@ -18,7 +18,7 @@ last_synced: 2026-12-05
 | Stage | Foundation |
 | Prior session | Không có (mở đầu series) |
 | Next session | Buổi 2 của Lesson 1: Build Your First Agent (`design-process-with-ai-session-2-slide-outline.md`) |
-| Timing note | Outline sắp xếp lại 2026-11-21 theo thứ tự phụ thuộc: file/folder/rules, skills/connector, agent, hub, GitHub, Data Safety. Luồng chính có 61 slide (thêm slide giới hạn của chat ngày 2026-12-05); deck thật trên Slides đã sắp xếp lại theo thứ tự này, phần ảnh GitHub Pages dùng ảnh từ thư mục assets của Lesson 5. Ngày 2026-11-25, mục UI/UX (số liệu, hướng nghề, hướng tiếp cận brief, “trông đã xong”) chuyển sang intro (`program-intro-slide-outline.md`), còn Context and grounding và Hallucination đứng đầu mục 1 (File, folder và rules). Ngày 2026-12-02, slide Hallucination chuyển sang Lesson 0 (sau slide `context-2`); bản ở Lesson 1 ẩn trong Appendix; thời lượng giảm tương ứng, chưa ước lại. Ngày 2026-12-05, các slide project folder và GitHub (là gì, ví dụ repo, ba từ, sao không dùng Drive) đứng trước markdown trong mục 1 |
+| Timing note | Outline sắp xếp lại 2026-11-21 theo thứ tự phụ thuộc: file/folder/rules, skills/connector, agent, hub, GitHub. Data Safety tách thành bài riêng (2026-12-07). Luồng chính có 60 slide; deck thật trên Slides đã sắp xếp lại theo thứ tự này, phần ảnh GitHub Pages dùng ảnh từ thư mục assets của Lesson 5. Ngày 2026-11-25, mục UI/UX (số liệu, hướng nghề, hướng tiếp cận brief, “trông đã xong”) chuyển sang intro (`program-intro-slide-outline.md`), còn Context and grounding và Hallucination đứng đầu mục 1 (File, folder và rules). Ngày 2026-12-02, slide Hallucination chuyển sang Lesson 0 (sau slide `context-2`); bản ở Lesson 1 ẩn trong Appendix; thời lượng giảm tương ứng, chưa ước lại |
 | Running example | App giao đồ ăn (project mẫu hư cấu cho phần demo); học viên áp dụng các bước vào một project cụ thể |
 
 ---
@@ -40,7 +40,7 @@ last_synced: 2026-12-05
 - Ví dụ: Không cần. Slide chào và giới thiệu buổi.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Chào các bạn. Hôm nay chúng ta set up chỗ làm việc với AI, do chính bạn dựng, dùng được qua cả bốn giai đoạn thiết kế.
+  - Không có speaker notes.
 - 🎨 Visual hint: Cover hai cột: trái là năm và nhãn Foundation, title ba dòng với dòng cuối màu tím, subtitle; phải là ảnh thật kẹp giấy xếp thành mũi tên trên nền vàng.
 
 ---
@@ -50,243 +50,64 @@ last_synced: 2026-12-05
 - Title: What’s in\n*today*
 - On-slide:
   - 01
-  - Folders, files and rules
+  - Files, folders and rules
   - 02
   - Skills and connectors
   - 03
   - One shared brain (Knowledge Hub)
   - 04
   - GitHub for product people
-  - 05
-  - Data Safety
-- Ví dụ: Không cần. Slide nêu năm phần của buổi học.
+- Ví dụ: Không cần. Slide nêu bốn phần của buổi học.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Buổi hôm nay có năm phần: folder, file và rules, rồi skill và connector, một shared brain, GitHub, và Data Safety.
-  - Agent chúng ta để sang buổi Chủ nhật.
-  - Câu hỏi bạn cứ ghi vào chat, cuối buổi chúng ta trả lời.
-- 🎨 Visual hint: Agenda hai cột: trái là title hai dòng, phải là năm hàng đánh số 01 đến 05 có đường kẻ ngăn.
+  - Bốn phần của buổi học: file và folder, skill và connector, hub, GitHub. Agent để sang buổi Chủ nhật
+  - Hỏi đáp để cuối buổi; câu hỏi cứ ghi vào chat
+- 🎨 Visual hint: Agenda hai cột: trái là title hai dòng, phải là bốn hàng đánh số 01 đến 04 có đường kẻ ngăn.
 
 ---
 
-## 1. Folder, file và rules
+## 1. File, folder và rules
 
 ---
 
-### SECTION DIVIDER · Folders, files and rules
+### SECTION DIVIDER · Files, folders and rules
 - Num: 01
-- Title: Folders, files\n*and rules*
+- Title: Files, folders\n*and rules*
 - Sub: The foundation AI works from
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Trước hết chúng ta xem AI làm việc trong đâu: context window, và vì sao chỉ chat thôi thì chưa đủ.
-  - Sau đó là project folder trên máy và GitHub, chỗ giữ folder đó trên mạng.
-  - Tiếp theo là markdown và HTML, hai loại file nằm trong folder, rồi rules là file AI tự đọc khi mở folder.
-  - Skill, agent và hub ở các phần sau đều là file nằm trong folder và làm việc theo rules, nên đây là the foundation AI works from.
+  - Phần Files, folders and rules đi từ file đến folder rồi đến rules. Skill, agent và hub ở các phần sau đều là file nằm trong một folder và làm việc theo rules, nên đây là the foundation AI works from.
+  - Thứ tự: markdown và HTML là hai loại file, project folder là nơi chứa chúng, rules là luật AI đọc khi mở folder.
 - 🎨 Visual hint: Nền vàng, số phần rất lớn ở góc trên trái, title ở giữa, dòng mono nhỏ bên dưới.
 
 ---
 
-### DIAGRAM · Context window
+### DIAGRAM · Context and grounding
 - Kicker: AI’s limits
-- Title: Context window
+- Title: Context and\n*grounding*
 - On-slide:
-  - context window
-  - your messages
-  - files and images
-  - AI’s replies
-  - AI’s reasoning
-  - tool results
-  - rules and skills
-  - Everything is measured in tokens, and the space is limited.
+  - context
+  - instructions
+  - pasted text
+  - attachments
+  - earlier messages
+  - project card
+  - notes
+  - Document
+  - Give only what this step needs, and say which source AI should rely on.
 - Ảnh bên phải: Context panel showing the context window 90% full, broken down by category such as messages, tools and skills
-- Ví dụ: Ảnh context window của một session thật, đã dùng khoảng 90%.
+- Ví dụ: Yêu cầu AI chỉ trả lời từ 20 review đã đưa, không dùng kiến thức ngoài; project card là context.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Context window là bộ nhớ làm việc của AI. Mọi thứ bạn gửi vào và mọi thứ AI viết ra đều nằm trong đó.
-  - Nó được đo bằng token, tức những mẩu chữ nhỏ, có thể là một từ hoặc một phần của từ. Token giống tiền của AI, nên prompt dài chưa chắc đã tốt.
-  - Trong đó có tin nhắn, file và ảnh bạn gửi, câu trả lời của AI, phần AI suy nghĩ, kết quả từ tool, cùng rules và skill.
-  - Khi trả lời, AI dựa vào những gì đang có trong này.
-  - Chỗ chứa có giới hạn. Tài liệu dài và lộn xộn thì chi tiết bị mờ đi hoặc không được dùng đến.
-  - Ảnh bên phải là context window của một session thật, đã đầy khoảng 90%. Phần bạn gõ vào chỉ là một mảng trong đó.
+  - Context là instructions của bạn, pasted text, attachments và earlier messages; không có gì khác về project của bạn
+  - AI giữ được lượng thông tin có giới hạn (context window);
+  - khi tài liệu dài và lộn xộn, chi tiết sẽ không rõ ràng hoặc hoặc nó sẽ không được involve
+  - Give only what this step needs, and say which source AI should rely on: chỉ cung cấp thông tin cần cho bước đang làm, và nói rõ AI nên dựa trên nguồn nào.
+  - Đừng đưa những thứ không liên quan
+  - Ảnh bên phải là context window của một session thật, đã dùng khoảng 90%. Tin nhắn trong chat, tool, skill và file rules đều chiếm chỗ, không chỉ phần chúng ta gõ vào.
   - Câu hỏi cho lớp: Trong hình này, phần nào bạn có thể bớt đi?
-- 🎨 Visual hint: Bên trái là khung context window chứa sáu ô, dưới khung một câu về token; bên phải là ảnh context panel.
-
----
-
-### DIAGRAM · Why chat alone is not enough
-- Kicker: The gap
-- Title: Why chat alone *is not enough*
-- On-slide:
-  - Fills up
-  - The longer the session, the more old detail gets blurred or summarized.
-  - Starts empty
-  - A new chat starts without this one. You paste the brief and rules again.
-  - Stays in one place
-  - Teammates and other AI tools usually can’t see it, or what changed.
-  - Keep what matters in files, and give AI only what this step needs.
-- Ví dụ: Thông tin phải dán lại mỗi khi mở chat mới.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  Chúng ta vừa thấy mọi thứ trong session đều chiếm chỗ trong context window. Vậy nếu chỉ làm việc trong chat thì vướng ở đâu?
-  Hình dung bạn đang làm Delivery App trong một đoạn chat dài. Bạn đã dán brief, ghi chú phỏng vấn, rồi bàn đi bàn lại màn checkout.
-  - 1. Fills up
-    - Context window có giới hạn. Chat càng dài, chi tiết ở đầu càng dễ mờ đi hoặc bị tóm tắt lại.
-    - Ví dụ đầu buổi bạn dặn “người dùng chính là dân văn phòng đặt cơm trưa”. Vài chục tin nhắn sau, AI có thể gợi ý như thể chưa nghe câu đó.
-    - Dấu hiệu dễ nhận ra là AI hỏi lại điều đã nói, hoặc làm sai một yêu cầu đã dặn.
-  - 2. Starts empty
-    - Mở chat mới thì AI không có đoạn chat cũ. Một vài công cụ có tính năng memory, nhưng bạn không nên trông vào đó cho những thứ phải đúng.
-    - Bạn lại phải dán brief, rules và ghi chú. Mỗi lần dán thường thiếu một chút, nên kết quả mỗi chat một khác.
-  - 3. Stays in one place
-    - Đoạn chat nằm trong tài khoản của bạn. Đồng đội và công cụ AI khác thường không đọc được.
-    - Bạn PM muốn biết vì sao bỏ bước chọn giờ giao thì phải đi hỏi bạn. Chat cũng không cho biết bản nào mới nhất và ai đã đổi gì.
-    - Dòng cuối slide là cách xử lý: thứ cần giữ thì ghi vào file, và mỗi bước chỉ đưa AI phần bước đó cần.
-    - Với Delivery App, đó là một file brief, một file ghi chú research và một file ghi các quyết định. Khi sửa màn checkout, bạn chỉ cần chỉ AI đọc brief và các quyết định về checkout.
-    - Chat vẫn là chỗ để bàn và thử ý. Kết quả đáng giữ thì lưu ra ngoài chat.
-    - Mấy file đó cần một chỗ ở, nên chúng ta bắt đầu với project folder trên máy.
-  - Câu hỏi cho lớp: Tuần này bạn đã phải dán lại thông tin nào vào một chat mới?
-- 🎨 Visual hint: Ba card nền trắng viền đen, mỗi card một icon line-art, tiêu đề và một câu; câu chốt ở dưới.
-
----
-
-### NUMBERED · Project folder
-- Kicker: Definition
-- Title: What is a\n*root local folder?*
-- On-slide:
-  - WHAT
-  - The top-level directory on your computer that sets a project’s boundary
-  - The working scope you give your AI tool
-  - Holds persistent context: context/, work/, learnings/, README.md
-  - WHY
-  - Externalised memory: knowledge lives in files, outside the context window
-  - AI searches and reads the files a task needs, not only pasted snippets
-  - One source of truth across sessions and tools
-  - WHEN
-  - From day one of any work that spans more than one session
-  - Skip it for one-off tasks or quick questions
-- Ví dụ: Delivery App: một folder có review và brief (context), file tổng hợp (work), ghi chú đã học (learnings) và README.md.
-- Câu hỏi hay gặp: "Phải sắp xếp folder đúng một kiểu không?" Trả lời: không. Bạn tự sắp xếp theo cách làm việc của mình; layout của khoá chỉ để tham khảo.
-- Speaker notes:
-  - Folder trả lời hai vướng mắc đầu: context window đầy thì thông tin vẫn còn trong file, mở chat mới cũng không phải dán lại.
-  - 1. WHAT
-    - The top-level directory là folder cấp cao nhất của project, mọi thứ thuộc project nằm bên trong.
-    - Đó cũng là working scope, phạm vi bạn giao cho công cụ AI khi mở nó trong folder này. Quyền truy cập cụ thể tuỳ công cụ và cài đặt.
-    - Persistent context gồm context, work, learnings và README.md. README là file mở đầu, trả lời “đây là gì, bắt đầu từ đâu”. Dạng file .md lát nữa chúng ta xem.
-  - 2. WHY
-    - Externalised memory nghĩa là trí nhớ được đặt ra ngoài, trong file, thay vì chỉ nằm trong context window.
-    - AI tìm và đọc file mà việc đó cần. Nó không tự đọc hết mọi thứ, nên bạn vẫn chỉ cho nó nên bắt đầu từ đâu.
-    - One source of truth: phiên khác hay công cụ khác đều đọc cùng một chỗ.
-  - 3. WHEN
-    - Bạn dựng folder từ ngày đầu của việc nào kéo dài hơn một phiên. Việc làm một lần hay hỏi nhanh thì không cần.
-    - Đặt folder trên máy, đừng đặt trong Google Drive, iCloud, OneDrive hay Dropbox, vì đồng bộ có thể làm hỏng file khi AI đang ghi.
-  - Câu hỏi cho lớp: Hiện giờ tài liệu project của bạn đang nằm rải ở đâu?
-- 🎨 Visual hint: SCHEMATIC. Template Method: ba cột What, Why, When dưới title, nhãn tím đậm; icon line-art cây folder ở góc phải trên.
-
----
-
-### EXAMPLE · A real project folder
-- Slide: `ex-folder`
-- Title: A real project folder
-- On-slide:
-  - Example
-  - Ảnh: A workspace template folder open in a file browser, showing its subfolders and files
-- Speaker notes:
-  - Đây là một project folder thật, dựng từ workspace template.
-  - Bạn nhìn tên folder và file là đoán được cái gì nằm đâu.
-  - AI cũng dựa vào tên để tìm đúng file, nên đặt tên rõ ngay từ đầu.
-
----
-
-### DIAGRAM · What GitHub is
-- Kicker: Definition
-- Title: *GitHub*: what is it?
-- On-slide:
-  - What
-  - A website that stores your project folder online
-  - Keeps a history of every change
-  - Why
-  - Many people and AI tools work on the same copy
-  - A place to review, comment and set permissions
-  - Analogy
-  - Like Google Drive with Version history
-  - For a whole project folder, not just one file
-- Ví dụ: Google Drive có Version history; GitHub giống Drive dành cho cả folder project. Hỏi lớp: bạn từng có file "final_v3_that_final" chưa?
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  Folder trên máy giải quyết được chuyện phải dán lại, nhưng nó vẫn chỉ nằm trên máy bạn. GitHub trả lời câu hỏi làm sao chia sẻ folder đó và giữ lịch sử.
-  Có hai tên dễ lẫn. Git là công cụ ghi lịch sử chạy trên máy, còn GitHub là website lưu folder cùng lịch sử đó trên mạng.
-  - 1. What
-    - GitHub là website lưu project folder của bạn trên mạng, kèm lịch sử mọi thay đổi.
-    - Mỗi lần lưu một phiên bản gọi là một commit, kèm một lời nhắn ngắn như “đổi thứ tự các bước checkout”.
-    - Mở lịch sử ra là thấy ai đổi gì, lúc nào, và lời nhắn cho biết lý do.
-  - 2. Why
-    - Nhiều người và nhiều công cụ AI cùng làm trên một bản. Không còn chuyện gửi qua gửi lại file “brief_final_v3”.
-    - AI sửa file rất nhanh và đôi khi sửa hỏng. Nếu đã commit trước đó, bạn quay về được.
-    - Có chỗ để review và comment trước khi đưa thay đổi vào bản chính. Bạn cũng set được ai chỉ xem, ai được sửa.
-  - 3. Analogy
-    - Nghĩ đến Google Drive có Version history, nhưng áp dụng cho cả project folder. Một commit ghi lại trạng thái của cả folder, còn Drive xem lịch sử theo từng file.
-    - Ví dụ này không đúng hoàn toàn. GitHub không tự lưu từng ký tự như Google Docs, lịch sử chỉ có khi bạn chủ động lưu một phiên bản.
-    - Drive vẫn dùng tốt để đọc và chia sẻ tài liệu. Chúng ta dùng GitHub cho project mà AI cùng đọc và sửa.
-    - Ban đầu bạn chưa cần nhớ lệnh nào. Bạn có thể nhờ công cụ AI thao tác, miễn là bạn hiểu đang lưu cái gì và đưa lên đâu.
-  - Câu hỏi cho lớp: Lần gần nhất bạn cần quay lại một phiên bản cũ của tài liệu là khi nào?
-- 🎨 Visual hint: Ba card: What và Why nền trắng, Ẩn dụ nền tối; mỗi card có icon, tiêu đề và hai dòng.
-
----
-
-### DIAGRAM · What is a repository
-- Slide: `ex-github`
-- Kicker: Definition
-- Title: What is a *repository?*
-- On-slide:
-  - A project folder on GitHub: The files, plus the revision history of each one
-  - Who can see it: Public: anyone. Private: you and the people you give access
-  - Where to start: Read the README, then the folders and files
-  - Logo GitHub; ảnh: GitHub page of a template repository with its folders, files and README
-- Nguồn: GitHub Docs, "About repositories".
-- Speaker notes:
-  Trên GitHub, mỗi project folder được gọi là một repository, gọi tắt là repo. Đây là đơn vị cơ bản nhất, nên chúng ta xem kỹ một repo trông ra sao.
-  - 1. A project folder on GitHub
-    - Repo chứa folder và file của project, kèm lịch sử sửa của từng file.
-    - Nhìn ảnh, bạn thấy danh sách folder và file giống trên máy. Cạnh đó là lời nhắn của lần thay đổi gần nhất.
-    - Repo của Delivery App có thể có folder context cho brief và research, folder work cho bài đang làm, và file README.
-    - Repo cũng là chỗ trao đổi công việc. Issue dùng để ghi một việc hoặc một lỗi cần xử lý. Pull request dùng để đề nghị đưa một thay đổi vào bản chính sau khi có người xem.
-  - 2. Who can see it
-    - Public nghĩa là ai trên internet cũng xem được. Người xem không tự sửa được, vì quyền sửa vẫn phải được cấp.
-    - Private nghĩa là chỉ bạn và người được mời. Trong tổ chức, một số thành viên có thể thấy theo quyền mà tổ chức đặt.
-    - Research có thông tin người dùng, số liệu nội bộ hay tài liệu của công ty thì không để Public. Phân vân thì chọn Private, và hỏi công ty có cho đưa lên GitHub không.
-  - 3. Where to start
-    - Mở một repo lạ, bạn đọc README trước. File này cho biết repo làm gì và bắt đầu từ đâu.
-    - Sau đó bạn lướt tên folder và file để biết thứ gì nằm đâu. Bạn không cần đọc hết, và không cần biết code mới đọc được README.
-    - Bạn cũng có thể đưa repo cho công cụ AI và hỏi “repo này làm gì, tôi nên đọc file nào trước”, rồi mở đúng những file đó để kiểm tra.
-  - Câu hỏi cho lớp: Với tài liệu ở công ty bạn, repo nên để Public hay Private, và vì sao?
-- 🎨 Visual hint: Logo GitHub ở góc phải trên; ba ý bên trái hiện theo click, ảnh chụp repo bên phải.
-
----
-
-### ACTIVITY · Why GitHub, not Drive
-- Slide: `activity-github`
-- Title: Activity
-- On-slide:
-  - Why not just use Google Drive or another cloud tool for the project folder? Why GitHub?
-  - History you control
-  - Each commit saves the whole folder with a note, so you can go back if AI breaks something
-  - Review before it counts
-  - Try changes on a separate copy and check them before they reach the main version
-  - One place, ready to publish
-  - AI tools work on the same repo, and GitHub Pages can turn it into a live site
-  - Drive is still fine for reading and sharing documents. GitHub is this course’s choice.
-- Speaker notes:
-  - Trước khi xem đáp án, bạn thử trả lời: sao không dùng Google Drive hay một cloud tool khác cho project folder?
-  - 1. History you control
-    - Mỗi commit lưu cả folder kèm lời nhắn, AI sửa hỏng thì bạn quay về bản trước. Drive cũng có version history nhưng theo từng file.
-  - 2. Review before it counts
-    - Bạn thử thay đổi trên một bản riêng, xem xong mới đưa vào bản chính.
-  - 3. One place, ready to publish
-    - Nhiều công cụ AI, Cursor hay Claude, cùng làm trên một repo.
-    - GitHub Pages biến repo thành trang web. Bản miễn phí chỉ chạy với repo Public.
-    - Folder đã có chỗ ở. Vậy bên trong nên là loại file gì? Nhiều file ở đây không phải Word hay PDF như chúng ta quen dùng.
-- 🎨 Visual hint: Nền tím, line-art hai người nói chuyện, title Activity và câu hỏi ở giữa; ba card trắng đáp án và một dòng chốt hiện lần lượt theo click.
+- 🎨 Visual hint: Bên trái là khung context chứa sáu ô (instruction, text đã dán, file đính kèm, tin nhắn trước, project card, ghi chú), bên phải ba ô tài liệu nét đứt; một câu mô tả ở bên phải.
 
 ---
 
@@ -311,23 +132,14 @@ last_synced: 2026-12-05
 - Ví dụ: Ghi chú research, interview notes, rules file như AGENTS.md, SKILL.md, tài liệu product.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  Trong repo vừa xem, nhiều file có đuôi .md. Đó là markdown, loại file chúng ta sẽ gặp nhiều nhất khi làm với AI. Vậy markdown là gì?
-  - 1. What
-    - Markdown là plain text, tức chữ thuần, được lưu trong file đuôi .md. README.md lúc nãy là một file như vậy.
-    - Plain text that people and AI can both read: bạn mở ra là đọc được, và AI đọc đúng nội dung đó.
-    - Our shared language with AI: brief và ghi chú bạn đưa cho AI, cũng như kết quả AI viết lại cho bạn, đều có thể nằm trong loại file này.
-    - Ví dụ file brief của Delivery App ghi người dùng là ai và họ đang gặp vấn đề gì. Bạn, đồng đội và công cụ AI cùng đọc một file đó.
-  - 2. Why
-    - Lighter than PDF or Word: file markdown gần như chỉ có nội dung chữ, nên thường tốn ít token hơn khi đưa cho AI.
-    - Editable in any tool: bạn sửa bằng app ghi chú hay ngay trên GitHub, không phụ thuộc một phần mềm.
-    - Git can track changes: bạn thấy được câu nào trong brief vừa bị đổi.
-    - Dòng cuối nói công cụ nào cũng đọc được. Bạn đổi sang công cụ khác thì file vẫn dùng lại được.
-  - 3. Use cases
-    - Rules file như AGENTS.md hay CLAUDE.md ghi quy tắc để AI đọc đầu mỗi session. SKILL.md ghi cách làm một loại việc. Hai thứ này chúng ta sẽ học ở phần sau.
-    - Research and interview notes: ví dụ mỗi buổi phỏng vấn người dùng Delivery App là một file, có quote và điều bạn quan sát.
-    - Product docs, PRDs, briefs và cả AI output cũng lưu thành markdown, để session sau đọc lại được.
-    - Điểm chung của các ví dụ này: đó là kiến thức bạn muốn giữ lại để người và AI cùng dùng.
-  - Câu hỏi cho lớp: Tài liệu nào bạn hay dán vào AI mà nên giữ thành một file markdown?
+  - Markdown là plain text, file đuôi .md.
+  - Vì sao dùng với AI:
+    - Đây là our shared language with AI, ngôn ngữ nguyên bản của AI
+    - Lighter than PDF or Word nên tốn ít token
+    - Mở và sửa được bằng mọi công cụ
+    - Git theo dõi được từng thay đổi, và gần như mọi công cụ AI đều đọc được
+  - Trong chương trình, hầu hết những gì chúng ta viết cho AI là markdown: rules file, SKILL.md, ghi chú research, tài liệu product, cả output AI trả về.
+  - Chúng ta không cần nhớ cú pháp. AI viết được markdown, chúng ta chỉ cần đọc và chỉnh.
 - 🎨 Visual hint: Ba card What, Why, Use cases nền trắng viền đen, mỗi card có icon nhỏ, tiêu đề và vài dòng ngắn.
 
 ---
@@ -341,16 +153,15 @@ last_synced: 2026-12-05
 - Ví dụ: có (`scope.md` của một project mẫu, dùng lại ở Lesson 2)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là một file markdown thật, scope.md của một project mẫu. Chúng ta đọc từ trên xuống.
-  - 1. Nửa đầu file
-    - Front matter là bảng Type, Title, Stage, Status, ghi thông tin về chính file này. AI và chương trình đọc nó để lọc và kiểm tra.
-    - Dòng chữ lớn như “Business question” là đề mục, trong file bắt đầu bằng #.
-    - Chữ xanh work/thesis-expose.md là liên kết, cho biết file nguồn nằm ở đâu.
-  - 2. Nửa sau file
-    - Đoạn thụt vào có vạch bên trái là quote, giữ nguyên lời gốc.
-    - Dòng có dấu chấm tròn là danh sách, trong file bắt đầu bằng -.
-    - Mở một file lạ, bạn chỉ cần nhìn ra nó nói về gì, đang ở trạng thái nào và dẫn tới file nào.
-  - Câu hỏi cho lớp: Trong file này, chỗ nào cho bạn biết điều gì còn chưa xác nhận?
+  - Slide trước nói vì sao dùng markdown. Đây là a real markdown file, scope.md của một project mẫu, mở bằng công cụ đọc markdown.
+  - Chúng ta đọc từ trên xuống và chỉ ra năm thứ:
+    - Front matter: bảng Type, Title, Stage, Status ở đầu file, ghi thông tin về chính file đó. AI và chương trình đọc phần này để lọc và kiểm tra
+    - Đề mục: dòng chữ lớn như “Business question”. Trong file, đó là dòng bắt đầu bằng #
+    - Liên kết: chữ xanh work/thesis-expose.md, cho biết file nguồn nằm ở đâu
+    - Quote: đoạn thụt vào có vạch bên trái, giữ nguyên lời gốc
+    - Danh sách: các dòng có dấu chấm tròn. Trong file, đó là dòng bắt đầu bằng -
+  - Mở một file lạ, chúng ta không cần hiểu hết. Chỉ cần nhìn ra file này nói về gì, đang ở trạng thái nào và dẫn tới file nào.
+  - Câu hỏi cho lớp: Trong file này, chỗ nào cho chúng ta biết điều gì còn chưa xác nhận?
 - 🎨 Visual hint: SPLIT. Hai ảnh chụp đặt cạnh nhau, bo góc, viền mảnh; mỗi click hiện một ảnh.
 
 ---
@@ -376,22 +187,13 @@ last_synced: 2026-12-05
 - Ví dụ: Prototype tương tác, slide deck hay dashboard: mở file HTML bằng trình duyệt là xem được ngay.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  Markdown tiện cho AI, nhưng một file dài hàng nghìn chữ thì người nhận khó đọc hết. Khi cần cho người xem, chúng ta dùng HTML.
-  - 1. What
-    - HTML là file đuôi .html, bấm đúp là mở bằng trình duyệt. Trang web bạn xem hằng ngày cũng được dựng từ HTML.
-    - Slide ghi “AI writes it, you review and adjust”. Bạn tả điều muốn thấy, AI viết file, bạn mở ra xem rồi yêu cầu sửa. Bạn không cần biết viết HTML.
-  - 2. Why
-    - Markdown is for AI to read, HTML is for people to see: nội dung gốc nằm trong markdown, HTML là bản trình bày.
-    - See the result straight away: lưu file, mở trình duyệt là thấy, không phải cài gì.
-    - One file is all you need to share: gửi một file cho đồng đội là họ mở được. Nếu trang dùng ảnh hay font nằm ngoài file, bạn nhờ AI gói hết vào một file, rồi mở thử trên máy khác.
-    - Closer to the real product: người xem bấm nút, gõ vào ô, chuyển màn được, điều mà ảnh chụp không làm được.
-  - 3. Use cases
-    - Interactive prototypes: ví dụ flow đặt món của Delivery App bấm qua được từ menu đến checkout, đủ để đem đi test với người dùng.
-    - Slide decks và illustrated guides: bài trình bày hay hướng dẫn có hình, mở bằng trình duyệt.
-    - Dashboards, research reports: biến ghi chú research thành một trang để stakeholder đọc lướt.
-    - Emails và small tools: ví dụ một trang tính nhanh phí giao hàng.
-    - Giới hạn cần nhớ: prototype HTML trông như thật nhưng thường chưa có dữ liệu thật hay backend. Muốn đổi nội dung, bạn sửa file markdown gốc rồi nhờ AI dựng lại, và đối chiếu hai bản trước khi gửi đi.
-  - Câu hỏi cho lớp: Việc nào bạn đang gửi bằng ảnh chụp hoặc tài liệu dài mà một file HTML sẽ dễ xem hơn?
+  - HTML là a file you open in a browser.
+  - AI viết giúp, chúng ta chỉ cần xem và chỉnh.
+  - Khác markdown: .md là đầu vào cho AI, .html là kết quả để người xem hoặc gửi đi.
+  - Markdown is for AI to read, HTML is for people to see: một bên để AI hiểu, một bên để con người thấy kết quả một cách trực quan
+  - Vì sao dùng: chuẩn web nên mở được trên mọi trình duyệt, xem kết quả ngay không cần cài đặt, chỉ cần một file là chia sẻ được, và gần sản phẩm thật hơn ảnh tĩnh hay Figma.
+  - Dùng cho: interactive prototypes, slide decks, illustrated guides, dashboard hoặc báo cáo nghiên cứu, email, diagram, user flow, và các tool nhỏ tự build.
+  - Cách dùng markdown và HTML chung, thành hai lớp nguồn và kết quả, nằm ở slide kế tiếp.
 - 🎨 Visual hint: Ba card What, Why, Use cases nền trắng viền đen, mỗi card có icon nhỏ, tiêu đề và vài dòng ngắn.
 
 ---
@@ -408,13 +210,10 @@ last_synced: 2026-12-05
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Hai ví dụ này đều là file HTML, mở bằng trình duyệt là xem được.
-  - 1. Whiteboard heuristic evaluation
-    - Đây là whiteboard đánh giá một app giao đồ ăn. Màn hình xếp theo journey, mỗi vấn đề một sticky note, màu note cho biết severity.
-    - Bạn kéo, zoom rồi bấm vào note để xem vấn đề nằm ở đâu.
-  - 2. Prototype
-    - Đây là prototype cuối của app du lịch Travel Buddy, chạy ngay trên trình duyệt.
-    - Muốn xem bản thật thì bấm dòng chú thích dưới ảnh. Nhớ mở sẵn hai tab trước buổi.
-  - Câu hỏi cho lớp: Trong công việc của bạn, thứ gì đang gửi bằng ảnh mà gửi file HTML sẽ dễ xem hơn?
+  - Bên trái là whiteboard heuristic evaluation cho một app giao đồ ăn. Màn hình được xếp theo journey. Mỗi vấn đề có một sticky note và màu note cho biết severity. Bạn kéo, zoom rồi bấm vào note để xem vấn đề nằm ở đâu trên màn.
+  - Bên phải là prototype cuối của app du lịch Travel Buddy, chạy ngay trên trình duyệt.
+  - Muốn mở bản thật thì bấm vào dòng chú thích dưới ảnh. Nên mở sẵn hai tab trước buổi học.
+  - Câu hỏi cho lớp: Trong công việc của bạn, có thứ gì đang gửi bằng ảnh mà gửi file HTML sẽ dễ xem hơn?
 - 🎨 Visual hint: SPLIT. Trái: ảnh chụp whiteboard trên trình duyệt (khung lớn); phải: ảnh dọc màn mở đầu của prototype; mỗi ảnh một dòng link bên dưới. Mỗi click hiện một ví dụ.
 
 ---
@@ -435,18 +234,72 @@ last_synced: 2026-12-05
 - Ví dụ: Delivery App: viết brief và danh sách năm màn bằng markdown, đưa cho AI, nhận lại một file HTML bấm qua được từng màn. Đổi thứ tự màn thì sửa dòng trong .md rồi dựng lại, không mở HTML.
 - Câu hỏi hay gặp: "Sao không sửa thẳng file HTML?" Trả lời: HTML là bản xuất ra. Sửa tay thì lần dựng lại sau sẽ mất; sửa nguồn thì mọi bản xuất đổi theo.
 - Speaker notes:
-  - Markdown và HTML hay đi chung với nhau. Cách làm có ba bước.
-  - 1. Write in markdown
-    - Bạn viết brief, rules file, ghi chú research hay danh sách màn hình bằng markdown.
-  - 2. Ask AI to build the HTML
-    - Bạn đưa file .md cho AI, kèm câu “build this into one HTML file”.
-  - 3. Review, then edit the source
-    - Bạn xem trên trình duyệt. Muốn đổi gì thì sửa file .md hoặc nói với AI, rồi dựng lại, thay vì sửa tay trong HTML.
-    - Markdown là bản gốc. HTML lúc nào cũng dựng lại được từ đó.
-    - Ví dụ thiết kế app: bạn viết brief và năm màn hình bằng markdown, AI trả về một file HTML bấm qua được. Đổi thứ tự màn thì chỉ sửa dòng trong .md.
-    - Trong các file markdown có một file AI đọc đầu mỗi session, đó là rules.
-  - Câu hỏi cho lớp: Trong công việc của bạn, tài liệu nào nên làm nguồn markdown, kết quả nào nên là HTML?
+  - Chúng ta vừa xem markdown và HTML là gì.Slide này cho thấy cách dùng chung: hai lớp, mỗi lớp một việc.
+  - Ba bước:
+    - Write in markdown: brief, rules file, research notes, screen list
+    - Ví dụ trong công việc product: chúng ta viết PRD của một tính năng bằng markdown (vấn đề, người dùng, yêu cầu, câu hỏi còn mở), rồi nhờ AI dựng thành một trang HTML để gửi stakeholder đọc. File .md là nguồn, trang HTML chỉ là bản để người khác xem
+    - Ask AI to build the HTML: đưa file .md đó cho AI, kèm yêu cầu “build this into one HTML file”
+    - Review, then edit the source: mở file HTML trong trình duyệt để xem, rồi sửa bằng cách chỉnh file .md hoặc nói với AI, thay vì sửa tay trong HTML
+  - Nên tách hai lớp vì markdown is the source of truth, dễ đọc, dễ sửa. HTML là bản xuất ra từ nguồn đó và có thể dựng lại bất cứ lúc nào. Khi nội dung đổi, chúng ta sửa .md rồi bảo AI dựng lại HTML.
+  - Ví dụ trong Delivery App: chúng ta viết brief và danh sách năm màn hình bằng markdown, đưa cho AI, nhận lại một file HTML bấm qua được từng màn. Muốn đổi thứ tự màn, chúng ta sửa dòng trong .md và dựng lại, không cần mở HTML.
+  - Một lưu ý: file HTML do AI viết vẫn có thể sai hoặc bịa nội dung. Chúng ta xem kết quả trong trình duyệt và đối chiếu lại với file .md trước khi gửi cho người khác.
+  - Cùng mô hình này là cách One shared brain được xem như một trang web: markdown trong folder, HTML để người khác mở. Phần One shared brain và phần GitHub nói tiếp.
+  - Slide sau là một activity: chúng ta thử áp cách làm này vào công việc của mình.
 - 🎨 Visual hint: Trái: ba card có hình line-art nối bằng mũi tên xuống, hiện theo click; phải: khung line-art file .md thành trang .html, câu chốt ở dưới.
+
+---
+
+### ACTIVITY · Markdown as source
+- Slide: `activity-md-html`
+- Title: Activity
+- On-slide:
+  - In your own work, which document should be the markdown source, and which result should be the HTML?
+- Speaker notes:
+  - Bạn dừng lại một chút và nghĩ về công việc của mình.
+  - Tài liệu nào bạn nên viết bằng markdown làm nguồn, và kết quả nào nên là một trang HTML? Ví dụ: PRD làm nguồn, trang HTML để gửi stakeholder; ghi chú research làm nguồn, trang tóm tắt cho cả team.
+  - Bạn ghi câu trả lời vào chat hoặc nói với lớp.
+  - Bây giờ đảo chiều lại: AI cũng cần một file markdown của riêng nó, để nhớ cách làm việc với bạn khi mở một cuộc chat mới. Đó là rules.
+- 🎨 Visual hint: Nền tím, line-art file .md thành trang .html, title Activity và câu hỏi; cả khối căn giữa theo chiều dọc.
+
+---
+
+### NUMBERED · Project folder
+- Kicker: Definition
+- Title: What is a\n*root local folder?*
+- On-slide:
+  - WHAT
+  - A folder on your computer used as a project’s workspace
+  - Holds: context, work, learnings, README.md
+  - WHY
+  - AI opens the whole folder and reads everything in it, not just a snippet pasted into chat
+  - Also: no need to paste the context again each time
+  - WHEN
+  - From day one of a project
+  - Skip it for one-off tasks or quick chat questions
+- Ví dụ: Delivery App: một folder có review và brief (context), file tổng hợp (work), ghi chú đã học (learnings) và README.md.
+- Câu hỏi hay gặp: "Phải sắp xếp folder đúng một kiểu không?" Trả lời: không. Bạn tự sắp xếp theo cách làm việc của mình; layout của khoá chỉ để tham khảo.
+- Speaker notes:
+  - Project folder là “a folder on your computer used as a project’s workspace”, một thư mục bình thường. Chúng ta gom vào đó mọi thứ AI cần: tài liệu research, brief, file hướng dẫn, và chỗ để AI ghi kết quả.
+  - Khi mở AI coding tool trong folder này, “AI opens the whole folder and reads everything in it” thay vì chỉ một đoạn chúng ta dán vào chat, nên chúng ta không phải dán lại ngữ cảnh mỗi lần.
+  - Thường có bốn nhóm: tài liệu nền (research, brief, design system), file đang làm, thư mục learnings/ nơi ghi lại điều đã học để lần sau đọc lại, và README.md.
+  - README.md là cổng vào. Người mới và AI mở folder lần đầu chỉ thấy tên file, nên cần một chỗ trả lời “đây là gì, bắt đầu từ đâu”. Một README tốt ngắn: nó dẫn sang các file khác, không chép lại nội dung của chúng.
+  - AI không tự nhớ phiên trước. Một số công cụ có memory riêng, nhưng thứ cần giữ chắc thì ghi vào file. Folder đặt trên máy, không đặt trong Google Drive, iCloud, OneDrive hay Dropbox, vì thư mục đồng bộ có thể làm hỏng file khi AI ghi.
+  - Chúng ta tự sắp xếp folder theo cách làm việc của mình. Chỉ cần mỗi nhóm có chỗ riêng và rules ghi rõ chỗ đó. Slide kế tiếp nói về rules.
+  - Câu hỏi cho lớp: Hiện giờ tài liệu của project chúng ta đang nằm rải ở những đâu?
+- 🎨 Visual hint: SCHEMATIC. Template Method: ba cột What, Why, When dưới title, nhãn tím đậm; icon line-art cây folder ở góc phải trên.
+
+---
+
+### EXAMPLE · A real project folder
+- Slide: `ex-folder`
+- Title: A real project folder
+- On-slide:
+  - Example
+  - Ảnh: A workspace template folder open in a file browser, showing its subfolders and files
+- Speaker notes:
+  - Đây là a real project folder, dựng từ một workspace template.
+  - Chúng ta đọc tên từng folder và file: nhìn tên là đoán được cái gì nằm ở đâu.
+  - AI mở cả folder này nên nó cũng dựa vào tên để tìm đúng file.
 
 ---
 
@@ -465,16 +318,16 @@ last_synced: 2026-12-05
 - Ví dụ: "Không bao giờ sửa file nguồn gốc" và "Quote phải nguyên văn" là hai rule trong AGENTS.md của hub.
 - Câu hỏi hay gặp: "Rules khác prompt thế nào?" Trả lời: prompt chỉ có hiệu lực trong một cuộc chat; rules nằm trong file và được load ở đầu mỗi session.
 - Speaker notes:
-  - 1. WHAT
-    - Rules là file ngắn ghi luật chung của project, AI đọc ở đầu mỗi session. Tên tuỳ công cụ, ví dụ AGENTS.md hay CLAUDE.md.
-    - Nó giống luật riêng khi bạn sang một nước khác. Công cụ bạn có file rules riêng thì check xem nó còn đọc AGENTS.md không.
-  - 2. WHY
-    - Mỗi cuộc chat mới bắt đầu từ trống. Viết rules thành file thì mọi phiên và mọi agent cùng đọc một bản.
-    - Rules là lời dặn, không phải rào chắn kỹ thuật. .gitignore cũng chỉ ngăn file lên Git chứ không ngăn AI đọc. File confidential thì để ngoài folder.
-  - 3. WHEN
-    - Dùng khi AI cứ sai ở cùng một chỗ, hoặc team đã có hard rule, ví dụ luôn ghi người sửa vào file.
-    - Việc làm một lần thì một prompt là đủ.
-  - Câu hỏi cho lớp: Điều gì bạn đã dặn AI nhiều lần mà phiên sau nó vẫn quên? Bạn ghi vào chat nhé.
+  - Rules là a short file of project-wide rules. Tên file tuỳ công cụ: AGENTS.md, CLAUDE.md, Cursor rules. Trong khoá dùng AGENTS.md. Nếu công cụ của bạn đã có file rules riêng, kiểm tra xem nó còn đọc AGENTS.md không. Công cụ AI load nó ở đầu mỗi session, nên viết ngắn thôi, vì session nào cũng phải đọc.
+  - Vì sao cần: AI doesn’t remember past sessions, mỗi cuộc hội thoại mới bắt đầu từ trống. Luật chỉ nằm trong đầu chúng ta hoặc trong một cuộc chat cũ thì AI không biết. Viết thành file thì mọi phiên và mọi agent cùng đọc một bản.
+  - Rules là lời dặn, không phải rào chắn kỹ thuật. AGENTS.md có thể dặn AI không đọc một folder, nhưng không ép được. .gitignore cũng chỉ ngăn file lên Git, không ngăn AI đọc. File confidential thì để ngoài folder. Muốn chặn AI đọc thì dùng cài đặt quyền của công cụ, và cài đặt này cũng không chặn được mọi đường.
+  - Trong buổi này chúng ta gặp rules ở bốn chỗ:
+    - AGENTS.md: luật cho AI trong project folder (slide này và slide kế)
+    - Ba quy tắc của hub: không sửa file nguồn gốc, mỗi note có ID, quote nguyên văn. Nằm trong AGENTS.md, nói ở phần One shared brain
+    - Quy tắc cho ID chung giữa các hub, nói ở phần One shared brain
+    - Data rules: luật cho chính chúng ta về việc được dán gì vào AI, nói ở bài Data Safety và viết khi dựng project folder ở nhà
+  - Prompt, rules file và skill hay bị lẫn với nhau. Slide so sánh nằm ở phần Skills, sau khi chúng ta đã biết rules là gì.
+  - Câu hỏi cho lớp: Có điều gì chúng ta đã dặn AI nhiều lần mà phiên sau nó vẫn quên?
 - 🎨 Visual hint: SCHEMATIC. Template Method: ba cột What, Why, When dưới title, nhãn tím đậm; icon line-art tờ nội quy có dấu tick ở góc phải trên.
 
 ---
@@ -486,9 +339,9 @@ last_synced: 2026-12-05
   - Example
   - Ảnh: A CLAUDE.md rules file open in a reader, with headings and short lists of project rules
 - Speaker notes:
-  - Đây là một file rules thật, tên CLAUDE.md. Trong khoá chúng ta dùng AGENTS.md, vai trò giống nhau.
-  - Bạn đọc lướt các đề mục để thấy một file rules thường dặn những gì.
-  - Câu hỏi cho lớp: Dòng nào ở đây bạn muốn có cho project của mình?
+  - Đây là a real rules file, tên CLAUDE.md. Trong khoá chúng ta dùng AGENTS.md, vai trò giống nhau.
+  - Chúng ta đọc lướt các đề mục để thấy một rules file thường dặn những gì.
+  - Câu hỏi cho lớp: Dòng nào trong đây bạn muốn có cho project của mình?
 
 ---
 
@@ -501,7 +354,7 @@ last_synced: 2026-12-05
   - AI drafts, you check
   - Rewrite each rule in your own words and keep the file short
   - Add a line when AI repeats a mistake
-  - Same mistake again? Add one line. Compare the same task with and without the file
+  - Same mistake again? Add one line
   - Example: AGENTS.md or CLAUDE.md
   - Read README.md first.
   - Don’t read _raw-private/.
@@ -509,19 +362,57 @@ last_synced: 2026-12-05
 - Ví dụ: AGENTS.md hoặc CLAUDE.md của Delivery App: "Đọc README.md trước. Không đọc _raw-private/. Không sửa file nguồn gốc. Quote phải nguyên văn."
 - Câu hỏi hay gặp: "File rules càng dài càng tốt?" Trả lời: không. Một nghiên cứu arXiv (2026) thấy file ngữ cảnh do người viết chỉ cải thiện khiêm tốn và tăng chi phí xử lý khoảng 20%.
 - Speaker notes:
-  - Biết rules là gì rồi, giờ chúng ta viết file đầu tiên cho project.
-  - 1. Write what AI can’t work out
-    - Chỉ ghi những gì AI nhìn folder không tự đoán được, ví dụ đọc file nào trước, folder nào không được đọc.
-    - Khoá dùng AGENTS.md vì nhiều công cụ đọc được. Công cụ nào ưu tiên file riêng như CLAUDE.md thì ghi ở đó.
-  - 2. AI drafts, you check
-    - Bạn nhờ AI soạn bản đầu từ folder, rồi đọc lại từng rule.
-    - Bạn viết lại từng rule bằng lời của mình. Rule nào không nói được nó bảo vệ điều gì thì bỏ.
-  - 3. Add a line when AI repeats a mistake
-    - Thấy AI lặp lại một lỗi thì thêm một dòng.
-    - File dài chưa chắc đã tốt hơn. Một nghiên cứu arXiv (2026) thấy file ngữ cảnh do người viết chỉ cải thiện khiêm tốn, mà tăng chi phí xử lý khoảng 20%.
-    - Rules chỉ là lời dặn. File nào AI không được đọc thì bạn để ngoài folder.
-  - Câu hỏi cho lớp: Rule đầu tiên bạn muốn viết cho project của mình là gì?
+  - Tên file rules tuỳ công cụ. Khoá dùng AGENTS.md vì nhiều công cụ đọc được. Có công cụ ưu tiên file riêng, ví dụ CLAUDE.md, thì ghi vào đó hoặc cho file đó dẫn sang AGENTS.md.
+  - Rules là file ngắn và cụ thể. Write what AI can’t work out từ folder: reading order, off-limits folders, hard rules.
+  - Bước 2, AI drafts, you check: nhờ AI soạn bản đầu từ folder của chúng ta, rồi chúng ta kiểm tra. Mỗi rule chúng ta nói được nó bảo vệ điều gì. Đây là việc bạn làm khi dựng project folder ở nhà.
+  - Bước 3, add a line when AI repeats a mistake: thêm một dòng khi chúng ta thấy AI lặp lại cùng một lỗi. Muốn biết file của mình có giúp không, chạy cùng một task có file và không có file rồi so hai kết quả.
+  - Một nghiên cứu arXiv (2026) thấy file ngữ cảnh do người viết chỉ cải thiện khiêm tốn và tăng chi phí xử lý khoảng 20%, nên file dài không tốt hơn file ngắn.
+  - Rules chỉ là luật. Nếu có file không được để AI đọc thì để ngoài folder.
+  - Câu hỏi cho lớp: Rule đầu tiên chúng ta muốn viết cho project của mình là gì?
+  - Walkthrough cuối phần, chúng ta điểm lại:
+  - - AI chỉ biết những gì nằm trong context, nên chỉ đưa phần bước đang làm cần
+  - - Markdown là bản gốc, HTML là bản để xem, lúc nào cũng dựng lại được
+  - - Folder project trên máy giữ context, kết quả và bài học ở một chỗ; GitHub giữ folder đó trên mạng kèm lịch sử thay đổi
+  - - Rules là file ngắn ghi những điều AI không tự suy ra được
+  - Câu hỏi cho lớp: Có chỗ nào trong bốn ý này bạn muốn xem lại trước khi sang skill và connector?
 - 🎨 Visual hint: Trái: ba card có hình line-art nối bằng mũi tên xuống, hiện theo click; phải: khung ví dụ AGENTS.md hoặc CLAUDE.md với ba rule.
+
+### EXAMPLE · A rules folder
+
+- Kicker: Scaling up
+- Title: When one file isn't enough
+- On-slide:
+  - AGENTS.md: short, shared rules and where to look
+  - rules/research.md: every insight cites its source
+  - rules/content.md: tone, terms, banned claims
+  - rules/privacy.md: what never goes into AI
+  - One topic per file · Load only what the task needs · Each file has an owner who reviews it
+- Speaker notes:
+  - Luật nhiều lên thì một file khó rà, nên một số team tách thành một folder rules. Bên trái là cây folder.
+  - AGENTS.md vẫn ngắn: luật chung và chỗ tìm các file còn lại.
+  - Trong rules/ mỗi file một chủ đề. research.md bắt mọi insight phải ghi nguồn. content.md giữ giọng văn, thuật ngữ và những điều không được tuyên bố. privacy.md nói dữ liệu nào không bao giờ đưa vào AI.
+  - One topic per file: cần sửa luật nào thì mở đúng file đó, không phải lục trong một file dài.
+  - Load only what the task needs: làm research thì AI đọc research.md, không cần đọc cả content.md. Một số công cụ cho khai báo file nào áp dụng cho folder nào. Tên folder và cách khai báo tuỳ công cụ, bạn check xem công cụ của mình đọc ở đâu.
+  - Each file has an owner who reviews it: mỗi file có một người chịu trách nhiệm đọc lại, ví dụ người làm research giữ research.md.
+  - Tách file giúp gọn, chưa làm AI dừng lại. Chuyện đó ở slide sau.
+
+### CARDS · Guide, gate, review
+
+- Kicker: Guide, gate, review
+- Title: Rules guide. Gates stop.
+- On-slide:
+  - Guide · Rules files: AI reads them and may still miss one
+  - Gate · Permissions and hooks: The tool blocks or asks you before AI acts
+  - Review · A person signs off: Nothing ships until someone has checked it
+- Speaker notes:
+  - 1. Guide
+  - Rules là lời dặn. AI đọc, nhưng vẫn có thể bỏ sót.
+  - 2. Gate
+  - Permission và hook do chương trình thực thi: chặn, hoặc hỏi bạn trước khi AI làm. Không phải công cụ nào cũng có, nên bạn thử bằng dữ liệu giả.
+  - 3. Review
+  - Người duyệt xem kết quả trước khi dùng, ví dụ PM duyệt PRD trước khi chia sẻ.
+  - Để chọn tầng, bạn tự hỏi: nếu AI làm sai, bạn sửa lại được không? Việc khó sửa, như gửi tin cho khách hay đụng dữ liệu cá nhân, thì thêm gate hoặc người duyệt.
+  - Câu hỏi cho lớp: Ở chỗ bạn làm, việc nào AI phải dừng lại chờ người duyệt?
 
 ## 2. Skills và connector
 
@@ -534,9 +425,8 @@ last_synced: 2026-12-05
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đến đây chúng ta đã có file để giữ thông tin, folder để chứa và rules để dặn AI.
-  - Phần này thêm skill, tức cách làm một loại việc, và connector, đường để AI tới dữ liệu thật trong công cụ của bạn.
-  - Đó là the methods and tools you give AI. Bạn sẽ dùng lại cả hai ở Lesson 1.2, khi dựng agent.
+  - Rules là luật chung của project. Phần này thêm hai thứ: skill là cách làm một loại việc, connector là đường để AI tới dữ liệu thật trong công cụ của chúng ta. Đó là the methods and tools you give AI.
+  - Bạn sẽ dùng lại hai thứ này ở Lesson 1.2, khi dựng agent.
 - 🎨 Visual hint: Nền vàng, số phần rất lớn ở góc trên trái, title ở giữa, dòng mono nhỏ bên dưới.
 
 ---
@@ -560,15 +450,11 @@ last_synced: 2026-12-05
 - Ví dụ: Prompt chỉ có hiệu lực trong một cuộc chat; AGENTS.md là rules file; review-flow là một skill.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Có ba cách đưa chỉ dẫn cho AI mà mọi người hay lẫn.
-  - 1. Prompt
-    - Prompt là a one-off ask in a chat, chỉ có hiệu lực trong cuộc chat đó.
-  - 2. Rules file
-    - Đây là project-wide rules that always apply, ví dụ AGENTS.md, CLAUDE.md hay Cursor rules.
-    - Session nào cũng phải đọc nó, nên bạn viết ngắn thôi.
-  - 3. Skill
-    - Skill là the process for one kind of task. Ban đầu AI chỉ thấy tên và mô tả, việc khớp thì mới load phần còn lại.
-    - Nhét hết vào một prompt luôn được load thì nó chiếm chỗ của chính việc đang làm.
+  - Có ba cách đưa chỉ dẫn cho AI, và mọi người hay lẫn: prompt, rules file và skill. Rules vừa học ở phần 02, skill là thứ mới của phần này.
+  - Prompt là a one-off ask in a chat. Nó chỉ có hiệu lực trong cuộc chat đó.
+  - Rules file là project-wide rules that always apply, như AGENTS.md, CLAUDE.md hay Cursor rules. Công cụ load nó ở đầu mỗi session, nên viết ngắn thôi, vì session nào cũng phải đọc.
+  - Skill là the process for one kind of task. Ban đầu AI chỉ thấy tên và mô tả, phần còn lại chỉ load khi việc chúng ta nhờ khớp với skill. Mỗi công cụ gọi tên một kiểu: Agent Skills, hoặc custom GPT kèm chỉ dẫn.
+  - Trước khi có skill, cách phổ biến là nhét mọi thứ vào một prompt hệ thống luôn được load. Cách đó chiếm chỗ của chính việc đang làm.
 - 🎨 Visual hint: Ba card cạnh nhau, mỗi card có icon, tên (Prompt, Rules file, Skill), mô tả ngắn và tên ví dụ chữ tím.
 
 ---
@@ -584,23 +470,11 @@ last_synced: 2026-12-05
 - Ví dụ: Cách làm discussion và activity của một bài học, package thành skill.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  Prompt là lời dặn cho một cuộc chat, rules file là quy tắc luôn đúng cho cả project. Còn cách làm một loại việc cụ thể thì để ở đâu? Đó là skill.
-  - 1. WHAT
-    - Skill là cách bạn làm một loại việc, viết lại thành chỉ dẫn để AI mở ra khi cần. Nó giống bản hướng dẫn bạn viết cho một đồng đội mới.
-    - Một skill thường ghi ba thứ: khi nào dùng, các bước làm, và kết quả thế nào là đạt.
-    - Ví dụ skill tổng hợp phỏng vấn cho Delivery App. Khi nào dùng: có transcript mới. Các bước: lấy quote, group theo vấn đề, ghi số người gặp. Thế nào là đạt: insight nào cũng có quote làm bằng chứng.
-    - Làm product thì ví dụ tương tự là skill viết user story theo đúng mẫu của team, kèm acceptance criteria.
-    - Chữ “loads when needed” quan trọng. AI chưa đọc hết mọi skill ngay từ đầu, nó chỉ mở khi việc bạn nhờ khớp với skill đó.
-  - 2. WHY
-    - AI không tự nhớ lần trước bạn làm thế nào. Không có skill thì lần nào cũng phải giải thích lại.
-    - Giải thích mỗi lần một khác thì kết quả cũng mỗi lần một khác. Skill giữ cho các lần làm đều tay hơn.
-    - Team dùng chung một skill thì người mới cũng làm theo được cách của team.
-    - Skill không bảo đảm kết quả đúng. Bạn vẫn kiểm tra output, và sửa skill khi thấy nó dẫn AI đi sai.
-  - 3. WHEN
-    - Dùng khi bạn đã làm việc đó một hai lần và biết sẽ còn làm lại. Lúc đó bạn mới đủ hiểu các bước để viết ra.
-    - Skip it for one-off asks: việc chỉ làm một lần, như dịch nhanh một đoạn email, thì viết prompt là đủ.
-    - Cách bắt đầu dễ nhất là làm việc đó cùng AI cho đến khi ưng kết quả, rồi nhờ AI package lại thành skill. Ví dụ brainstorm xong activity cho một bài học thì giữ cách làm đó cho bài sau.
-  - Câu hỏi cho lớp: Việc nào trong tuần của bạn đã lặp lại đủ nhiều để viết thành một skill?
+  - Skill là cách chúng ta làm một loại việc, viết lại thành chỉ dẫn để AI mở ra khi cần.
+  - Vì sao dùng: AI không tự nhớ lần trước chúng ta làm thế nào. Không có skill thì lần nào cũng phải giải thích lại, và kết quả mỗi lần một khác. Có skill thì cả team dùng chung một cách làm.
+  - Khi nào dùng: việc đã làm một hai lần và biết là sẽ còn làm lại. Việc chỉ làm một lần thì viết prompt là đủ.
+  - Ví dụ: mỗi bài học cần phần discussion và activity. Brainstorm với AI xong, chúng ta package cách làm đó thành skill để bài sau dùng lại.
+  - Câu hỏi cho lớp: Tuần vừa rồi bạn phải giải thích lại việc nào cho AI?
 - 🎨 Visual hint: Layout Method: icon folder có checklist, ba cột What, Why, When hiện theo click.
 
 ---
@@ -621,15 +495,14 @@ last_synced: 2026-12-05
 - Ví dụ: Skill review-flow gồm SKILL.md, references/, assets/; phần mô tả ghi rõ skill làm gì và dùng khi nào.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Một skill thực ra chỉ là một folder. AI không đọc hết một lúc mà đọc theo ba mức, gọi là progressive disclosure.
-  - 1. Name and description
-    - Hai dòng này nằm giữa hai gạch --- ở đầu SKILL.md. Đầu phiên agent chỉ thấy phần này, vài chục token mỗi skill.
-    - Vì vậy bạn viết rõ skill làm gì và dùng khi nào.
-  - 2. Instructions in SKILL.md
-    - Việc khớp với mô tả thì AI mới đọc phần hướng dẫn.
-    - Nên giữ SKILL.md dưới khoảng 500 dòng.
-  - 3. Supporting files
-    - references và assets là tuỳ chọn, chỉ được mở khi hướng dẫn nhắc đến. Chi tiết dài thì tách sang đây.
+  - Một skill thực ra chỉ là một folder. File bắt buộc là SKILL.md, mở đầu bằng một khối khai báo có name và description, phần thân là hướng dẫn. Hai folder references và assets là tuỳ chọn.
+  - Một skill is a folder, nhưng AI không đọc hết mọi thứ ngay. Nó đọc theo ba mức, gọi là progressive disclosure:
+    - Đầu phiên, agent chỉ thấy name and description của mọi skill, vài chục token mỗi skill
+    - Khi the task matches, nó mới đọc instructions in SKILL.md
+    - Supporting files chỉ được mở khi hướng dẫn nhắc đến
+  - Vì vậy mô tả quyết định skill có được dùng hay không. Phần giữa hai dòng gạch --- là chỗ AI quét nhanh để biết skill có cần cho việc đang làm không, nên hãy viết rõ skill làm gì và dùng khi nào.
+  - Giữ SKILL.md dưới khoảng 500 dòng, phần chi tiết tách sang references.
+  - Định dạng này là chuẩn mở (agentskills.io), nên nhiều công cụ khác dùng được.
 - 🎨 Visual hint: Trái: ba card có hình line-art nối bằng mũi tên xuống, hiện theo click; phải: khung code hiển thị cây folder, phần khai báo giữa hai dòng gạch tô tím nhạt.
 
 ---
@@ -642,8 +515,8 @@ last_synced: 2026-12-05
   - Ảnh: The SKILL.md file of a competitor research skill, with name and description at the top and instructions below
 - Speaker notes:
   - Đây là SKILL.md của skill competitor-research.
-  - Đầu file là name và description, AI đọc chỗ này trước để quyết định có dùng skill hay không.
-  - Phần thân là instructions, chỉ được đọc khi việc bạn nhờ khớp với mô tả.
+  - Phần đầu file có name và description, là chỗ AI đọc trước để quyết định có dùng skill hay không.
+  - Phần thân bên dưới là instructions, chỉ được đọc khi việc chúng ta nhờ khớp với description.
 
 ---
 
@@ -664,15 +537,10 @@ last_synced: 2026-12-05
 - Ví dụ: Gõ /skill-creator hoặc /create-skill và mô tả việc cần làm.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Có hai cách tạo skill. Cách đầu hợp khi bạn đã quá quen quy trình, tả được và kiểm được đầu ra.
-  - 1. Describe it to AI
-    - Bạn nói việc đó là gì và nhờ AI tạo skill.
-    - Không phải viết từ trang trắng: Cursor có /create-skill, Claude có /skill-creator, chưa thấy thì cài thêm. Tên lệnh có thể đổi theo phiên bản.
-  - 2. Try it on real work
-    - Bạn chạy skill trên một việc thật đang có.
-  - 3. Check and fix
-    - Bạn đọc lại SKILL.md và kết quả rồi sửa.
-    - Mỗi công cụ đặt skill ở một chỗ khác nhau.
+  - Có hai cách tạo skill. Chúng ta xem cách 1 trước.
+  - Cách 1, start from an idea: mô tả việc cần làm, nhờ AI tạo skill, dùng nó trên một việc thật, rồi kiểm tra kết quả và sửa. Hợp khi chúng ta đã hình dung rõ việc đó.
+  - Chúng ta không phải viết từ trang trắng: gõ /create-skill trong Cursor, hoặc /skill-creator trong Claude (nếu chưa thấy thì cài thêm). Tên lệnh có thể đổi theo phiên bản, và mỗi công cụ đặt skill ở một vị trí khác nhau.
+  - Cách nào thì cũng phải đọc lại SKILL.md và thử.
 - 🎨 Visual hint: Trái: ba card có hình line-art nối bằng mũi tên xuống, hiện theo click; phải: ảnh chụp thật câu lệnh và skill được soạn.
 
 ---
@@ -694,14 +562,11 @@ last_synced: 2026-12-05
 - Ví dụ: Package cách làm activity sau khi đã brainstorm cùng AI.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Cách thứ hai là start from real work, hợp khi bạn biết làm nhưng chưa viết ra được các bước.
-  - 1. Work with AI as usual
-    - Bạn cứ làm việc cùng AI theo cách mình hiểu về việc đó.
-  - 2. Repeat once or twice
-    - Làm một hai lần, bạn thấy cùng mấy bước đó quay lại.
-  - 3. Package and test
-    - Bạn nhờ AI package thành skill rồi thử trên việc mới.
-    - Skill viết từ việc làm thật thường sát hơn, vì chỗ dễ sai đã lộ ra. Bạn vẫn đọc lại SKILL.md.
+  - Cách 2, start from real work: chúng ta cứ làm quy trình hằng ngày cùng AI, theo cách chúng ta hiểu về việc đó. Khi thấy nó lặp lại một hai lần thì nhờ AI package thành skill, rồi thử lại trên việc mới. Hợp khi chúng ta biết làm nhưng chưa viết ra được các bước.
+  - Skill viết từ việc đã làm thật thường sát hơn, vì đã lộ ra chỗ nào dễ sai. Với cách này cũng vậy, chúng ta đọc lại SKILL.md và thử.
+  - Hình bên phải là ví dụ thật. Mỗi bài học cần phần discussion và activity. Mình brainstorm cùng AI cho tới khi ưng, rồi gõ đúng câu trong hình: package những activity vừa trao đổi thành một skill hoặc một quy trình để về sau dùng lại.
+  - Mình không viết SKILL.md từ đầu. AI đã có cả cuộc trao đổi nên soạn được bản đầu, mình đọc lại và sửa.
+  - Khi chúng ta nhờ như vậy, AI sẽ rà lại các skill đang có trước. Nếu đã có skill gần giống, AI thêm một dòng vào skill đó. Nếu chưa có skill nào như vậy, AI sẽ gợi ý bạn tạo skill mới.
   - Câu hỏi cho lớp: Việc nào bạn vừa làm cùng AI mà lần sau muốn dùng lại?
 - 🎨 Visual hint: Trái: ba card có hình line-art nối bằng mũi tên xuống, hiện theo click; phải: ảnh câu lệnh và bản dịch.
 
@@ -721,10 +586,11 @@ last_synced: 2026-12-05
 - Ví dụ: Chính câu trong hình.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là ví dụ thật của cách thứ hai. Mỗi bài học cần phần discussion và activity.
-  - Brainstorm cùng AI đến khi ưng, rồi gõ đúng câu trong hình, nhờ package những activity vừa trao đổi thành một skill hoặc một quy trình.
-  - AI đã có cả cuộc trao đổi nên soạn được bản đầu, người dạy đọc lại và sửa.
-  - AI thường rà các skill đang có trước. Có skill gần giống thì thêm vào đó, chưa có thì gợi ý tạo mới.
+  - Đây là ví dụ thật của cách 2, start from real work.
+  - Mỗi bài học cần phần discussion và activity. Mình brainstorm cùng AI cho tới khi ưng, rồi gõ đúng câu trong hình: package những activity vừa trao đổi thành một skill hoặc một quy trình để về sau dùng lại.
+  - Mình không viết SKILL.md từ đầu. AI đã có cả cuộc trao đổi nên soạn được bản đầu, mình đọc lại và sửa.
+  - Khi chúng ta nhờ như vậy, AI sẽ rà lại các skill đang có trước. Nếu đã có skill gần giống, AI thêm một dòng vào skill đó. Nếu chưa có skill nào như vậy, AI sẽ gợi ý bạn tạo skill mới.
+  - Câu hỏi cho lớp: Việc nào bạn vừa làm cùng AI mà lần sau muốn dùng lại?
 - 🎨 Visual hint: Trái: ba bước; phải: ảnh chụp câu lệnh và bản dịch tiếng Anh.
 
 ---
@@ -741,14 +607,10 @@ last_synced: 2026-12-05
   - Ảnh: câu “dựng deck cho lesson này” và skill teaching-slide-deck tự chạy
   - “Build the deck for this lesson”: no skill name, the skill still runs
 - Speaker notes:
-  - Tạo xong thì gọi skill ra sao? Cách đầu là AI picks it up.
-  - 1. You ask as usual
-    - Bạn nhờ việc như bình thường, không cần gõ tên skill.
-  - 2. AI matches it
-    - AI đọc tên và mô tả các skill, thấy cái nào khớp thì mới mở chỉ dẫn.
-  - 3. The skill runs
-    - Trong hình, chỉ gõ nhờ dựng deck cho lesson này mà skill teaching-slide-deck tự chạy.
-    - Skill không tự chạy thì bạn xem lại mô tả trước, rồi gọi tay để xác nhận skill vẫn đúng.
+  - Có hai cách để một skill được dùng. Đây là cách đầu: AI picks it up.
+  - Agent chỉ thấy tên và mô tả của mọi skill. Khi việc chúng ta nhờ khớp với mô tả, nó mới đọc chỉ dẫn. Vì vậy mô tả viết rõ skill làm gì và dùng khi nào quyết định skill có được gọi hay không.
+  - Hình bên phải là ví dụ thật. Mình chỉ gõ “dựng deck cho lesson này”, không gõ tên skill, và skill teaching-slide-deck tự được chạy.
+  - Nếu skill không tự chạy, kiểm tra phần mô tả trước, rồi gọi tay để xác nhận skill vẫn đúng.
 - 🎨 Visual hint: Trái: ba card có hình line-art nối bằng mũi tên xuống; phải: ảnh chụp skill tự chạy.
 
 ---
@@ -764,16 +626,11 @@ last_synced: 2026-12-05
   - Use when you need to be sure it’s used
   - Ảnh: gõ /competitor trong ô chat, skill khớp tên được gợi ý
 - Speaker notes:
-  - Cách thứ hai là you call it yourself.
-  - 1. Type /
-    - Bạn gõ dấu / và vài chữ đầu của tên skill.
-  - 2. Pick the skill
-    - Công cụ gợi ý các skill khớp tên, bạn chọn một cái.
-  - 3. Add your request
-    - Bạn viết tiếp việc cần làm. Nêu tên skill trong câu cũng được, ví dụ “Use the Interview synthesis skill on these notes”.
-    - Cách gọi cụ thể khác nhau theo công cụ [to confirm].
-    - (tùy chọn) Nếu có người hỏi về command: đó là file markdown chứa sẵn một quy trình. Trong Claude Code, command đã được gộp vào skill.
-    - Bạn gọi tay khi cần chắc skill được dùng, hoặc khi skill không tự kích hoạt.
+  - Cách thứ hai: you call it yourself. Chúng ta nêu đúng tên skill trong yêu cầu, ví dụ “Use the Interview synthesis skill on these notes”. Một số công cụ cho gõ /tên-skill.
+  - Hình bên phải: gõ dấu / và vài chữ đầu của tên skill, công cụ AI gợi ý skill khớp tên, chúng ta chọn rồi viết tiếp yêu cầu.
+  - Nhiều công cụ còn có “command”: một file markdown chứa sẵn một quy trình, gõ /tên để chạy. Trong Claude Code, command đã được gộp vào skill, nên chúng ta viết skill là đủ. Nếu có người hỏi, trả lời bằng câu này.
+  - Cách gọi cụ thể khác nhau theo công cụ [to confirm]
+  - Nên gọi tay khi chúng ta cần chắc chắn skill được dùng, hoặc khi chạy tự động mà skill không kích hoạt.
 - 🎨 Visual hint: Trái: ba card có hình line-art nối bằng mũi tên xuống; phải: ảnh gọi skill bằng dấu /.
 
 ---
@@ -800,16 +657,15 @@ last_synced: 2026-12-05
 - Ví dụ: Kiểm tra accessibility, viết microcopy, tóm tắt research, tạo tài liệu bàn giao.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Không phải skill nào bạn cũng cần tự viết. Marketplace chính thức, GitHub và cộng đồng đều có sẵn. Ảnh là trang skills.sh.
-  - 1. Search
-    - Bạn tìm theo loại việc, ví dụ accessibility, microcopy hay tóm tắt research.
-  - 2. Read
-    - Bạn đọc SKILL.md và file đi kèm xem nó làm gì, gọi tới đâu.
-  - 3. Try
-    - Bạn chạy thử trên một việc đã biết kết quả.
-  - 4. Keep or drop
-    - Việc chung như đọc PDF thì dùng nguyên. Việc gắn với cách làm của team như đánh giá hay research thì sửa lại, không hợp thì bỏ.
-    - Skill từ nguồn lạ cần đọc kỹ, chúng ta sẽ nói về rủi ro ngay sau đây.
+  - Chúng ta không cần viết skill từ đầu. Có thể tìm skill có sẵn từ marketplace chính thức của công cụ, GitHub hoặc cộng đồng.
+  - Bốn bước:
+    - Search theo loại việc chúng ta cần
+    - Read SKILL.md và các file đi kèm để biết nó làm gì
+    - Try trên một việc chúng ta đã biết kết quả
+    - Keep or drop: giữ nguyên, sửa hoặc bỏ
+  - Việc chung như đọc PDF hay xuất file thì dùng nguyên. Việc gắn với cách làm của team, như đánh giá hay research, thì sửa lại cho khớp principles của team.
+  - Ví dụ: kiểm tra accessibility, viết microcopy, tóm tắt research, tạo tài liệu bàn giao.
+  - Skill từ nguồn lạ cần đọc kỹ trước khi dùng. Slide tiếp theo nói về rủi ro.
 - 🎨 Visual hint: Trái: bốn card có hình line-art nối bằng mũi tên xuống, hiện theo click; phải: ảnh trang skills.sh và chú thích.
 
 ---
@@ -823,12 +679,12 @@ last_synced: 2026-12-05
 - Ví dụ: Thư viện Product Manager Skills của Dean Peters: customer-journey-map, discovery-interview-prep, epic-breakdown-advisor.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Skill cho Product có thể gồm những gì? Ảnh này là thư mục skills trong thư viện Product Manager Skills.
-  - Thư viện do Dean Peters chia sẻ trên GitHub, giấy phép CC BY-NC-SA 4.0, có 77 skill. Hình chụp 30 cái.
-  - Mỗi skill là một folder và tên folder nói đúng việc của nó, ví dụ customer-journey-map hay discovery-interview-prep. Skill nhỏ và cụ thể đến vậy.
-  - Đây là thư viện cho Product Manager, không phải cho mọi vai, và chưa được thử với lớp. Muốn dùng thì bạn đọc kỹ SKILL.md và nhớ quy tắc data safety.
-  - Giấy phép cho dùng và chia sẻ lại nếu ghi nguồn, không dùng cho mục đích thương mại, bản chia sẻ phải cùng giấy phép. [to confirm] chiếu ảnh này trong khoá thu phí có phù hợp điều khoản NonCommercial không.
-  - Câu hỏi cho lớp: Nhìn danh sách này, bạn muốn có skill nào cho công việc của mình?
+  - Đây là ví dụ cho câu hỏi "skill cho Product có thể gồm những gì". Ảnh chụp thư mục skills của thư viện Product Manager Skills, do Dean Peters tạo và chia sẻ trên GitHub, giấy phép CC BY-NC-SA 4.0.
+  - Thư viện có 77 skill. Mỗi skill là một folder, và tên folder nói đúng việc của nó: customer-journey-map, discovery-interview-prep, epic-breakdown-advisor... Nhìn tên chúng ta đã đoán được skill dùng để làm gì.
+  - Mình đưa ví dụ này để chúng ta thấy một skill nhỏ và cụ thể đến mức nào. Skill không phải một prompt khổng lồ, nó là cách làm cho một loại việc.
+  - Lưu ý: đây là thư viện cho Product Manager, không phải cho mọi vai trong lớp, và mình chưa thử các skill này với lớp. Nếu muốn dùng, chúng ta đọc kỹ SKILL.md và áp quy tắc data safety như đã nói ở slide trước.
+  - Giấy phép CC BY-NC-SA 4.0 nghĩa là: được dùng và chia sẻ lại kèm ghi nguồn, không dùng cho mục đích thương mại, và bản chia sẻ lại phải cùng giấy phép. [to confirm] việc chiếu ảnh này trong khoá học thu phí có phù hợp điều khoản NonCommercial không.
+  - Câu hỏi cho lớp: Nhìn danh sách này, chúng ta muốn có skill nào cho công việc của mình?
 - 🎨 Visual hint: Trái: kicker, title hai dòng, một câu mô tả và dòng nguồn xám; phải: ảnh chụp danh sách folder skills trong khung viền đen.
 
 ---
@@ -851,14 +707,20 @@ last_synced: 2026-12-05
 - Ví dụ: Skill tổng hợp interview sai thì sai ở mọi lần chạy; skill tải từ nguồn lạ cần đọc SKILL.md trước khi dùng.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Vậy khi nào nên đóng gói, và cần cẩn thận điều gì?
-  - 1. Worth packaging
-    - Việc đã done once or twice, and likely again, có cách làm đúng khá rõ, và nhiều người hoặc nhiều agent cùng dùng.
-  - 2. Handle with care
-    - Skill viết sai thì sai ở mọi lần chạy. Quy trình đổi mà skill không đổi thì nó cũ đi, nên bạn rà định kỳ.
-    - Skill từ nguồn lạ có thể chứa chỉ dẫn gây hại hoặc gửi dữ liệu ra ngoài, nên bạn đọc hết file trước khi dùng.
-    - Công ty cấm skill bên ngoài thì hỏi IT hoặc security xem được dùng gì. Không có kho đã duyệt thì bạn tự viết, vì skill chỉ là file chữ.
-    - Skill là chỉ dẫn cho AI, không bảo đảm kết quả, nên bạn vẫn kiểm output. Những file này cũng cần nơi lưu lịch sử và có người rà, chúng ta sẽ thấy ở phần GitHub.
+  - Khi nào nên đóng gói thành skill?
+  - Khi việc đó done once or twice, and likely again, có a fairly clear right way, và nhiều agent hoặc nhiều người cùng dùng.
+  - Việc chỉ làm một lần thì viết prompt là đủ.
+  - Ba rủi ro cần biết:
+    - A wrong skill is wrong on every run
+    - Skills go stale khi quy trình hoặc principles đổi, nên cần rà định kỳ
+    - Skill từ nguồn lạ có thể chứa chỉ dẫn gây hại hoặc gửi dữ liệu ra ngoài. Hãy đọc SKILL.md và các file đi kèm trước khi dùng, và áp quy tắc data safety như khi dán tài liệu
+  - Nếu công ty không cho tải skill bên ngoài, đó là chính sách an toàn dữ liệu chứ không phải trở ngại.
+  - Hỏi bộ phận IT hoặc security xem được dùng gì.
+  - Nếu có kho skill nội bộ đã duyệt thì dùng kho đó.
+  - Nếu không, chúng ta tự viết skill từ quy trình của mình, vì skill chỉ là file chỉ dẫn bằng chữ nên chúng ta viết và đọc lại được.
+  - Skill tự viết còn có lợi: đúng với cách làm của team và chúng ta biết rõ trong đó có gì.
+  - Skill là chỉ dẫn cho AI, không bảo đảm kết quả. Chúng ta vẫn kiểm tra output.
+  - Skill, AGENTS.md hay ghi chú research đều là file trong folder, và skill sai thì sai ở mọi lần chạy. Những file này cần một nơi lưu lịch sử và có người rà lại. Nơi đó là GitHub, phần bốn.
 - 🎨 Visual hint: Hai card: trái nền trắng "Việc đáng thành skill", phải nền tối "Skill cũng có rủi ro"; mỗi card có nhãn nhỏ và các dòng ngắn.
 
 ---
@@ -873,7 +735,7 @@ last_synced: 2026-12-05
   - Why
   - One shared standard instead of a custom integration per tool
   - AI works on real data, no copy and paste
-  - Grant only what’s needed and keep sensitive data out (see Data Safety)
+  - Grant only what’s needed and keep sensitive data out
   - Use cases
   - Read Figma files directly
   - Read Drive, Notion and Confluence docs
@@ -883,23 +745,21 @@ last_synced: 2026-12-05
 - Ví dụ: Delivery App: nối Figma để AI đọc thẳng file thay vì chụp từng màn rồi dán; ghi chú research ở Notion thì nối Notion để đối chiếu.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  Skill dạy AI cách làm. Nhưng dữ liệu bạn cần lại nằm trong Figma, Drive hay Jira, và connector là đường để AI tới đó.
-  - 1. What
-    - Không có connector, AI thường chỉ thấy những gì bạn dán vào hoặc những file trong folder.
-    - MCP, tức Model Context Protocol, là open standard để AI làm việc với công cụ và dữ liệu bên ngoài. Nó giống cổng USB, tức một chuẩn cắm chung cho nhiều thiết bị.
-    - A connector is one specific link: Figma, Drive, Notion hay Slack, mỗi cái là một connector.
-  - 2. Why
-    - One shared standard: công cụ làm theo chuẩn này thì AI nào hỗ trợ chuẩn cũng kết nối được, không phải làm tích hợp riêng cho từng công cụ.
-    - AI works on real data: thay vì copy năm ticket về lỗi checkout của Delivery App, bạn nhờ AI đọc thẳng trong Jira.
-    - Grant only what’s needed: chỉ cấp quyền phần cần, dữ liệu nhạy cảm để ngoài. Chúng ta quay lại ở phần Data Safety.
-  - 3. Use cases
-    - Đọc: file Figma, tài liệu Drive, Notion hay Confluence, ticket Jira hay Linear, analytics. Ví dụ “so màn checkout trong Figma với mô tả trong PRD, liệt kê chỗ lệch”.
-    - Ghi: post lên Slack hay tạo ticket. Việc này người khác thấy ngay, nên bạn để AI hỏi lại trước khi làm.
-    - AI có thể đọc thiếu hoặc hiểu sai dữ liệu, nên bạn mở nguồn ra đối chiếu những điểm quan trọng. Nội dung từ nguồn lạ mà AI đọc vào cũng có thể chứa chỉ dẫn cài sẵn để lái AI làm việc khác.
-    - Connector nào có sẵn thì tuỳ công cụ và gói bạn đang dùng. Ở công ty, hỏi IT trước khi tự kết nối.
-    - (tùy chọn) Có ý kiến cho rằng MCP đang mất dần giá trị, vì AI làm được ngày càng nhiều ngay trên markdown, HTML và repo. Đây là góc nhìn để thảo luận.
-    - Chúng ta chưa thấy Anthropic nói muốn bỏ công cụ bên ngoài. Tháng 12/2025 họ đã trao MCP cho Agentic AI Foundation thuộc Linux Foundation để làm chuẩn mở chung.
-  - Câu hỏi cho lớp: Theo bạn, MCP có đang dần mất giá trị không, nhìn từ công việc bạn đang làm?
+  - Skill dạy AI cách làm. Connector là thứ còn lại của phần này: đường để AI tới dữ liệu thật trong công cụ của chúng ta. Ở Lesson 1.2, skill và connector là hai thứ trang bị cho một agent.
+  - Connector là one specific link giữa AI và công cụ hay nguồn dữ liệu bên ngoài, như Figma, Drive, Notion, Slack. Hiểu đơn giản: connector là cái cửa để AI đi vào công cụ của chúng ta.
+  - Nếu không có connector, AI chỉ thấy những gì chúng ta dán vào chat. Chúng ta phải mở Figma, chụp màn hình hoặc copy chữ, rồi dán sang.
+  - Có connector, AI tự mở đúng file, đọc đúng chỗ, và works on real data.
+  - MCP (Model Context Protocol) là open standard đứng sau. Nó giống một kiểu ổ cắm chung: mỗi công cụ làm một lần theo chuẩn này, AI nào hỗ trợ chuẩn cũng nối vào được. Trước đây mỗi công cụ cần một kiểu tích hợp riêng cho từng AI.
+  - Cách hoạt động ở mức đơn giản:
+    - Công cụ (Figma, Drive, Notion...) có một MCP server, liệt kê những việc AI được phép làm
+    - công cụ AI của chúng ta là phía kết nối, gọi các việc đó khi cần
+    - Chúng ta đăng nhập và cấp quyền một lần, sau đó AI dùng lại
+  - Có hai loại việc: đọc và ghi. Đọc là xem file Figma, tài liệu Drive hay Notion, ticket Jira hoặc Linear, hay truy vấn dữ liệu analytics. Ghi là đăng lên Slack hoặc tạo ticket. Việc ghi tác động ra bên ngoài nên cần cẩn thận hơn.
+  - Ví dụ trong Delivery App: thay vì chụp từng màn Figma rồi dán, chúng ta nối Figma để AI đọc thẳng file. Ghi chú research nằm ở Notion thì nối Notion để AI đọc cùng lúc, rồi đối chiếu với nhau.
+  - Quyền truy cập: chỉ nối phần cần thiết, không nối dữ liệu nhạy cảm. Với việc ghi, nên để AI hỏi lại chúng ta trước khi làm. Phần này chúng ta nói kỹ ở bài Data Safety.
+  - Một lưu ý: connector cho AI nhìn thấy nhiều hơn, nhưng không đảm bảo AI hiểu đúng.
+  - Chúng ta vẫn kiểm tra kết quả với nguồn.
+  - Câu hỏi cho lớp: Công cụ nào chúng ta đang copy và dán sang AI nhiều nhất, và nếu nối connector thì chúng ta muốn AI chỉ đọc hay được ghi?
 - 🎨 Visual hint: Ba card nền trắng viền đen, mỗi card có icon nhỏ, tiêu đề và vài dòng ngắn. Gồm What, Why, Use cases.
 
 ---
@@ -912,8 +772,8 @@ last_synced: 2026-12-05
   - Ảnh: Connectors page in settings, listing connected apps and their status
 - Speaker notes:
   - Đây là trang Connectors trong phần Settings của một công cụ AI.
-  - Mỗi dòng là một công cụ bên ngoài, bạn bật cái nào thì AI mới tới được cái đó.
-  - Chỉ bật những gì cần, và không cho AI vào dữ liệu nhạy cảm.
+  - Mỗi dòng là một công cụ bên ngoài. Chúng ta bật cái nào thì AI mới tới được công cụ đó.
+  - Nhắc lại: chỉ bật những gì cần thiết, không cho AI vào dữ liệu nhạy cảm.
 
 ---
 
@@ -928,16 +788,19 @@ last_synced: 2026-12-05
 - Ví dụ: Cùng một bộ skill dùng cho app giao đồ ăn, web quản trị và side project.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Giả sử bạn làm ba repo và repo nào cũng cần cùng một bộ skill, connector. Copy tay thì sửa một chỗ phải nhớ sửa hai chỗ kia.
-  - 1. Đồ nghề
-    - Gồm skill, agent, connector và hook, tức việc tự chạy khi công cụ tới một mốc. Agent chúng ta học ở Lesson 1.2.
-  - 2. Plugin
-    - Plugin là a toolbox for many repos, gom đồ nghề thành một gói.
-  - 3. Dùng ở nhiều repo
-    - Cài một lần là dùng được ở nhiều repo, có bản mới thì cập nhật. Luật riêng vẫn nằm trong AGENTS.md của từng repo.
-    - (tùy chọn) Muốn tự làm: gom vào một folder, nhờ AI đóng gói thành plugin, đưa lên Git kèm file danh mục marketplace, rồi thêm vào công cụ và cài. Tên file và cách cài tuỳ công cụ, nên bạn xem tài liệu trước.
-    - Khoá này ít cần tới. Plugin từ nguồn lạ cũng phải đọc bên trong trước khi cài.
-  - Câu hỏi cho lớp: Bộ skill nào bạn muốn mang sang project khác?
+  - Chúng ta đã có skill và connector; agent học ở Lesson 1.2. Giả sử chúng ta làm ba repo và repo nào cũng cần cùng bộ đó. Copy tay thì sửa một chỗ phải nhớ sửa hai chỗ kia.
+  - Hàng trên là đồ nghề: skill, agent, connector (MCP) và hook, tức việc tự chạy khi công cụ tới một mốc.
+  - Plugin là a toolbox for many repos, gom chúng thành một gói.
+  - Cài vào là dùng được ở nhiều repo. Luật riêng của từng project vẫn nằm trong AGENTS.md của repo đó.
+  - Có bản mới thì chúng ta cập nhật, không phải copy từng file. Có công cụ cho đóng kèm rules vào plugin, có công cụ không.
+  - Muốn tự làm một plugin: gom đồ nghề vào một folder, rồi nhờ AI đóng gói folder đó thành plugin dùng được ở nhiều repo. Chúng ta kiểm lại kết quả:
+    - Có file plugin.json ghi tên, version và mô tả, cùng các folder con như skills/ và agents/
+    - Folder đã nằm trên một repo Git, có file danh mục (marketplace) liệt kê các plugin trong repo
+    - Trong công cụ AI, thêm repo đó làm marketplace rồi cài plugin cần dùng
+    - Khi sửa skill, tăng version và push. Máy đã cài thì cập nhật để nhận bản mới
+  - Muốn cả team cùng dùng thì khai báo trong file settings của project. Tên file, vị trí và cách cài khác nhau theo công cụ, nên chúng ta xem tài liệu của công cụ đang dùng trước khi làm.
+  - Khoá này ít bạn cần tới. Khi phải copy cùng một bộ skill sang repo thứ hai, thứ ba thì hãy nghĩ tới plugin. Plugin từ nguồn lạ cũng rủi ro như skill lạ: đọc bên trong trước khi cài.
+  - Câu hỏi cho lớp: bộ skill nào chúng ta sẽ muốn mang sang project khác?
 - 🎨 Visual hint: Sơ đồ: bốn node đồ nghề, một node gốc nền đen "Plugin", ba node repo; đường nối ngang dọc góc bo; hiện theo bốn click.
 
 ---
@@ -952,42 +815,15 @@ last_synced: 2026-12-05
 - Ví dụ: Kho skills công khai trên GitHub, gồm vài gói plugin.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là một ví dụ thật, kho skills đang để công khai trên GitHub. Tên folder và dòng lệnh trong ảnh bạn chưa cần đọc.
-  - 1. Tools in one place
-    - Cứ hình dung một tủ đồ nghề, mỗi ngăn là một gói cho một nhóm việc. Ví dụ ngăn teaching chứa hướng dẫn soạn bài.
-  - 2. Set up once
-    - Bạn cho công cụ AI kết nối kho một lần, rồi chọn gói cần dùng.
-  - 3. Use it in every repo
-    - Mở repo mới là dùng được, không cần copy. Sửa ở kho thì máy đã cài cập nhật là có bản mới.
-    - Đọc tài liệu bạn sẽ gặp ba từ: repo là kho của một dự án, plugin là từng gói, marketplace là danh sách gói.
+  - Đây là một ví dụ thực tế: kho skills của mình, đang để công khai trên GitHub.
+  - Trong ảnh có nhiều tên folder và dòng lệnh, bạn chưa cần đọc. Cứ hình dung đây là one toolkit, một tủ đồ nghề, mỗi ngăn là một gói cho một nhóm việc.
+  - Một gói không chỉ có skill. Như ở slide trước, gói còn có thể chứa agent, connector và hook.
+  - Ví dụ, ngăn teaching chứa những hướng dẫn mình dùng khi soạn bài.
+  - Muốn dùng, bạn set up once: kết nối công cụ AI với kho này, rồi chọn gói bạn cần. Sau đó mở repo nào cũng dùng được.
+  - Khi cách làm thay đổi, mình chỉ sửa ở kho. Máy nào đã cài thì cập nhật là có bản mới.
+  - Khi đọc tài liệu, bạn sẽ gặp ba từ: repo là kho chứa một dự án, và kho skills này cũng là một repo. Plugin là từng gói, còn marketplace là danh sách các gói.
+  - Tiếp theo, chúng ta xem AI đọc file nào trước khi mở một repo.
 - 🎨 Visual hint: Nền trắng; ảnh chụp trang GitHub của kho skills ở nửa trái, kicker, title và ba ý (tiêu đề đậm, một câu mô tả) hiện theo click ở nửa phải, ngăn nhau bằng đường kẻ mảnh.
-
----
-
-### SPLIT · Plugins other people built
-- Slide: `plugin-explore`
-- Kicker: Explore
-- Title: Plugins other\n*people built*
-- On-slide:
-  - Find a good repo: Example: cathrynlavery/diagram-design, a skill that draws diagrams
-  - Read before you install: What’s inside, the license, and your company’s rules
-  - Share across a company: One team builds and maintains plugins, everyone installs them
-  - Ảnh: trang GitHub `cathrynlavery/diagram-design` (chụp 2026-12-05)
-- Nguồn: https://github.com/cathrynlavery/diagram-design (MIT license).
-- Speaker notes:
-  - Ngoài đồ nghề tự làm, bạn có thể tìm plugin và skill người khác chia sẻ công khai.
-  - 1. Find a good repo
-    - diagram-design của cathrynlavery là một skill vẽ diagram bằng HTML và SVG, license MIT. Ảnh chụp ngày 05/12/2026.
-    - (tùy chọn) README hướng dẫn cài bằng lệnh /plugin marketplace add cathrynlavery/diagram-design, rồi /plugin install diagram-design@diagram-design. Mỗi công cụ cài một kiểu.
-  - 2. Read before you install
-    - Plugin có thể khiến AI chạy lệnh trên máy bạn, nên đọc bên trong trước. Nhiều star không thay được việc đọc.
-    - Công ty không cho cài đồ ngoài thì bạn vẫn đọc để học cách người ta viết.
-  - 3. Share across a company
-    - Một cách tổ chức: một team build plugin và skill, đặt trong một repo chung, cả công ty cài từ đó.
-    - Cần có người chịu trách nhiệm, review trước khi phát hành và ghi version. Sửa một chỗ thì mọi người cập nhật được.
-    - Repo nội bộ nên để private và theo chính sách của công ty.
-  - Câu hỏi cho lớp: Nếu công ty bạn có một kho plugin chung, bạn muốn nó có gì đầu tiên?
-- 🎨 Visual hint: Ảnh chụp repo bên trái; kicker, title và ba ý hiện theo click bên phải.
 
 ---
 
@@ -1007,16 +843,17 @@ last_synced: 2026-12-05
 - Ví dụ: README.md, AGENTS.md, SKILL.md của một repo; AGENTS.md giống tờ phụ lục trong hộp Lego liệt kê các agent.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Plugin nằm trong một repo. Vậy khi AI mở một repo thì nó đọc gì đầu tiên?
-  - 1. README.md
-    - Đây là cổng vào cho cả người lẫn AI, ghi what the repo is and who it’s for, và bắt đầu từ đâu.
-    - Giống chơi game mà lụm được cái map là thấy yên tâm. README tốt thì ngắn, chỉ dẫn sang file khác.
-  - 2. AGENTS.md
-    - Đây là rules and a folder map for AI, như tờ hướng dẫn trong hộp Lego.
-    - Nó vẫn chỉ là luật, không phải rào chắn kỹ thuật.
-  - 3. SKILL.md
-    - File này ghi cách làm một loại việc, phần Skills chúng ta đã học.
-    - Cả ba đều là markdown. Bạn không phải dev cũng được, nhờ AI viết rồi đọc lại và chỉnh.
+  - Chúng ta vừa thấy plugin nằm trong một repo. Giờ mình xem khi AI mở một repo thì nó đọc gì đầu tiên.
+  - AI đọc theo thứ tự này, từng file một:
+    - README.md: cổng vào của repo, cho cả người lẫn AI, ghi what the repo is and who it’s for. Summary lại tấp cả context quy trình của project, khi mở một phiên chat hay bắt đầu quy trình thì nó sẽ đọc đầu tiên
+  - Bên trong thường ghi repo này là gì và dành cho ai, nên đọc file nào trước, và bắt đầu từ đâu.
+  - Người mới và AI mở folder lần đầu chỉ thấy tên file, nên cần một chỗ để biết đi đường nào như chơi game mà mình lụm được cái map là thấy yên tâm
+  - Một README tốt ngắn: nó dẫn sang các file khác, không chép lại nội dung của chúng
+    - AGENTS.md: rules and a folder map for AI. Nhắc lại là nó chỉ là luật, không phải rào chắn kỹ thuật. Chúng ta có thể hình dung nó như tờ phụ lục trong hộp Lego: liệt kê có bao nhiêu agent và mỗi agent làm gì
+    - SKILL.md: cách làm một loại việc. Phần Skills đã học kỹ, hôm nay chỉ cần biết nó nằm trong repo
+  - Các file này đều là markdown, nên chúng ta đọc và chỉnh được mà không cần viết code.
+  - Nếu chúng ta nghĩ "mình không phải dev", đừng lo: những file này không cần viết bằng tay. Chúng ta nhờ AI viết rồi đọc lại và chỉnh.
+  - Biết AI đọc gì rồi, chúng ta kiểm tra nhanh phần này bằng một câu hỏi.
 - 🎨 Visual hint: Ba card tên file có icon, mỗi card hai dòng: file là gì và học ở đâu.
 
 ---
@@ -1027,8 +864,8 @@ last_synced: 2026-12-05
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Chúng ta dừng một chút xem còn nhớ gì từ phần vừa học.
-  - Quiz không chấm điểm, chọn sai cũng không sao. Bạn gõ đáp án vào chat.
+  - Chúng ta dừng một chút để xem còn nhớ gì từ phần vừa học. Quiz không chấm điểm, chọn sai cũng không sao.
+  - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
 
 ### NUMBERED · Quick check 2
@@ -1044,13 +881,21 @@ last_synced: 2026-12-05
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Câu này có hơn một đáp án đúng, bạn gõ các chữ cái vào chat.
-  - Click tiếp để hiện đáp án là A và B.
-  - A đúng với file rules chính của project. Có công cụ còn có rules gắn theo file hoặc gọi tay, loại đó không load từ đầu.
-  - B đúng vì mở session AI mới thấy tên và mô tả skill, nội dung SKILL.md load khi dùng.
-  - C sai vì rules file chỉ là context để AI làm theo. Permission settings chặn được nhiều hơn, dù cũng chưa chặn hết.
-  - D sai, file dài không làm AI làm tốt hơn.
-  - E sai, prompt chỉ có hiệu lực trong cuộc chat đó.
+  - Câu hỏi cho lớp: what’s true about rules files and skills? Câu này có hơn một đáp án đúng, mỗi người gõ các chữ cái vào chat.
+  - Đáp án hiện ở lần click kế tiếp: A và B.
+    - A đúng với file rules chính của project. Một số công cụ còn có rules gắn theo file hoặc gọi tay, loại này không load từ đầu.
+    - B đúng: lúc mở session, AI mới thấy tên và mô tả của skill, còn nội dung SKILL.md load khi skill được dùng.
+    - C sai vì rules file chỉ là context để AI làm theo. Permission settings chặn được nhiều hơn, dù cũng chưa chặn được mọi đường.
+    - D sai: file rules dài không tốt hơn file ngắn.
+    - E sai: prompt chỉ có hiệu lực trong cuộc chat đó.
+  - Walkthrough cuối phần, chúng ta điểm lại:
+  - - Skill là một folder đóng gói cách làm một loại việc
+  - - Làm tay trước, rồi viết SKILL.md, rồi chạy thử
+  - - Gọi skill theo hai cách: AI tự chọn hoặc chúng ta gõ tên
+  - - Đọc kỹ skill lấy từ ngoài trước khi cài
+  - - Connector (MCP) cắm AI vào công cụ chúng ta đang dùng
+  - - Plugin gom skill, agent, connector và hook để dùng ở nhiều repo
+  - - Mở một repo, AI đọc README.md, AGENTS.md và SKILL.md
   - Câu hỏi cho lớp: Việc lặp lại nào của bạn đáng đóng thành skill đầu tiên?
 - 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
 
@@ -1067,9 +912,8 @@ last_synced: 2026-12-05
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Giờ chúng ta gom file, rules và skill vào một chỗ, gọi là one shared brain. Đây là the outcome of this course.
-  - Bạn có thể gặp ý này dưới tên khác, như knowledge base, memory bank, LLM wiki hay Knowledge Hub.
-  - Còn cách chọn những gì AI được đọc thì gọi là context engineering.
+  - Ý này có nhiều tên gọi: knowledge base, memory bank, LLM wiki, Knowledge Hub.
+  - Context engineering là tên của cách chọn những gì AI được đọc. One shared brain là the outcome of this course.
 - 🎨 Visual hint: Nền vàng, số phần rất lớn ở góc trên trái, title ở giữa, dòng mono nhỏ bên dưới.
 
 ---
@@ -1080,9 +924,9 @@ last_synced: 2026-12-05
 - Ví dụ: Không cần. Học viên kể chuyện của mình.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Trước khi vào phần này, bạn nhớ lại một lần làm việc với AI.
-  - Bạn nhờ AI việc gì, lúc đó hai bên thiếu context nào, và bạn phát hiện ra bằng cách nào?
-  - Bạn gõ vào chat hoặc mở mic đều được. Chưa gặp lần nào thì nghe người khác kể.
+  - Trước khi vào phần này, chúng ta dừng một chút để nhớ lại những lần làm việc với AI.
+  - Bạn kể một lần thật: bạn nhờ AI việc gì, lúc đó cả hai missing context nào, và bạn phát hiện ra bằng cách nào. Gõ vào chat hoặc mở mic đều được.
+  - Chưa gặp lần nào cũng không sao, bạn nghe người khác kể.
 - 🎨 Visual hint: Nền tím, line-art hai người trò chuyện, title và một câu hỏi.
 
 ---
@@ -1094,17 +938,16 @@ last_synced: 2026-12-05
 - Ví dụ: Trong notes (đơn bị huỷ, ví dụ giả định).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Mấy chuyện vừa kể thường chung một vấn đề: without context, a solution is just a guess.
-  - AI viết giải pháp rất nhanh, nhưng chỉ biết những gì trước mặt nó, thường là một câu prompt và vài tài liệu bạn nhớ ra để dán.
-  - Ví dụ bạn nhờ AI đề xuất cách giảm đơn bị huỷ. Nó không biết người dùng đã nói gì, team đã thử gì, đang có ràng buộc nào.
-  - Câu trả lời đọc rất ổn, áp vào product thì dễ trật. Đó là lúc chúng ta cần một knowledge hub.
+  - Những chuyện chúng ta vừa kể thường có chung một vấn đề: without context, a solution is just a guess.
+  - AI viết ra solution rất nhanh. Nhưng nó chỉ biết những gì nằm trước mặt nó: thường là một câu prompt và vài tài liệu chúng ta nhớ ra để dán vào.
+  - Ví dụ: bạn nhờ AI đề xuất cách giảm đơn bị huỷ. Nó không biết người dùng đã nói gì, team đã thử gì, ràng buộc nào đang có. Câu trả lời đọc rất ổn, nhưng áp vào product thì dễ trật.
 - 🎨 Visual hint: STATEMENT nền trắng, chữ đậm, dòng hai màu tím.
 
 ---
 
 ### DIAGRAM · What a shared brain is
 - Kicker: Definition
-- Title: Knowledge Hub\n*what is it?*
+- Title: One shared brain\n*what is it?*
 - On-slide:
   - WHAT
   - One shared folder holding product context and the outcomes of the work
@@ -1123,44 +966,17 @@ last_synced: 2026-12-05
 - Ví dụ: Trong notes (giới hạn nạp MEMORY.md theo tài liệu Claude Code).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Thiếu context thì AI đoán. Knowledge Hub là chỗ để context nằm sẵn.
-  - 1. WHAT
-    - One shared folder giữ product context và kết quả của từng việc.
-    - People and AI both read and write, tức bạn ghi vào và AI cũng đọc, ghi vào.
-    - Trong đó có working rules và knowledge that builds up, hiểu biết dày lên sau mỗi việc.
-  - 2. WHY
-    - Phiên mới không phải bắt đầu lại từ đầu.
-    - AI có nhiều context hơn để đề xuất giải pháp.
-    - Việc sau dựa được trên việc trước.
-    - Cả team dựa vào cùng một nguồn.
-  - 3. WHEN
-    - Bắt đầu từ ngày đầu bạn làm product, không cần đợi dự án lớn.
-    - Mở phiên mới, AI đọc rules và index trước.
-    - Xong một việc, bạn ghi lại kết quả và điều học được.
-    - Nội dung nào cũ thì sửa hoặc xoá, vì AI vẫn tin ghi chú cũ.
-  - Câu hỏi cho lớp: Trong project của bạn, thông tin nào hay phải kể lại cho AI nhất?
+  - Đây là câu trả lời cho vấn đề vừa rồi: one shared folder giữ context, để lần sau không ai phải kể lại từ đầu.
+  - Folder này không chỉ chứa research và quyết định. Làm tới đâu, kết quả nằm ở đó, kể cả những việc ở cuối quá trình.
+  - Ghi nhớ đã cũ mà AI vẫn tin là rủi ro dễ gặp, nên dọn thường xuyên quan trọng như ghi mới.
+  - Cách giữ cho nó đúng: ghi rõ mỗi điều từ đâu ra và đã kiểm chứng chưa. Update or delete anything out of date trước khi viết thêm. Cần gì mới mở thêm file đó.
+  - Mục lục nên ngắn. Ví dụ, theo tài liệu của Claude Code, đầu session công cụ chỉ nạp 200 dòng hoặc 25KB đầu của MEMORY.md.
+  - Luật trong file chỉ là lời dặn, AI vẫn có thể làm sai. Vì vậy người đọc lại trước khi lưu.
+  - Nói thật trước khi bị hỏi: tính năng tự phát hiện chỗ yếu chưa được thử với lớp học thật, nên chúng ta tự đối chiếu vài dòng mỗi lần dùng.
+  - Sẽ có người hỏi: sao không làm trên Notion rồi nối MCP? Câu trả lời ngắn: AI làm việc trực tiếp trên file markdown, Git ghi lại từng thay đổi nên AI sửa hỏng thì quay về được, và folder mở được ở nhiều công cụ AI.
+  - One shared brain mặc định riêng tư, chỉ chia sẻ khi project cho phép.
+  - Câu hỏi cho lớp: Trong project của bạn, thông tin nào AI hay phải được kể lại nhất?
 - 🎨 Visual hint: Title bên trái, khung icon mạng nút bên phải; bên dưới ba cột WHAT, WHY, WHEN có đường kẻ đậm.
-
----
-
-### SPLIT · A real knowledge hub
-- Slide: `hub-example`
-- Kicker: Real example
-- Title: A knowledge hub: *Travel Buddy*
-- On-slide:
-  - Overview: What exists, which gates are open, what needs fixing
-  - Insights: Opportunities, hypotheses and decisions as linked cards
-  - Ảnh: `learning/examples/outcome-examples/knowledge-hub-overview.webp` và `knowledge-hub-insights.webp`
-- Speaker notes:
-  - Đây là hub của một project mẫu, Travel Buddy, được dựng thành trang web từ các file.
-  - 1. Overview
-    - Trang đầu đếm opportunity, hypothesis, decision, evidence và cho biết gate nào còn mở.
-    - Ô Source ghi trang này dựng từ file nào. Muốn đổi nội dung thì bạn sửa file nguồn rồi dựng lại.
-  - 2. Insights
-    - Mỗi card là một mục có loại rõ ràng, ví dụ opportunity hay hypothesis.
-    - Có card ghi thẳng “This hypothesis has no evidence from real users yet”. Hub cho thấy cả chỗ chưa có bằng chứng.
-  - Câu hỏi cho lớp: Mở hub này ra, bạn muốn xem thông tin nào đầu tiên?
-- 🎨 Visual hint: Hai ảnh chụp hub đặt cạnh nhau, mỗi ảnh có tiêu đề và một dòng mô tả, hiện theo click.
 
 ---
 
@@ -1178,15 +994,13 @@ last_synced: 2026-12-05
 - Ví dụ: Raw sources là transcript đã ẩn danh và review; Wiki là evidence notes, insight, decision; Schema là AGENTS.md.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Tháng 4/2026, Andrej Karpathy mô tả ý để AI duy trì một wiki bền vững thay vì lục lại tài liệu gốc ở mỗi câu hỏi, vì người hay bỏ wiki do tốn công bảo trì.
-  - Ông gọi đó là ý tưởng để thử, và trong mô tả của ông AI viết cả wiki. Khoá thêm bước bạn kiểm tra.
-  - 1. Raw sources
-    - Transcript đã ẩn danh, review và tài liệu của team, giữ nguyên trạng để còn đối chiếu.
-  - 2. Wiki
-    - Evidence note, insight, opportunity và decision, mỗi mục một ID và liên kết với nhau.
-    - Bạn có thể nhờ AI soạn nháp, rồi kiểm lại trước khi dùng.
-  - 3. Schema
-    - Mấy file ngắn dặn AI đọc gì trước, ghi vào đâu, theo quy tắc nào. Ở đây là AGENTS.md.
+  - Andrej Karpathy mô tả ý này vào tháng 4 năm 2026: để AI duy trì một wiki bền vững thay vì tìm lại tài liệu gốc ở mỗi câu hỏi; lý do ông nêu là người ta bỏ wiki vì công bảo trì, còn AI không ngại cập nhật liên kết. Ông gọi đây là một ý tưởng để thử, và trong mô tả của ông thì AI viết cả wiki. Khoá thêm bước bạn kiểm tra trước khi dùng.
+  - Raw sources gồm transcript đã ẩn danh, review và tài liệu của team. Đây là original material, được lưu nguyên trạng (kept untouched) để có thể đối chiếu khi cần.
+  - Wiki gồm evidence notes, insight, opportunity và decision. Mỗi mục có một ID, được viết bằng Markdown và liên kết với nhau. Riêng evidence notes thì từ Lesson 2 chúng ta gom theo buổi phỏng vấn, mỗi buổi một file. AI có thể hỗ trợ soạn nháp, nhưng chúng ta cần kiểm tra trước khi sử dụng.
+  - Schema là một file ngắn hướng dẫn AI cần đọc gì trước và những quy tắc nào phải tuân theo. Trong khoá học, file này là `AGENTS.md`.
+  - Two files help you find your way: index (`README.md`) cho biết hub có gì, log (`case-log.md`) ghi mỗi lần đưa nguồn vào hoặc đổi quyết định
+  - Chỉ vào ba file của project mẫu, một phút
+  - Câu hỏi cho lớp: Trong project của chúng ta, thứ nào nên là raw source?
 - 🎨 Visual hint: Ba card đánh số 01 đến 03, cả ba card nền trắng; mỗi card có tên lớp và mô tả; dòng ghi chú về index và log ở đáy.
 
 ---
@@ -1229,12 +1043,13 @@ last_synced: 2026-12-05
 - Ví dụ: Không cần. Slide chuyển sang phần demo.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Giờ chúng ta xem một hub của project thật, qua năm bước.
-  - Đầu tiên là trang Overview: index, trạng thái gate và bảng alignment.
-  - Tiếp theo bấm một decision để thấy nó gắn với opportunity, hypothesis, principle, test và metric, rồi lần ngược về user need.
-  - Sau đó xem phần cảnh báo: decision thiếu user need, hypothesis chưa test, link hỏng.
-  - Cuối cùng mở một item để thấy mỗi item là một file.
-  - Hub của bạn sẽ có cấu trúc này. Hôm nay chưa cần dựng, bài về nhà bắt đầu từ project folder, README và AGENTS.md.
+  - Live demo khoảng 5 phút, trên hub của một project thật của mình. Mình đi qua năm bước:
+    - Trang Overview: chỉ index, trạng thái gate và bảng alignment
+    - Bấm một decision: thấy nó nối tới opportunity, hypothesis, principle, test và metric
+    - Lần ngược ra user need để thấy decision có lý do
+    - Chỉ phần cảnh báo: decision không có user need, hypothesis chưa test, link hỏng
+    - Mở một item để thấy mỗi item là một file
+  - Hub của chúng ta sẽ có cấu trúc này. Hôm nay chưa cần dựng hub, bài về nhà bắt đầu từ project folder, README và `AGENTS.md`.
 - 🎨 Visual hint: Nền vàng, biểu tượng phát ở góc trên trái, title Live demo ở giữa, dòng mono nhỏ bên dưới.
 
 ---
@@ -1245,8 +1060,9 @@ last_synced: 2026-12-05
 - On-slide:
   - So what value do you think a hub adds?
 - Speaker notes:
-  - Xem demo xong, theo bạn một hub như vậy mang lại gì cho bạn và team?
-  - Bạn gõ vào chat hoặc mở mic. Nghe vài ý xong chúng ta so với slide sau.
+  - Trước khi vào phần này, chúng ta dừng một chút để nhớ lại những lần làm việc với AI.
+  - Bạn kể một lần thật: bạn nhờ AI việc gì, lúc đó cả hai thiếu thông tin nào, và bạn phát hiện ra bằng cách nào. Gõ vào chat hoặc mở mic đều được.
+  - Chưa gặp lần nào cũng không sao, bạn nghe người khác kể.
 
 ---
 
@@ -1273,18 +1089,14 @@ last_synced: 2026-12-05
 - Ví dụ: Người trong team rời đi thì lý do của từng decision vẫn ở lại trong hub.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là những giá trị của hub cho tổ chức.
-  - 1. Verifiable
-    - Bấm vào một quyết định là thấy bằng chứng, không cần họp.
-  - 2. Weak spots show early
-    - Quyết định thiếu căn cứ lộ ra trước khi tốn tiền xây.
-  - 3. Knowledge stays
-    - Project đổi hay người rời đi thì lý do vẫn ở lại.
-  - 4. Ready for reporting
-    - Bạn trình bày dựa trên bằng chứng thay vì cảm giác.
-  - 5. Risk is contained
-    - Hub private by default, ai chia sẻ thì chịu trách nhiệm.
-    - Hub không làm thiết kế nhanh hơn. Nó giúp thiết kế có AI đủ đáng tin để tổ chức dám dựa vào.
+  - Hub có bốn giá trị cho tổ chức:
+    - Verifiable: bấm vào một quyết định là thấy bằng chứng, không cần họp
+    - Weak spots show early: chỉ ra quyết định thiếu căn cứ trước khi chi tiền xây
+    - Knowledge stays: người trong team rời đi thì lý do vẫn ở lại
+    - Ready for reporting: trình bày dựa trên bằng chứng
+  - Risk is contained: hub private by default, và ai chia sẻ thì chịu trách nhiệm.
+  - Hub không làm thiết kế nhanh hơn. Nó làm cho thiết kế có AI đủ đáng tin để một tổ chức dám dựa vào.
+  - Hub là một folder, và folder cần một nơi để tồn tại, lưu lịch sử và chia sẻ. Đó là phần bốn, GitHub.
 - 🎨 Visual hint: Lưới năm card giá trị (Kiểm chứng được, Phát hiện chỗ yếu sớm, Giữ tri thức, Dùng để báo cáo, Kiểm soát rủi ro) kèm một sơ đồ decision nhỏ; câu chốt ở đáy.
 
 ---
@@ -1306,12 +1118,18 @@ last_synced: 2026-12-05
 - Ví dụ: Business giữ mục tiêu và metric, Technical giữ ràng buộc và kiến trúc, Design giữ insight và decision.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Khi nhiều chức năng cùng làm thì sao? Có một ý là one function, one hub.
-  - Business giữ mục tiêu và metric, Technical giữ ràng buộc và kiến trúc, Design giữ insight và decision. Gộp hết một chỗ thì khó rõ ai chủ phần nào.
-  - AI đối chiếu ba hub qua các ID chung.
-  - Nói rõ mức chắc chắn: ý này đến từ trao đổi với người làm nghề, chúng ta chưa tìm được nguồn công khai nào cho thấy công ty nào đang chạy, nên đừng coi là chuẩn.
-  - Phần này chỉ là lý thuyết, không có bài tập. Hub của bạn là một trong ba nhánh.
-  - Câu hỏi cho lớp: Chỗ bạn làm, ai đang giữ mục tiêu business và ai giữ ràng buộc kỹ thuật?
+  - One function, one hub: mỗi chức năng sở hữu một loại dữ liệu và có người chịu trách nhiệm: Business giữ mục tiêu và metric, Technical giữ ràng buộc và kiến trúc, Design giữ insight và decision
+  - Gộp hết vào một hub thì không ai là chủ của từng phần
+  - Nói rõ mức chắc chắn: ý này đến từ trao đổi với người làm nghề, và chúng ta chưa tìm được nguồn công khai nào cho thấy một công ty đang chạy nó
+  - AI là lớp nối: lấy dữ liệu liên quan và đối chiếu giữa ba hub
+  - Phần này là lý thuyết, không có bài tập; hub của bạn là một trong ba nhánh
+  - Câu hỏi cho lớp: Ở chỗ chúng ta làm, ai đang giữ mục tiêu business và ai giữ ràng buộc kỹ thuật?
+  - Walkthrough cuối phần, chúng ta điểm lại:
+  - - Thiếu context thì giải pháp chỉ là đoán
+  - - One shared brain là một folder chung cho người và AI cùng đọc, cùng ghi
+  - - Hub có ba lớp, bắt đầu từ tài liệu gốc để nguyên
+  - - Mỗi chức năng giữ một hub, các hub liên hệ qua ID chung
+  - Câu hỏi cho lớp: Nếu chỉ được ghi một điều vào hub của mình hôm nay, bạn ghi gì?
 - 🎨 Visual hint: Khối AI tối ở trên đọc và đối chiếu ba hub (Business, Design, Technical) bên dưới; đường tím phía dưới nối ba hub, chú thích "ID chung: BIZ, DES, TEC".
 
 ---
@@ -1326,8 +1144,101 @@ last_synced: 2026-12-05
 - On-slide:
   - The topic we’ll all work on for six weeks
 - Speaker notes:
-  - Phần này là đề tài practice chung của cả khoá.
-  - Chúng ta xem vấn đề cần giải, bốn tình huống, rồi tài liệu để bắt đầu.
+  - Phần này là đề tài practice chung của cả khoá. Chúng ta xem vấn đề cần giải quyết, bốn tình huống, rồi đến tài liệu để bắt đầu.
+
+---
+
+### DIAGRAM · What GitHub is
+- Kicker: Definition
+- Title: *GitHub*: what is it?
+- On-slide:
+  - What
+  - A website that stores your project folder online
+  - Keeps a history of every change
+  - Why
+  - Many people and AI tools work on the same copy
+  - A place to review, comment and set permissions
+  - Analogy
+  - Like Google Drive with Version history
+  - For a whole project folder, not just one file
+- Ví dụ: Google Drive có Version history; GitHub giống Drive dành cho cả folder project. Hỏi lớp: bạn từng có file "final_v3_that_final" chưa?
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - GitHub là website that stores your project folder online, kèm lịch sử mọi thay đổi.
+  - Mình muốn nhấn hai chữ: folder và lịch sử. Nó không chỉ là chỗ chứa file
+  - Vì sao dùng nó:
+  - - Many people and AI tools work on the same copy, không ai phải gửi file qua lại
+  - - Có a place to review, comment and set permissions: ai được sửa gì
+  - Hình dung đơn giản: Google Drive có Version history
+  - còn GitHub giống Drive dành cho cả folder project
+  - Hồi trước nó sẽ phổ biến ở engineering hơn là product và design
+  - Chỗ ví dụ này chưa đúng:
+  - - GitHub không tự lưu từng ký tự như Google Docs.
+  - - Lịch sử chỉ có khi chúng ta chủ động chốt một phiên bản mà mình muốn stakeholder thấy được
+- 🎨 Visual hint: Ba card: What và Why nền trắng, Ẩn dụ nền tối; mỗi card có icon, tiêu đề và hai dòng.
+
+---
+
+### ACTIVITY · Why GitHub, not Drive
+- Slide: `activity-github`
+- Title: Activity
+- On-slide:
+  - Why not just use Google Drive or another cloud tool for the project folder? Why GitHub?
+  - History you control
+  - Each commit saves the whole folder with a note, so you can go back if AI breaks something
+  - Review before it counts
+  - Try changes on a separate copy and check them before they reach the main version
+  - One place, ready to publish
+  - AI tools work on the same repo, and GitHub Pages can turn it into a live site
+  - Drive is still fine for reading and sharing documents. GitHub is this course’s choice.
+- Speaker notes:
+  - Mời lớp đoán trước, chưa bấm hiện đáp án. Bạn gõ một lý do vào chat là đủ.
+  - Đáp án có ba ý:
+    - History you control: mỗi commit là một lần chốt cả folder, kèm lời nhắn. AI sửa hỏng thì chúng ta quay về bản trước. Drive cũng có version history, nhưng theo từng file.
+    - Review before it counts: thử thay đổi trên một bản nháp riêng, xem xong mới đưa vào bản chính. Lát nữa chúng ta gọi tên hai việc này là branch và pull request.
+    - One place, ready to publish: nhiều công cụ AI cùng làm trên một repo, và GitHub Pages biến repo thành trang web. Pages miễn phí chỉ chạy với repo Public.
+  - Còn một lý do thực tế: folder project nên nằm trên máy, không đặt trong Google Drive hay Dropbox, vì thư mục đồng bộ có thể làm hỏng file khi AI ghi.
+  - Nói rõ mức chắc chắn: không bắt buộc phải là GitHub. Drive vẫn dùng tốt để đọc và chia sẻ tài liệu; chọn GitHub là lựa chọn của khoá, chưa có nghiên cứu so sánh trong công việc design.
+- 🎨 Visual hint: Nền tím, line-art hai người nói chuyện, title Activity và câu hỏi ở giữa; ba card trắng đáp án và một dòng chốt hiện lần lượt theo click.
+
+---
+
+### EXAMPLE · A repository on GitHub
+- Slide: `ex-github`
+- Title: A repository on GitHub
+- On-slide:
+  - Example
+  - Ảnh: GitHub page of a template repository with its folders, files and README
+- Speaker notes:
+  - Đây là cùng một kiểu project folder khi đã nằm trên GitHub.
+  - Chúng ta chỉ vào ba chỗ: danh sách folder và file, dòng ghi lần thay đổi gần nhất, và phần README phía dưới.
+  - Ai được cấp quyền đều mở được cùng một bản này.
+
+---
+
+### SLIDE · Key terms to remember (github-vocab)
+- Slide: `github-vocab`
+- Title: Key terms to remember
+- On-slide:
+  - Vocabulary
+  - Key
+  - terms
+  - to remember
+  - Repo
+  - The folder for the whole project
+  - Main
+  - The version everyone uses
+  - Branch
+  - A parallel draft; the main version stays intact
+- Speaker notes:
+  - Mình đi theo thứ tự trái sang phải, trên xuống dưới, mỗi từ khoảng 40 giây, và dùng Delivery App làm ví dụ xuyên suốt.
+  - Repo là “the folder for the whole project”, gồm context, research, thiết kế và AGENTS.md. Commit là một lần chốt phiên bản kèm lời nhắn, ví dụ "thêm 20 review đã gắn tag".
+  - Push là gửi commit từ máy lên GitHub để người khác và công cụ khác thấy. Trước khi push, mọi thứ chỉ nằm trên máy chúng ta. Branch là bản nháp chạy song song: chúng ta thử một hướng onboarding mới mà “the main version stays intact”.
+  - Pull request là đề nghị ghép bản nháp vào bản chính. Đây là chỗ bạn review output của AI: xem từng thay đổi, comment, duyệt hoặc yêu cầu sửa. Trong sáu từ này, bạn dùng pull request nhiều nhất.
+  - Run localhost là chạy prototype ngay trên máy, mở ở địa chỉ dạng localhost:3000, chỉ chúng ta thấy được. Xem ổn rồi mới push.
+  - Không cần nhớ hết. Slide này mở lại được khi chúng ta gặp từ lạ.
+  - Có từ vựng rồi, giờ mình đặt chúng vào một bức tranh: ai làm gì với repo.
+  - Câu hỏi cho lớp: AI vừa dựng xong màn hình thanh toán mới, chúng ta làm gì trước, push hay run localhost? (Run localhost, rồi mới push)
 
 ---
 
@@ -1359,16 +1270,14 @@ last_synced: 2026-12-05
 - Ví dụ: Commit "thêm 20 review đã gắn tag"; branch để thử hướng onboarding mới mà bản chính vẫn nguyên.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Thêm bốn từ nữa, chúng ta lấy ví dụ Delivery App.
-  - 1. Commit
-    - Lưu thay đổi thành một phiên bản kèm lời nhắn, ví dụ “thêm 20 review đã gắn tag”.
-  - 2. Push
-    - Gửi commit từ máy lên GitHub. Trước đó mọi thứ chỉ nằm trên máy bạn.
-  - 3. Pull request
-    - Đề nghị đưa bản nháp vào bản chính. Đây là chỗ bạn review output của AI, xem từng thay đổi rồi duyệt hoặc yêu cầu sửa.
-  - 4. Run localhost
-    - Chạy xem thử prototype ngay trên máy, thường ở địa chỉ dạng localhost:3000. Ổn rồi mới push.
-  - Câu hỏi cho lớp: AI vừa dựng xong màn thanh toán mới, bạn push hay run localhost trước?
+  - Mình đi theo thứ tự trái sang phải, trên xuống dưới, mỗi từ khoảng 40 giây, và dùng Delivery App làm ví dụ xuyên suốt.
+  - Repo là folder của cả project, gồm context, research, thiết kế và AGENTS.md. Commit “saves your latest changes as one version”, kèm lời nhắn, ví dụ "thêm 20 review đã gắn tag".
+  - Push “sends your commits from your computer to GitHub” để người khác và công cụ khác thấy. Trước khi push, mọi thứ chỉ nằm trên máy chúng ta. Branch là bản nháp chạy song song: chúng ta thử một hướng onboarding mới mà bản chính vẫn nguyên.
+  - Pull request là “a request to merge”: đề nghị ghép bản nháp vào bản chính. Đây là chỗ bạn review output của AI: xem từng thay đổi, comment, duyệt hoặc yêu cầu sửa. Trong sáu từ này, bạn dùng pull request nhiều nhất.
+  - Run localhost là “run and preview” prototype ngay trên máy, mở ở địa chỉ dạng localhost:3000, chỉ chúng ta thấy được. Xem ổn rồi mới push.
+  - Không cần nhớ hết. Slide này mở lại được khi chúng ta gặp từ lạ.
+  - Có từ vựng rồi, giờ mình đặt chúng vào một bức tranh: ai làm gì với repo.
+  - Câu hỏi cho lớp: AI vừa dựng xong màn hình thanh toán mới, chúng ta làm gì trước, push hay run localhost? (Run localhost, rồi mới push)
 - 🎨 Visual hint: Lưới bốn card (hai hàng hai cột): Commit, Push, Pull request, Run localhost; mỗi card có icon, tên lớn và một câu.
 
 ---
@@ -1379,13 +1288,15 @@ last_synced: 2026-12-05
 - Ví dụ: Bạn chỉ đạo AI coding tool, xem thử bằng run localhost, ổn mới push lên repo; teammate pull về hoặc gửi pull request.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đặt mấy từ đó vào một bức tranh ai làm gì với repo, đọc theo mũi tên.
-  - Trên máy, bạn điều khiển công cụ AI sửa file trong folder.
-  - Bạn run localhost xem thử, chưa ổn thì bảo AI sửa tiếp.
-  - Ổn rồi thì commit và push lên một branch. AI cũng chạy được lệnh git nếu bạn cho phép, nên bạn giữ quyền duyệt ở bước này.
-  - Trên GitHub bạn mở pull request, teammate xem, comment, duyệt rồi mới đưa vào bản chính.
-  - Teammate pull về máy để dùng bản mới. Mỗi công cụ chạy git hơi khác, nên bạn check công cụ mình dùng.
-  - Câu hỏi cho lớp: Trong luồng này, bước nào bạn ngại nhất khi để AI làm thay?
+  - Slide trước có sáu từ. Slide này đặt chúng vào một bức tranh: ai làm gì với repo.
+  - Đọc theo mũi tên, từ trái sang phải:
+    - On your machine, chúng ta direct AI coding tool; AI sửa file trong folder project trên máy chúng ta
+    - Chúng ta xem thử bằng run localhost. Chưa ổn thì bảo AI sửa tiếp, mọi thứ vẫn chỉ nằm trên máy chúng ta
+    - Khi ổn, chúng ta commit để chốt phiên bản rồi push lên một branch trên repo GitHub. Nhiều AI coding tool cũng chạy được lệnh git nếu chúng ta cho phép, nên chúng ta nên giữ quyền duyệt ở bước này
+    - Trên GitHub, chúng ta mở pull request để đề nghị ghép branch vào bản chính. Teammate xem từng thay đổi, comment, duyệt rồi mới ghép
+    - Teammate pull về máy để dùng bản mới
+  - Hình là luồng chung. Mỗi tool có cách chạy lệnh git riêng, nên chúng ta kiểm tra tool của mình.
+  - Câu hỏi cho lớp: Trong luồng này, bước nào chúng ta sợ nhất là AI làm thay mình?
 - 🎨 Visual hint: Sơ đồ hai vùng: "Trên máy bạn" (Bạn, AI coding tool, Folder project) và "Trên GitHub" (Repo, Teammate); mũi tên tím Push nối hai vùng, chú thích "Bạn duyệt trước khi push".
 
 ---
@@ -1399,12 +1310,10 @@ last_synced: 2026-12-05
   - Branch: Try changes here; main stays untouched
   - Commit → Pull request → Merged after review
 - Speaker notes:
-  - Ví dụ trong Delivery App, chúng ta muốn thử một hướng onboarding mới mà chưa chắc.
-  - 1. Main
-    - Đường dưới là the version everyone uses, bản cả team đang dùng.
-  - 2. Branch
-    - Đường trên là nơi try changes here. Bạn sửa, commit nhiều lần, hỏng thì bỏ branch mà main vẫn nguyên.
-    - Ổn rồi thì mở pull request, teammate xem từng thay đổi trước khi đưa vào main.
+  - Ví dụ trong Delivery App: chúng ta muốn thử một hướng onboarding mới mà chưa chắc.
+  - Main là đường dưới, tức “the version everyone uses”: bản mà cả team đang dùng.
+  - Branch là đường trên. Chúng ta “try changes here”: sửa, commit nhiều lần, hỏng thì bỏ branch, main không bị ảnh hưởng.
+  - Khi ổn, chúng ta mở pull request. Teammate xem từng thay đổi, rồi mới ghép vào main.
   - Câu hỏi cho lớp: Trong công việc của bạn, thay đổi nào nên thử trên branch trước?
 - 🎨 Visual hint: Sơ đồ: đường main nằm ngang ở dưới, branch tách lên trên với ba commit rồi ghép lại qua pull request. Mỗi click hiện một lớp.
 
@@ -1415,7 +1324,7 @@ last_synced: 2026-12-05
 - Title: Publish the hub *as a live site*
 - On-slide:
   - 01
-  - Put a clean copy in a Public repo
+  - Put the cleaned-up copy in a Public repo
   - AI builds index.html; you read the file list before pushing
   - 02
   - Turn on GitHub Pages
@@ -1426,149 +1335,25 @@ last_synced: 2026-12-05
 - Ví dụ: Hub của Delivery App: push bản đã ẩn danh, bật Pages, gửi link cho mentor xem.
 - Câu hỏi hay gặp: "Muốn cập nhật hub, chúng ta có phải làm lại từ đầu không?" Trả lời: không. Nói "Lưu và đăng lên", link giữ nguyên.
 - Speaker notes:
-  - Push đưa file lên GitHub, còn publish là cho người khác mở bằng link. Trình duyệt hiện file .md như chữ thường, nên bạn nhờ AI dựng một file index.html.
-  - 1. Put a clean copy in a Public repo
-    - Bạn đọc danh sách file AI sắp push. Đây là chỗ cuối để chặn dữ liệu chưa ẩn danh, mật khẩu, API key hay file công ty.
-  - 2. Turn on GitHub Pages
-    - Vào Settings, Pages, chọn Deploy from a branch, main, /(root), rồi Save.
-  - 3. Open the link in a private window
-    - Chờ một hai phút, mở account-name.github.io/repo-name bằng cửa sổ ẩn danh để thấy đúng cái người khác thấy. Báo 404 thì check repo đã Public và Pages đã chọn đúng.
-    - Cập nhật thì nói “Lưu và đăng lên”. Bật Pages và chuyển Public là việc bạn tự làm, chỉ khi folder toàn dữ liệu giả. Muốn gỡ thì tắt Pages hoặc xoá repo.
-  - Câu hỏi cho lớp: Hub của bạn nên mở cho ai xem: mentor, team hay chỉ mình bạn?
-- 🎨 Visual hint: Template How to: ba card line-art đánh thứ tự bằng mũi tên ở nửa trái; hai ảnh chụp GitHub Pages ở nửa phải.
+  - Push đưa file lên GitHub, còn publish là cho người khác mở bằng link. Hub là markdown, mà trình duyệt chỉ hiện file .md như chữ thường, nên cần một file index.html. Chúng ta nhờ AI dựng, như ở slide Markdown và HTML.
+  - Ba bước:
+    - Put the cleaned-up copy in a Public repo. Trước khi push, AI hiện danh sách file và chúng ta đọc danh sách này: đây là chỗ cuối cùng để chặn dữ liệu chưa ẩn danh, mật khẩu, khoá API hay file của công ty
+    - Trên github.com vào Settings → Pages, chọn Deploy from a branch, main, /(root), bấm Save
+    - Open the link in a private window: chờ một đến hai phút, mở link https://tên-tài-khoản.github.io/tên-repo/ bằng cửa sổ ẩn danh để thấy đúng những gì người khác thấy
+  - Cập nhật về sau: nói “Lưu và đăng lên”, link giữ nguyên. Muốn gỡ: tắt Pages hoặc xoá repo trong Settings.
+  - AI không tự bật GitHub Pages hay chuyển repo sang Public. Hai việc đó chỉ chúng ta làm. Nếu link báo 404: kiểm tra repo là Public, Pages đã chọn main và /(root), rồi chờ hai phút.
+  - Đây là bài về nhà, làm trước buổi Chủ nhật, và chỉ làm khi folder toàn dữ liệu giả.
+  - Câu hỏi cho lớp: Hub của chúng ta nên mở cho ai xem: mentor, team, hay chỉ mình chúng ta?
+  - Walkthrough cuối phần, chúng ta điểm lại:
+  - - Commit là chốt một phiên bản, push là đưa lên GitHub
+  - - Thử thay đổi trên branch, xem xong qua pull request mới ghép vào main
+  - - Muốn người khác xem bằng link thì bật GitHub Pages, và đọc danh sách file trước khi để repo Public
+  - Câu hỏi cho lớp: Bước nào trong luồng này bạn muốn tự thử trước?
+- 🎨 Visual hint: SPLIT. Trái: ba bước đánh số tím; phải: hai ảnh chụp GitHub Pages (trang cài đặt và trang hiện link), bo góc, không viền.
 
 ---
 
-### VIDEO · Practice 1.1 walkthrough
-- Slide: `9cc89853`
-- Title: (chữ nằm trong video) Set up your project folder and publish it
-- On-slide:
-  - Video toàn màn hình, bấm để phát, có tiếng, không lặp
-  - Nguồn video: `demo/lesson-01/practice-1.1-walkthrough.mp4` (bản trên deck nén còn 18 MB)
-- Speaker notes:
-  Chúng ta vừa đi qua từng bước. Video này làm lại cả chuỗi trên một project mẫu, từ lúc tải brief đến lúc mở trang live.
-  - Bấm vào video để phát, bấm lần nữa để tạm dừng. Video có chú thích tiếng Anh và nhạc nền, không có lời đọc.
-  - Phần đầu là tải brief và context, tạo folder mới rồi mở folder đó trong công cụ AI.
-  - Sau đó nhờ AI đề xuất cấu trúc folder. Chú ý đoạn đọc đề xuất trước khi đồng ý, rồi mở folder ra kiểm tra file thật.
-  - Tiếp theo là README, bản nháp ghi chú product, data rules và rules file. Trong video file này tên CLAUDE.md, còn công cụ khác có thể dùng AGENTS.md.
-  - Cuối cùng là tạo repo GitHub với Add README tắt, nhờ AI push, bật GitHub Pages rồi mở trang live.
-  - Trang GitHub Pages thì ai cũng xem được. Bạn chỉ đưa lên dữ liệu giả, không có mật khẩu, API key, dữ liệu cá nhân hay tài liệu công ty.
-  - Folder và nội dung AI đề xuất cho bạn có thể khác trong video. Bạn đọc từng file trước khi đi tiếp.
-  - Câu hỏi cho lớp: Xem xong, bước nào bạn thấy dễ bị kẹt nhất khi tự làm?
-- 🎨 Visual hint: Video 1920x1080 phủ cả slide, ảnh bìa là khung mở đầu của video.
-
----
-
-## 5. Data Safety, hỏi đáp và kết
-
----
-
-### SECTION DIVIDER · Data Safety
-- Num: 05
-- Title: Data Safety
-- Sub: Classify documents before they go into AI
-- Ví dụ: Không cần. Slide chuyển phần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Phần cuối là việc cần làm trước khi dán tài liệu vào AI: classify documents before they go into AI.
-  - Chúng ta tập thành thói quen check trước khi gửi.
-- 🎨 Visual hint: Nền vàng, số phần rất lớn ở góc trên trái, title ở giữa, dòng mono nhỏ bên dưới.
-
----
-
-### NUMBERED · Three kinds of material
-- Kicker: Definition
-- Title: Data *Safety*
-- On-slide:
-  - WHAT
-  - Participant names and identifying details
-  - Interview quotes and transcripts
-  - Confidential files and customer data
-  - WHY
-  - Data may be stored or used for training, and is hard to take back
-  - It may break company data rules
-  - It may breach Vietnam’s Personal Data Protection Law
-  - WHEN
-  - Before pasting anything into an AI tool, check your company’s AI policy
-  - Swap names for codes and strip identifying details before AI sees a quote
-  - Before connecting a connector, check what it can read and change
-- Ví dụ: Transcript phỏng vấn là loại dễ dán vào AI nhất: thay tên bằng P1, P2, bỏ công ty, số điện thoại và email trước khi AI nhìn thấy.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Trước khi đưa bất cứ thứ gì cho AI, chúng ta tự hỏi: dữ liệu này có được phép rời khỏi máy không?
-  - 1. WHAT
-    - Ba nhóm cần cẩn thận là tên và thông tin định danh, quote và transcript, cùng file mật và dữ liệu khách hàng.
-    - Transcript phỏng vấn rất dễ bị dán vào, vì nhờ AI tổng hợp thì tiện.
-  - 2. WHY
-    - Dữ liệu đã dán vào có thể bị lưu hoặc dùng để train, và rất khó lấy lại.
-    - Việc đó còn có thể vi phạm quy định của công ty và Luật Bảo vệ dữ liệu cá nhân, có hiệu lực từ 01/01/2026.
-  - 3. WHEN
-    - Trước khi dán, bạn check chính sách AI của công ty. Còn phân vân thì đừng dán.
-    - Trước khi AI thấy quote, bạn tự find and replace tên thành P1, P2 trên máy. Làm vậy vẫn chưa phải ẩn danh.
-    - Trước khi bật một connector, bạn xem nó đọc và sửa được gì. Nội dung AI đọc từ đó có thể chứa lệnh cài cắm.
-  - Câu hỏi cho lớp: Trong project của bạn, tài liệu nào bạn sẽ không đưa cho AI?
-- 🎨 Visual hint: Title bên trái, khung icon khiên bên phải; bên dưới ba cột What, Why, When có đường kẻ đậm và gạch đầu dòng tím.
-
----
-
-### FEATURE GRID · Real user data
-- Slide: `user-data`
-- Kicker: Real users
-- Title: Before real data *goes to AI*
-- On-slide:
-  - Ask the participant
-  - Say what you’re using AI for. Silence isn’t consent.
-  - Check with legal before sending data overseas
-  - Overseas tools can trigger legal paperwork.
-  - Careful with the like and dislike buttons
-  - Rating an answer may send the whole chat.
-  - Not legal advice
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Ba việc này dành cho lúc làm với dữ liệu của người dùng thật.
-  - 1. Ask the participant
-    - Bạn nói rõ dùng AI để làm gì, ví dụ chép lời hay tổng hợp. Luật Bảo vệ dữ liệu cá nhân yêu cầu đồng ý theo từng mục đích, im lặng không tính.
-  - 2. Check with legal before sending data overseas
-    - Dùng nền tảng ngoài Việt Nam xử lý dữ liệu cá nhân thu ở Việt Nam được coi là chuyển dữ liệu xuyên biên giới.
-    - Tổ chức phải lập hồ sơ đánh giá tác động trong 60 ngày, trừ một số ngoại lệ, nên bạn hỏi legal trước.
-  - 3. Careful with the like and dislike buttons
-    - Ở một số công cụ, đánh giá một câu trả lời sẽ gửi cả cuộc chat đi, kể cả khi đã tắt train.
-    - Nội dung slide này is not legal advice.
-  - Câu hỏi cho lớp: Form xin phép phỏng vấn của bạn đã nhắc đến AI chưa?
-- 🎨 Visual hint: Ba card trắng ngang hàng, mỗi card một line-art (tờ đồng ý có chữ ký, quả địa cầu qua đường biên, ngón tay cái và khung chat); dòng nhỏ "Không phải tư vấn pháp lý" ở đáy. Mỗi click hiện một card.
-
----
-
-### FEATURE GRID · When the company restricts AI
-- Status: Tuỳ chọn, bỏ nếu trễ giờ.
-- Kicker: Optional
-- Title: When your company *locks things down*
-- On-slide:
-  - 01
-  - Know your company’s level
-  - Banned outright, approved tools only, or role-based access.
-  - 02
-  - Stay curious about security
-  - Where is data stored, for how long, and is it used for training?
-  - 03
-  - Update by hand
-  - Read the changes, try them on a sample project, then use them for real.
-- Ví dụ: Năm 2023, Samsung cấm công cụ AI công cộng sau khi một số kỹ sư dán mã nguồn nội bộ vào chatbot (tin báo chí).
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Nếu công ty hạn chế AI thì bạn làm gì?
-  - 1. Know your company’s level
-    - Banned outright thì bạn học trên project mẫu và soạn đề xuất xin duyệt. Approved tools only thì dùng đúng công cụ, đúng loại dữ liệu. Role-based access thì AI chỉ đọc những gì người hỏi được xem.
-    - Năm 2023 Samsung cấm công cụ AI công cộng sau khi kỹ sư dán mã nguồn nội bộ vào chatbot. Đây là tin báo chí, chính sách hiện tại có thể đã khác.
-  - 2. Stay curious about security
-    - Bạn hỏi security dữ liệu lưu ở đâu, bao lâu, có dùng để train không.
-  - 3. Update by hand
-    - Skill, plugin hay connector có thể đổi sau khi được duyệt. Bạn đọc thay đổi, thử trên project mẫu rồi mới dùng thật.
-    - (tùy chọn) Trễ giờ thì bỏ slide này, chi tiết nằm trong tài liệu đọc thêm “Data safety khi công ty siết bảo mật”.
-  - Câu hỏi cho lớp: Công ty bạn đang ở mức nào?
-- 🎨 Visual hint: Ba card nền trắng viền đen, mỗi card có minh hoạ line-art (ba ô xếp bậc Cấm hẳn, Được duyệt, Phân quyền; ba dòng có dấu hỏi; ba bước Đọc, Thử, Dùng nối bằng mũi tên), số tím, tiêu đề đậm và một câu mô tả.
-
+## 5. Hỏi đáp và kết
 
 ---
 
@@ -1584,10 +1369,11 @@ last_synced: 2026-12-05
 - Ví dụ: Không cần. Lớp hỏi, câu chưa kịp trả lời thì trả lời sau bằng văn bản.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Giờ đến câu hỏi các bạn đã ghi trong chat, về nội dung hôm nay, hướng đi nghề nghiệp hay về khoá.
-  - Chúng ta ưu tiên câu nhiều người quan tâm. Câu nào cần số liệu hay nghĩ thêm thì trả lời ngắn và hẹn viết lại sau buổi.
-  - (tùy chọn) Ai cần giúp cài công cụ AI thì ở lại làm cùng.
-  - Câu hỏi cho lớp: Có thuật ngữ nào bạn muốn được giải thích lại theo cách khác?
+  - Rồi đến các câu hỏi đã ghi trong chat suốt buổi; chọn câu được nhiều người quan tâm nhất trước
+  - Câu nào cần số liệu hoặc cần nghĩ thêm: trả lời ngắn và hẹn trả lời bằng văn bản sau buổi
+  - Nếu hỏi đáp kết thúc sớm: để học viên hỏi về hướng đi nghề nghiệp, và ai cần giúp cài công cụ AI thì ở lại làm cùng
+  - Tám phút; sau đó là phần chuẩn bị cho buổi Chủ nhật và lời kết (sáu phút). Nếu còn thời gian thì nhắc lại việc dựng project folder
+  - Câu hỏi cho lớp: Bạn sẽ giải thích lại thuật ngữ nào theo cách khác, hay chạy stage nào với AI theo cách khác?
 - 🎨 Visual hint: Nửa trái nền tím chỉ có chữ Q&A trắng; nửa phải ba card dọc có icon: Nội dung hôm nay, Hướng đi nghề nghiệp, Khoá học.
 
 ---
@@ -1597,10 +1383,10 @@ last_synced: 2026-12-05
 - Title: Next session
 - On-slide:
   - Homework review
-  - Agents
+  - Agents and Data Safety
   - Agent and skill practice
 - Speaker notes:
-  - Buổi tới chúng ta review homework, rồi học agent và workflow, sau đó thực hành agent và skill.
+  - Buổi tới chúng ta review homework, rồi học về agent và Data Safety, sau đó thực hành agent và skill.
   - Bạn nhớ dựng project folder trước, vì skill và agent sẽ nằm trong đó.
 
 ---
@@ -1612,21 +1398,19 @@ last_synced: 2026-12-05
   - Build the project folder (Homework)
   - Set up your local project folder
   - Add relevant product context
-  - Have AI draft README and AGENTS.md
+  - Set up README and rules files
+  - Decorate your hub (index.html)
   - Push to Git and go live (Homework)
   - Create a repository for your project folder
   - Push the folder to it
   - Turn on GitHub Pages and share the link
-- Ví dụ: Thiết lập local project folder, viết data rules, viết product context, để AI soạn README và AGENTS.md; rồi push lên Git và bật trang live.
+- Ví dụ: Thiết lập local project folder, viết data rules, viết product context, dựng README và các file rules (AI soạn nháp), trang trí hub (index.html); rồi push lên Git và bật trang live.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - 1. Build the project folder
-    - Bạn dựng folder trên máy, thêm context của product, rồi nhờ AI soạn README và AGENTS.md để bạn đọc lại.
-    - Viết data rules trước rồi mới đưa tài liệu thật cho AI. Chưa chắc thì dùng dữ liệu giả.
-  - 2. Push to Git and go live
-    - Bạn tạo repo, push folder lên, bật GitHub Pages và gửi link.
-    - Chỉ làm bước này khi folder toàn dữ liệu giả. Project thật mà không muốn công khai thì báo mentor.
-    - Chủ nhật chúng ta tạo skill và agent ngay trong folder này.
+  - Trước buổi Chủ nhật, bạn làm hai việc ở nhà: dựng project folder, rồi push lên Git và bật trang live. Buổi đó chúng ta tạo skill và agent ngay trong folder này.
+  - Viết data rules trước, rồi mới đưa tài liệu thật của project cho AI. Ai chưa chắc thì dùng dữ liệu giả.
+  - Cuối cùng bạn trang trí hub của mình (index.html) cho đẹp.
+  - Cách push và bật trang live giống slide publish lúc nãy. Chỉ push và bật trang live khi folder toàn dữ liệu giả; bạn nào làm project thật và không muốn công khai thì báo mentor.
 - 🎨 Visual hint: Hai card ngang hàng, mỗi card có icon, nhãn pill Homework, tiêu đề lớn và các dòng bắt đầu bằng chấm tím. Mỗi click hiện một card.
 
 ---
@@ -1656,11 +1440,11 @@ last_synced: 2026-12-05
 - Ví dụ: có (đề tài chung của khoá, theo project brief)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Cả khoá làm chung đề tài splitting costs on group trips, từ Discover đến Deliver trong sáu tuần.
-  - Chắc nhiều bạn gặp cảnh về đến nhà rồi mà nhóm chat vẫn hỏi ai chuyển cho ai.
-  - Người này trả, người kia trả, hiếm ai ghi lại, nên tính ai nợ ai vừa chậm vừa ngại.
-  - Bạn chọn người dùng là bạn bè, đồng nghiệp hay gia đình, miễn nói được vì sao. Giải pháp không nhất thiết là app.
-  - Muốn làm project thật của mình cũng được. Với đề tài chung, chúng ta chỉ dùng dữ liệu giả.
+  - Cả khoá làm chung đề tài splitting costs on group trips này, từ Discover đến Deliver trong sáu tuần.
+  - Chắc nhiều bạn từng gặp cảnh này: về đến nhà rồi mà nhóm chat vẫn hỏi ai chuyển cho ai.
+  - Bạn thiết kế cho bạn bè, đồng nghiệp hay gia đình đều được. Giải pháp không nhất thiết là app, nó có thể là một tính năng, một quy trình hoặc một cách làm khác.
+  - Bạn nào muốn làm trên project thật của mình cũng được.
+  - Với đề tài chung, chúng ta chỉ dùng dữ liệu giả.
   - Câu hỏi cho lớp: Chuyến đi gần nhất của bạn, ai là người tính tiền?
 - 🎨 Visual hint: SPLIT. Trái: ba dòng ngăn bằng đường kẻ, dòng cuối chữ tím; phải: line-art ba người quanh một tờ hoá đơn. Mỗi click hiện một dòng.
 
@@ -1682,17 +1466,11 @@ last_synced: 2026-12-05
 - Ví dụ: có (bốn tình huống trong project brief)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Bốn tình huống này lấy từ project brief, bạn chọn một cái làm bạn tò mò và có người để hỏi.
-  - 1. Paying up front at midnight
-    - Ghi tiền taxi trong vài giây trước khi quên.
-  - 2. Shared table, separate orders
-    - Ăn chung bàn mà ai trả phần nấy.
-  - 3. Settling up at home
-    - Về nhà xem ai nợ ai và chuyển một lần.
-  - 4. Private spending
-    - Biết phần mình mà không lộ chi tiêu người khác.
-    - (tùy chọn) Tài liệu nền còn tình huống khó hơn, như người đến muộn hay nợ chéo nhiều vòng. Phỏng vấn ở Lesson 2 xong bạn đổi vẫn được.
-  - Câu hỏi cho lớp: Trong bốn tình huống này, bạn từng gặp cái nào?
+  - Bốn scenarios này lấy từ project brief.
+  - Bạn không cần giải cả bốn. Chọn một tình huống làm bạn tò mò, và nhớ là phải có người để hỏi.
+  - Trong tài liệu nền còn có những tình huống khó hơn, như có người đến muộn hoặc nợ chéo nhiều vòng.
+  - Chọn rồi vẫn đổi được. Phỏng vấn người thật ở Lesson 2 xong, bạn xem lại.
+  - Câu hỏi cho lớp: Trong bốn tình huống, bạn đã từng gặp tình huống nào?
 - 🎨 Visual hint: Bốn card trắng ngang hàng, mỗi card một line-art (taxi dưới trăng, hai đĩa ăn, hai người chuyển tiền, ổ khoá). Mỗi click hiện một card.
 
 ---
@@ -1713,16 +1491,10 @@ last_synced: 2026-12-05
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Để bắt đầu, bạn có bốn thứ. Tên trên slide là link, bấm là mở.
-  - 1. Project brief
-    - Bạn đọc brief để thấy việc của từng tuần.
-  - 2. Topic primer
-    - Tài liệu nền giúp hiểu bối cảnh và gợi câu hỏi research.
-  - 3. Project folder template
-    - Bạn dùng nguyên hoặc sửa theo cách của mình.
-  - 4. Sample project: Delivery App
-    - Khi kẹt hoặc trễ thì xem ví dụ đã làm sẵn.
-    - Mỗi tuần học lý thuyết thứ Năm, làm practice ở nhà và nộp Chủ nhật, mentor sửa và chọn bài showcase. Tuần này bạn dựng folder, viết data rules và bản nháp đầu về sản phẩm, người dùng, job chính.
+  - Bạn mở project brief trước, rồi đọc tài liệu nền.
+  - Tên trên slide là link, bạn bấm vào là mở.
+  - Tuần nào cũng vậy: thứ Năm học lý thuyết, rồi làm practice ở nhà và nộp vào Chủ nhật. Mentor sửa bài và chọn bài để showcase.
+  - Tuần này bạn dựng project folder, viết data rules, viết bản nháp đầu tiên về sản phẩm, người dùng, job chính, rồi push lên Git và bật trang live.
   - Câu hỏi cho lớp: Để bắt đầu, bạn còn thiếu gì không?
 - 🎨 Visual hint: Bốn card trắng ngang hàng, tên card là link màu tím, mỗi card một line-art (tờ đề bài, quyển sách, folder, điện thoại). Mỗi click hiện một card.
 
@@ -1740,17 +1512,17 @@ last_synced: 2026-12-05
 
 ### STATEMENT · Closing thought
 - Kicker: Takeaway
-- Title: Go crazy with AI!
+- Title: Set it up once, build on it every day
 - On-slide:
   - Winnie Nguyen
   - Nguyenphuctuongvan@gmail.com
 - Ví dụ: Không cần. Slide kết.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Cảm ơn các bạn. Về nhà cứ thử với AI thật thoải mái, và nhớ check dữ liệu trước khi dán.
-  - Làm xong bước product-and-users trong bài tập, bạn gửi cây folder và file product để nhận feedback.
-  - Còn câu hỏi thì cứ hỏi, ai cần giúp dựng folder thì ở lại.
-- 🎨 Visual hint: Nền tím đặc, chữ trắng: kicker, title lớn "Go crazy with AI!", tên và email người dạy.
+  - Folder, rules và skill dựng một lần thì các buổi sau dùng lại được
+  - Nhắc gửi cây folder và file product để nhận feedback sau khi làm xong bước 2 của bài tập (product-and-users)
+  - Mời đặt câu hỏi; ở lại với ai cần giúp về project folder
+- 🎨 Visual hint: Nền tím đặc, chữ trắng: kicker, title lớn "Set it up once, build on it every day", tên và email người dạy.
 
 ---
 
@@ -2232,7 +2004,7 @@ last_synced: 2026-12-05
   - Nhánh công khai: GitHub Pages miễn phí chỉ chạy với repo Public và công khai mọi file trong repo. Vì vậy tạo một repo mới chỉ chứa bản đã làm sạch, không đổi repo Private đang dùng sang Public. Kiểm tra repo mới không có dữ liệu mật, thông tin cá nhân của người dùng, _raw-private/ hay _personal/.
   - Nhánh không công khai: không bật Pages. Gửi file index.html của project hoặc PDF in từ trình duyệt; hoặc mời một người xem repo ở Settings → Collaborators → Add people.
   - Site GitHub Pages có thể công khai dù repository là private; chỉ gói Enterprise Cloud mới cho publish riêng tư.
-  - Hub mặc định là private. Bản publish chỉ nên chứa dữ liệu đã ẩn danh và được phép chia sẻ. Phần Data Safety ngay sau đây nói cách phân loại tài liệu.
+  - Hub mặc định là private. Bản publish chỉ nên chứa dữ liệu đã ẩn danh và được phép chia sẻ. Cách phân loại tài liệu nằm ở bài Data Safety.
   - Ngoài GitHub Pages còn các cách khác để đưa markdown lên web; có một slide tham khảo ở Appendix.
   - Câu hỏi cho lớp: Trong project của chúng ta, phần nào được công khai và phần nào không?
 - 🎨 Visual hint: TWO CARDS. Hai card: trái nền trắng "Được công khai", phải nền tối "Chưa chắc, hoặc không"; mỗi card hai đến ba dòng; câu cảnh báo Pages ở đáy.
@@ -2315,18 +2087,18 @@ last_synced: 2026-12-05
   - Nội quy, thứ tự đọc, qua gate nào
   - LUẬT CHUNG
   - AGENT 01
-  - Desk research
-  - việc: summarize reviews
+  - Product Owner
+  - việc: define goals, scope
   - AGENT 02
-  - Tổng hợp
-  - việc: cluster themes
+  - User Researcher
+  - việc: summarize interviews
   - AGENT 03
-  - Prototype
-  - việc: build screens
+  - UI Designer
+  - việc: design screens
   - GHI FILE
-  - learnings/ · hub/
+  - work/ · hub/
   - File chung, gate duyệt rồi mới đi tiếp
-- Ví dụ: Ba agent Desk research, Tổng hợp, Prototype nhận việc từ AGENTS.md và ghi kết quả vào learnings.
+- Ví dụ: Ba agent Product Owner, User Researcher, UI Designer nhận việc từ AGENTS.md và ghi kết quả vào work.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - AGENTS.md là file markdown ghi luật chung. Nhiều công cụ AI tự load file này khi mở folder, nhưng tuỳ công cụ, nên kiểm tra trước.
@@ -2336,7 +2108,7 @@ last_synced: 2026-12-05
   - Đóng gói một agent nghĩa là viết vai và quy trình của nó vào một file, mỗi agent một file. Ví dụ ở đây dùng markdown; có công cụ dùng định dạng khác.
   - File đó ghi rõ agent đọc file nào và ghi vào đâu. Skill, tức cách làm một loại việc, chúng ta đã học ở phần Skills.
   - Tên agent trên sơ đồ chỉ là ví dụ. Đội đầy đủ có tám agent, mình sẽ xem ở sơ đồ đội phía sau.
-- 🎨 Visual hint: Sơ đồ dọc: khối AGENTS.md màu tím ở trên, ba ô agent ở giữa, khối learnings/ hub/ ở dưới, nối bằng mũi tên "giao việc" và "ghi file".
+- 🎨 Visual hint: Sơ đồ dọc: khối AGENTS.md màu tím ở trên, ba ô agent ở giữa, khối work/ hub/ ở dưới, nối bằng mũi tên "giao việc" và "ghi file".
 
 ---
 
@@ -2525,7 +2297,7 @@ last_synced: 2026-12-05
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Năm đoạn trích hư cấu của app giao đồ ăn, trong một file phát cho học viên (`assets/five-excerpts.md`)
-  - Đáp án nằm ở `learning/reference/five-excerpts-answer-key.md` (riêng tư); không chiếu và không chép sang file khác
+  - Đáp án nằm ở `docs/research/reference/five-excerpts-answer-key.md` (riêng tư); không chiếu và không chép sang file khác
   - Đoạn D là cái bẫy; nếu không ai bị AI đánh lừa, hỏi: "Một người ngoài có đoán ra người này là ai không?"
   - Debrief ngắn ở bước 4: AI giúp phân loại nhanh, nhưng quyết định nhóm cuối cùng là của bạn
 - 🎨 Visual hint: TYPOGRAPHIC. Practice layout, năm dòng có chữ cái lớn bên trái; ba ô trống "safe", "ask first", "never" ở cột bên phải để chiếu đáp án sau.

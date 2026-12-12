@@ -13,7 +13,7 @@ last_synced: 2026-12-12
 
 ### COVER
 - Kicker: 2026 · UX Level Up
-- Title: Build Your\nFirst\n*Agent*
+- Title: AI Agent\nand\n*Data Safety*
 - Subtitle: What an agent is, then hands-on: your first skill and agent
 - Speaker notes:
   - Mở đầu buổi, chúng ta chữa nhanh bài về nhà: project folder bạn đã dựng và trang live.

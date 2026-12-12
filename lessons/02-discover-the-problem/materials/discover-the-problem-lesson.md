@@ -1,10 +1,10 @@
 ---
 title: "Discover the Problem"
-summary: "Đặt design principles trước, break the brief với AI, chuẩn bị phỏng vấn người dùng, rồi ingest data: ẩn danh, làm sạch transcript với AI và kiểm tra bằng chương trình."
-subtitle: "Set the principles first, break the brief with AI, prepare to interview real users, then ingest the data: anonymise, clean the transcripts with AI and check the result by program"
+summary: "Break the brief với AI, lập research plan, chuẩn bị phỏng vấn người dùng, ingest data: ẩn danh, làm sạch transcript với AI và kiểm tra bằng chương trình, rồi đặt design principles cho AI."
+subtitle: "Break the brief with AI, plan the research, prepare to interview real users, ingest the data: anonymise, clean the transcripts with AI and check the result by program, then set the principles AI checks against"
 type: lesson
 program: ai-design-workflow
-tags: [discover, principles, break-the-brief, assumptions, research-questions, interviews, ingest-data, transcript, ai-workflow]
+tags: [discover, break-the-brief, assumptions, research-questions, research-plan, interviews, ingest-data, transcript, principles, ai-workflow]
 level: intermediate
 duration: "90 min"
 date: 2026-10-30
@@ -14,31 +14,33 @@ practice_slides: "https://claude.ai/artifact/JTUcHD6X2rccouLmAYjZ1Z"
 previous-session: "Set Up Your AI Workspace"
 next-session: "Turn Research into Insights You Can Trust"
 ---
-Buổi này mở stage Discover. Bạn gom tài liệu team đã có thành context library cho AI, đặt một bộ principles chung, phá brief (break the brief), chuẩn bị phỏng vấn người dùng thật, rồi ingest data: ẩn danh transcript trên máy, nhờ AI làm sạch và kiểm tra bản sạch bằng chương trình. Bạn làm cả chuỗi này trên project của mình ở nhà. Từ transcript sạch đến evidence note và insight học ở Lesson 3.
+Buổi này mở stage Discover. Bạn gom tài liệu team đã có thành context library cho AI, phá brief (break the brief), lập research plan, chuẩn bị phỏng vấn người dùng thật, rồi ingest data: ẩn danh transcript trên máy, nhờ AI làm sạch và kiểm tra bản sạch bằng chương trình, và cuối buổi đặt một bộ principles chung cho AI. Bạn làm cả chuỗi này trên project của mình ở nhà. Từ transcript sạch đến evidence note và insight học ở Lesson 3.
 
 > **AI soạn nháp. Bạn kiểm tra. Bạn quyết định.** Mọi điều bạn ghi ở Discover tìm lại được nguồn, hoặc mang nhãn "chưa có nguồn". Độ tin cậy nằm ở đó, không nằm ở độ trơn tru của bản AI soạn.
 
 ## Nội dung buổi học
 
 1. Cho AI những gì team đã biết: vì sao là bước đầu, tài liệu có sẵn, context library, và project mới chưa có gì
-2. Principles cho AI: chuẩn để AI đối chiếu
-3. Break the brief: scope, assumption và research question
-4. Understand our users: research plan, script, buổi phỏng vấn và quy tắc dữ liệu
+2. Break the brief: scope, assumption và research question
+3. Research plan: mỗi câu hỏi một cách trả lời, và ba cách dùng AI
+4. Understand our users: interview plan, script, buổi phỏng vấn và quy tắc dữ liệu
 5. Ingest data: từ recording đến transcript sạch, ẩn danh trước, AI làm sạch sau, kiểm tra bằng chương trình
-6. Những gì vào hub sau buổi này
-7. Ví dụ xuyên suốt với Delivery App
+6. Principles cho AI: chuẩn để AI đối chiếu
+7. Những gì vào hub sau buổi này
+8. Ví dụ xuyên suốt với Delivery App
 
 Phụ lục, ngoài 90 phút: AI làm được gì ở Discover, và competitor analysis.
 
 ## Sau buổi học, bạn có thể
 
 1. Giải thích vì sao cho AI những gì team đã biết là bước đầu tiên, và gom tài liệu thành context library
-2. Viết một principle riêng có thể đảo ngược một quyết định
-3. Mô tả ba việc của Break the brief (scope, assumption, research question) và chạy ba cách dùng AI với phần bạn kiểm tra ở mỗi cách
-4. Giải thích vì sao AI không được đóng vai PO hay user
+2. Mô tả ba việc của Break the brief (scope, assumption, research question) và chạy ba cách dùng AI với phần bạn kiểm tra ở mỗi cách
+3. Giải thích vì sao AI không được đóng vai PO hay user
+4. Lập research plan cho một brief và nói được dòng nào không cần phỏng vấn
 5. Nêu bốn thói quen của một buổi phỏng vấn tốt và ba câu hỏi trước khi đưa dữ liệu phỏng vấn cho AI
 6. Làm sạch một transcript theo đúng thứ tự: ẩn danh trên máy trước, AI làm sạch sau
 7. Giải thích phép kiểm bản sạch bằng chương trình chứng minh gì và không chứng minh gì
+8. Viết một principle riêng có thể đảo ngược một quyết định
 
 ---
 
@@ -87,7 +89,7 @@ Bốn bước, theo thứ tự:
 
 Project mới hoàn toàn thì chưa có gì để gom. Ba việc, theo thứ tự:
 
-1. **Viết ra điều team đang tin**, mỗi dòng gắn nhãn `assumed`. Đây là đầu vào cho phần assumption ở mục 3.
+1. **Viết ra điều team đang tin**, mỗi dòng gắn nhãn `assumed`. Đây là đầu vào cho phần assumption ở mục 2.
 2. **Gom nguồn công khai:** đối thủ, review của app tương tự, diễn đàn, báo cáo ngành, mỗi dòng ghi nguồn.
 3. **Hỏi nhanh stakeholder:** vài cuộc trao đổi ngắn với product, business và support, rồi ghi lại thành file.
 
@@ -95,85 +97,11 @@ Chỗ nào chưa có nguồn thì ghi "chưa có nguồn". Library còn trống 
 
 ---
 
-## 2. Design Principles: the standard AI checks against
+## 2. Break the brief
 
-### 2.1 Two parts
+### 2.1 Three steps, three files
 
-Không có chuẩn, AI đối chiếu công việc với "điều nghe hợp lý nói chung". Có chuẩn viết sẵn, AI đối chiếu với đúng tiêu chí của project. Bạn viết chuẩn một lần, các bước sau dùng lại.
-
-| Phần | Nội dung | Nguồn |
-|---|---|---|
-| UX principles | 3 đến 5 principle riêng của sản phẩm (2.2) | Bạn viết |
-| Business principles | Ràng buộc và ưu tiên mà thiết kế không được vi phạm: mission, brand value, compliance, KPI, guardrail | Từ business hoặc PRD; không tiếp cận được business thì lấy từ PRD và thông tin công khai, ghi **assumed** |
-
-**Tham khảo từ nguyên tắc của các công ty lớn.** Hai bảng dưới là các theme chung mà nhiều công ty công bố. Bạn không chép lại mà dùng chúng để thấy một principle tốt trông thế nào, rồi viết bản của project mình.
-
-| Theme (UX) | Ý nghĩa |
-|---|---|
-| Clear and simple | Người dùng hiểu màn hình cho họ làm gì, không phải đọc thừa |
-| Focused | Mỗi màn hình có một việc chính |
-| Consistent | Cùng một hành động thì trông và hoạt động giống nhau |
-| Inclusive | Nhiều kiểu người dùng khác nhau đều dùng được |
-| Trustworthy | Sản phẩm nói đúng, giữ an toàn dữ liệu, làm đúng điều đã hứa |
-
-| Theme (business) | Ý nghĩa |
-|---|---|
-| Start with the customer | Đi từ vấn đề của khách hàng |
-| Do less, do it well | Cải thiện cái đang có trước khi nghĩ thêm problem hay solution mới |
-| Fast but reversible | Quyết định đảo ngược được cứ làm nhanh, không chờ đủ dữ liệu |
-| Data informs, judgment decides | Dữ liệu cho thông tin, người quyết định |
-| High quality bar | Có mức chất lượng tối thiểu rõ ràng |
-
-Giới hạn: các theme lấy từ trang công bố công khai, chưa kiểm xem công ty còn dùng hôm nay không. Google dùng bộ "Ten things we know to be true" bản cũ. Apple lấy từ bài tổng hợp, và từ iOS 26 Apple dùng Hierarchy, Harmony, Consistency.
-
-### 2.2 Product UX principles
-
-| | |
-|---|---|
-| **What** | Principle riêng là quy tắc của sản phẩm, dùng để chọn khi hai hướng đều hợp lệ |
-| **Why** | AI và bạn cùng đối chiếu một chuẩn thay vì cảm giác |
-| **When** | Viết trước khi AI chạy, ở Step 1 của bài tập về nhà |
-
-Một principle dùng được cần bốn điều (tổng hợp từ hướng dẫn của 18F và một tài liệu practitioner, nên là gợi ý, chưa phải chuẩn):
-
-1. **Đủ cụ thể để đảo ngược một quyết định.** "Đơn giản và dễ dùng" không đảo ngược được quyết định nào; "đổi ý phải dễ hơn cam kết" thì có.
-2. **Có thứ tự ưu tiên khi hai principle xung đột.**
-3. **Có một dòng "điều này không đồng nghĩa với…".** Dòng này chặn AI áp dụng quá tay.
-4. **Ít.** Tối đa 7 cho cả sản phẩm; project của chương trình cần 3 đến 5.
-
-Ví dụ trong Delivery App: *"Đổi ý phải dễ hơn cam kết. Điều này không đồng nghĩa với việc bỏ bước xác nhận thanh toán."* Principle này đảo ngược quyết định "không đổi được khung giờ giao sau khi thanh toán". Mỗi principle nên viết được thành một câu hỏi có hoặc không, ví dụ "Khách đổi được khung giờ giao sau khi thanh toán không?".
-
-Principle riêng cũng là rubric cho AI chấm. Nghiên cứu UXBench cho thấy AI chấm UX trên một màn hình dễ cho nhận xét trơn tru nhưng thiếu căn cứ, nên tiêu chí cần viết quan sát được.
-
-### 2.3 Principles first, then AI
-
-Bạn nắm principles trước để nhận ra khi AI gán sai principle hoặc nhận định chung chung. Hình dung bạn nhờ AI đánh giá cùng một màn hình thanh toán hai lần mà không nạp chuẩn nào: lần một ra mười finding, chín cái là "làm cho rõ ràng hơn"; lần hai ra một bộ khác hẳn. Nạp principles thì mọi finding so với cùng một chuẩn, và bạn chỉ cần hỏi nó vi phạm principle nào.
-
-### 2.4 What AI can do with the principles
-
-| Nhóm | AI làm | Bạn làm |
-|---|---|---|
-| Viết principles | Soạn nháp từ research và scope; chỉ ra hai principle mâu thuẫn nhau; chấm lại theo bốn tiêu chí | Chọn và quyết từng cái |
-| Đối chiếu | Cross-check finding với principle | Kiểm tra lại, vì AI dễ gán sai principle cho finding |
-| Kiểm tra | Chấm output theo rubric viết từ bộ principles | Viết tiêu chí quan sát được, chạy thử vài vòng trước khi tin |
-
-
-### 2.5 Package the principles: rules file and skill
-
-Có hai cách package, dùng cùng nhau:
-
-- **Rules file:** ngắn, nạp ở đầu mỗi bước, chứa điều luôn đúng như principle và ràng buộc business. Giữ dưới khoảng 200 dòng và viết đủ cụ thể để kiểm chứng được.
-- **Skill:** một thư mục gói một quy trình lặp lại, ví dụ "đối chiếu một flow với principles". Tên và mô tả luôn có sẵn, nội dung đầy đủ chỉ nạp khi cần.
-
-Rules file là ngữ cảnh cho AI, không phải ràng buộc cứng, nên bạn vẫn kiểm output.
-
----
-
-## 3. Break the brief
-
-### 3.1 Three steps, three files
-
-Break the brief là kiểm tra brief trước khi chấp nhận nó, bắt đầu từ vài file bạn chọn trong context library. Thứ tự: quyết business question và scope, liệt kê điều đang tin mà chưa có evidence, biến chúng thành research question. Phần mới là **ba cách dùng AI**, mỗi cách có phần bạn kiểm tra và một chỗ để ghi vào hub.
+Break the brief là kiểm tra brief trước khi chấp nhận nó, bắt đầu từ vài file bạn chọn trong context library. Thứ tự: quyết câu hỏi cần trả lời và scope, liệt kê điều đang tin mà chưa có evidence, biến chúng thành research question. Phần mới là **ba cách dùng AI**, mỗi cách có phần bạn kiểm tra và một chỗ để ghi vào hub.
 
 | # | Cách dùng AI | AI làm | Bạn kiểm tra và ghi vào hub |
 |---|---|---|---|
@@ -183,7 +111,7 @@ Break the brief là kiểm tra brief trước khi chấp nhận nó, bắt đầ
 
 Ba hoạt động vẫn là ba file: scope, assumption map, research question. Dữ liệu mẫu nằm ở `break-the-brief-moves.md` trong course case. Tên file chỉ là gợi ý, miễn là mỗi bước có một output lưu lại được.
 
-### 3.2 Business question và scope
+### 2.2 Câu hỏi cần trả lời và scope
 
 | | |
 |---|---|
@@ -195,10 +123,6 @@ Ba hoạt động vẫn là ba file: scope, assumption map, research question. D
 
 Tầng gửi business có năm câu: outcome, success metric, baseline, ràng buộc, thời hạn và người quyết định. Bạn viết thêm **quyết định** mà câu trả lời sẽ phục vụ. Câu đã có trả lời ghi là **confirmed**; câu chưa có ghi **assumed**, kèm người cần xác nhận. **Agreement status** có ba giá trị: agreed, pending, not available.
 
-**Dựng khung timeline trước.** Câu về thời hạn cần một timeline của cả project: mỗi method một dòng, có ngày dự kiến, ngày bắt đầu, ngày xong và status. Thời hạn business đã ấn định thì ghi là ràng buộc trong scope.
-
-![Ví dụ timeline giai đoạn Discovery](../assets/project-timeline-example.png)
-
 **AI không đóng vai PO hay user.** AI mô phỏng người dùng thiên về câu trả lời dễ nghe, và với stakeholder còn bịa dữ kiện business và metric nghe hợp lý. AI chuẩn bị câu hỏi và soạn nháp ghi chú; câu trả lời do người thật đưa ra.
 
 **Cách dùng AI 1: Brief thành vấn đề.** Brief thường đến dưới dạng giải pháp ("thêm onboarding bốn bước"). Đánh số từng dòng brief rồi nhờ AI phân loại (mục tiêu, vấn đề, giải pháp, assumption, ràng buộc) và viết lại dòng giải pháp thành câu vấn đề, kèm điều nó ngầm giả định. Trên brief mẫu, AI tách được dòng gộp hai ý (B09) và chỉ ra B02 và B07 nói ngược nhau về giá. Bạn kiểm bản viết lại có đổi nghĩa không, rồi viết scope theo câu vấn đề.
@@ -207,21 +131,7 @@ Tầng gửi business có năm câu: outcome, success metric, baseline, ràng bu
 
 **Hỏi trung tính.** Câu nêu sẵn hypothesis có thể làm AI trả lời theo ý người hỏi (blind synthesis ở Lesson 3 cho thấy điều này). "Liệt kê những điều có thể giải thích hiện tượng này" đáng tin hơn "giải thích vì sao giá là nguyên nhân".
 
-| Access level | Tình huống | Bạn làm gì | Agreement status |
-|---|---|---|---|
-| 1 Full access | Gặp được PO và business | Gửi câu hỏi bằng văn bản, họp nếu được mời, chia sẻ lại scope nháp | **agreed** |
-| 2 Limited access | Tiếp cận gián tiếp (qua lead, PM hoặc account manager) | Gửi câu hỏi và danh sách điều đang tin kèm ngày cần trả lời | **pending** cho đến khi có trả lời |
-| 3 No access | Không tiếp cận được | Dựng scope từ PRD hoặc brief, thông tin công khai; ghi mọi outcome và metric là **assumed** | **not available** |
-
-Không có access là vị thế yếu hơn, nhưng một scope bằng văn bản có nhãn assumption vẫn tốt hơn thiết kế từ một brief mà assumption bị giấu.
-
-### 3.3 Challenge assumptions
-
-| | |
-|---|---|
-| **What** | Assumption là điều đang tin mà chưa có evidence; xếp lên ma trận Importance × Evidence |
-| **Why** | Biết điều gì phải kiểm chứng trước khi tốn công thiết kế |
-| **When** | Sau scope, trước Research questions |
+### 2.3 Challenge assumptions
 
 **Method cần nhắc** (theo framework Assumption Map của Strategyzer và Product Talk):
 
@@ -235,26 +145,20 @@ Không có access là vị thế yếu hơn, nhưng một scope bằng văn bả
 1. **Đưa tài liệu:** brief, PRD, research cũ hay ticket đã ẩn danh, kèm số dòng hoặc đề mục để AI chỉ đúng chỗ.
 2. **AI trả về assumption** theo user, business, solution và problem, thành từng dòng `assumption | vị trí | quote` với quote chép nguyên văn.
 3. **Kiểm tra.** Mở đúng chỗ AI ghi và đối chiếu bằng mắt. Mỗi assumption có một trong ba kết quả: **đạt** (có evidence ủng hộ, không có gì đi ngược), **không đạt** (evidence đi ngược, hoặc AI trích sai nguồn) hay **chưa kiểm chứng** (chưa có nguồn nào ngoài brief). Trên brief mẫu, AI trả 18 dòng và 17 dòng đạt; dòng không đạt là một assumption trích hai dòng brief nhưng quote chỉ có ở một dòng.
-4. **Cross-check.** Nhờ AI đối chiếu assumption với research có sẵn trong library, rồi đánh dấu **validated** hay **cần thêm evidence**; bạn kiểm lại nguồn. Trên bộ mẫu (10 ghi chú research từ hai buổi phỏng vấn), assumption về khung giờ có RET-01 và RET-05 ủng hộ, evidence yếu vì chỉ có hai người; assumption "giá là lý do chính" có RET-10 ủng hộ, RET-08 và RET-09 đi ngược; assumption "nhắc sau 7 ngày" là "chưa có nguồn". Hub còn trống thì mọi dòng là "chưa có nguồn", và đó là kết quả đúng: việc phải làm là phỏng vấn.
+4. **Cross-check.** Nhờ AI đối chiếu assumption với research có sẵn trong library, rồi đánh dấu **validated** hay **cần thêm evidence**; bạn kiểm lại nguồn. Trên bộ mẫu (hai transcript phỏng vấn), assumption về khung giờ có I01 turn 04 và I02 turn 04 ủng hộ, evidence yếu vì chỉ có hai người; assumption "giá là lý do chính" có I02 turn 14 ủng hộ, I02 turn 10 và I01 turn 16 đi ngược; assumption "nhắc sau 7 ngày" là "chưa có nguồn". Hub còn trống thì mọi dòng là "chưa có nguồn", và đó là kết quả đúng: việc phải làm là phỏng vấn.
 
 
 Giới hạn: quote có thật chưa chắc ủng hộ đúng assumption (AI xếp F01 vào hai assumption khác nhau), nên bạn đọc từng ghi chú trước khi tính.
 
 **Khi có nhiều assumption chưa kiểm chứng.** Thời gian thường không đủ kiểm chứng hết. Đưa AI danh sách assumption chưa kiểm chứng và không đạt, kèm scope và quyết định sắp tới; AI đề xuất mức quan trọng, mức evidence và thứ tự. Bạn chốt và sửa ít nhất hai assumption cho cụ thể với project. Kết quả là **ba assumption hàng đầu**, input của bước tiếp theo.
 
-### 3.4 Research questions
-
-| | |
-|---|---|
-| **What** | Câu hỏi nhóm cần trả lời từ user hoặc stakeholder để xác nhận hoặc bác một assumption |
-| **Why** | Giữ phỏng vấn bám vào điều cần học |
-| **When** | Sau khi chọn ba assumption hàng đầu, trước research plan và phỏng vấn |
+### 2.4 Research questions
 
 **Chuỗi.** Ba assumption hàng đầu thành **research question**, rồi mỗi research question tách ra **5 đến 8 interview question**. Ví dụ trong Delivery App:
 
 1. **Assumption** là điều bạn tin: "khách bỏ đơn vì không đổi được khung giờ giao".
 2. **Research question** là điều nhóm cần học để xác nhận hoặc bác giả định đó: "Khách làm gì và nghĩ gì khi cần dời khung giờ giao?".
-3. **Interview question** là câu mồi đặt cho người tham gia, viết ở bước research plan: "Kể cho tôi nghe lần gần nhất bạn muốn đổi giờ giao của một đơn đã đặt."
+3. **Interview question** là câu mồi đặt cho người tham gia, viết ở bước interview plan: "Kể cho tôi nghe lần gần nhất bạn muốn đổi giờ giao của một đơn đã đặt."
 
 Research question không bao giờ được hỏi thẳng người dùng: họ kể chuyện của họ, và câu trả lời nằm trong đó. Interview question không xuất phát từ research question nào là câu thừa.
 
@@ -273,9 +177,89 @@ AI soạn research question bằng prompt trung tính. Bạn cắt câu dẫn d�
 
 ---
 
+## 3. Research plan
+
+Break the brief cho bạn ba research question trở lên. Trước khi hẹn ai, lập một bảng cho cả giai đoạn Discover. **Mỗi research question chọn cách trả lời riêng, và interview không phải mặc định.**
+
+> **Tip:** Research plan cho bạn biết, để hoàn thành một project hay một task thì nên dùng method nào. Có plan rồi thì AI cũng lập kế hoạch tốt hơn, và có thể nhắc bạn bước tiếp theo khi làm research.
+
+### 3.1 Chọn nguồn theo điều cần biết
+
+| Cần biết | Xem trước ở | Không trả lời được |
+|---|---|---|
+| Team đã biết gì chưa | Context library: research cũ, ticket, review | Điều chưa ai ghi lại |
+| Ngành và đối thủ làm gì | Desk research, competitor analysis | User của sản phẩm này |
+| User đang làm gì, ở mức nào | Analytics, log, ticket | Vì sao |
+| Vì sao, trong bối cảnh nào | Interview, observation | Bao nhiêu người |
+| Bao nhiêu người gặp hoặc nghĩ vậy | Survey, khi đã biết cần hỏi gì | Điều chưa biết để hỏi |
+| Giới hạn và ai quyết | Stakeholder | Hành vi của user |
+
+Bảng này là phần tổng hợp của khoá, dựa trên hai trục "nói và làm", "vì sao và bao nhiêu" của [NN/g](https://www.nngroup.com/articles/which-ux-research-methods/).
+
+### 3.2 Bảng research plan
+
+`Research question | Assumption | Decision | Already have | Method | Who or data | Changes the decision if | Effort and date | Status`
+
+`Status` nhận `planned`, `running`, `answered`, `dropped`. Chọn method, cắt dòng và thống nhất plan với stakeholder là việc của bạn.
+
+- Mỗi dòng dẫn về một assumption và một decision.
+- Kết quả nào cũng dẫn tới cùng một quyết định thì bỏ dòng đó.
+- Điều người ta làm là evidence mạnh hơn điều người ta nói ([Strategyzer](https://www.strategyzer.com/library/how-strong-is-your-innovation-evidence)).
+- Làm trước dòng rẻ và rủi ro cao.
+
+**Timeline.** Cột `Effort and date` gom lại thành timeline của cả project: mỗi method một dòng, có ngày dự kiến, ngày bắt đầu, ngày xong và status. Thời hạn business đã ấn định thì ghi là ràng buộc trong scope.
+
+![Ví dụ timeline giai đoạn Discovery](../assets/project-timeline-example.png)
+
+Project chỉ đánh giá trải nghiệm của một sản phẩm đang có thì plan hẹp hơn: không có phần tìm vấn đề từ đầu hay thiết kế giải pháp mới. Trong ví dụ dưới, viết research plan là một phase của plan cả project.
+
+![Ví dụ plan 13 phase của một project chỉ đánh giá trải nghiệm](../assets/project-timeline-evaluate-example.png)
+
+### 3.3 Ba cách dùng AI
+
+Đưa từng research question vào, đừng nhờ "viết research plan". Prompt chung chung thường cho ra bản theo khuôn, và AI hay gợi ý interview cả khi câu hỏi cần dữ liệu hành vi ([NN/g](https://www.nngroup.com/articles/plan-research-ai/), 2024, kinh nghiệm của tác giả). Prompt và kết quả đã lưu nằm ở `research-plan-moves.md` trong course case.
+
+**1. Đã có gì rồi**
+
+```text
+Đọc context library. Với từng research question dưới đây, liệt kê điều đã trả lời được,
+kèm ID nguồn và quote nguyên văn. Phần chưa có nguồn thì ghi "chưa có nguồn".
+Không bổ sung bằng kiến thức chung.
+```
+
+**2. Chọn method cho từng câu hỏi**
+
+```text
+Với research question này, đề xuất hai method khác loại. Với mỗi method: nó trả lời phần nào,
+không trả lời được phần nào, cần ai hoặc dữ liệu gì, và công sức tương đối.
+Ít nhất một method không phải phỏng vấn. Đừng đề xuất chạy cả hai.
+```
+
+**3. Phản biện plan**
+
+```text
+Đây là research plan nháp. Với từng dòng, nêu quyết định nào đổi theo kết quả. Chỉ ra dòng mà
+kết quả nào cũng dẫn tới cùng một quyết định, method không khớp câu hỏi, và thứ tự nên đổi.
+Không tự thêm số liệu hay nguồn.
+```
+
+Bạn mở từng ID AI dẫn, và bỏ con số nào không có nguồn.
+
+### 3.4 Ví dụ Delivery App
+
+| Research question | Already have | Method | Changes the decision if |
+|---|---|---|---|
+| Khách làm gì khi cần dời khung giờ giao? | R01, F02; I01 turn 04; I02 turn 04 | Ticket support và event đổi, huỷ đơn; rồi interview | Phần lớn lần huỷ không liên quan khung giờ |
+| Giá nằm ở đâu trong lý do không đặt đơn thứ hai? | I01 turn 16; I02 turn 10 và 14, đi ngược nhau | Interview khách đã dừng; survey khi đã có danh sách lý do | Giá đứng sau thời gian chờ |
+| Khách đặt lại vào lúc nào sau đơn đầu? | Chưa có nguồn | Analytics về thời điểm đặt đơn thứ hai | Ngày thứ 7 không phải thời điểm khách quay lại |
+
+Dòng thứ ba không cần phỏng vấn ai. Analytics cho biết thời điểm, nhưng chưa cho biết gửi nhắc có tác dụng không; muốn biết phải thử có nhóm đối chứng. Ví dụ không có số analytics vì dữ liệu mẫu không có.
+
+---
+
 ## 4. Understand our users (theory)
 
-Bạn phỏng vấn user thật của project sau buổi này, trước buổi practice; input là research question đã quyết ở 3.4. Chưa phỏng vấn được thì ở practice, bạn phỏng vấn theo cặp trong breakout room và ghi rõ đó là buổi tập. Quy tắc dữ liệu (4.3) áp dụng ngay khi có transcript đầu tiên.
+Bạn phỏng vấn user thật của project sau buổi này, trước buổi practice; input là research question đã quyết ở 2.4. Chưa phỏng vấn được thì ở practice, bạn phỏng vấn theo cặp trong breakout room và ghi rõ đó là buổi tập. Quy tắc dữ liệu (4.3) áp dụng ngay khi có transcript đầu tiên.
 
 ### 4.1 Methods: interview và survey
 
@@ -290,9 +274,9 @@ Bốn thói quen của một buổi phỏng vấn tốt:
 
 Để hỏi sâu: xin một lần cụ thể gần nhất, hỏi chuyện gì xảy ra sau đó, hỏi vì sao điều đó quan trọng, rồi xin họ chỉ cho xem. Tránh câu hành vi giả định, câu đặt sẵn đáp án và câu đóng cho con số mà không có lý do.
 
-### 4.2 Research với AI: plan và script
+### 4.2 Interview với AI: plan và script
 
-AI giúp rõ nhất ở khâu chuẩn bị. Trước khi viết câu hỏi, cần một research plan một trang trả lời bốn câu: người dùng là ai (theo hành vi và bối cảnh), mục tiêu là gì (một câu), chỉ số đo là gì, và trả lời research question nào.
+AI giúp rõ nhất ở khâu chuẩn bị. Dòng nào trong research plan chọn interview thì viết tiếp một interview plan một trang trước khi viết câu hỏi. Plan này trả lời bốn câu: người dùng là ai (theo hành vi và bối cảnh), mục tiêu là gì (một câu), chỉ số đo là gì, và trả lời research question nào.
 
 | Việc | AI làm | Bạn làm |
 |---|---|---|
@@ -302,6 +286,8 @@ AI giúp rõ nhất ở khâu chuẩn bị. Trước khi viết câu hỏi, cầ
 | Facilitation script | Soạn lời mở, câu hỏi, nhánh follow-up, lời kết | Chỉnh giọng, bỏ câu dẫn dắt |
 
 Hai điều bắt buộc. **Chạy thử với một đồng nghiệp hoặc người quen** trước buổi thật, vì AI yếu ở bước thử trước (pretest). **Xin phép người tham gia** ở ba điểm: ghi hình, dùng cho bài tập hoặc nghiên cứu nội bộ, không chia sẻ ra ngoài; người từ chối ghi hình thì ghi chú tay. Chương trình không thay tư vấn pháp lý. Bạn giữ vai moderator; nếu cả buổi chỉ đi theo thứ tự câu hỏi thì script đã thành bảng khảo sát.
+
+**AI viết nháp, bạn validate.** Plan, câu hỏi và script AI soạn đều cần hai câu hỏi trước khi dùng: nó có đúng format chúng ta đã học không, và từng câu có link về một research question hoặc một assumption không. Câu nào không link được thì cắt, hoặc quay lại sửa research question. Bạn chỉ validate được khi nắm method, nên chúng ta học method trước rồi mới nhờ AI.
 
 AI dễ trả lời theo cách bạn hỏi, nên hãy nhờ nó phản biện thay vì hỏi "đúng không?", và chỉ cho nó dùng tài liệu bạn đã đưa, thiếu thì ghi unknown. Bằng chứng riêng về AI ở ba bước assumption, research question và interview question còn mỏng.
 
@@ -360,6 +346,8 @@ Sau phỏng vấn bạn có recording và bản phiên âm. Bản đó chưa nê
 - **Không có theme, không có kết luận.** Gắn chủ đề là bắt đầu tổng hợp, nên để Lesson 3.
 
 
+**Nhập transcript mới vào hub.** Khi một buổi phỏng vấn mới có sẵn, chúng ta gộp nó vào hub theo mã transcript. Nếu mã đã có, chúng ta cập nhật đúng dòng đó; nếu mã chưa có, chúng ta thêm mới. Chạy lại cùng một quy trình cho kết quả như cũ, không có dòng trùng. Cách nghĩ này giống lệnh `MERGE` của Delta Lake (khớp thì cập nhật, không khớp thì thêm), nhưng ở đây chúng ta chỉ mượn ý, không viết lệnh.
+
 ### 5.3 Dạng của bản sạch
 
 Mỗi buổi phỏng vấn một file văn bản. Dòng đầu là ghi chú về buổi phỏng vấn; từ đó mỗi lượt nói nằm trên một dòng, bắt đầu bằng số lượt:
@@ -380,7 +368,7 @@ Bạn nhờ AI coding tool viết một script nhỏ và chạy nó. Script ghé
 
 Đây là phép so khớp chuỗi do chương trình làm, không phải một AI khác đánh giá, vì một AI duyệt giúp có thể bỏ qua chỗ bị đổi theo cùng cách AI đầu tiên đã đổi.
 
-Một script tham chiếu (`learning/tooling/hub_quote_check/check_clean.py`, có mười bảy test) đạt trên bản mẫu I01 (16 lượt). Khi cố ý đổi, bỏ một chữ, đổi người nói, bỏ một lượt, để lại `[?]` hoặc để sót tên, script báo không đạt đúng lượt đó. Chưa thử với một AI coding tool tự viết script từ instruction `[to confirm]`.
+Một script tham chiếu (`docs/research/tooling/hub_quote_check/check_clean.py`, có mười bảy test) đạt trên bản mẫu I01 (16 lượt). Khi cố ý đổi, bỏ một chữ, đổi người nói, bỏ một lượt, để lại `[?]` hoặc để sót tên, script báo không đạt đúng lượt đó. Chưa thử với một AI coding tool tự viết script từ instruction `[to confirm]`.
 
 **Phép kiểm tra này chứng minh:** AI không đổi, thêm hay bớt chữ nào ngoài các chữ đệm bạn đã khai báo, và không còn tên trong danh sách bạn đưa.
 
@@ -392,33 +380,143 @@ Từ bản sạch, Lesson 3 viết evidence note (mỗi note một quan sát, c�
 
 ---
 
-## 6. What goes into the hub
+## 6. Design Principles: the standard AI checks against
 
-Năm thứ bạn đưa vào hub sau buổi này, cũng là input cho chuỗi việc làm ở nhà:
+Đến đây chúng ta đã có tài liệu, scope và transcript. Trước khi AI phân tích ở Lesson 3, chúng ta viết chuẩn để nó đối chiếu.
+
+### 6.1 Two parts
+
+Không có chuẩn, AI đối chiếu công việc với "điều nghe hợp lý nói chung". Có chuẩn viết sẵn, AI đối chiếu với đúng tiêu chí của project. Bạn viết chuẩn một lần, các bước sau dùng lại.
+
+| Phần | Nội dung | Nguồn |
+|---|---|---|
+| UX principles | 3 đến 5 principle riêng của sản phẩm (6.2) | Bạn viết |
+| Business principles | Ràng buộc và ưu tiên mà thiết kế không được vi phạm: mission, brand value, compliance, KPI, guardrail | Từ business hoặc PRD; không tiếp cận được business thì lấy từ PRD và thông tin công khai, ghi **assumed** |
+
+**Tham khảo từ nguyên tắc của các công ty lớn.** Hai bảng dưới là các theme chung mà nhiều công ty công bố. Bạn không chép lại mà dùng chúng để thấy một principle tốt trông thế nào, rồi viết bản của project mình.
+
+| Theme (UX) | Ý nghĩa |
+|---|---|
+| Clear and simple | Người dùng hiểu màn hình cho họ làm gì, không phải đọc thừa |
+| Focused | Mỗi màn hình có một việc chính |
+| Consistent | Cùng một hành động thì trông và hoạt động giống nhau |
+| Inclusive | Nhiều kiểu người dùng khác nhau đều dùng được |
+| Trustworthy | Sản phẩm nói đúng, giữ an toàn dữ liệu, làm đúng điều đã hứa |
+
+| Theme (business) | Ý nghĩa |
+|---|---|
+| Start with the customer | Đi từ vấn đề của khách hàng |
+| Do less, do it well | Cải thiện cái đang có trước khi nghĩ thêm problem hay solution mới |
+| Fast but reversible | Quyết định đảo ngược được cứ làm nhanh, không chờ đủ dữ liệu |
+| Data informs, judgment decides | Dữ liệu cho thông tin, người quyết định |
+| High quality bar | Có mức chất lượng tối thiểu rõ ràng |
+
+Giới hạn: các theme lấy từ trang công bố công khai, chưa kiểm xem công ty còn dùng hôm nay không. Google dùng bộ "Ten things we know to be true" bản cũ. Apple lấy từ bài tổng hợp, và từ iOS 26 Apple dùng Hierarchy, Harmony, Consistency.
+
+### 6.2 Product UX principles
+
+| | |
+|---|---|
+| **What** | Principle riêng là quy tắc của sản phẩm, dùng để chọn khi hai hướng đều hợp lệ |
+| **Why** | AI và bạn cùng đối chiếu một chuẩn thay vì cảm giác |
+| **When** | Viết trước khi AI chạy, ở Step 1 của bài tập về nhà |
+
+Một principle dùng được cần bốn điều (tổng hợp từ hướng dẫn của 18F và một tài liệu practitioner, nên là gợi ý, chưa phải chuẩn):
+
+1. **Đủ cụ thể để đảo ngược một quyết định.** "Đơn giản và dễ dùng" không đảo ngược được quyết định nào; "đổi ý phải dễ hơn cam kết" thì có.
+2. **Có thứ tự ưu tiên khi hai principle xung đột.**
+3. **Có một dòng "điều này không đồng nghĩa với…".** Dòng này chặn AI áp dụng quá tay.
+4. **Ít.** Tối đa 7 cho cả sản phẩm; project của chương trình cần 3 đến 5.
+
+Ví dụ trong Delivery App: *"Đổi ý phải dễ hơn cam kết. Điều này không đồng nghĩa với việc bỏ bước xác nhận thanh toán."* Principle này đảo ngược quyết định "không đổi được khung giờ giao sau khi thanh toán". Mỗi principle nên viết được thành một câu hỏi có hoặc không, ví dụ "Khách đổi được khung giờ giao sau khi thanh toán không?".
+
+Principle riêng cũng là rubric cho AI chấm. Nghiên cứu UXBench cho thấy AI chấm UX trên một màn hình dễ cho nhận xét trơn tru nhưng thiếu căn cứ, nên tiêu chí cần viết quan sát được.
+
+### 6.3 Principles first, then AI
+
+Bạn nắm principles trước để nhận ra khi AI gán sai principle hoặc nhận định chung chung. Hình dung bạn nhờ AI đánh giá cùng một màn hình thanh toán hai lần mà không nạp chuẩn nào: lần một ra mười finding, chín cái là "làm cho rõ ràng hơn"; lần hai ra một bộ khác hẳn. Nạp principles thì mọi finding so với cùng một chuẩn, và bạn chỉ cần hỏi nó vi phạm principle nào.
+
+### 6.4 What AI can do with the principles
+
+| Nhóm | AI làm | Bạn làm |
+|---|---|---|
+| Viết principles | Soạn nháp từ research và scope; chỉ ra hai principle mâu thuẫn nhau; chấm lại theo bốn tiêu chí | Chọn và quyết từng cái |
+| Đối chiếu | Cross-check finding với principle | Kiểm tra lại, vì AI dễ gán sai principle cho finding |
+| Kiểm tra | Chấm output theo rubric viết từ bộ principles | Viết tiêu chí quan sát được, chạy thử vài vòng trước khi tin |
+
+
+### 6.5 Package the principles: rules file and skill
+
+Có hai cách package, dùng cùng nhau:
+
+- **Rules file:** ngắn, nạp ở đầu mỗi bước, chứa điều luôn đúng như principle và ràng buộc business. Giữ dưới khoảng 200 dòng và viết đủ cụ thể để kiểm chứng được.
+- **Skill:** một thư mục gói một quy trình lặp lại, ví dụ "đối chiếu một flow với principles". Tên và mô tả luôn có sẵn, nội dung đầy đủ chỉ nạp khi cần.
+
+Rules file là ngữ cảnh cho AI, không phải ràng buộc cứng, nên bạn vẫn kiểm output.
+
+**Trách nhiệm khi dùng AI.** AI giúp bạn làm được nhiều việc hơn, nhưng sản phẩm đến tay người dùng vẫn là trách nhiệm của team. Ví dụ, AI tóm tắt sai một buổi phỏng vấn và team thiết kế theo bản tóm tắt đó, thì team vẫn là bên chịu trách nhiệm. Ý này lấy cảm hứng từ [bài của Dan Saffer trên UX Planet](https://uxplanet.org/10-principles-for-using-ai-in-design-650489ebadd8).
+
+---
+
+## 7. What goes into the hub
+
+Sáu thứ bạn đưa vào hub sau buổi này, cũng là input cho chuỗi việc làm ở nhà:
 
 | Thứ | Nội dung |
 |---|---|
-| Principles | Bộ principles design và business, viết trước khi AI chạy |
-| Scope | Business question, outcome, metric và trạng thái confirmed hoặc assumed |
+| Scope | Câu hỏi cần trả lời, outcome, metric và trạng thái confirmed hoặc assumed |
 | Assumption map | Ba assumption hàng đầu và mức evidence của chúng |
 | Research questions | Câu hỏi điều tra được, mỗi câu gắn với một assumption và một quyết định |
+| Research plan | Mỗi research question một dòng: method, quyết định và kết quả nào làm đổi quyết định |
 | Transcript sạch | Mỗi buổi phỏng vấn một file đã ẩn danh, có mã (`I01`), số lượt và nhãn người nói, kèm kết quả kiểm bản sạch không còn lượt không đạt |
+| Principles | Bộ principles design và business, viết trước khi AI phân tích |
 
 Mỗi thứ có nguồn hoặc nhãn "chưa có nguồn", để người sau không coi assumption là sự thật. ID theo cùng quy ước mã, để mỗi insight tìm lại được transcript và lượt nói nó dựa vào. Hub mặc định riêng tư; đưa lên GitHub là tuỳ chọn.
 
 ---
 
-## 7. Worked example: Delivery App
+## 8. Worked example: Delivery App
 
 Project mẫu (hư cấu): Delivery App, nhiều khách mới không đặt lại sau đơn đầu tiên, team nghi ngờ giá là lý do, chưa có research nào.
 
 - **Brief:** "Cải thiện onboarding."
-- **Business question:** "Vì sao khách mới không đặt lại sau đơn đầu tiên, và điều gì giữ họ lại?"
-- **Principles:** UX principle riêng: "đổi ý phải dễ hơn cam kết, và điều này không đồng nghĩa với việc bỏ bước xác nhận thanh toán". Business principle: không tăng tỷ lệ huỷ đơn sau đơn đầu tiên (assumed).
+- **Câu hỏi cần trả lời:** "Vì sao khách mới không đặt lại sau đơn đầu tiên, và điều gì giữ họ lại?"
 - **Điều đang tin** (AI soạn nháp, bạn đối chiếu): giá là lý do chính; khách không hiểu cách đổi khung giờ giao; bước thanh toán làm khách ngại cam kết. Mục thứ hai và thứ ba chưa có nguồn trong project mẫu, nên đánh dấu "chưa có nguồn".
 - **Metric:** tỷ lệ đặt đơn thứ hai trong 30 ngày; baseline chưa biết, ghi assumed, người xác nhận là business.
 - **Research question** (từ assumption "khách không hiểu cách đổi khung giờ giao"): "Khách đang làm gì khi cần dời khung giờ giao của đơn đã đặt, và điều gì khiến họ bỏ dở?"
+- **Research plan:** ba dòng ở mục 3.4.
 - **Transcript sạch:** hai buổi phỏng vấn mẫu, `I01` và `I02`, đã ẩn danh (P1, P2), mỗi lượt có số. Một lượt trong bản sạch của I01: `06 P1: I wanted to cancel because my plans changed. I went through the whole order screen and could not find it. Eventually I messaged support.` Bản `transcript-before-clean/I01-before-clean.txt` còn chữ đệm và thời gian; script kiểm xác nhận 16 lượt của bản sạch khớp bản đó.
+- **Principles:** UX principle riêng: "đổi ý phải dễ hơn cam kết, và điều này không đồng nghĩa với việc bỏ bước xác nhận thanh toán". Business principle: không tăng tỷ lệ huỷ đơn sau đơn đầu tiên (assumed).
+
+---
+
+## Appendix. Break the brief: định nghĩa và mức access
+
+**Mức access.**
+
+| Access level | Tình huống | Bạn làm gì | Agreement status |
+|---|---|---|---|
+| 1 Full access | Gặp được PO và business | Gửi câu hỏi bằng văn bản, họp nếu được mời, chia sẻ lại scope nháp | **agreed** |
+| 2 Limited access | Tiếp cận gián tiếp (qua lead, PM hoặc account manager) | Gửi câu hỏi và danh sách điều đang tin kèm ngày cần trả lời | **pending** cho đến khi có trả lời |
+| 3 No access | Không tiếp cận được | Dựng scope từ PRD hoặc brief, thông tin công khai; ghi mọi outcome và metric là **assumed** | **not available** |
+
+Không có access là vị thế yếu hơn, nhưng một scope bằng văn bản có nhãn assumption vẫn tốt hơn thiết kế từ một brief mà assumption bị giấu.
+
+**Challenge assumptions.**
+
+| | |
+|---|---|
+| **What** | Assumption là điều đang tin mà chưa có evidence; xếp lên ma trận Importance × Evidence |
+| **Why** | Biết điều gì phải kiểm chứng trước khi tốn công thiết kế |
+| **When** | Sau scope, trước Research questions |
+
+**Research questions.**
+
+| | |
+|---|---|
+| **What** | Câu hỏi nhóm cần trả lời từ user hoặc stakeholder để xác nhận hoặc bác một assumption |
+| **Why** | Giữ phỏng vấn bám vào điều cần học |
+| **When** | Sau khi chọn ba assumption hàng đầu, trước research plan và phỏng vấn |
 
 ---
 
@@ -450,8 +548,9 @@ Năm điều cần nắm:
 
 ## Giới hạn của bài học
 
+- Bảng chọn nguồn ở 3.1 là tổng hợp của khoá, chưa thử với lớp. Nguồn về AI khi lập plan (NN/g) và về độ mạnh của evidence (Strategyzer) là bài thực hành, không kèm số liệu.
 - Danh sách việc AI làm được ở Discover (Appendix) là ước tính từ catalogue task, chưa phải số đo trên designer Việt Nam. Bằng chứng riêng về AI ở ba bước assumption, research question và interview question còn mỏng.
-- Hướng dẫn viết principle (2.2) tổng hợp từ 18F và một tài liệu practitioner, không phải nghiên cứu thực nghiệm. UXBench mới được đọc qua kết quả tìm kiếm.
+- Hướng dẫn viết principle (6.2) tổng hợp từ 18F và một tài liệu practitioner, không phải nghiên cứu thực nghiệm. UXBench mới được đọc qua kết quả tìm kiếm.
 - Ba mức access và agreement status do chương trình thiết kế, chưa thử với lớp thật. Thứ tự ẩn danh trước, AI làm sạch sau là quy tắc thực hành của khoá; chưa có số đo về mức AI đổi lời người nói khi làm sạch.
 - Phép kiểm bản sạch (5.4) chỉ chứng minh AI không đổi chữ ngoài các chữ đệm đã khai báo. Script tham chiếu mới chạy trên một bản mẫu.
 - Delivery App là case hư cấu do chương trình soạn, không đại diện cho dữ liệu thật hay phỏng vấn bằng tiếng Việt.

@@ -12,9 +12,11 @@ Mỗi lesson là một thư mục `<NN>-<slug>`, NN là số lesson (00 là ph�
   slides/       chỉ chứa deck đã build
   assets/       ảnh chỉ dùng cho lesson này
   demo/         video làm mẫu, mỗi video một folder (file quay gốc và video xuất ra không commit)
-  _archive/     bản nháp đã thay thế
+
+../docs/        plan và spec
+../.claude/skills/publish-hub/check-layout.sh  kiểm tra chỗ đặt file
 ```
 
-Trang nào hiện trên site do `site/src/content.config.ts` quyết định: lesson, practice và reference, không có outline. Practice viết cho học viên (xem `_system/learning templates/_template-practice.md`); ghi chú coaching cho giảng viên nằm ở `learning/`.
+Trang nào hiện trên site do `site/src/content.config.ts` quyết định: lesson, practice và reference, không có outline. Practice viết cho học viên (xem `_system/learning templates/_template-practice.md`); ghi chú coaching cho giảng viên nằm ở `docs/research/`.
 
 Hiện có: `01-design-process-with-ai`, `02-discover-the-problem`, `03-research-you-can-trust`, `04-explore-ideas`. Các lesson còn lại và `07-wrap-up` được tạo khi bắt đầu viết.

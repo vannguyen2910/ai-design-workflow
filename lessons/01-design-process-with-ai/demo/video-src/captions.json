@@ -1,0 +1,66 @@
+[
+ {
+  "part": "1",
+  "partTitle": "Set up the project folder"
+ },
+ {
+  "id": "s01",
+  "text": "Download the project brief and context"
+ },
+ {
+  "id": "s02",
+  "text": "Create a new folder for your project"
+ },
+ {
+  "id": "s03",
+  "text": "Open that folder in your AI tool"
+ },
+ {
+  "id": "s04",
+  "text": "Attach the brief and context, then ask for a folder structure"
+ },
+ {
+  "id": "s05",
+  "text": "Read the proposal carefully before you accept it"
+ },
+ {
+  "id": "s06",
+  "text": "AI builds the folders. Open them and check"
+ },
+ {
+  "id": "s07",
+  "text": "Ask AI to write the README, then read it yourself"
+ },
+ {
+  "id": "s08",
+  "text": "Ask AI to draft the product notes and data rules"
+ },
+ {
+  "id": "s09",
+  "text": "Add a rules file that AI reads before it works"
+ },
+ {
+  "part": "2",
+  "partTitle": "Push to GitHub"
+ },
+ {
+  "id": "s10",
+  "text": "Create a new GitHub repository with Add README off"
+ },
+ {
+  "id": "s11",
+  "text": "Paste the repo link, ask AI to push, then check GitHub"
+ },
+ {
+  "part": "3",
+  "partTitle": "Turn on your live page"
+ },
+ {
+  "id": "s12",
+  "text": "Settings → Pages: choose branch main and folder / (root)"
+ },
+ {
+  "id": "s13",
+  "text": "Wait for the deploy, then open your live page"
+ }
+]

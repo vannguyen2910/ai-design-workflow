@@ -1,6 +1,6 @@
 # Landing page: nội dung (bản nháp tiếng Việt)
 
-> **Trạng thái:** bản nháp để Winnie và Daphne duyệt. Chưa có thiết kế. Viết theo `learning/plan.md` (bản 2026-10-26: 12 buổi xen kẽ theory và practice, không còn Check point hay handoff) và quy tắc giọng trong `learning/voice-sample-vi.md`.
+> **Trạng thái:** bản nháp để Winnie và Daphne duyệt. Chưa có thiết kế. Viết theo `docs/research/plan.md` (bản 2026-10-26: 12 buổi xen kẽ theory và practice, không còn Check point hay handoff) và quy tắc giọng trong `docs/research/voice-sample-vi.md`.
 >
 > **Cập nhật 2026-11-09:** đây là file nháp duy nhất, đã gom các bản nháp trước vào đây (lịch sử thay đổi sẽ nằm ở git khi commit). Đã điền theo quyết định của Daphne: khai giảng thứ 5 10/12/2026; thứ 5 theory, chủ nhật practice; hai buổi theory 24/12 và 31/12 dời sang 23/12 và 30/12; 100% buổi có ghi hình; thanh toán 2 đợt mỗi đợt 3 triệu (đợt 1 là cọc, đóng trong 48 giờ kể từ lúc đăng ký; đợt 2 trước 06/12); Batch 1 tối đa 5 bạn, không có hạn đăng ký, đủ 5 bạn đã cọc thì dừng nhận và ghi danh bạn tiếp theo vào Batch 2; đến ngày khai giảng chưa đủ thì vẫn chạy, chưa đặt số bạn tối thiểu; chỗ chỉ được giữ khi đã nhận cọc; Batch 1 chọn phương án A và cọc cũng không hoàn; giá 6 triệu là khuyến mãi giai đoạn thử nghiệm.
 >
@@ -93,7 +93,7 @@
 
 **Tiêu đề:** AI đã có mặt ở khắp nơi trong công việc thiết kế.
 
-Số liệu đã được đọc ở nguồn gốc (xem `learning/research.md` Part 5, mục 3, dấu ✅):
+Số liệu đã được đọc ở nguồn gốc (xem `docs/research/research.md` Part 5, mục 3, dấu ✅):
 
 - **91%** designer dùng AI cho công việc design ít nhất mỗi tuần, tăng từ **54%** một năm trước.
 - **Một nửa** số designer được khảo sát đã đưa code do AI tạo ra lên production.

@@ -11,10 +11,11 @@ test('youtubeEmbed', () => {
 	assert.equal(youtubeEmbed(''), null);
 });
 
-test('parseMentees keeps only http(s) links and gives each mentee its own slug', () => {
-	assert.deepEqual(parseMentees('- [Nguyễn Đức](https://a.github.io/x/)\n- [Bad](javascript:alert(1))\ntext\n* [Nguyen Duc](http://b.dev)'), [
+test('parseMentees keeps only http(s) links, lists bare names without a link, and gives each mentee its own slug', () => {
+	assert.deepEqual(parseMentees('- [Nguyễn Đức](https://a.github.io/x/)\n- [Bad](javascript:alert(1))\ntext\n* [Nguyen Duc](http://b.dev)\n- Quang LE '), [
 		{ name: 'Nguyễn Đức', url: 'https://a.github.io/x/', slug: 'nguyen-duc' },
 		{ name: 'Nguyen Duc', url: 'http://b.dev', slug: 'nguyen-duc-2' },
+		{ name: 'Quang LE', url: null, slug: 'quang-le' },
 	]);
 });
 
@@ -45,29 +46,30 @@ test('parseWeekTasks: no practice text, CRLF line endings', () => {
 test('weekGroups: theory, homework, in class; empty groups are left out', () => {
 	const tasks = [{ title: 'A', kind: 'homework' }, { title: 'B', kind: 'inclass' }, { title: 'C', kind: null }];
 	assert.deepEqual(weekGroups('design-process-with-ai', tasks), [
-		{ kind: 'theory', title: 'Lý thuyết', when: 'Thứ 5 và Chủ nhật', tasks: ['Học lý thuyết'] },
-		{ kind: 'homework', title: 'Practice ở nhà (Homework)', when: 'Trước Chủ nhật', tasks: ['A'] },
-		{ kind: 'inclass', title: 'Practice trên lớp (In class)', when: 'Chủ nhật', tasks: ['B'] },
+		{ kind: 'theory', title: 'Buổi 1', when: '', tasks: ['Học lý thuyết'] },
+		{ kind: 'homework', title: 'Homework', when: 'Deadline: 20:00 Thứ 7 hằng tuần', tasks: ['A'] },
+		{ kind: 'inclass', title: 'Buổi 2', when: '', tasks: ['Học lý thuyết', 'B'] },
 		{ kind: 'other', title: 'Practice', when: '', tasks: ['C'] },
 	]);
 	assert.deepEqual(weekGroups('discover-the-problem', []), [
-		{ kind: 'theory', title: 'Lý thuyết', when: 'Thứ 5', tasks: ['Học lý thuyết'] },
+		{ kind: 'theory', title: 'Buổi 1', when: '', tasks: ['Học lý thuyết'] },
 	]);
 });
 
 test('lessonPages: slides sit next to theory; pages without a source are hidden', () => {
 	assert.deepEqual(
-		lessonPages({ lesson: { slides: 'https://s.dev' }, practice: {}, reference: true }).map(([page]) => page),
-		['overview', 'lesson', 'slides', 'practice', 'reference'],
+		lessonPages({ lesson: { slides: 'https://s.dev' }, practice: {}, reference: true, videos: [{}] }).map(([page]) => page),
+		['overview', 'lesson', 'slides', 'video', 'practice', 'reference'],
 	);
-	assert.deepEqual(lessonPages({ lesson: {}, practice: null, reference: false }).map(([page]) => page), ['overview', 'lesson']);
+	assert.deepEqual(lessonPages({ lesson: {}, practice: null, reference: false, videos: [] }).map(([page]) => page), ['overview', 'lesson']);
 });
 
 test('playback routes: overview, video, slides and notes of one class', () => {
 	assert.deepEqual('classes/batch-1/playback/a-b'.match(PLAYBACK_ROUTE).slice(1), ['batch-1', 'a-b', undefined]);
 	assert.deepEqual('classes/batch-1/playback/a-b/notes'.match(PLAYBACK_ROUTE).slice(1), ['batch-1', 'a-b', 'notes']);
+	assert.deepEqual('classes/batch-1/playback/a-b/qa'.match(PLAYBACK_ROUTE).slice(1), ['batch-1', 'a-b', 'qa']);
 	assert.equal('classes/batch-1/mentees/x'.match(PLAYBACK_ROUTE), null);
-	assert.deepEqual(PLAYBACK_PAGES.map(([, label]) => label), ['Tổng quan', 'Video', 'Slides', 'Ghi chú sau buổi học']);
+	assert.deepEqual(PLAYBACK_PAGES.map(([, label]) => label), ['Tổng quan', 'Video', 'Slides', 'Ghi chú sau buổi học', 'Q&A']);
 });
 
 test('lesson 0 is the program intro, with theory and slides only', () => {

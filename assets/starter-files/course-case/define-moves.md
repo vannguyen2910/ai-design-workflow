@@ -2,13 +2,13 @@
 
 Dùng trong Lesson 3, các mục Persona, Journey map và Opportunity. Sáu prompt chạy trên dữ liệu mẫu:
 
-- `insights-plain.txt`: chín insight có ID (IN-01 đến IN-09), dạng `ID | text`, mỗi insight ghi các evidence note làm căn cứ.
+- `insights-plain.txt`: chín insight có ID (IN-01 đến IN-09), dạng `ID | text`, mỗi insight ghi các lượt transcript làm căn cứ (dạng `I-02`).
 - `persona-draft-plain.txt`: sáu dòng persona nháp (L1 đến L6), dạng `ID | text`. Dòng L2 bịa, dòng L4 đi ngược dữ liệu.
 - `journey-map-draft.md`: một journey map nháp do AI dựng từ persona và insight (Cách dùng AI 3).
 - `opportunities-draft-plain.txt`: năm dòng opportunity nháp của team, ba trong số đó đã là giải pháp.
-- `evidence-notes-plain.txt`: 10 evidence note (RET-01 đến RET-10) gộp thành mỗi note một dòng, dùng ở Move 4.
+- `quotes-plain.txt`: 10 quote (I-02 đến I-15) từ hai transcript, mỗi quote một dòng, dùng ở Move 4.
 
-**Chạy lại ngày 2026-11-20** trên dữ liệu mới (10 evidence note, thay cho 24 ghi chú một dòng). Mỗi cách dùng chạy một lần, trong một phiên riêng do một subagent của AI coding tool thực hiện (không phải công cụ AI của bạn), chỉ với các file của cách dùng đó; mô hình cụ thể không được kiểm tra. Kết quả dưới đây rút gọn, giữ nguyên ý.
+**Chạy lại ngày 2026-11-20** trên dữ liệu mới (10 quote từ transcript, thay cho 24 ghi chú một dòng). Mỗi cách dùng chạy một lần, trong một phiên riêng do một subagent của AI coding tool thực hiện (không phải công cụ AI của bạn), chỉ với các file của cách dùng đó; mô hình cụ thể không được kiểm tra. Kết quả dưới đây rút gọn, giữ nguyên ý.
 
 ## Persona
 
@@ -92,13 +92,13 @@ Dùng trong Lesson 3, các mục Persona, Journey map và Opportunity. Sáu prom
 
 **Prompt**
 
-> File thứ nhất là một journey map nháp. File thứ hai là 10 evidence note từ khách (dạng `note ID | tiêu đề. quote`). Soát hàng Cảm xúc của journey map: với mỗi ô cảm xúc có nội dung (không phải 'assumption'), tìm trong các evidence note một đến hai note cho thấy cảm xúc đó, và nếu có note đi ngược thì nêu luôn. Trả về mỗi note một dòng theo dạng `giai đoạn | note ID | quote nguyên văn | ủng hộ hoặc đi ngược`. Quote chép NGUYÊN VĂN từ note. Nếu không có note nào, ghi `chưa có nguồn` cho giai đoạn đó.
+> File thứ nhất là một journey map nháp. File thứ hai là 10 quote từ khách (dạng `mã lượt | tiêu đề. quote`). Soát hàng Cảm xúc của journey map: với mỗi ô cảm xúc có nội dung (không phải 'assumption'), tìm trong các quote một đến hai quote cho thấy cảm xúc đó, và nếu có note đi ngược thì nêu luôn. Trả về mỗi note một dòng theo dạng `giai đoạn | note ID | quote nguyên văn | ủng hộ hoặc đi ngược`. Quote chép NGUYÊN VĂN từ note. Nếu không có note nào, ghi `chưa có nguồn` cho giai đoạn đó.
 
 **Kết quả đã lưu:** bốn dòng cho ba giai đoạn có cảm xúc.
 
-- "Chọn món, Tốt": RET-04 ủng hộ.
-- "Chờ giao, Tệ": RET-03 và RET-08 ủng hộ.
-- "Nhận hàng, Tệ": RET-01 ủng hộ ("I felt silly"), AI ghi chú đó là cảm xúc ngượng hơn là tệ nặng.
+- "Chọn món, Tốt": I-06 ủng hộ.
+- "Chờ giao, Tệ": I-05 và I-13 ủng hộ.
+- "Nhận hàng, Tệ": I-02 ủng hộ ("I felt silly"), AI ghi chú đó là cảm xúc ngượng hơn là tệ nặng.
 - Không có note nào đi ngược. AI ghi thêm: giai đoạn 1 và 5 chỉ có một note, giai đoạn 1 chỉ từ một người.
 
 **Kiểm quote bằng chương trình** (script ở Practice 3, phần Synthesis): chưa chạy trên kết quả này.

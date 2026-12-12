@@ -80,7 +80,11 @@ lesson: design-process-with-ai
 
 - [Create custom subagents](https://code.claude.com/docs/en/sub-agents)
 
+## Học thêm về AI
+
+- [Kênh TikTok @code.web.khng.kh](https://www.tiktok.com/@code.web.khng.kh?lang=vi-VN): các video về kiến thức cơ bản về AI, do giảng viên giới thiệu để xem thêm.
+
 ## Examples
 
-- [Outcome Examples](../../../learning/examples/outcome-examples/README.md)
+- [Outcome Examples](../../../docs/research/examples/outcome-examples/README.md)
 - [Method Cards: tổng quan](../../../assets/method-cards/README.md)

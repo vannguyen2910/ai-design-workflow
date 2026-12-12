@@ -158,4 +158,4 @@ Những điểm dưới đây chưa kiểm chứng được, nên bạn đừng 
 - [Claude Code: Discover plugins](https://code.claude.com/docs/en/discover-plugins)
 - [Nghị định 356/2025/NĐ-CP trên Công báo](https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-356-2025-nd-cp-468371.htm)
 
-Bản đầy đủ hơn, kèm nhãn độ tin cậy cho từng nguồn, nằm trong `learning/reference/desk-research-data-safety.md`.
+Bản đầy đủ hơn, kèm nhãn độ tin cậy cho từng nguồn, nằm trong `docs/research/reference/desk-research-data-safety.md`.

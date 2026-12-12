@@ -2,11 +2,11 @@
 title: "Explore Ideas and Pick a Direction"
 lesson_file: "explore-ideas-lesson.md"
 level: ""
-slide_count: 39
-duration: "100 min"
+slide_count: 55
+duration: "2 buổi: Thứ 4 và Chủ nhật"
 status: draft
 built_deck: "https://claude.ai/artifact/4w6AdUVyfeuq8A3RJeMV18"
-last_synced: 2026-11-27
+last_synced: 2026-12-12
 ---
 
 ## Session metadata
@@ -14,12 +14,12 @@ last_synced: 2026-11-27
 | Field | Value |
 |---|---|
 | Program | AI Design Workflow |
-| Track / session | Buổi 4 của series, 100 phút, online, 7 đến 8 người (designer, PO, PM); sau đó là buổi practice |
+| Track / session | Buổi 4 của series, hai buổi online: Thứ 4 30/12/2026 (lý thuyết) và Chủ nhật 03/01/2027 (lý thuyết); 7 đến 8 người (designer, PO, PM) |
 | Stage | Develop |
 | Prior session | Buổi 3: Turn Research into Insights You Can Trust |
-| Next session | Buổi practice, rồi buổi 5: AI Prototyping |
+| Next session | Buổi 5: AI Prototyping |
 | Running example | project Delivery App hư cấu: IN-01 và IN-02 cùng dẫn về bước chọn và đổi khung giờ giao; opportunity "khách mới gặp khó khi muốn đổi hoặc huỷ đơn vì không thấy cut-off" |
-| Chia giờ `[to confirm]` | ice breaker 6, mở lại map 8, solution 6, activity 10, AI sinh solution 10, concept sketching 17, user flow 12, process map 10, package 8, hỏi đáp và close 13 (tổng 100; đã quyết định giữ 100 phút, gồm 11 phút cho năm slide thêm ngày 2026-11-23) |
+| Chia giờ `[to confirm]` | Thứ 4: ice breaker 6, mở lại map 8, solution 6, activity 10, AI sinh solution 10, user flow 12, process map 10, concept sketching 17, hỏi đáp và close 10, cộng ba recap cuối mục 2 phút mỗi slide (tổng khoảng 95). Chủ nhật: review homework 1 20, moodboard 30, key screens 28, recap 2, Q&A và giao homework 2 10 (ước tính, chưa dạy thử; key screens bớt 2 phút để nhường recap) |
 
 ---
 
@@ -41,12 +41,12 @@ last_synced: 2026-11-27
 - Title: Nội dung\n*buổi học*
 - On-slide:
   - 01 · Từ opportunity đến solution
-  - 02 · Concept sketching
-  - 03 · User flow và process map
-  - 04 · Package thành skill và agent
+  - 02 · User flow và process map
+  - 03 · Concept sketching
+  - 04 · Visual concept ideation (Chủ nhật)
 - Ví dụ: Không cần. Slide định hướng.
 - Câu hỏi hay gặp: None.
-- 🎨 Visual hint: TYPOGRAPHIC. Bốn dòng đánh số lớn.
+- 🎨 Visual hint: TYPOGRAPHIC. Bốn dòng đánh số lớn, dòng 04 ghi rõ buổi Chủ nhật.
 
 ---
 
@@ -113,7 +113,7 @@ last_synced: 2026-11-27
 ---
 
 ### STATEMENT · Friction point
-- Kicker: Nối với flow
+- Kicker: Link to the flow
 - Title: Mỗi friction point là một\n*opportunity tiềm năng*
 - On-slide: Mỗi opportunity nên gắn với một bước thật trong flow
 - Ví dụ: có (Delivery App: hai friction point về khung giờ giao và huỷ đơn cùng nằm ở bước chọn khung giờ, nên thuộc cùng một nhánh)
@@ -181,28 +181,29 @@ last_synced: 2026-11-27
 
 ---
 
-### PROCESS · How to add solutions
-- Kicker: Cách làm
-- Title: Cách thêm solution
+### DIAGRAM · Add a solution
+- Kicker: How to
+- Title: Add a *solution*
 - On-slide:
-  - Chọn nhánh có ít solution nhất, hoặc nhánh bạn thấy vướng nhất
-  - Viết solution của bạn trước, chưa hỏi AI
-  - Hỏi AI về giả định chung, rồi đọc ba ý đi ngược giả định đó
-  - Đọc lại cả cây: nhánh nào dày, nhánh nào còn trống
+  - 01 Pick the emptiest branch. Fewest solutions, or where you feel stuck
+  - 02 Write your own solutions first. At least three, no AI yet
+  - 03 Paste the prompt. Give your map, fill the [brackets]
+  - 04 Reread the whole tree. Which branch is thick, which is empty
+  - Prompt: Here is my map [paste the markdown, one ID per line] and my solutions for [opportunity ID] [paste].
+  - What assumption do my solutions share? Then give me 3 solutions that go against that assumption.
+  - Each solution must name the opportunity ID it answers. If it does not fit any ID, mark it hypothesis.
+  - No map file? Paste only the branch you chose, with its IDs.
 - Ví dụ: có (bản nháp, Delivery App: AI chỉ ra các solution đều giả định khách sẽ nhìn thấy màn đổi khung giờ; ý đi ngược giả định là nhắc cut-off qua tin nhắn)
 - Câu hỏi hay gặp:
   - Không nghĩ ra đủ ba solution thì sao? Viết được bao nhiêu thì viết, ghi lại điều bạn chưa biết, và vẫn chưa hỏi AI sớm hơn.
   - Solution của AI hay hơn của mình thì sao? Vẫn giữ, ghi là từ AI, và kiểm tra nó dẫn về opportunity nào.
 - Speaker notes:
-
-  > Nhánh nào dày nhất? Nhánh nào còn trống? Nhánh trống không phải lỗi, nhưng bạn cần biết nó đang trống.
-
-  - Solution nào không dẫn về opportunity thì ghi là hypothesis
+  - Prompt chỉ dùng ở bước ba, sau khi bạn đã viết solution của mình
+  - Bạn kiểm: ba ý có thật sự đi ngược giả định không; ý nào không có ID thì ghi hypothesis
   - Một nhánh gây bất ngờ nhất được nêu lên trước cả lớp
-  - Khoảng 1 phút cho slide này
 
   > Ai có một nhánh còn trống, bạn gõ vào chat nhé.
-- 🎨 Visual hint: SCHEMATIC. Process bốn bước ngang.
+- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
 
 ---
 
@@ -361,17 +362,247 @@ last_synced: 2026-11-27
 
 ---
 
-### SECTION DIVIDER · Concept sketching
+### RECAP · Solutions
+- Kicker: Recap · Solutions
+- Title: Solutions,\n*in three lines*
+- On-slide:
+  - Your own solutions go in before any prompt
+  - Ask what they share, then go against it
+  - No opportunity ID means hypothesis
+  - Your turn · type it in chat: Which part of your branch is still unclear?
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - - Chúng ta dừng ở đây một chút trước khi sang phần user flow và process map.
+  - 1. Bạn trước, AI sau. Solution của chúng ta đi vào trước mọi prompt, để ý đầu tiên là của chúng ta.
+  - 2. Đi ngược giả định. Hỏi AI các solution chung giả định nào, rồi xin ý đi ngược lại, thay vì xin thêm ý cùng loại.
+  - 3. Mỗi solution có một ID. Không dẫn được về opportunity nào thì ghi hypothesis.
+  - - Bạn nào còn thắc mắc về phần solution thì hỏi bây giờ. Câu nào còn lại, chúng ta để đến Q&A cuối buổi.
+  - Câu hỏi cho lớp: Which part of your branch is still unclear?
+
+  > Phần nào ở nhánh của bạn còn chưa rõ?
+- 🎨 Visual hint: RECAP. Ba hàng viền đậm nền trắng, mỗi hàng một icon line-art và một câu; khung tím nhạt "Your turn · type it in chat" ở cuối; một click mỗi hàng.
+
+---
+
+### SECTION DIVIDER · User flow and process map
 - Num: 02
+- Kicker: Chuyển phần
+- Title: User flow và\n*process map*
+- Sub: Một người dùng, rồi cả hệ thống phía sau.
+- Ví dụ: Không cần. Slide chuyển phần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Solution đã chọn thì cần một flow để biết nó đi qua những bước nào, và concept sketch sẽ vẽ từ flow đó
+  - Mình bắt đầu với user flow, rồi zoom out sang process map
+
+  > Từ solution, chúng ta sang flow.
+- 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.
+
+---
+
+### NUMBERED · What is a user flow
+- Kicker: Định nghĩa
+- Title: User flow\n*là gì?*
+- On-slide:
+  - What: đường đi của một người dùng qua các bước để hoàn thành một task
+  - Gồm: quyết định, nhánh lỗi và điểm kết
+  - Why: thấy flow bị đứt ở đâu trước khi dựng màn hình
+  - Nếu thiếu: nhánh lỗi và nhánh phụ chỉ lộ ra khi đã dựng xong
+  - When: sau khi chọn concept, trước prototype
+  - Không cần khi: thay đổi chỉ nằm trong một màn hình
+- Ví dụ: có (Delivery App: task "đổi khung giờ giao của đơn đã đặt", từ lúc mở app đến lúc nhận xác nhận)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+
+  > User flow cho thấy một người đi qua những bước nào để làm xong một việc, và họ bị vấp ở đâu.
+
+  - Phạm vi là một người dùng, một task, từ điểm vào đến điểm kết
+  - Không cần user flow khi thay đổi chỉ nằm trong một màn hình
+  - AI giúp được ở đâu: biến ghi chú walkthrough thành bảng, tìm friction và đề xuất cấu trúc khác; AI không vẽ diagram trước khi bảng được kiểm tra
+  - Khoảng 2 phút cho slide này
+- 🎨 Visual hint: TYPOGRAPHIC. Numbered, sáu hàng ngắn với nhãn What, Gồm, Why, Nếu thiếu, When, Không cần khi; icon flow nhỏ góc phải.
+
+---
+
+### COMPARE · Task flow and user flow
+- Kicker: So sánh
+- Title: Task flow, user flow
+- On-slide:
+  - Task flow: một đường duy nhất, không có nhánh lỗi, dùng để thống nhất phạm vi
+  - User flow: đủ nhánh, lỗi và điểm kết, dùng trước khi làm prototype
+  - Vẽ task flow trước, rồi mở rộng thành user flow
+- Ví dụ: có (bản nháp, Delivery App: task flow có bốn bước; user flow thêm nhánh "đã qua cut-off" và "lỗi thanh toán")
+- Câu hỏi hay gặp:
+  - Khi nào dừng ở task flow? Khi bạn chỉ cần thống nhất phạm vi với stakeholder.
+- Speaker notes:
+
+  > Hai khái niệm này hay bị dùng lẫn. Task flow trả lời "các bước theo thứ tự là gì". User flow trả lời thêm "chuyện gì xảy ra khi có lỗi".
+
+  - Đừng bỏ qua task flow, vì nó làm user flow dễ đọc hơn
+  - Khoảng 2 phút cho slide này
+- 🎨 Visual hint: SCHEMATIC. Hai mini diagram cạnh nhau.
+
+---
+
+### COMPARE · AI draws or table first
+- Kicker: So sánh
+- Title: Vẽ trước hay bảng trước?
+- On-slide:
+  - AI vẽ ngay từ mô tả một dòng: flow gọn nhưng không có nguồn
+  - Bảng trước: bạn kiểm tra bảng với sản phẩm thật rồi mới vẽ
+  - Bảng là nguồn chuẩn, diagram chỉ là cách nhìn bảng
+- Ví dụ: có (bản nháp, Delivery App: AI vẽ flow đổi khung giờ giao có sáu bước, còn sản phẩm thật có bảy vì có thêm bước xác nhận cut-off)
+- Câu hỏi hay gặp:
+  - Làm vậy có mất thời gian hơn không? Có, ở bước kiểm tra bảng. Nhưng đó chính là phần không nên bỏ.
+- Speaker notes:
+
+  > Đây là cái bẫy của buổi hôm nay: flow do AI vẽ trông rất hoàn chỉnh, nên bạn khó nhận ra chỗ nó bịa.
+
+  - Bảng là bản để review. Bạn kiểm tra bảng với sản phẩm thật và giữ nguyên bản AI soạn nháp, không sửa trên đó
+  - Khoảng cách giữa hai bản chính là tỷ lệ lỗi của AI với loại task này
+  - Khoảng 3 phút cho slide này
+
+  > **Bảng đúng thì diagram mới đúng.**
+
+  > Câu hỏi 30 giây: bạn kiểm tra bảng hay kiểm tra diagram? Gõ A hoặc B vào chat.
+
+  > Flow nào trong project của bạn đang có diagram mà chưa có bảng?
+- 🎨 Visual hint: SCHEMATIC. Hai luồng: đường tắt (AI vẽ ngay) và đường đúng (bảng, kiểm tra, rồi vẽ).
+
+---
+
+### DIAGRAM · Table to diagram
+- Kicker: How to
+- Title: Table to *diagram*
+- On-slide:
+  - 01 Collect your walkthrough notes. One note per step, from the real product
+  - 02 Walk the product again. Fill the gaps, mark what you could not see
+  - 03 Paste the prompt. AI writes the table, you keep its version apart
+  - 04 Check the table, then draw. Every step on the diagram needs a row
+  - Prompt: Here are my walkthrough notes [paste], one note per step.
+  - Write a flow narrative as a table with the columns: #, Step, Who, What happens, Planned solution, Source.
+  - Use only my notes. If a step has no source, write unknown in Source and add a question for the team. Do not invent steps.
+  - No agent to draw the diagram? Keep the table. A table is already a view you can use.
+- Ví dụ: có (bản nháp, Delivery App: bảng đổi khung giờ giao, mỗi hàng gồm bước, người làm, điều xảy ra và nguồn ghi chú)
+- Câu hỏi hay gặp:
+  - Ba gate là gì? Bảng khớp sản phẩm thật, fix bảo vệ được, và diagram khớp bảng.
+- Speaker notes:
+  - Bản AI soạn nháp và bản bạn đã kiểm tra được giữ riêng
+  - Gate nào không đạt thì quay lại bước trước: bảng sai thì đi lại sản phẩm, diagram không khớp thì sửa bảng rồi vẽ lại
+  - Bản nháp của workflow nằm ở `docs/research/examples/user-flow-process-map/`, chưa chạy với lớp thật `[to confirm]`
+
+  > **Bảng trước, diagram sau.**
+- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+
+---
+
+### NUMBERED · What is a process map
+- Kicker: Định nghĩa
+- Title: Process Map\n*là gì?*
+- On-slide:
+  - What: user flow cộng thêm các lane phía sau màn hình
+  - Gồm: ai hoặc cái gì hành động, chuyển giao ở đâu, chờ ở đâu
+  - Why: thấy friction nằm sau màn hình, không chỉ trên màn hình
+  - Nếu thiếu: sửa màn hình mà friction vẫn còn
+  - When: sau user flow, khi friction không giải thích được bằng màn hình
+  - Không cần khi: chỉ có một actor, user flow là đủ
+- Ví dụ: có (bản nháp, Delivery App: lane Khách, App, Nhà hàng, Shipper; bước đổi khung giờ giao liên quan đến lịch của Nhà hàng)
+- Câu hỏi hay gặp:
+  - Chỉ có một actor thì có cần không? Không, user flow là đủ.
+- Speaker notes:
+
+  > Process map là zoom out từ user flow của cùng một task. Bạn thêm ba cột vào bảng: lane, chuyển giao và chờ.
+
+  - Điều gì chưa biết ở phía sau thì ghi unknown và đổi thành câu hỏi cho team, không đoán
+  - Dùng lại bảng đã kiểm tra, chỉ thêm các sự kiện back-stage, mỗi sự kiện có nguồn
+  - AI giúp được ở đâu: đặt bước vào lane, đánh dấu chuyển giao và chờ, liệt kê câu hỏi cho team; AI không đoán điều xảy ra phía sau khi chưa có nguồn
+  - Khoảng 5 phút cho slide này
+- 🎨 Visual hint: TYPOGRAPHIC. Numbered, sáu hàng ngắn với nhãn What, Gồm, Why, Nếu thiếu, When, Không cần khi; icon swimlane nhỏ góc phải.
+
+---
+
+### IMAGE · Process map example
+- Kicker: Ví dụ
+- Title: Process map đặt đồ ăn
+- On-slide:
+  - Bốn lane: Khách, App, Nhà hàng, Shipper
+  - Chuyển giao và chờ được đánh dấu
+- Ví dụ: có (ảnh `docs/research/examples/outcome-examples/user-flow-swimlane.webp` của repo; hoặc slide trên board, `[to confirm]` chọn ảnh)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+
+  > Bốn lane. Bạn nhìn chỗ chuyển giao từ nhà hàng sang shipper: ở đó hay có chờ, và người dùng chỉ thấy là app chạy chậm.
+
+  - Nếu không, friction nằm sau màn hình, và process map là công cụ để nhìn thấy nó
+  - Khoảng 4 phút cho slide này
+
+  > **Friction không phải lúc nào cũng nằm trên màn hình.**
+
+  > Nếu chỉ sửa màn hình, có hết được khoảng chờ này không?
+- 🎨 Visual hint: REAL. Ảnh process map swimlane toàn khung, không chú thích thêm.
+
+---
+
+### IMAGE · File markdown là đầu vào của Process Map
+- Kicker: Đầu vào
+- Title: File markdown\n*là đầu vào của Process Map*
+- On-slide:
+  - Ảnh: file markdown của process map Travel Buddy (`assets/process-map-markdown.png`), phần How to read it và bảng Before the trip
+  - Mỗi hàng là một bước, theo thứ tự xảy ra
+  - Cột Who thành lane trên map
+  - Cột Planned solution thành dòng nhỏ dưới bước
+  - unknown nghĩa là chưa có nguồn, thành ô cam
+  - AI đọc file này để vẽ Process Map HTML
+- Ví dụ: có (Travel Buddy; chữ trong ảnh giữ tiếng Anh)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+
+  > Slide trước là cách đọc một process map. Đây là file đứng đằng sau nó: một file markdown, là đầu vào để AI vẽ Process Map HTML.
+
+  - Cột Who là actor sở hữu bước, thành lane; cột Planned solution thành dòng nhỏ dưới bước; dấu gạch ngang nghĩa là bước không cần solution riêng
+  - Cột Source cho biết bước đến từ đâu; unknown nghĩa là chưa có nguồn, trên map thành ô cam
+  - Muốn đổi map thì sửa file markdown rồi vẽ lại, không sửa HTML
+
+  > Hàng nào trong flow của chúng ta sẽ có Source là unknown?
+- 🎨 Visual hint: REAL. Ảnh file markdown (nền tối) bên trái, bốn ý bên phải; hiện dần theo click. Đặt trước slide Process map generate từ narrative.
+
+---
+
+### RECAP · Flow
+- Kicker: Recap · Flow
+- Title: Flow,\n*in three lines*
+- On-slide:
+  - One source, many views: the narrative is the data
+  - Table first, diagram after
+  - No source means a question, not a guess
+  - Your turn · type it in chat: Which row in your flow has Source unknown?
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - - Chúng ta dừng ở đây một chút trước khi sang phần concept sketch.
+  - 1. Một nguồn, nhiều cách nhìn. Flow narrative là dữ liệu, user flow và process map chỉ là cách nhìn. Muốn đổi thì sửa narrative rồi vẽ lại.
+  - 2. Bảng trước, diagram sau. Kiểm bảng với sản phẩm thật rồi mới nhờ agent vẽ.
+  - 3. Unknown giữ là unknown. Bước nào chưa có nguồn thì thành câu hỏi cho team, không để AI đoán.
+  - - Bạn nào còn thắc mắc về phần flow thì hỏi bây giờ. Câu nào còn lại, chúng ta để đến Q&A cuối buổi.
+  - Câu hỏi cho lớp: Which row in your flow has Source unknown?
+
+  > Hàng nào trong flow của bạn có Source là unknown?
+- 🎨 Visual hint: RECAP. Ba hàng viền đậm nền trắng, mỗi hàng một icon line-art và một câu; khung tím nhạt "Your turn · type it in chat" ở cuối; một click mỗi hàng.
+
+---
+
+### SECTION DIVIDER · Concept sketching
+- Num: 03
 - Kicker: Chuyển phần
 - Title: Concept\n*sketching*
 - Sub: Một ý tưởng, vẽ thô, người khác đọc được trong 30 giây.
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Sau khi chọn solution từ map, bước tiếp theo là đưa nó ra giấy
+  - Sau khi có flow, bước tiếp theo là chọn một khoảnh khắc trong flow và đưa nó ra giấy
   - Solution là hướng trả lời một opportunity; concept là một bản phác cụ thể của hướng đó, và một solution có thể có vài concept để so sánh
-  - Phần này mình demo, không có activity trên lớp. Bạn tự sketch ở buổi practice
+  - Phần này mình demo, không có activity trên lớp. Bạn tự sketch ở bài tập về nhà 1
 
   > Mình vẽ thử một cái trước.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.
@@ -449,31 +680,29 @@ last_synced: 2026-11-27
 
 ---
 
-### PROCESS · Four steps, one moment
-- Kicker: Cách làm
-- Title: Cách vẽ concept sketch
+### DIAGRAM · Sketch a concept
+- Kicker: How to
+- Title: Sketch a *concept*
 - On-slide:
-  - Chọn ý bạn thấy thú vị nhất trên map
-  - Vẽ khoảnh khắc làm concept dễ hiểu nhất
-  - Ghi nhãn, không làm đẹp
-  - Viết "This works because..." không kèm điều kiện
+  - 01 Pick the idea and the moment. The most interesting idea, one moment from the flow
+  - 02 Draw and label it. Don't polish. Name each part
+  - 03 Write "This works because..." No conditions. Say it aloud first
+  - 04 Paste the prompt. AI reads your sketch as a stranger
+  - Prompt: Here is my concept sketch [attach] with labels and my line: This works because [paste].
+  - Read it as a stranger. Tell me what you think it is, what each part does, and which label is missing or unclear.
+  - Do not redesign it. Do not add features. Ask me up to 3 questions.
+  - Can't attach the photo? Type each label as one line and paste them.
 - Ví dụ: có (bản nháp, Delivery App: vẽ màn chọn khung giờ giao có một chip "Chốt trước 15 phút", rationale: "This works because khách thấy cut-off ngay lúc đang quyết định")
 - Câu hỏi hay gặp:
   - Không biết vẽ thì sao? Hình người que và các ô vuông là đủ. Thứ cần có là nhãn.
   - Rationale có chữ "nếu" hoặc "giả sử" thì sao? Mỗi chữ đó là một giả định đang bị giấu. Hãy ghi giả định đó ra riêng.
 - Speaker notes:
-
-  > Mình demo một cái trên project Delivery App, khoảng hai phút. Mình sẽ nói to điều mình ghi nhãn trước và lý do.
-
-  - Khi sketch bị gãy, người vẽ nêu rõ phần chưa vẽ được vì chưa quyết điều gì
+  - Khung Prompt hiện ở bước 04, vì AI chỉ đọc sau khi sketch đã có nhãn và rationale
+  - Bạn kiểm: chỗ AI hiểu sai thường là nhãn còn thiếu; sửa nhãn, đừng sửa AI
   - Câu "This works because..." được nói ra trước khi viết; nghe mỏng thì concept cần nghĩ thêm
-  - Bước cuối làm ở practice: sketch được đưa cho người chưa nghe giải thích, và AI đọc thử
-  - Khoảng 3 phút cho slide này
 
   > **Không ghi nhãn được nghĩa là bạn chưa nghĩ xong.**
-
-  > Khoảnh khắc nào trong project của bạn đáng vẽ trước?
-- 🎨 Visual hint: SCHEMATIC. Bốn bước ngang, bước 4 active.
+- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 04.
 
 ---
 
@@ -552,232 +781,351 @@ last_synced: 2026-11-27
 
 ---
 
-### SECTION DIVIDER · User flow and process map
-- Num: 03
-- Kicker: Chuyển phần
-- Title: User flow và\n*process map*
-- Sub: Một người dùng, rồi cả hệ thống phía sau.
-- Ví dụ: Không cần. Slide chuyển phần.
+### PROCESS · Concept layer
+- Kicker: (không có)
+- Title: Giữa ý tưởng và prototype *có một lớp nữa*
+- On-slide:
+  - Solution: hướng trả lời một opportunity
+  - Sketch và concept: bản thô để so và chọn hướng
+  - Prototype: bản chạy được để người dùng làm thử
+  - WRI Product Studio: vẽ hàng chục concept thô bằng AI, chọn năm, cho 46 người trong nghề xếp hạng
+  - Adobe Firefly: sketch vài màn chính, rồi dựng trong codebase thật để xem hành vi
+- Speaker notes:
+
+  > Một solution chưa nên nhảy thẳng thành prototype. Ở giữa có lớp sketch và concept, nơi chúng ta so vài hướng khi sửa còn rẻ.
+
+  1. Solution: hướng trả lời một opportunity trên map
+  2. Sketch và concept: bản thô, nhiều bản, chưa cần design system. Người xem phản ứng với ý tưởng
+  3. Prototype: một bản đủ trạng thái, người xem làm thử một việc. Phần này nằm ở buổi 5
+  4. WRI Product Studio (2026-09): một concept được 11 phiếu “giá trị nhất” và không phiếu nào “ít giá trị nhất”. Đây là bản cập nhật dự án, chưa phải nghiên cứu
+  5. Adobe Firefly: sketch ít, dựng thật để thấy timing, trạng thái, accessibility. Một đội, tác giả nói chưa có playbook hoàn chỉnh
+
+  > Ý tưởng của bạn đang ở lớp nào?
+- 🎨 Visual hint: Ba card line-art có mũi tên, hai ví dụ bên dưới.
+
+---
+
+### RECAP · Sketching
+- Kicker: Recap · Sketching
+- Title: Sketching,\n*in three lines*
+- On-slide:
+  - Sketch one moment, labelled, not polished
+  - “This works because…” with no conditions
+  - AI reads it as a stranger: fix the labels
+  - Your turn · type it in chat: Which moment are you still unsure about?
+- Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Concept đã chọn thì cần một flow để biết nó đi qua những bước nào
-  - Mình bắt đầu với user flow, rồi zoom out sang process map
+  - - Chúng ta dừng ở đây một chút trước khi sang bài tập về nhà.
+  - 1. Sketch để nghĩ. Một khoảnh khắc, có nhãn, không làm đẹp.
+  - 2. "This works because..." Một lý do không kèm điều kiện. Có chữ "nếu" hay "giả sử" thì đó là giả định đang bị giấu.
+  - 3. AI đọc như người lạ. Chỗ AI hiểu sai thường là nhãn còn thiếu, nên sửa nhãn.
+  - - Bạn nào còn thắc mắc về phần sketch thì hỏi bây giờ. Câu nào còn lại, chúng ta để đến Q&A cuối buổi.
+  - Câu hỏi cho lớp: Which moment are you still unsure about?
 
-  > Từ concept, mình sang flow.
-- 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.
-
----
-
-### NUMBERED · What is a user flow
-- Kicker: Định nghĩa
-- Title: User flow\n*là gì?*
-- On-slide:
-  - What: đường đi của một người dùng qua các bước để hoàn thành một task
-  - Gồm: quyết định, nhánh lỗi và điểm kết
-  - Why: thấy flow bị đứt ở đâu trước khi dựng màn hình
-  - Nếu thiếu: nhánh lỗi và nhánh phụ chỉ lộ ra khi đã dựng xong
-  - When: sau khi chọn concept, trước prototype
-  - Không cần khi: thay đổi chỉ nằm trong một màn hình
-- Ví dụ: có (Delivery App: task "đổi khung giờ giao của đơn đã đặt", từ lúc mở app đến lúc nhận xác nhận)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-
-  > User flow cho thấy một người đi qua những bước nào để làm xong một việc, và họ bị vấp ở đâu.
-
-  - Phạm vi là một người dùng, một task, từ điểm vào đến điểm kết
-  - Không cần user flow khi thay đổi chỉ nằm trong một màn hình
-  - AI giúp được ở đâu: biến ghi chú walkthrough thành bảng, tìm friction và đề xuất cấu trúc khác; AI không vẽ diagram trước khi bảng được kiểm tra
-  - Khoảng 2 phút cho slide này
-- 🎨 Visual hint: TYPOGRAPHIC. Numbered, sáu hàng ngắn với nhãn What, Gồm, Why, Nếu thiếu, When, Không cần khi; icon flow nhỏ góc phải.
+  > Khoảnh khắc nào bạn còn chưa chắc?
+- 🎨 Visual hint: RECAP. Ba hàng viền đậm nền trắng, mỗi hàng một icon line-art và một câu; khung tím nhạt "Your turn · type it in chat" ở cuối; một click mỗi hàng.
 
 ---
 
-### COMPARE · Task flow and user flow
-- Kicker: So sánh
-- Title: Task flow, user flow
+### PRACTICE · Homework 1
+- Kicker: Practice
+- Title: From a map to\n*a concept sketch*
 - On-slide:
-  - Task flow: một đường duy nhất, không có nhánh lỗi, dùng để thống nhất phạm vi
-  - User flow: đủ nhánh, lỗi và điểm kết, dùng trước khi làm prototype
-  - Vẽ task flow trước, rồi mở rộng thành user flow
-- Ví dụ: có (bản nháp, Delivery App: task flow có bốn bước; user flow thêm nhánh "đã qua cut-off" và "lỗi thanh toán")
-- Câu hỏi hay gặp:
-  - Khi nào dừng ở task flow? Khi bạn chỉ cần thống nhất phạm vi với stakeholder.
-- Speaker notes:
-
-  > Hai khái niệm này hay bị dùng lẫn. Task flow trả lời "các bước theo thứ tự là gì". User flow trả lời thêm "chuyện gì xảy ra khi có lỗi".
-
-  - Đừng bỏ qua task flow, vì nó làm user flow dễ đọc hơn
-  - Khoảng 2 phút cho slide này
-- 🎨 Visual hint: SCHEMATIC. Hai mini diagram cạnh nhau.
-
----
-
-### COMPARE · AI draws or table first
-- Kicker: So sánh
-- Title: Vẽ trước hay bảng trước?
-- On-slide:
-  - AI vẽ ngay từ mô tả một dòng: flow gọn nhưng không có nguồn
-  - Bảng trước: bạn kiểm tra bảng với sản phẩm thật rồi mới vẽ
-  - Bảng là nguồn chuẩn, diagram chỉ là cách nhìn bảng
-- Ví dụ: có (bản nháp, Delivery App: AI vẽ flow đổi khung giờ giao có sáu bước, còn sản phẩm thật có bảy vì có thêm bước xác nhận cut-off)
-- Câu hỏi hay gặp:
-  - Làm vậy có mất thời gian hơn không? Có, ở bước kiểm tra bảng. Nhưng đó chính là phần không nên bỏ.
-- Speaker notes:
-
-  > Đây là cái bẫy của buổi hôm nay: flow do AI vẽ trông rất hoàn chỉnh, nên bạn khó nhận ra chỗ nó bịa.
-
-  - Bảng là bản để review. Bạn kiểm tra bảng với sản phẩm thật và giữ nguyên bản AI soạn nháp, không sửa trên đó
-  - Khoảng cách giữa hai bản chính là tỷ lệ lỗi của AI với loại task này
-  - Khoảng 3 phút cho slide này
-
-  > **Bảng đúng thì diagram mới đúng.**
-
-  > Câu hỏi 30 giây: bạn kiểm tra bảng hay kiểm tra diagram? Gõ A hoặc B vào chat.
-
-  > Flow nào trong project của bạn đang có diagram mà chưa có bảng?
-- 🎨 Visual hint: SCHEMATIC. Hai luồng: đường tắt (AI vẽ ngay) và đường đúng (bảng, kiểm tra, rồi vẽ).
-
----
-
-### PROCESS · From table to diagram
-- Kicker: Cách làm
-- Title: Từ bảng đến diagram
-- On-slide:
-  - Bạn thu thập ghi chú walkthrough
-  - AI soạn nháp bảng, bạn kiểm tra
-  - AI phân tích bảng đã kiểm tra, bạn chọn fix
-  - AI soạn code diagram từ bảng, bạn đối chiếu
-- Ví dụ: có (bản nháp, Delivery App: bảng đổi khung giờ giao, mỗi hàng gồm bước, người làm, điều xảy ra và nguồn ghi chú)
-- Câu hỏi hay gặp:
-  - Ba gate là gì? Bảng khớp sản phẩm thật, fix bảo vệ được, và diagram khớp bảng.
-- Speaker notes:
-
-  > Mình gom workflow tám bước thành bốn bước: thu thập, bảng, phân tích, diagram.
-
-  - Bản nháp của workflow nằm ở `learning/examples/user-flow-process-map/`, chưa chạy với lớp thật `[to confirm]`
-  - Ở mỗi bước, AI chỉ trả đúng phần của mình. Bản AI soạn nháp và bản bạn đã kiểm tra được giữ riêng
-  - Gate nào không đạt thì quay lại bước trước: bảng sai thì đi lại sản phẩm, fix không bảo vệ được thì hỏi AI lại, diagram không khớp thì sửa code hoặc sửa bảng
-  - Khoảng 4 phút cho slide này
-
-  > **Bảng trước, diagram sau.**
-
-  > Bước nào trong flow của bạn cần hỏi thêm team phía sau màn hình?
-- 🎨 Visual hint: SCHEMATIC. `flow-to-map.html`, bốn bước ngang với ba gate.
-
----
-
-### NUMBERED · What is a process map
-- Kicker: Định nghĩa
-- Title: Process Map\n*là gì?*
-- On-slide:
-  - What: user flow cộng thêm các lane phía sau màn hình
-  - Gồm: ai hoặc cái gì hành động, chuyển giao ở đâu, chờ ở đâu
-  - Why: thấy friction nằm sau màn hình, không chỉ trên màn hình
-  - Nếu thiếu: sửa màn hình mà friction vẫn còn
-  - When: sau user flow, khi friction không giải thích được bằng màn hình
-  - Không cần khi: chỉ có một actor, user flow là đủ
-- Ví dụ: có (bản nháp, Delivery App: lane Khách, App, Nhà hàng, Shipper; bước đổi khung giờ giao liên quan đến lịch của Nhà hàng)
-- Câu hỏi hay gặp:
-  - Chỉ có một actor thì có cần không? Không, user flow là đủ.
-- Speaker notes:
-
-  > Process map là zoom out từ user flow của cùng một task. Bạn thêm ba cột vào bảng: lane, chuyển giao và chờ.
-
-  - Điều gì chưa biết ở phía sau thì ghi unknown và đổi thành câu hỏi cho team, không đoán
-  - Dùng lại bảng đã kiểm tra, chỉ thêm các sự kiện back-stage, mỗi sự kiện có nguồn
-  - AI giúp được ở đâu: đặt bước vào lane, đánh dấu chuyển giao và chờ, liệt kê câu hỏi cho team; AI không đoán điều xảy ra phía sau khi chưa có nguồn
-  - Khoảng 5 phút cho slide này
-- 🎨 Visual hint: TYPOGRAPHIC. Numbered, sáu hàng ngắn với nhãn What, Gồm, Why, Nếu thiếu, When, Không cần khi; icon swimlane nhỏ góc phải.
-
----
-
-### IMAGE · Process map example
-- Kicker: Ví dụ
-- Title: Process map đặt đồ ăn
-- On-slide:
-  - Bốn lane: Khách, App, Nhà hàng, Shipper
-  - Chuyển giao và chờ được đánh dấu
-- Ví dụ: có (ảnh `learning/examples/outcome-examples/user-flow-swimlane.webp` của repo; hoặc slide trên board, `[to confirm]` chọn ảnh)
+  - Card 1, Build a solution direction (Homework):
+    - Add solutions to each opportunity
+    - Pick a direction and note why
+  - Card 2, User flow, process map (Homework):
+    - Build a user flow or process map for the chosen solution
+    - Mark "unknown" where you have no source
+  - Card 3, Concept sketch (Homework):
+    - Sketch 2 solutions on paper, from one moment in the flow
+    - Bring them to Sunday
+- Ví dụ: Không cần. Slide giao việc.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Bốn lane. Bạn nhìn chỗ chuyển giao từ nhà hàng sang shipper: ở đó hay có chờ, và người dùng chỉ thấy là app chạy chậm.
+  > Trước khi sang phần Chủ nhật, đây là bài tập về nhà 1. Làm trên project của bạn.
 
-  - Nếu không, friction nằm sau màn hình, và process map là công cụ để nhìn thấy nó
-  - Khoảng 4 phút cho slide này
+  - Chi tiết từng bước nằm trong practice sheet
+  - Thêm solution dưới mỗi opportunity, chọn hướng và ghi lý do
+  - Dựng user flow hoặc process map theo solution đã chọn, chỗ chưa biết ghi unknown
+  - Vẽ concept sketch cho hai solution trên giấy từ một khoảnh khắc trong flow, mang đến Chủ nhật; Chủ nhật có review nhanh bài này
 
-  > **Friction không phải lúc nào cũng nằm trên màn hình.**
-
-  > Nếu chỉ sửa màn hình, có hết được khoảng chờ này không?
-- 🎨 Visual hint: REAL. Ảnh process map swimlane toàn khung, không chú thích thêm.
-
----
-
-### IMAGE · File markdown là đầu vào của Process Map
-- Kicker: Đầu vào
-- Title: File markdown\n*là đầu vào của Process Map*
-- On-slide:
-  - Ảnh: file markdown của process map Travel Buddy (`assets/process-map-markdown.png`), phần How to read it và bảng Before the trip
-  - Mỗi hàng là một bước, theo thứ tự xảy ra
-  - Cột Who thành lane trên map
-  - Cột Planned solution thành dòng nhỏ dưới bước
-  - unknown nghĩa là chưa có nguồn, thành ô cam
-  - AI đọc file này để vẽ Process Map HTML
-- Ví dụ: có (Travel Buddy; chữ trong ảnh giữ tiếng Anh)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-
-  > Slide trước là cách đọc một process map. Đây là file đứng đằng sau nó: một file markdown, là đầu vào để AI vẽ Process Map HTML.
-
-  - Cột Who là actor sở hữu bước, thành lane; cột Planned solution thành dòng nhỏ dưới bước; dấu gạch ngang nghĩa là bước không cần solution riêng
-  - Cột Source cho biết bước đến từ đâu; unknown nghĩa là chưa có nguồn, trên map thành ô cam
-  - Muốn đổi map thì sửa file markdown rồi vẽ lại, không sửa HTML
-
-  > Hàng nào trong flow của chúng ta sẽ có Source là unknown?
-- 🎨 Visual hint: REAL. Ảnh file markdown (nền tối) bên trái, bốn ý bên phải; hiện dần theo click. Đặt trước slide Process map generate từ narrative.
+  > **Concept sketch vẽ từ flow, và là input của Chủ nhật.**
+- 🎨 Visual hint: THREE CARDS. Ba card có icon outline, nhãn pill Homework, tiêu đề và hai bullet mỗi card.
 
 ---
 
-### SECTION DIVIDER · Package into a skill and agent
+### SECTION DIVIDER · Visual concept ideation
 - Num: 04
-- Kicker: Chuyển phần
-- Title: Package thành\n*skill và agent*
-- Sub: Đóng gói quy trình đã chạy ổn để dùng lại.
+- Kicker: Session break
+- Title: Visual concept\n*ideation*
+- Sub: Choose how it looks, then build the key screens.
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
+  - Chủ nhật chỉ dạy lý thuyết: moodboard với AI, rồi key screens từ concept sketch
+  - Phần dựng key screens là homework 2
 
-  > Mình vừa đi qua một quy trình có bảng, có gate và có diagram. Giờ mình đóng gói nó lại.
+  > Concept sketch cho biết ý tưởng là gì. Giờ chúng ta chọn nó trông ra sao.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.
 
 ---
 
-### PROCESS · From workflow to skill
-- Kicker: Cách làm
-- Title: Từ workflow đến skill
+### PROCESS · From sketch to key screens
+- Kicker: The chain
+- Title: Each step feeds the next
 - On-slide:
-  - 01 Làm việc thật với AI trên một task, đến khi hài lòng với kết quả
-  - 02 Nhờ AI viết lại quy trình vừa làm: ai làm, đầu vào, đầu ra, giữ ba gate
-  - 03 Chạy thử skill trên task thứ hai, chỉnh đến khi kết quả vẫn ổn
-  - 04 Cuối cùng, đặt skill và output vào One shared brain
-- Ví dụ: có (bản nháp, Delivery App: làm user flow và process map cho task đổi khung giờ giao đến khi ổn, nhờ AI viết lại thành skill "user flow và process map", chạy thử với task huỷ đơn, rồi mới đưa skill và output vào hub)
+  - 01 Sketch + flow in, moodboard out
+  - 02 Moodboard in, visual direction out
+  - 03 Sketch + flow + direction in (one pack)
+  - 04 5 to 7 key screens out
+- Ví dụ: có (bản nháp, Urban Farming hoặc project của học viên, demo chưa chốt)
 - Câu hỏi hay gặp:
-  - Đóng gói sau lần chạy đầu tiên được không? Không nên. Đóng gói quá sớm là đóng gói luôn cả lỗi.
-  - Skill có thay được bước kiểm tra bảng không? Không.
+  - Key screens có phải prototype không? Không. Là 5 đến 7 màn hình tĩnh; prototype ở buổi 5.
 - Speaker notes:
+  - Mỗi bước dùng output của bước trước làm input: sketch và flow vào moodboard, moodboard ra visual direction, sketch cộng visual direction ra key screens
+  - Output của buổi này là input của buổi 5
 
-  > Một quy trình chạy ổn hai lần thì đáng đóng gói. Mới một lần thì chưa.
+  > **Output của bước này là input của bước sau.**
+- 🎨 Visual hint: SCHEMATIC. Process bốn bước ngang, mũi tên input và output giữa các bước.
 
-  - Thứ tự: làm thật trước, viết quy trình sau, đưa lên hub cuối cùng; chưa hài lòng với kết quả thì chưa đóng gói
-  - Trong skill, ghi rõ phần bạn vẫn tự làm: kiểm tra bảng và quyết định fix
-  - Đặt skill và output trong One shared brain để buổi sau dùng lại
-  - Khoảng 7 phút cho slide này
+---
 
-  > **Đóng gói quá sớm là đóng gói luôn cả lỗi.**
+### NUMBERED · What is a moodboard
+- Kicker: Definition
+- Title: What is a\n*moodboard?*
+- On-slide:
+  - What: A collage of images, patterns or words that shows a feeling at a glance
+  - Why: The team agrees on the feeling before anyone builds a screen
+  - When: Early, after the concept sketch and before key screens; about looks, not features
+- Ví dụ: Không cần. Slide định nghĩa.
+- Câu hỏi hay gặp:
+  - Moodboard khác wireframe thế nào? Moodboard nói về hình ảnh và cảm giác, không nói về tính năng hay layout.
+- Speaker notes:
+  - Nguồn: NN/g, Lillian Yang, 2023; board dùng sớm khi làm sản phẩm mới hoặc đổi lớn sản phẩm cũ
+  - Board chỉ nói về hình ảnh, không phải tính năng
 
-  > Quy trình nào của bạn đã chạy đủ hai lần để đóng gói?
-- 🎨 Visual hint: SCHEMATIC. Process bốn bước ngang, bước cuối active.
+  > Moodboard trả lời câu hỏi: sản phẩm này nên cho người dùng cảm giác gì?
+- 🎨 Visual hint: What/Why/When theo template Method; icon line-art.
 
+---
+
+### DIAGRAM · Build a moodboard
+- Kicker: How to
+- Title: Build a *moodboard*
+- On-slide:
+  - 01 Pick 4 to 5 mood words. From your sketch and your flow
+  - 02 Describe each in colour, shape, type. One line per word
+  - 03 Paste the prompt. AI checks if two words pull apart
+  - 04 Collect images, one line each. At least two sources, note why and where from
+  - Prompt: I am designing [product, one line] for [who]. My concept sketch shows [one line].
+  - Here are my mood words: [4 to 5 words].
+  - Do not suggest images yet. For each word, tell me what it looks like in colour, shape and type, and tell me if any two words pull in different directions. Ask me up to 3 questions before you continue.
+  - No AI? Write each word with one line for colour, shape and type yourself.
+- Ví dụ: có (bản nháp, Urban Farming: tươi, êm, địa phương, ấm; demo chưa chốt)
+- Câu hỏi hay gặp:
+  - Cần bao nhiêu hình? Khoảng 8 đến 12 là đủ để thấy một hướng `[to confirm]`.
+  - Làm một board hay nhiều? NN/g khuyên làm nhiều board để thử nhiều mood.
+- Speaker notes:
+  - Bốn đến năm từ mood và nhiều board lấy theo NN/g; tám đến mười hai hình là con số của chương trình, chưa phải của nguồn
+  - Prompt chỉ kiểm từ mood, chưa tìm hình: bạn chọn hình sau, từ ít nhất hai nguồn
+  - Bạn kiểm: mô tả AI đưa ra có khớp điều bạn hình dung không; từ nào bị hiểu khác thì đổi từ
+  - Mỗi hình có một dòng lý do và ghi nguồn
+
+  > **Board không có từ mood chỉ là một bộ sưu tập hình đẹp.**
+- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+
+---
+
+### CARDS · Where to look
+- Kicker: Sources
+- Title: Where designers\n*look*
+- On-slide:
+  - Pinterest: explore styles and feelings
+  - Dribbble, Behance: finished work with context
+  - Mobbin and UI galleries: how real screens are built
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là các bài hướng dẫn của người làm nghề, chưa phải nghiên cứu; một nghiên cứu về 51 web designer cho thấy Behance, Dribbble, Pinterest là nơi phổ biến để gom cảm hứng `[to confirm]` (chưa đọc nguyên bài)
+  - Lấy từ ít nhất hai nguồn để board không chỉ phản ánh một phong cách
+  - Học vì sao một hình hợp mood, thay vì chép
+- 🎨 Visual hint: THREE CARDS. Icon line-art, không card nổi bật.
+
+---
+
+### IMAGE · Traditional boards
+- Kicker: Examples
+- Title: A board before AI
+- On-slide: Two boards compiled by a designer (credit and link on the slide)
+- Ví dụ: có (hai ảnh Tubik trong assets: moodboard-tubik-style-1.webp, moodboard-tubik-ui-2.webp; link bài gốc chưa có `[to confirm]`)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Hai board mẫu: một board phong cách, một board giao diện, để thấy board truyền thống trông ra sao
+  - Ảnh bên trong là tác phẩm của người khác, chỉ dùng làm ví dụ trên slide, ghi credit
+- 🎨 Visual hint: IMAGE. Hai ảnh cạnh nhau, dòng credit nhỏ phía dưới.
+
+---
+
+### COMPARE · Pick first, AI after
+- Kicker: Evidence
+- Title: You choose first,\n*AI adds after*
+- On-slide:
+  - You first: your references and mood words set the direction
+  - AI first: the first image becomes the idea
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp:
+  - Vậy không dùng AI để tìm hình à? Dùng, nhưng sau khi bạn có board và từ mood của mình.
+- Speaker notes:
+  - CHI 2024, 60 người: nhóm dùng AI tạo ảnh bám vào ví dụ đầu nhiều hơn, ra ít ý hơn và ít đa dạng hơn
+  - Ranscombe và cộng sự, Design Society 2024: board do AI tạo ảnh ra nhiều hình nhưng đa dạng hạn chế so với cách truyền thống `[to confirm]` (chỉ đọc abstract)
+  - Đây là nghiên cứu nhỏ, chỉ là tín hiệu; thứ tự bạn trước AI sau là suy luận của chương trình
+
+  > **Bạn chọn trước. AI mở rộng sau.**
+- 🎨 Visual hint: COMPARE. Hai cột, cột "You first" là hướng nên làm; không dùng card nổi bật.
+
+---
+
+### DIAGRAM · Extend your board
+- Kicker: How to
+- Title: Extend your *board*
+- On-slide:
+  - 01 Finish your own board first, with a reason for each image
+  - 02 Attach the board and your reasons
+  - 03 Paste the prompt, then send
+  - 04 Keep or drop each idea, and write why
+  - Prompt: Here is my moodboard [attach images] and my one-line reason for each [paste].
+  - 1. Variants: describe three variants of image [n] that keep the same mood.
+  - 2. Opposite: describe a board for the opposite of my words, so I can see what I am leaving out.
+  - 3. Patterns: what do my images share (colour, layout, rhythm), and which image does not fit my words?
+  - Do not add images to my board. I decide what to keep.
+  - Can't attach images? Paste a short description of each image instead.
+- Ví dụ: có (bản nháp, Urban Farming: biến thể của một ảnh rau theo mùa; mood ngược lại của "tươi, êm, địa phương, ấm")
+- Câu hỏi hay gặp:
+  - AI đề xuất một hình rất đẹp thì sao? Nó chỉ vào board khi bạn gắn được với một từ mood.
+- Speaker notes:
+  - Ba việc trong một prompt: biến thể, mood ngược lại, gom pattern; thử theo thứ tự đó
+  - Bạn kiểm: mỗi biến thể có gắn được với một từ mood không; mood ngược lại cho bạn thấy mình đang loại bỏ điều gì
+  - Cách nhờ này là thiết kế của chương trình, chưa có nghiên cứu đo riêng
+
+  > **Bạn quyết định giữ hay bỏ.**
+- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+
+---
+
+### NUMBERED · What is a visual direction
+- Kicker: Definition
+- Title: What is a\n*visual direction?*
+- On-slide:
+  - What: One page that records what the board settled
+  - Why: Someone else can build screens from it without asking
+  - When: After the board, before key screens
+- Ví dụ: có (bản nháp, Urban Farming: bốn từ mood, bảng màu đất, một kiểu chữ, bo góc, ít bóng đổ, mỗi lựa chọn kèm lý do)
+- Câu hỏi hay gặp:
+  - Visual direction có phải design system không? Không. Nó là input của design system ở buổi 5.
+- Speaker notes:
+  - Một trang: 4 đến 5 từ mood, bảng màu, kiểu chữ, phong cách hình (bo góc, đổ bóng, mật độ), lý do cho từng lựa chọn
+  - Là input của key screens và một phần input của design system
+
+  > **Đủ để người khác dựng màn hình mà không phải hỏi lại.**
+- 🎨 Visual hint: What/Why/When theo template Method.
+
+---
+
+### DIAGRAM · Write the visual direction
+- Kicker: How to
+- Title: Visual *direction*
+- On-slide:
+  - 01 Finish the board, with a reason for each image
+  - 02 Attach the board, your mood words and your reasons
+  - 03 Paste the prompt, then send
+  - 04 Check each choice points back to an image on your board
+  - Prompt: Here is my moodboard [attach], my mood words [paste] and my reasons [paste].
+  - Write a one-page visual direction: mood words, colour palette with roles (primary, background, text, accent), two type styles (heading, body), shape (corner radius, shadow, density), and one line of why for each choice.
+  - Use only what you can see on my board. If something is missing, ask me.
+  - End with the parts that repeat (buttons, cards, inputs) and the closest open design kit, so I can carry them to the next lesson.
+  - No AI? Write the page yourself, then ask AI only to spot what is missing.
+- Ví dụ: có (bản nháp, Urban Farming: bốn từ mood, bảng màu đất, một kiểu chữ, bo góc, ít đổ bóng, mỗi lựa chọn kèm lý do)
+- Câu hỏi hay gặp:
+  - Visual direction có phải design system không? Không. Phần "Carry to Lesson 5" ở cuối trang chỉ là hạt giống của token.
+- Speaker notes:
+  - Cuối trang có khối Carry to Lesson 5: token hạt giống, thành phần lặp lại, open kit gần nhất
+  - Chỗ AI tự thêm mà board không có thì xoá
+  - Visual direction là input của key screens và một phần input của design system ở buổi 5
+
+  > **Đủ để người khác dựng màn hình mà không phải hỏi lại.**
+- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+
+---
+
+### DIAGRAM · Build key screens
+- Kicker: How to
+- Title: Build *key screens*
+- On-slide:
+  - 01 Gather the input pack. Labelled sketch, flow rows, visual direction
+  - 02 Choose your path. Figma, or AI with the prompt
+  - 03 Paste the prompt with your pack, then send
+  - 04 Check each screen against the sketch and the direction
+  - Prompt: Here is my concept sketch with labels [attach], the flow rows for these steps [paste] and my visual direction [paste].
+  - Before you build, ask me what is unclear.
+  - Then build [5 to 7] static screens as web pages I can open, one per key moment in the flow.
+  - For each screen, say which step of the flow it comes from and which part of the direction it uses. Do not add features that are not on my sketch.
+  - Prefer Figma? Build from the same three inputs.
+- Ví dụ: có (bản nháp, Urban Farming: màn chọn gói theo mùa, màu đất, bo tròn, đúng như trang visual direction)
+- Câu hỏi hay gặp:
+  - Cần bao nhiêu màn? 5 đến 7 màn cho các khoảnh khắc chính, không phải cả app.
+  - Thiếu một trong ba input thì sao? Quay lại bước trước làm cho xong; bước này không chạy một mình.
+- Speaker notes:
+  - Bộ input giống nhau cho cả Figma lẫn AI
+  - Kiểm từng màn với sketch: đúng khoảnh khắc không, có nhãn nào bị bỏ, có theo visual direction không
+  - Chưa phải prototype bấm được và chưa phải design system
+  - Công cụ AI không đọc được ảnh sketch thì viết ra mỗi nhãn một dòng và dán vào
+
+  > **Mỗi màn ghi rõ nó đến từ bước nào của flow.**
+- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+
+---
+
+### COMPARE · Two ways to build
+- Kicker: Choose your path
+- Title: Figma or *AI*
+- On-slide:
+  - Figma: you build from the sketch, apply colour, type and style from the direction
+  - AI: give sketch, direction and flow; ask it to ask questions before building
+- Ví dụ: có (bản nháp, cùng một màn "chọn gói theo mùa" làm bằng hai cách)
+- Câu hỏi hay gặp:
+  - Chọn cách nào? Designer muốn tự dựng thì Figma; muốn dựng nhanh thì AI. Cả hai cần cùng input.
+- Speaker notes:
+  - Bằng chứng còn mỏng: Politecnico di Torino (13 người) cho thấy vẽ phác trực quan hơn còn vẽ ngữ nghĩa cho chất lượng cao hơn `[to confirm]` (chưa đọc bài); Sketch2Code cho thấy mô hình đọc layout từ sketch thô chưa chính xác
+  - Suy ra của chương trình: sketch có nhãn, ghi chú ý đồ, visual direction và bước cho AI hỏi lại sẽ ổn hơn sketch trơn
+  - Khi lấy cảm hứng: học vì sao hình hợp mood, đổi ít nhất hai yếu tố, ghi nguồn
+
+  > **Hai đường, cùng một input.**
+- 🎨 Visual hint: COMPARE. Hai cột bằng nhau, không card nổi bật.
+
+---
+### RECAP · Visual direction
+- Kicker: Recap · Visual direction
+- Title: Visual direction,\n*in three lines*
+- On-slide:
+  - You pick the words and images, AI extends
+  - One page of direction, a reason for each choice
+  - One input pack in, five to seven screens out
+  - Your turn · type it in chat: Which of the three inputs is missing from your pack?
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - - Chúng ta dừng ở đây một chút trước khi sang phần Q&A.
+  - 1. Bạn chọn trước, AI mở rộng sau. Từ mood và hình trên board là của chúng ta, AI thêm biến thể, mood ngược lại và pattern.
+  - 2. Một trang visual direction. Màu, chữ, hình khối, mỗi lựa chọn có lý do, cuối trang có khối Carry to Lesson 5.
+  - 3. Một bộ input, ra 5 đến 7 màn. Sketch có nhãn, đoạn flow và visual direction đi vào cùng lúc.
+  - - Bạn nào còn thắc mắc thì hỏi bây giờ. Câu nào còn lại, chúng ta để đến Q&A cuối buổi.
+  - Câu hỏi cho lớp: Which of the three inputs is missing from your pack?
+
+  > Bộ input của bạn thiếu thứ nào trong ba thứ?
+- 🎨 Visual hint: RECAP. Ba hàng viền đậm nền trắng, mỗi hàng một icon line-art và một câu; khung tím nhạt "Your turn · type it in chat" ở cuối; một click mỗi hàng.
 
 ---
 
@@ -794,50 +1142,51 @@ last_synced: 2026-11-27
 
   > Về solution, concept hay flow, bạn còn điều gì chưa chắc không?
 
-  - Tám phút cho phần hỏi đáp
-  - Câu hay gặp: solution của AI hay hơn thì giữ thế nào, sketch khi không biết vẽ, khi nào cần process map
+  - Mười phút cho phần hỏi đáp cuối buổi Chủ nhật
+  - Câu hay gặp: solution của AI hay hơn thì giữ thế nào, sketch khi không biết vẽ, khi nào cần process map, chọn Figma hay AI để dựng key screens
   - Câu hỏi mở ra một chủ đề mới được ghi vào parking lot và trả lời sau buổi
 - 🎨 Visual hint: SPLIT. Q&A layout cố định: panel trái nền tím chữ trắng với "Q&A" cỡ lớn; panel phải có kicker và ba card (Nội dung hôm nay, Hướng đi nghề nghiệp, Khoá học).
 
 ---
 
-### PRACTICE · Homework and next session
+### PRACTICE · Homework 2 and next session
 - Kicker: Practice
-- Title: Map có solution,\n*hướng đã chọn*
+- Title: Moodboard to\n*key screens*
 - On-slide:
-  - Card 1, Dựng hướng giải pháp (Homework):
-    - Thêm solution dưới mỗi opportunity map
-    - Vẽ concept sketch cho 2 solution (paper)
-  - Card 2, User flow, process map (In class):
-    - Chọn hướng từ hai concept sketch
-    - Dựng user flow hoặc process map theo solutions đã liệt kê
-  - Card 3, Đóng gói và đưa lên hub (In class):
-    - Package quy trình hay skill nếu cần thiết
-    - Add những outcome của bạn vào Hub
+  - Card 1, Moodboard (Homework):
+    - Pick mood words, choose your references first
+    - Let AI extend the board after
+  - Card 2, Visual direction (Homework):
+    - Write one visual direction page
+    - Colour, type, style, and why
+  - Card 3, Key screens (Homework):
+    - 5 to 7 screens from your sketch + moodboard
+    - Figma, or feed moodboard + sketch to AI
 - Ví dụ: Không cần. Slide giao việc.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Ở buổi practice, bạn làm trên project của mình: từ map có solution đến một hướng đã chọn và flow của hướng đó.
+  > Bài tập về nhà 2 sau buổi Chủ nhật. Làm trên project của bạn, từ concept sketch của bài 1.
 
   - Chi tiết từng bước nằm trong practice sheet
-  - Ở nhà: thêm solution dưới mỗi opportunity và vẽ concept sketch cho hai solution trên giấy
-  - Trên lớp: chọn hướng, dựng user flow hoặc process map, rồi đóng gói và đưa outcome lên Hub. Chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
-  - Output là đầu vào của buổi 5: hướng đã chọn và flow
+  - Moodboard: chọn từ mood và reference trước, rồi nhờ AI thêm biến thể
+  - Visual direction: một trang gồm màu, chữ, phong cách và lý do
+  - Key screens: 5 đến 7 màn hình từ concept sketch và moodboard. Designer có thể dựng trong Figma; ai muốn dựng nhanh thì đưa moodboard và concept sketch vào AI
+  - Output là đầu vào của buổi 5: key screens và visual direction
 
-  > **Hướng đã chọn và flow của nó là đầu vào của buổi prototype.**
-- 🎨 Visual hint: THREE CARDS. Ba card có icon outline, nhãn pill Homework hoặc In class, tiêu đề và hai bullet mỗi card.
+  > **Key screens và visual direction là đầu vào của buổi prototype.**
+- 🎨 Visual hint: THREE CARDS. Ba card có icon outline, nhãn pill Homework, tiêu đề và hai bullet mỗi card.
 
 ---
 
 ### STATEMENT · Closing line
 - Kicker: Kết lại
 - Title: AI soạn nháp.\nBạn kiểm tra.\n*Bạn quyết định.*
-- On-slide: Solution nào cũng dẫn về một opportunity, và flow nào cũng bắt đầu từ bảng đã kiểm tra
+- On-slide: Mỗi bước dùng output của bước trước làm input: solution, flow, sketch, moodboard, key screens
 - Ví dụ: Không cần. Slide kết.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Ba điều để mang về: solution dẫn về opportunity, concept người khác đọc được trong 30 giây, và flow bắt đầu từ bảng
+  - Ba điều để mang về: flow có trước sketch, bạn chọn reference trước và AI mở rộng sau, và key screens bám vào sketch cộng visual direction
   - Bạn nghĩ trước, AI đến sau
 
   > **AI soạn nháp. Bạn kiểm tra. Bạn quyết định.**
@@ -847,13 +1196,13 @@ last_synced: 2026-11-27
 
 ### END
 - Kicker: Kết thúc
-- Title: Từ solution\n*đến flow*
+- Title: Từ solution\n*đến key screens*
 - Sign: AI Design Workflow
-- Contact: Buổi tiếp theo: practice, rồi AI Prototyping
+- Contact: Buổi tiếp theo: AI Prototyping
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Một câu để mang về: solution nào không dẫn về opportunity thì ghi là hypothesis
+  - Một câu để mang về: mỗi bước dùng output của bước trước làm input
   - Cheat sheet sẽ được gửi sau buổi học
 - 🎨 Visual hint: End layout, nền paper-deeper.
 ---

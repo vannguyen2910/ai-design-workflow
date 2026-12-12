@@ -40,7 +40,7 @@ Trang live hiện README.md (GitHub Pages tự dựng trang từ README khi fold
 2. Bật Do Not Disturb, ẩn hoặc đóng app có thông tin riêng, đóng sidebar của Claude.
 3. Đăng nhập GitHub Desktop; đăng nhập github.com trong Chrome.
 4. Kết nối extension Claude in Chrome nếu muốn Claude tự bấm ở đoạn 3.
-5. Mỗi đoạn: `Cmd+Shift+5`, Record Selected Portion, khung vừa khít cửa sổ đang dùng, lưu vào `demo/lesson-01/raw/`.
+5. Mỗi đoạn: `Cmd+Shift+5`, Record Selected Portion, khung vừa khít cửa sổ đang dùng, lưu vào `lessons/01-design-process-with-ai/demo/raw/`.
 
 ## Hậu kỳ
 
@@ -51,7 +51,7 @@ Trang live hiện README.md (GitHub Pages tự dựng trang từ README khi fold
 
 ## Đầu ra
 
-- `demo/lesson-01/`: ba video, `README.md` ghi các bước, prompt, link repo mẫu và trang live. `demo/lesson-01/raw/` (video gốc) không commit.
+- `lessons/01-design-process-with-ai/demo/`: ba video, `README.md` ghi các bước, prompt, link repo mẫu và trang live. `lessons/01-design-process-with-ai/demo/raw/` (video gốc) không commit.
 - Ba slide mới ngay sau slide Homework (`0d00e120`) của deck Lesson 1.1, mỗi slide một video, chạy khi bấm.
 - Repo `my-projects` (Public) trên GitHub của Winnie, chứa các file trong folder `my-projects`.
 - Slide outline và lesson cập nhật cùng lượt. Commit và push chỉ khi Winnie yêu cầu.

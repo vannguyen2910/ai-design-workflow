@@ -1,8 +1,7 @@
 // node --test "site/scripts/*.test.mjs"
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { isGenerated, renderOverview, renderPlayback, renderSlidesPage } from './lesson-pages.mjs';
+import { isGenerated, renderLessonVideo, renderOverview, renderPlayback, renderSlidesPage } from './lesson-pages.mjs';
 
 const lesson = (extra = {}) => ({ num: 3, slug: 'a', lesson: { title: 'Title', summary: 'Tóm tắt' }, practiceText: null, ...extra });
 const playback = (meta = {}) => ({ num: 3, slug: 'a', meta: { description: 'Mô tả', ...meta } });
@@ -15,10 +14,21 @@ test('overview passes practice tasks to the week card as literal strings', () =>
 	assert.deepEqual(tasks, [{ title: 'A {x} <b> & "q"', kind: 'homework' }]);
 });
 
-test('lesson overview has no class video; videos belong to a batch', () => {
-	const out = renderOverview(lesson());
+test('a lesson without a recording has no video on its overview and no Video tab', () => {
+	const out = renderOverview(lesson({ videos: [] }));
 	assert.match(out, /tasks=\{\[\]\}/);
 	assert.doesNotMatch(out, /Video/);
+	assert.equal(renderLessonVideo(lesson({ videos: [] })), null);
+});
+
+test('a lesson with recordings shows them above the week card; the batch is named only when there are two', () => {
+	const v = (label, id) => ({ label, url: `https://youtu.be/${id}`, embed: `https://www.youtube-nocookie.com/embed/${id}` });
+	const one = renderOverview(lesson({ videos: [v('Batch 1', 'aaaaaaaaaaa')] }));
+	assert.ok(one.indexOf('embed/aaaaaaaaaaa') < one.indexOf('<WeekCard '));
+	assert.doesNotMatch(one, /week-video__batch/);
+	const two = renderLessonVideo(lesson({ videos: [v('Batch 2', 'bbbbbbbbbbb'), v('Batch 1', 'aaaaaaaaaaa')] }));
+	assert.ok(two.indexOf('Batch 2') < two.indexOf('Batch 1'));
+	assert.equal((two.match(/<iframe /g) || []).length, 2);
 });
 
 test('page lead keeps &, < and quotes literal (it is shown as text under the title)', () => {
@@ -43,17 +53,10 @@ test('playback pages without a video or slides say so, and never use unsafe link
 	assert.match(renderPlayback(playback({ video: 'https://drive.google.com/x' })).video, /<a href="https:\/\/drive\.google\.com\/x"[^>]*>Xem video buổi học ↗<\/a>/);
 });
 
-test('generated pages are recognised, so sync never copies them to Drive', () => {
+test('generated pages are recognised', () => {
 	assert.ok(isGenerated('a-overview.mdx'));
 	assert.ok(isGenerated('a-slides.mdx'));
 	assert.ok(!isGenerated('a-lesson.md'));
-	assert.match(readFileSync(new URL('./sync.mjs', import.meta.url), 'utf8'), /isGenerated\(name\)/);
-});
-
-test('publish stages the brand tokens and decks the site is built from', () => {
-	const publish = readFileSync(new URL('./publish.mjs', import.meta.url), 'utf8');
-	assert.match(publish, /'site\/public\/brand'/);
-	assert.match(publish, /'site\/public\/decks'/);
 });
 
 test('slides page links the deck; no deck or a non-web link means no page', () => {
@@ -70,4 +73,20 @@ test('a lesson with a copy of its deck shows it in the page and still opens the 
 	assert.match(out, /<iframe class="hub-slides" src="..\/..\/..\/decks\/program-intro\/index.html" title="Slide deck, Lesson 0"/);
 	assert.match(out, /href="https:\/\/claude\.ai\/artifact\/x"/);
 	assert.doesNotMatch(renderSlidesPage({ ...l, deckCopy: false }), /<iframe/);
+});
+
+test('a lesson with two session decks shows both, each with its own button', () => {
+	const l = lesson({ num: 1, slug: 'x', deckCopy: true, deckCopy2: false, lesson: { title: 'T', slides: 'https://claude.ai/artifact/a', 'slides-session-2': 'https://claude.ai/artifact/b' } });
+	const out = renderSlidesPage(l);
+	assert.match(out, /### Buổi 1[\s\S]*decks\/x\/index.html[\s\S]*artifact\/a[\s\S]*### Buổi 2[\s\S]*artifact\/b/);
+	assert.equal((out.match(/<iframe/g) || []).length, 1);
+	assert.equal((renderSlidesPage({ ...l, deckCopy2: true }).match(/<iframe/g) || []).length, 2);
+});
+
+test('playback Slides tab shows the deck copy in the page when the site has one', () => {
+	const meta = { slides: 'https://claude.ai/artifact/x' };
+	const withCopy = renderPlayback({ ...playback(meta), deckCopy: true });
+	assert.match(withCopy.slides, /<iframe class="hub-slides" src="\.\.\/\.\.\/\.\.\/\.\.\/\.\.\/decks\/a\/index\.html"/);
+	assert.match(withCopy.slides, /Slides của buổi này/);
+	assert.doesNotMatch(renderPlayback(playback(meta)).slides, /<iframe/);
 });

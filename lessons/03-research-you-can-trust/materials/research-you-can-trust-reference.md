@@ -21,7 +21,7 @@ lesson: research-you-can-trust
 
 ## Examples
 
-- [Example: User Voice Synthesis](../../../learning/examples/user-voice-synthesis/README.md)
+- [Example: User Voice Synthesis](../../../docs/research/examples/user-voice-synthesis/README.md)
 
 ## Ghi chú về evidence và các lần chạy thử
 
@@ -33,7 +33,7 @@ Phần này giữ bản đầy đủ của các đoạn đã rút gọn trong le
 
 **Quote phải nguyên văn.** AI tóm tắt rất trơn. Khi bạn nhờ AI rút insight, nó trả về insight kèm quote. Các hướng dẫn thực hành về tổng hợp research bằng AI cảnh báo hai lỗi: quote bịa nghe hay hơn quote thật, vì người thật nói câu dở dang; và insight dựa vào một ý của vài người nhưng được trình bày như xu hướng chính. Các hướng dẫn này chủ yếu do bên bán công cụ viết, nên là kinh nghiệm thực hành, chưa phải evidence đã kiểm. Một nghiên cứu tổng quan về UX researcher cũng cho thấy họ ít tin kết quả AI vì không truy được về dữ liệu gốc.
 
-Chương trình đã thử instruction này bằng một script tham chiếu viết theo đúng instruction (`learning/tooling/hub_quote_check/check_evidence.py`, có mười hai test), trên 10 note mẫu (11 quote) trong hai file buổi phỏng vấn: bộ mẫu đạt hết. Khi cố ý đổi một chữ trong quote, trỏ sai số lượt, đặt `id` trùng hoặc trỏ tới file transcript không tồn tại, hoặc gắn tag không có trong `tags.md`, script báo không đạt đúng các note đó; quote chỉ khác khoảng trắng, chữ hoa chữ thường hoặc dấu ngoặc cong vẫn đạt. Chưa thử với một AI coding tool tự viết script từ instruction `[to confirm]`.
+Chương trình đã thử instruction này bằng một script tham chiếu viết theo đúng instruction (`docs/research/tooling/hub_quote_check/check_evidence.py`, có mười hai test), trên 10 note mẫu (11 quote) trong hai file buổi phỏng vấn: bộ mẫu đạt hết. Khi cố ý đổi một chữ trong quote, trỏ sai số lượt, đặt `id` trùng hoặc trỏ tới file transcript không tồn tại, hoặc gắn tag không có trong `tags.md`, script báo không đạt đúng các note đó; quote chỉ khác khoảng trắng, chữ hoa chữ thường hoặc dấu ngoặc cong vẫn đạt. Chưa thử với một AI coding tool tự viết script từ instruction `[to confirm]`.
 
 ### Blind synthesis (mục 1.1)
 

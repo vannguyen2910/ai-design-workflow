@@ -51,6 +51,10 @@ export function listLessons() {
 				reference: !!read(slug, 'reference'),
 				// a copy of the deck made with import-deck.mjs, shown inside the Slides tab
 				deckCopy: existsSync(join(ROOT, 'site/public/decks', slug, 'index.html')),
+				// a lesson taught in two sessions can carry a second deck: `slides-session-2` in the lesson file, copy in decks/<slug>-session-2
+				deckCopy2: existsSync(join(ROOT, 'site/public/decks', `${slug}-session-2`, 'index.html')),
+				// class recordings of this lesson, from every batch's playback file
+				videos: lessonVideos(slug),
 			};
 		})
 		.filter(Boolean);
@@ -67,24 +71,27 @@ export function parseWeekTasks(text) {
 	});
 }
 
-// The groups of the week card. Thursday is theory and Sunday is practice; in Lesson 1 the Sunday class also covers agent theory.
+// When homework is due, every week: shown on the week card, the Practice tab and the sidebar
+export const HOMEWORK_DUE = '20:00 Thứ 7 hằng tuần';
+
+// The groups of the week card. Session 1 is theory and session 2 is practice; in Lesson 1 session 2 also covers agent theory.
 export function weekGroups(slug, tasks) {
 	const of = (kind) => tasks.filter((t) => t.kind === kind).map((t) => t.title);
 	return [
-		{ kind: 'theory', title: 'Lý thuyết', when: slug === 'design-process-with-ai' ? 'Thứ 5 và Chủ nhật' : 'Thứ 5', tasks: ['Học lý thuyết'] },
-		{ kind: 'homework', title: 'Practice ở nhà (Homework)', when: 'Trước Chủ nhật', tasks: of('homework') },
-		{ kind: 'inclass', title: 'Practice trên lớp (In class)', when: 'Chủ nhật', tasks: of('inclass') },
-		{ kind: 'after', title: 'Practice sau buổi (Homework)', when: 'Sau Chủ nhật', tasks: of('after') },
+		{ kind: 'theory', title: 'Buổi 1', when: '', tasks: ['Học lý thuyết'] },
+		{ kind: 'homework', title: 'Homework', when: `Deadline: ${HOMEWORK_DUE}`, tasks: of('homework') },
+		{ kind: 'inclass', title: 'Buổi 2', when: '', tasks: [...(slug === 'design-process-with-ai' ? ['Học lý thuyết'] : []), ...of('inclass')] },
+		{ kind: 'after', title: 'Homework sau buổi 2', when: '', tasks: of('after') },
 		{ kind: 'other', title: 'Practice', when: '', tasks: of(null) },
 	].filter((g) => g.tasks.length);
 }
 
 // route ids of the pages of one lesson
-export const LESSON_ROUTE = /^lessons\/([^/]+)\/(overview|lesson|slides|practice|reference)$/;
+export const LESSON_ROUTE = /^lessons\/([^/]+)\/(overview|lesson|slides|video|practice|reference)$/;
 
 // one class of a batch: classes/<batch>/playback/<lesson>, plus its tabs as [page, label]
-export const PLAYBACK_ROUTE = /^classes\/([^/]+)\/playback\/([^/]+?)(?:\/(video|slides|notes))?$/;
-export const PLAYBACK_PAGES = [['', 'Tổng quan'], ['video', 'Video'], ['slides', 'Slides'], ['notes', 'Ghi chú sau buổi học']];
+export const PLAYBACK_ROUTE = /^classes\/([^/]+)\/playback\/([^/]+?)(?:\/(video|slides|notes|qa))?$/;
+export const PLAYBACK_PAGES = [['', 'Tổng quan'], ['video', 'Video'], ['slides', 'Slides'], ['notes', 'Ghi chú sau buổi học'], ['qa', 'Q&A']];
 
 // the tabs of a lesson, in order, as [page, label]; a page without a source is left out
 export function lessonPages(l) {
@@ -93,26 +100,44 @@ export function lessonPages(l) {
 		l.num !== 0 && ['overview', 'Tổng quan'],
 		['lesson', 'Lý thuyết'],
 		l.lesson.slides && ['slides', 'Slides'],
+		l.videos?.length && ['video', 'Video'],
 		l.practice && ['practice', 'Thực hành'],
 		l.reference && ['reference', 'Tài liệu'],
 	].filter(Boolean);
 }
 
 // A YouTube link in any common form -> its embed URL. Anything else (Drive, Vimeo) returns null and is shown as a plain link.
+export function youtubeId(url = '') {
+	return url.match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/live\/|\/shorts\/)([\w-]{11})(?![\w-])/)?.[1] || null;
+}
 export function youtubeEmbed(url = '') {
-	const m = url.match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/live\/|\/shorts\/)([\w-]{11})(?![\w-])/);
-	return m ? `https://www.youtube-nocookie.com/embed/${m[1]}` : null;
+	const id = youtubeId(url);
+	return id ? `https://www.youtube-nocookie.com/embed/${id}` : null;
+}
+
+// One entry per batch whose playback of this lesson has a video, newest batch first.
+// href is the playback page, from the site root (no base, no leading slash).
+export function lessonVideos(slug, batches = listBatches()) {
+	return batches.flatMap((b) =>
+		b.playbacks
+			.filter((p) => p.slug === slug && /^https?:\/\//.test(p.meta.video || ''))
+			.map((p) => {
+				const id = youtubeId(p.meta.video);
+				return { batch: b.slug, label: b.label, url: p.meta.video, embed: youtubeEmbed(p.meta.video), thumb: id ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : null, href: `classes/${b.slug}/playback/${slug}/` };
+			}),
+	);
 }
 
 // mentees.md: one `- [Name](https://link)` line per mentee. Only http(s) links count, because they end up in an iframe.
 export function parseMentees(text) {
 	const seen = {};
-	return [...text.matchAll(/^\s*[-*]\s*\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/gm)].map((m) => {
-		const name = m[1].trim();
+	// "- [Name](https://…)" has a workspace; a bare "- Name" is listed without one until its link is added
+	return [...text.matchAll(/^\s*[-*]\s*(?:\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)|([^\s\[].*?))\s*$/gm)].map((m) => {
+		const name = (m[1] || m[3]).trim();
 		// "Nguyễn Đức" -> nguyen-duc; a repeated name gets -2, -3 so every mentee has its own page
 		const base = name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'mentee';
 		seen[base] = (seen[base] || 0) + 1;
-		return { name, url: m[2], slug: seen[base] > 1 ? `${base}-${seen[base]}` : base };
+		return { name, url: m[2] || null, slug: seen[base] > 1 ? `${base}-${seen[base]}` : base };
 	});
 }
 
@@ -134,7 +159,7 @@ export function listBatches() {
 				playbacks: (existsSync(playbackDir) ? readdirSync(playbackDir) : [])
 					.filter((f) => /^\d+-.+\.md$/.test(f))
 					.sort()
-					.map((f) => ({ num: Number(f.match(/^\d+/)[0]), slug: f.replace(/^\d+-|\.md$/g, ''), meta: frontmatter(join(playbackDir, f)) })),
+					.map((f) => ({ num: Number(f.match(/^\d+/)[0]), slug: f.replace(/^\d+-|\.md$/g, ''), meta: frontmatter(join(playbackDir, f)), qa: existsSync(join(dir, 'qa', f)), deckCopy: existsSync(join(ROOT, 'site/public/decks', f.replace(/^\d+-|\.md$/g, ''), 'index.html')) })),
 			};
 		})
 		.sort((a, b) => b.slug.localeCompare(a.slug, undefined, { numeric: true })); // newest batch first

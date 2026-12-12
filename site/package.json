@@ -10,9 +10,7 @@
     "astro": "astro",
     "predev": "node scripts/lesson-overviews.mjs",
     "prestart": "node scripts/lesson-overviews.mjs",
-    "prebuild": "node scripts/lesson-overviews.mjs",
-    "sync": "node scripts/sync.mjs",
-    "publish": "node scripts/publish.mjs"
+    "prebuild": "node scripts/lesson-overviews.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.3.5",

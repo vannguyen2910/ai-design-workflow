@@ -5,8 +5,8 @@ export const esc = (s = '') => s.replace(/[&<>{}]/g, (c) => ({ '&': '&amp;', '<'
 const attr = (s) => esc(s).replace(/"/g, '&quot;');
 const isWeb = (url) => /^https?:\/\//.test(url);
 
-// sync.mjs skips these: they are built from the lesson files and never go to Drive
-export const GENERATED = ['-overview.mdx', '-slides.mdx'];
+// built from the lesson files, never edited by hand
+export const GENERATED = ['-overview.mdx', '-slides.mdx', '-video.mdx'];
 export const isGenerated = (name) => GENERATED.some((end) => name.endsWith(end));
 
 // JSON strings are valid YAML; the title block prints them as text, so they must not be HTML-escaped
@@ -23,12 +23,42 @@ tableOfContents: false
 const describe = (l) => l.lesson.summary || l.lesson.subtitle || l.lesson.title;
 const deckButton = (url, label) => `<p class="hub-deck not-content"><a href="${attr(url)}" target="_blank" rel="noopener">${label} ↗</a></p>`;
 
+// the class recordings of a lesson, one per batch; the batch name shows only when there is more than one
+const videoFrames = (l) =>
+	(l.videos || [])
+		.map((v) => {
+			const head = l.videos?.length > 1 ? `<p class="week-video__batch">${esc(v.label)}</p>\n` : '';
+			const body = v.embed
+				? `<iframe class="hub-video" src="${attr(v.embed)}" title="Video buổi học, ${attr(v.label)}" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>`
+				: `<p><a href="${attr(v.url)}" target="_blank" rel="noopener">Xem video buổi học ↗</a></p>`;
+			return head + body;
+		})
+		.join('\n\n');
+
+// Lessons tab "Video": the recordings of this lesson
+export function renderLessonVideo(l) {
+	if (!l.videos?.length) return null;
+	return `${frontmatterBlock('Video', describe(l))}
+<div class="week-videos not-content">
+${videoFrames(l)}
+</div>
+`;
+}
+
 export function renderOverview(l) {
 	// JSON inside a JSX expression: the strings stay literal, Astro escapes them when it renders
+	const videos = l.videos?.length
+		? `<section class="week-videos not-content" aria-labelledby="week-video-title">
+<h2 id="week-video-title">Video buổi học</h2>
+${videoFrames(l)}
+</section>
+
+`
+		: '';
 	return `${frontmatterBlock(`Lesson ${l.num}: ${l.lesson.title}`, describe(l))}
 import WeekCard from '../../../site/src/components/WeekCard.astro';
 
-<div class="hub not-content">
+${videos}<div class="hub not-content">
 <WeekCard lesson={${JSON.stringify(l.slug)}} tasks={${JSON.stringify(parseWeekTasks(l.practiceText))}} />
 </div>
 `;
@@ -39,9 +69,15 @@ import WeekCard from '../../../site/src/components/WeekCard.astro';
 export function renderSlidesPage(l) {
 	const deck = l.lesson.slides || '';
 	if (!isWeb(deck)) return null;
-	const copy = l.deckCopy
-		? `<iframe class="hub-slides" src="../../../decks/${l.slug}/index.html" title="Slide deck, Lesson ${l.num}" allow="fullscreen" allowfullscreen></iframe>\n\n`
-		: '';
+	const deck2 = l.lesson['slides-session-2'] || '';
+	const frame = (dir, title) => `<iframe class="hub-slides" src="../../../decks/${dir}/index.html" title="${title}" allow="fullscreen" allowfullscreen></iframe>\n\n`;
+	if (isWeb(deck2)) {
+		const part = (heading, dir, copy, url) => `### ${heading}\n\n${copy ? frame(dir, `Slide deck, ${heading}`) : ''}${deckButton(url, `Mở slide deck ${heading.toLowerCase()}`)}\n`;
+		return `${frontmatterBlock('Slides', describe(l))}
+${part('Buổi 1', l.slug, l.deckCopy, deck)}
+${part('Buổi 2', `${l.slug}-session-2`, l.deckCopy2, deck2)}`;
+	}
+	const copy = l.deckCopy ? frame(l.slug, `Slide deck, Lesson ${l.num}`) : '';
 	return `${frontmatterBlock('Slides', describe(l))}
 ${copy}${deckButton(deck, 'Mở slide deck của buổi này')}
 `;
@@ -57,12 +93,14 @@ export function renderPlayback(p) {
 			? `<p><a href="${attr(url)}" target="_blank" rel="noopener">Xem video buổi học ↗</a></p>`
 			: '<p>Chưa có video.</p>';
 	const slides = isWeb(p.meta.slides || '') ? deckButton(p.meta.slides, 'Slides của buổi này') : '<p>Chưa có slides.</p>';
+	// five levels up from classes/<batch>/playback/<lesson>/slides/
+	const frame = p.deckCopy ? `<iframe class="hub-slides" src="../../../../../decks/${p.slug}/index.html" title="Slide deck của buổi này" allow="fullscreen" allowfullscreen></iframe>\n\n` : '';
 	const page = (title, body) => `${frontmatterBlock(title, p.meta.description || '')}
 ${body}
 `;
 	return {
 		overview: page('Tổng quan', `${video}\n\n${slides}\n\n<p><a href="notes/">Ghi chú sau buổi học</a></p>`),
 		video: page('Video', video),
-		slides: page('Slides', slides),
+		slides: page('Slides', frame + slides),
 	};
 }
