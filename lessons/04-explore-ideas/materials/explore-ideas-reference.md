@@ -16,6 +16,10 @@ lesson: explore-ideas
 - [Storyboarding](../../../assets/method-cards/03-develop/02-select/storyboarding.md)
 - [Proposed process map](../../../assets/method-cards/03-develop/02-select/proposed-process-map.md)
 
+## Moodboard
+
+- [NN/g: Mood boards](https://nngroup.com/articles/mood-boards)
+
 ## Examples
 
 - [Example: User Flow and Process Map](../../../docs/research/examples/user-flow-process-map/README.md)

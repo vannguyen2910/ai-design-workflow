@@ -2,11 +2,11 @@
 title: "AI Prototyping"
 lesson_file: "ai-prototyping-lesson.md"
 level: ""
-slide_count: 60
+slide_count: 74
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/XeNWGZiasHHRgF1Sai5bak"
-last_synced: 2026-12-08
+last_synced: 2026-12-11
 ---
 
 ## Session metadata
@@ -38,6 +38,7 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Ảnh: `https://images.unsplash.com/photo-1600132806608-231446b2e7af?auto=format&amp;fit=crop&amp;w=1400&amp;q=80`
 ---
 
+
 ### 2 · AGENDA · Today's session
 - Kicker: Agenda
 - Title: Today's\n*session*
@@ -47,21 +48,24 @@ last_synced: 2026-12-08
   - 02
   - One View
   - 03
-  - Set up
+  - Design system into code
   - 04
-  - Build and check
+  - Rules for AI
   - 05
+  - Build and check
+  - 06
   - Share prototype
 - Ví dụ: Không cần.
 - Speaker notes:
 
-  - Hôm nay có năm phần. Giữa chừng chúng ta dừng lại đoán, chọn và bỏ phiếu bằng chat.
+  - Hôm nay có sáu phần. Giữa chừng chúng ta dừng lại đoán, chọn và bỏ phiếu bằng chat.
 
   - Việc dựng prototype dành cho buổi practice.
 
   - Phần nặng nhất là One View, vì nó đặt tên cho những gì chúng ta sẽ đưa cho AI.
 - 🎨 Visual hint: Typographic / layout chữ
 ---
+
 
 ### 3 · MILESTONE · Looked fine, was wrong
 - Title: Looked fine, was wrong
@@ -84,6 +88,7 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Nền tím; line-art trắng hai người đang trò chuyện (một bong bóng có tia sáng, một bong bóng có đường rối) phía trên tiêu đề, một câu căn giữa bên dưới.
 ---
 
+
 ### 4 · SECTION DIVIDER · The Aim
 - Kicker: 01
 - Title: The *Aim*
@@ -97,6 +102,7 @@ last_synced: 2026-12-08
   - Để thấy rõ, bạn sắp tự tìm lỗi trên ba màn hình.
 - 🎨 Visual hint: Typographic / layout chữ
 ---
+
 
 ### 5 · DIAGRAM · AI guesses, screen by screen
 
@@ -126,6 +132,7 @@ last_synced: 2026-12-08
 
 ---
 
+
 ### 6 · NUMBERED · By the end, you can
 
 - Kicker: The goal
@@ -153,48 +160,67 @@ last_synced: 2026-12-08
 
 ---
 
-### 7 · NUMBERED · How big products do it (skip)
-- Kicker: Example
-- Title: How big products *do it*
+
+### 7 · COMPARE · What a prototype is, and isn't
+- Kicker: Limits
+- Title: What a prototype is, *and isn't*
 - On-slide:
-  - 01
-  - BILL
-  - Design system opened to AI through CLI, MCP and skills
-  - 02
-  - Atlassian
-  - Starter templates with navigation built in, plus a guideline file
-  - 03
-  - Vercel
-  - design.md and a stylesheet: 39 errors against 91, across six pages (Vercel's figures)
-  - 04
-  - Uber
-  - An agent reads the design system and writes specs for three platforms in under 2 minutes (Uber's figures)
+  - A prototype is
+  - A reference for developers
+  - Something to test with users
+  - A prototype is not
+  - Production code, unless it meets code standards
+  - Proof the design is right
 - Ví dụ: Không cần.
 - Speaker notes:
 
-  - Bốn đội đóng gói theo bốn cách, nhưng cùng đưa design system vào dạng AI đọc được trước khi dựng.
+  - Trước khi bắt đầu, chúng ta chốt xem prototype là gì.
 
-  1. BILL: mở qua CLI, MCP và skill, designer tự set up được project. Token đầu vào giảm 45%, đo trên bốn task, mỗi task chấm một lượt.
+  - Bạn bấm qua năm màn, đặt được một đơn giả. Vậy người dùng có hiểu màn chọn giờ giao không? Chưa biết.
 
-  2. Atlassian: khoảng 70% đúng design system trong một lượt, không nói cách đo.
+  - Prototype là bản tham chiếu cho developer và thứ để test. Buổi test ở tuần 6 mới cho biết thiết kế có ổn không.
 
-  3. Vercel: 39 lỗi so với 91, nhưng trang nào cũng còn lỗi chưa phát hành được.
+  - Khi chuyển cho người khác, gửi kèm link chạy được, rules file và danh sách điều chưa làm.
 
-  4. Uber: số của chính Uber, không có số đo độ chính xác.
+  - Ví dụ thật: KNOWN-GAPS.md của Urban Farm ghi chưa dựng sửa số lượng trong giỏ, chưa có trường hợp thanh toán lỗi.
 
-  - Mức chắc chắn: việc đưa design system cho AI là có thật, ba layer và cách xếp folder là đề xuất của khoá, còn thứ tự rules, shell, flow, build thì chưa ai đo.
+  - Mức hoàn thiện để đem đi test sẽ chốt ở Practice 5. Plan ghi prototype “có thể là final design” [to confirm].
 
-  Nguồn: BILL (bill.com, 2026-08), Atlassian [3] và bài templates (2025-11), bài DESIGN.md (2026-06), Vercel design.md (2026-08), Uber [9].
-
-  Nếu có người hỏi số đo: chỉ có số do các công ty tự công bố, mẫu nhỏ, không có nghiên cứu độc lập. Một file markdown có đủ không thì chưa chắc: Atlassian thử DESIGN.md thấy kém hơn cho AI tra cứu theo nhu cầu, trên một task đơn giản, và nói chưa kết luận được. MCP không bắt buộc, hôm nay chỉ cần rules file và design system.
-
-  - Ví dụ của Uber là viết spec, chưa phải dựng prototype.
-
-  > Câu hỏi cho lớp: Design system của team bạn đang ở dạng AI đọc được chưa?
+  > Câu hỏi cho lớp: Stakeholder xem prototype chạy mượt rồi bảo “xong rồi, code thôi”, bạn trả lời sao?
 - 🎨 Visual hint: Typographic / layout chữ
+
 ---
 
-### 8 · SECTION DIVIDER · One View
+
+### 8 · DIAGRAM · Screens drift without a base
+- Kicker: Recap · The Aim
+- Title: Screens drift *without a base*
+- On-slide:
+  - Without a design system, AI guesses screen by screen: colours, buttons and names drift apart.
+  - Break the design into reusable pieces, and tell AI what to follow before it builds.
+  - A prototype is something to test with users. It is not production code, and not proof the design is right.
+  - Your turn · type it in chat: What question should your prototype answer?
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Chúng ta dừng ở đây trước khi sang phần One View. Phần The Aim có ba ý.
+
+  1. Chưa có design system thì AI đoán từng màn, nên màu, nút và tên gọi lệch dần.
+
+  2. Cách chữa là tách thiết kế thành những mảnh dùng lại được, rồi dặn AI phải theo gì trước khi nó dựng.
+
+  3. Prototype là thứ để test với người dùng. Nó không phải code production, cũng không chứng minh thiết kế đúng.
+
+  - Chỗ này dành cho câu hỏi của bạn. Câu nào còn lại, chúng ta để đến phần Q&A cuối buổi.
+
+  > Câu hỏi cho lớp: prototype của bạn sẽ trả lời câu hỏi nào?
+
+- 🎨 Visual hint: Recap: ba card hàng ngang có line-art nhỏ, một ô tím nhạt cho câu hỏi gõ vào chat. Bốn click.
+
+---
+
+
+### 9 · SECTION DIVIDER · One View
 - Kicker: 02
 - Title: One *View*
 - On-slide:
@@ -204,39 +230,42 @@ last_synced: 2026-12-08
 
   - AI cần thứ gì cố định để bám. Phần này đặt tên cho thứ đó.
 
-  - Chúng ta đi từ token lên component, template, rồi xem chưa có design system thì lấy từ đâu.
+  - Chúng ta đi từ token lên component, template, page, rồi xem chưa có design system thì lấy từ đâu.
 - 🎨 Visual hint: Typographic / layout chữ
 ---
 
-### 9 · DIAGRAM · What is One View?
+
+### 10 · DIAGRAM · What is One View?
 
 - Kicker: Definition
 - Title: What is One View?
 - On-slide:
   - One shared base for every prototype
   - Same folders, components and content voice
-  - Fix it once here, build screens from it
+  - Fix it once here, build pages from it
 - Speaker notes:
 
 - Mở delivery app: chỗ này ghi “Orders”, chỗ kia ghi “Purchases”. Đó là lệch content voice.
 1. One View
 - Là nền chuẩn mọi prototype xuất phát từ đó: chung folder, component, content voice. Bên trong có ba layer.
-2. Các màn hình
-- Màn nào cũng dựng lên từ nền này, nên sửa ở nền một lần.
+- Hàng Page viền nét đứt vì nó không phải layer thứ tư. Page là chỗ ba layer ghép lại thành màn có nội dung thật, chúng ta sẽ gặp lại ở slide Page.
+2. Các page
+- Lấy Grab làm ví dụ: trang chủ, trang danh mục và trang kết quả tìm là ba page khác nhau trên cùng một nền, nên sửa ở nền một lần.
 - Content voice là cách đặt nhãn, viết thông báo và dùng thuật ngữ cho nhất quán. Nó nằm trong rules file.
 - One View là nền, còn The Second View là prototype thật.
 
 > Câu hỏi cho lớp: Product của bạn có bao nhiêu cách gọi cho cùng một thứ?
 
-- 🎨 Visual hint: Khối One View ba layer, ba màn dựng lên từ đó
+- 🎨 Visual hint: Khối One View ba layer và hàng Page viền nét đứt ở trên, ba page Grab dựng lên từ đó (Home, Category, Search; `assets/grab/`).
 
 ---
 
-### 10 · DIAGRAM · Three layers of Design Pattern
+
+### 11 · DIAGRAM · Three layers of a design system
 - Kicker: The map
-- Title: Three layers of\n*Design Pattern*
+- Title: Three layers of a\n*design system*
 - On-slide:
-  - Design Pattern is the shared name for three layers: tokens, components, templates
+  - A design system has three layers you reuse: tokens, components, templates
   - Each layer is defined once and reused on every screen; a screen only changes what differs
   - This set is the input to a prototype, not the output of design work
   - Template
@@ -246,19 +275,19 @@ last_synced: 2026-12-08
   - Token
   - colour, type size, spacing
   - Design
-  - Pattern
+  - system
 - Ví dụ: Không cần.
 - Speaker notes:
 
   - Trên delivery app: màu nút là token, nút là component, trang danh sách nhà hàng là template, thanh trên và menu dưới là shell.
 
-  - Shell là template gốc bao mọi màn, các template theo loại màn nằm trong nó. Cả bộ gọi là Design Pattern, như ở khoá AI Prototype Development.
+  - Shell là template gốc bao mọi màn, các template theo loại màn nằm trong nó.
 
-  - Design system thường có token và component, chưa có template. Template thuộc về từng product nên bạn tự định nghĩa.
+  - Design system thường bắt đầu với token và component. Template thuộc về từng product nên bạn tự định nghĩa.
 
   - Layer thấp cố định trước vì nhiều thứ phụ thuộc vào. Đây là suy luận từ cấu trúc, chưa có nghiên cứu đo.
 
-  - Search hay navigation lặp ở nhiều màn là experience pattern ghép từ component, không phải Design Pattern.
+  - Search hay navigation lặp ở nhiều màn là experience pattern ghép từ component, không phải layer thứ tư.
 
   Nếu có người hỏi từ khác: Carbon nói UI shell, Material nói layout scaffold, Polaris tách template và composition (nguồn 4 và 6). Không có chuẩn ngành.
 
@@ -266,7 +295,8 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Có diagram SVG line-art, ba bậc: Token, Component, Template
 ---
 
-### 11 · DIAGRAM · What is a token?
+
+### 12 · DIAGRAM · What is a token?
 - Kicker: Definition
 - Title: What is a *token*?
 - On-slide:
@@ -288,50 +318,29 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Mockup Cart cạnh ba chip token: color-primary, text-title, space-16.
 ---
 
-### 12 · DIAGRAM · What is a component?
+
+### 13 · DIAGRAM · What is a component?
 - Kicker: Definition
 - Title: What is a *component*?
 - On-slide:
   - Reusable interface parts: buttons, inputs, choice cards
-  - Built from tokens, with every state: default, empty, loading, error
+  - Built from tokens, with the states it needs, such as disabled, loading or error
   - The inventory lists every component; add a missing one first
 - Ví dụ: Không cần.
 - Speaker notes:
 
-  - Hai khung nét đứt là cùng một component nút. Màn Cart ghi “Continue”, còn màn trả tiền ghi “Pay now”.
+  - Ba nhóm trên slide đều lấy từ Grab: nút, ô nhập và thẻ lựa chọn. “Place order” và “Add to Basket” là cùng một component nút với hai nhãn.
 
-  - Component dựng từ token, nên đổi token là nút đổi theo.
+  - Component dựng từ token, nên đổi token là component đổi theo.
 
-  - Mỗi component ghi đủ trạng thái: mặc định, rỗng, đang tải, lỗi. Thiếu trạng thái thì đến lúc người dùng gặp chúng ta mới biết.
+  - Mỗi component ghi đủ những trạng thái nó cần, ví dụ nút bị khoá, đang tải, báo lỗi. Thiếu trạng thái thì đến lúc người dùng gặp chúng ta mới biết.
 
   - Component inventory liệt kê mọi component. AI chỉ được dùng những gì có trong đó, thiếu thì thêm vào trước.
 
   > Câu hỏi cho lớp: Component nào trong product của bạn hay bị làm lại ở từng màn?
-- 🎨 Visual hint: Hai mockup (Cart, Payment), khung nét đứt quanh cùng một component nút. Chú thích: One button component, two labels.
+- 🎨 Visual hint: Ba khung Button, Input, Choice card, mỗi khung hai ảnh cắt từ Grab (`assets/grab/btn-*`, `inp-*`, `chc-*`). Chú thích: Each one is built once and used on every screen.
 ---
 
-### 13 · DIAGRAM · Shell
-- Kicker: Definition
-- Title: The root template: *shell*
-- On-slide:
-  - The frame repeated on every screen, also called shared layout
-  - Header, menu, content area
-  - Five decisions: header, side nav, nav items, primary button, narrow screens
-  - Source: Carbon Design System
-- Ví dụ: Không cần.
-- Speaker notes:
-
-  - Hai màn khác nội dung, nhưng thanh trên cùng và menu dưới đứng y chỗ. Phần lặp đó là shell. Dự án demo Travel Buddy của khoá cũng vậy, màn nào cũng có thanh tab ở đáy.
-
-  - Shell là template gốc bao mọi màn hình. Chúng ta quyết một lần năm thứ: header, side nav, mục điều hướng, vị trí nút chính, màn hình hẹp.
-
-  - Không cố định thì AI hay tự thêm hoặc đổi điều hướng ở từng màn.
-
-  Nếu có người hỏi shell có phải component không: nó là một nhóm component đặt cố định. Carbon Design System gọi là UI shell và tách thành header và panel. Product nhỏ vẫn cần, ít nhất để quyết có điều hướng hay không.
-
-  > Câu hỏi cho lớp: Product của bạn đang có mấy kiểu điều hướng?
-- 🎨 Visual hint: Hai mockup, khung nét đứt quanh header và menu. Chú thích: Dashed frames are the shell: every screen has them.
----
 
 ### 14 · DIAGRAM · What is a template?
 - Kicker: Definition
@@ -344,23 +353,82 @@ last_synced: 2026-12-08
 - Ví dụ: Không cần.
 - Speaker notes:
 
-  - Restaurants và Orders khác nội dung, nhưng cùng có tiêu đề, bộ lọc, danh sách thẻ. Bố cục đó là template. Travel Buddy cũng vậy với danh sách ở màn Discover và màn Plan.
+  - Một màn là danh mục Coffee - Tea - Juice, một màn là kết quả tìm “Matcha”. Nội dung khác nhau, nhưng mỗi quán đều hiện cùng một bố cục: ảnh quán, tên và đánh giá, ưu đãi, rồi một hàng ba món. Bộ lọc nằm trên danh sách cũng giống nhau. Bố cục đó là template. Travel Buddy cũng vậy với danh sách ở màn Discover và màn Plan.
 
-  - Template nằm trong shell và quyết nội dung đặt ở đâu. Template là khung trống, trang là template đã có nội dung thật.
+  - Template quyết nội dung của một loại trang đặt ở đâu. Slide kế là cái khung bao quanh mọi template.
 
   - Cả trăm màn hình thường chỉ có khoảng mười layout khác nhau. Một flow thì hai đến ba template là đủ.
 
   - Một màn hình, một template. Không có template hợp thì AI phải dừng và hỏi.
 
-  - Frost mô tả template là bộ khung cấp trang, và nội dung thật sẽ làm lộ chỗ hệ thống chưa chịu được.
+  - Hai màn bên phải đã có nội dung thật, đó là hai page. Lát nữa chúng ta tách template và page ra.
 
   Nếu có người hỏi chọn template thế nào: nhìn flow, màn chính của mỗi loại trang thành một template.
 
   > Câu hỏi cho lớp: Flow của bạn có mấy kiểu trang?
-- 🎨 Visual hint: Hai mockup (Restaurants, Orders). Chú thích: Two kinds of content, one list template.
+- 🎨 Visual hint: Hai màn Grab (`assets/grab/04-browse-by-category.jpg`, `06-search-results.jpg`), khung nét đứt quanh một khối quán. Chú thích: Two sets of content, one restaurant card layout.
 ---
 
-### 15 · DIAGRAM · Urban Farm: three layers
+
+### 15 · DIAGRAM · Shell
+- Kicker: Definition
+- Title: The root template: *shell*
+- On-slide:
+  - The frame repeated on every screen, also called shared layout
+  - Header, menu, content area
+  - Five decisions: header, side nav, nav items, primary button, narrow screens
+  - Source: Carbon Design System
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Hai màn Grab khác nội dung, nhưng thanh “Deliver now” ở trên và menu dưới đứng y chỗ. Phần lặp đó là shell. Dự án demo Travel Buddy của khoá cũng vậy, màn nào cũng có thanh tab ở đáy.
+
+  - Shell là template gốc bao mọi màn hình. Chúng ta quyết một lần năm thứ: header, side nav, mục điều hướng, vị trí nút chính, màn hình hẹp.
+
+  - Không cố định thì AI hay tự thêm hoặc đổi điều hướng ở từng màn.
+
+  Nếu có người hỏi shell có phải component không: nó là một nhóm component đặt cố định. Carbon Design System gọi là UI shell và tách thành header và panel. Product nhỏ vẫn cần, ít nhất để quyết có điều hướng hay không.
+
+  > Câu hỏi cho lớp: Product của bạn đang có mấy kiểu điều hướng?
+- 🎨 Visual hint: Hai màn Grab Food (`assets/grab/02-food-section.jpg`, `04-browse-by-category.jpg`), khung nét đứt quanh header và menu dưới. Chú thích: Dashed frames are the shell: both screens have them.
+---
+
+
+### 16 · DIAGRAM · What is a page?
+- Kicker: Definition
+- Title: What is a *page*?
+- On-slide:
+  - A template filled with real content
+  - Here it is not a fourth layer: it is where the three layers are tested
+  - Real content breaks things: long names, missing photos, no results
+  - When a page breaks, fix the layer below, then the page
+  - Token, Component, Template, Page: bốn khung hiện theo bốn click
+  - Each one is built from the one before; the page adds real names and prices
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Bốn khung đi từ nhỏ đến lớn, cùng lấy từ Grab.
+
+  1. Token: màu, cỡ chữ, khoảng cách. Giá trị trong khung Token là ví dụ minh hoạ.
+
+  2. Component: nút, ô nhập, thẻ lựa chọn, dựng từ token.
+
+  3. Template: ô tìm, bộ lọc, khối quán đặt đúng chỗ, tất cả còn trống.
+
+  4. Page: cùng bố cục đó, nhưng có tên quán, giá và ưu đãi thật.
+
+  - Brad Frost tính page là một tầng riêng. Ở khoá này, page không phải layer thứ tư. Chúng ta không dựng thêm gì mới, page là chỗ để thử ba layer với nội dung thật.
+
+  - Nội dung thật hay làm vỡ giao diện: tên quán dài quá bị cắt, quán chưa có ảnh, tìm không ra kết quả nào. Ở khung Page, tên quán đã bị cắt bằng dấu ba chấm.
+
+  - Page vỡ thì sửa ở layer bên dưới, rồi mới dựng lại page. Sửa riêng một page thì page khác vẫn lỗi.
+
+  > Câu hỏi cho lớp: Nội dung thật nào trong product của bạn hay làm vỡ layout?
+- 🎨 Visual hint: Bốn khung cùng cỡ: Token (ô màu, cỡ chữ, khoảng cách), Component (`assets/grab/btn-*`, `inp-*`, `chc-*`), Template (khối xám), Page (`assets/grab/06-search-results.jpg`).
+---
+
+
+### 17 · DIAGRAM · Urban Farm: three layers
 
 - Kicker: Real project · Urban Farm
 - Title: Urban Farm: three layers
@@ -373,7 +441,7 @@ last_synced: 2026-12-08
 - Ba layer vừa học, trên một dự án thật.
 1. Token: các giá trị màu trong tokens.css, đổi một chỗ là đổi hết.
 2. Component: một nút với vài cỡ và kiểu, các màn dùng chung.
-3. Template: Cart và Check out chung một bố cục trang.
+3. Template: Cart và Check out chung một bố cục trang. Còn hai ảnh chụp là hai page.
 - Bốn nút vẽ lại theo biến thể trong Figma, hai màn chụp từ prototype ngày 2026-12-08.
 
 > Câu hỏi cho lớp: Trên hai màn này, chỗ nào giống nhau?
@@ -382,8 +450,175 @@ last_synced: 2026-12-08
 
 ---
 
-### 16 · DIAGRAM · The path to your design system
-- Kicker: From open kit to your system
+
+### 18 · DIAGRAM · One View, three layers
+- Kicker: Recap · One View
+- Title: One View, *three layers*
+- On-slide:
+  - Tokens, components and templates are each defined once and reused on every screen.
+  - The shell is the root template. A page is a template filled with real content, not a fourth layer.
+  - Wrong on every screen: fix the token. Wrong on one screen: fix that screen.
+  - Your turn · type it in chat: Which layer is missing in your design system?
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Chúng ta dừng ở đây trước khi sang phần đưa design system vào code. Phần One View có ba ý.
+
+  1. Token, component và template, mỗi layer định nghĩa một lần rồi dùng lại ở mọi màn.
+
+  2. Shell là template gốc. Page là template đã đổ nội dung thật vào, không phải layer thứ tư.
+
+  3. Sai ở mọi màn thì sửa ở token. Sai ở một màn thì sửa ngay màn đó.
+
+  - Chỗ này dành cho câu hỏi của bạn. Câu nào còn lại, chúng ta để đến phần Q&A cuối buổi.
+
+  > Câu hỏi cho lớp: design system của bạn đang thiếu layer nào?
+
+- 🎨 Visual hint: Recap: ba card hàng ngang có line-art nhỏ, một ô tím nhạt cho câu hỏi gõ vào chat. Bốn click.
+
+---
+
+
+### 19 · MILESTONE · Quick check
+- Title: Quick check
+- On-slide: Không có câu phụ.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+
+  - Thử xem bạn còn giữ được gì. Không chấm điểm, chọn sai cũng không sao.
+
+  - Bạn gõ một chữ cái vào chat.
+- 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
+
+
+### 20 · NUMBERED · Quick check 1
+- Kicker: Quick check
+- Title: The AI prototype has the wrong brand colour on every screen. *Which layer do you fix?*
+- On-slide:
+  - A · Each screen
+  - B · Token
+  - C · Root template (shell)
+  - D · Page-type template
+  - E · The last build prompt
+  - Hiện sau một click: Answer: B. Brand colour lives in tokens.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+
+  - Bạn gõ chữ cái vào chat, xong chúng ta mới click hiện đáp án B.
+
+  - Màu brand sai ở mọi màn nên sửa ở token.
+
+  - A là sửa thấp quá, màn dựng sau lại sai.
+
+  - C và D là bố cục, không phải chỗ giữ màu. E không đổi gì trong hệ thống.
+- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
+
+---
+
+
+### 21 · SECTION DIVIDER · Design system
+- Kicker: 03
+- Title: Design *system*
+- On-slide:
+  - From Figma or an open kit into code
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Chúng ta đã gọi tên được token, component, template và shell.
+
+  - Giờ đưa chúng vào code. Có file Figma thì đi đường Figma, chưa có thì bắt đầu từ một open kit.
+- 🎨 Visual hint: Typographic / layout chữ
+---
+
+
+### 22 · DIAGRAM · You check, AI sets up
+- Kicker: Setup · who does what
+- Title: You check, *AI sets up*
+- On-slide:
+  - You: Name tokens and components in Figma. Export. Compare the preview with Figma. Say what is wrong.
+  - AI tool: Does the technical setup, turns your colours and parts into web code, builds the preview page and checks it.
+  - Engineer, later: Gets it ready for a real product: versions, automatic checks and release.
+  - For a prototype, the first two columns are enough.
+- Speaker notes:
+
+  1. Việc của bạn là giá trị và tên trong Figma, và kiểm bằng mắt.
+
+  2. Phần kỹ thuật giao cho công cụ AI. Nó báo lỗi mà bạn không hiểu thì hỏi lại: nghĩa là gì, bạn cần quyết gì.
+
+  3. Khi design system dùng cho sản phẩm thật thì cần engineer: đóng gói, phiên bản, test tự động, Code Connect.
+
+  4. Làm prototype thì hai cột đầu là đủ.
+
+  > Câu hỏi cho lớp: Team bạn có engineer nào có thể xem giúp phần này không?
+- 🎨 Visual hint: Ba card line-art: người so hai bản, cửa sổ có tia sáng, hộp package. Hiện theo click.
+---
+
+
+### 23 · DIAGRAM · Build it in one go
+- Kicker: How to
+- Title: Build it *in one go*
+- On-slide:
+  - 01 Connect your AI tool to Figma. Once only. This is called Figma MCP
+  - 02 Copy your design system link. In Figma, right-click the frame, copy link to selection
+  - 03 Paste the prompt. Put your link in the [brackets], then send
+  - 04 Check, then say “next”. Compare each part with Figma before moving on
+  - Prompt: I am a designer and I don’t code. Here is our design system in Figma: [paste the link]
+  - Build it as web pages I can open in my browser, in two parts: 1. Colours, text styles and spacing 2. Buttons, inputs and cards
+  - After each part, show me the page, tell me what to compare with Figma, and wait. Use only what is in my file. If something is missing, ask me.
+  - Can’t connect Figma? Attach screenshots of the frames instead, and check colours more carefully.
+- Ví dụ: Prompt mẫu nằm trên slide.
+- Speaker notes:
+
+  - Đây là prompt mẫu để dựng design system từ file Figma, viết bằng lời thường.
+
+  1. Kết nối công cụ AI với Figma làm một lần, qua Figma MCP. Kẹt ở bước này thì hỏi chính công cụ AI từng bước.
+
+  2. Copy link đúng frame design system, không phải link cả file.
+
+  3. Prompt chia hai phần: màu, chữ, khoảng cách (token); nút, ô nhập, thẻ (component). Shell và template làm sau, từ concept page ở phần Build.
+
+  - Sau mỗi phần, bạn đặt trang đó cạnh Figma và so bằng mắt: màu, chữ, khoảng cách, nút ở các trạng thái. Sai thì nói bằng lời thường, ví dụ “nút này bo góc nhiều hơn Figma”.
+
+  - Không kết nối được với Figma thì đính ảnh chụp các frame. Lúc đó AI phải đoán mã màu, nên export Variables ra file JSON sẽ chính xác hơn.
+
+  - Đừng mong một lần là đúng ngay. Chỗ dừng là để bạn sửa trước khi phần sau làm theo chỗ sai.
+
+  > Câu hỏi cho lớp: File Figma của bạn đã có frame nào gom design system chưa?
+- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+---
+
+
+### 24 · DIAGRAM · From Figma to code in four steps
+- Kicker: Or step by step · no coding needed
+- Title: From Figma to code in *four steps*
+- On-slide:
+  - 01 Export: Save your Figma colour and spacing settings as files (Export modes).
+  - 02 Build tokens: Ask the AI tool to turn those files into colours and spacing.
+  - 03 Components: One at a time, each with a preview page.
+  - 04 Later: Shell and templates come from your concept pages.
+- Speaker notes:
+
+  - Bạn không cần viết code. Bạn cần biết giao việc gì và kiểm cái gì.
+
+  1. Trong Figma, mở bảng Variables, chuột phải vào collection, chọn Export modes. Bạn nhận file JSON, lưu vào folder tokens trong dự án. Mode có từ gói Professional trở lên [to confirm cho gói bạn đang dùng].
+
+  2. Công cụ AI đọc các file đó và tạo file CSS, tức là file giữ màu, chữ và khoảng cách của giao diện. Màu sai thì sửa ở Figma rồi export lại, đừng sửa CSS.
+
+  3. Mỗi lần một component, có trang xem thử để đặt cạnh Figma.
+
+  4. Shell và template chưa dựng ở đây. Chúng ta tách chúng từ concept page ở phần Build.
+
+  Nếu có người hỏi “đưa luôn file .fig cho AI được không?”: không nên. Đó là định dạng riêng của Figma, và Figma khuyên không đưa nó cho công cụ bên thứ ba vì có thể đọc sai. Đưa file JSON cho token, link từng frame cho component.
+
+  > Câu hỏi cho lớp: Màu và spacing trong file Figma của bạn đã là Variables chưa?
+- 🎨 Visual hint: Bốn card line-art: export, token, component, màn hình. Hiện theo bốn click.
+---
+
+
+### 25 · DIAGRAM · The path to your design system
+- Kicker: No Figma file? Start from an open kit
 - Title: The path to *your design system*
 - On-slide:
   - Open kit
@@ -410,25 +645,8 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Năm card line-art theo hàng ngang, mũi tên giữa các bước, nét đứt quay lại bước ba.
 ---
 
-### 17 · DIAGRAM · Found a repo: check, then try
-- Kicker: Example · Ant Design
-- Title: Found a repo? *Check, then try*
-- On-slide:
-  - 1. Read the repo: license MIT, latest release, still active
-  - 2. Try the components on ant.design
-- Speaker notes:
 
-  1. Đọc repo trước: license, bản phát hành gần nhất, còn ai bảo trì không. Ant Design license MIT, ngày chụp 2026-12-08 bản mới nhất là 6.7.3.
-
-  2. Mở trang component, tìm đúng những cái journey cần. Chưa cần tải code về.
-
-  - Không cần fork cả repo. Fork thì bạn phải tự bảo trì cả một thư viện.
-
-  > Câu hỏi cho lớp: Nếu repo này một năm không ai cập nhật, bạn có dùng không?
-- 🎨 Visual hint: Hai ảnh chụp thật ngày 2026-12-08 (assets/ant-design/ant-repo.png, ant-components.png).
----
-
-### 18 · DIAGRAM · Start from an open design system (skip)
+### 26 · DIAGRAM · Start from an open design system (skip)
 - Kicker: No design system yet?
 - Title: Start from an *open one*
 - On-slide:
@@ -453,7 +671,27 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Ba card line-art, hiện theo ba click.
 ---
 
-### 19 · DIAGRAM · Install it, change the tokens
+
+### 27 · DIAGRAM · Found a repo: check, then try
+- Kicker: Example · Ant Design
+- Title: Found a repo? *Check, then try*
+- On-slide:
+  - 1. Read the repo: license MIT, latest release, still active
+  - 2. Try the components on ant.design
+- Speaker notes:
+
+  1. Đọc repo trước: license, bản phát hành gần nhất, còn ai bảo trì không. Ant Design license MIT, ngày chụp 2026-12-08 bản mới nhất là 6.7.3.
+
+  2. Mở trang component, tìm đúng những cái journey cần. Chưa cần tải code về.
+
+  - Không cần fork cả repo. Fork thì bạn phải tự bảo trì cả một thư viện.
+
+  > Câu hỏi cho lớp: Nếu repo này một năm không ai cập nhật, bạn có dùng không?
+- 🎨 Visual hint: Hai ảnh chụp thật ngày 2026-12-08 (assets/ant-design/ant-repo.png, ant-components.png).
+---
+
+
+### 28 · DIAGRAM · Install it, change the tokens
 - Kicker: Example · Ant Design
 - Title: Install it, *change the tokens*
 - On-slide:
@@ -474,7 +712,8 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Ảnh render thật trước và sau khi đổi token (assets/ant-design/ant-demo.png, dựng từ demo.html), ở giữa slide.
 ---
 
-### 20 · DIAGRAM · One design system, many repos (skip)
+
+### 29 · DIAGRAM · One design system, many repos (skip)
 - Kicker: Many teams
 - Title: One design system, *many repos*
 - On-slide:
@@ -498,46 +737,38 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Sơ đồ: một repo design system, ba repo team, mũi tên phát hành đi xuống, nét đứt pull request đi ngược lên.
 ---
 
-### 21 · MILESTONE · Quick check
-- Title: Quick check
-- On-slide: Không có câu phụ.
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
 
-  - Thử xem bạn còn giữ được gì. Không chấm điểm, chọn sai cũng không sao.
-
-  - Bạn gõ một chữ cái vào chat.
-- 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
-
-### 22 · NUMBERED · Quick check 1
-- Kicker: Quick check
-- Title: The AI prototype has the wrong brand colour on every screen. *Which layer do you fix?*
+### 30 · DIAGRAM · Figma to code, checked by you
+- Kicker: Recap · Design system into code
+- Title: Figma to code, *checked by you*
 - On-slide:
-  - A · Each screen
-  - B · Token
-  - C · Root template (shell)
-  - D · Page-type template
-  - E · The last build prompt
-  - Hiện sau một click: Answer: B. Brand colour lives in tokens.
+  - You name tokens and components in Figma and compare the result by eye. AI does the technical setup.
+  - Build in parts and stop after each one: tokens first, then components, each next to Figma.
+  - Many teams: one design system, versioned releases, changes come back as pull requests.
+  - Your turn · type it in chat: Are your colours and spacing Variables in Figma yet?
 - Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  - Bạn gõ chữ cái vào chat, xong chúng ta mới click hiện đáp án B.
+  - Chúng ta dừng ở đây trước khi sang phần Rules cho AI. Phần đưa design system vào code có ba ý.
 
-  - Màu brand sai ở mọi màn nên sửa ở token.
+  1. Bạn đặt tên token và component trong Figma rồi kiểm bằng mắt. Phần kỹ thuật giao cho công cụ AI.
 
-  - A là sửa thấp quá, màn dựng sau lại sai.
+  2. Chúng ta dựng từng phần và dừng sau mỗi phần: token trước, rồi component, mỗi phần đặt cạnh Figma. Shell và template để sau, làm từ concept page.
 
-  - C và D là bố cục, không phải chỗ giữ màu. E không đổi gì trong hệ thống.
-- 🎨 Visual hint: TYPOGRAPHIC. Năm lựa chọn chữ cái tím, ngăn bằng đường kẻ mảnh; khung đáp án ở dưới hiện sau một click.
+  3. Nhiều team dùng chung thì design system là một repo riêng, phát hành theo phiên bản, và thay đổi quay về qua pull request. Một team một repo thì giữ ngay trong dự án.
+
+  - Chỗ này dành cho câu hỏi của bạn. Câu nào còn lại, chúng ta để đến phần Q&A cuối buổi.
+
+  > Câu hỏi cho lớp: màu và spacing trong file Figma của bạn đã là Variables chưa?
+
+- 🎨 Visual hint: Recap: ba card hàng ngang có line-art nhỏ, một ô tím nhạt cho câu hỏi gõ vào chat. Bốn click.
 
 ---
 
-### 23 · SECTION DIVIDER · Set up
-- Kicker: 03
-- Title: Set *up*
+
+### 31 · SECTION DIVIDER · Rules for AI
+- Kicker: 04
+- Title: *Rules* for AI
 - On-slide:
   - Scope, folder, rules and skills
 - Ví dụ: Không cần.
@@ -549,55 +780,8 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Typographic / layout chữ
 ---
 
-### 24 · DIAGRAM · From Figma to code in four steps
-- Kicker: Setup · no coding needed
-- Title: From Figma to code in *four steps*
-- On-slide:
-  - 01 Export: Figma Variables, Export modes, into a tokens folder.
-  - 02 Build tokens: Ask the AI tool to turn those files into CSS.
-  - 03 Components: One at a time, each with a preview page.
-  - 04 Templates: The shell first, then the layouts your screens reuse.
-- Speaker notes:
 
-  - Bạn không cần viết code. Bạn cần biết giao việc gì và kiểm cái gì.
-
-  1. Trong Figma, mở bảng Variables, chuột phải vào collection, chọn Export modes. Bạn nhận file JSON, lưu vào folder tokens trong dự án. Mode có từ gói Professional trở lên [to confirm cho gói bạn đang dùng].
-
-  2. Công cụ AI cài đặt và build CSS từ các file đó. Màu sai thì sửa ở Figma rồi export lại, đừng sửa CSS.
-
-  3. Mỗi lần một component, có trang xem thử để đặt cạnh Figma.
-
-  4. Template: dựng shell trước, rồi các khung màn dùng lại.
-
-  Nếu có người hỏi “đưa luôn file .fig cho AI được không?”: không nên. Đó là định dạng riêng của Figma, và Figma khuyên không đưa nó cho công cụ bên thứ ba vì có thể đọc sai. Đưa file JSON cho token, link từng frame cho component.
-
-  > Câu hỏi cho lớp: Màu và spacing trong file Figma của bạn đã là Variables chưa?
-- 🎨 Visual hint: Bốn card line-art: export, token, component, màn hình. Hiện theo bốn click.
----
-
-### 25 · DIAGRAM · You check, AI sets up
-- Kicker: Setup · who does what
-- Title: You check, *AI sets up*
-- On-slide:
-  - You: Name tokens and components in Figma. Export. Compare the preview with Figma. Say what is wrong.
-  - AI tool: Installs, configures, builds the CSS, writes components and the preview page, runs checks.
-  - Engineer, later: Packaging, versions, automated tests and release, when a real product depends on it.
-  - For a prototype, the first two columns are enough.
-- Speaker notes:
-
-  1. Việc của bạn là giá trị và tên trong Figma, và kiểm bằng mắt.
-
-  2. Phần kỹ thuật giao cho công cụ AI. Nó báo lỗi mà bạn không hiểu thì hỏi lại: nghĩa là gì, bạn cần quyết gì.
-
-  3. Khi design system dùng cho sản phẩm thật thì cần engineer: đóng gói, phiên bản, test tự động, Code Connect.
-
-  4. Làm prototype thì hai cột đầu là đủ.
-
-  > Câu hỏi cho lớp: Team bạn có engineer nào có thể xem giúp phần này không?
-- 🎨 Visual hint: Ba card line-art: người so hai bản, cửa sổ có tia sáng, hộp package. Hiện theo click.
----
-
-### 26 · DIAGRAM · From shell to journey
+### 32 · DIAGRAM · From shell to journey
 - Kicker: Scope
 - Title: From shell to journey
 - On-slide:
@@ -631,7 +815,8 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Có diagram SVG line-art
 ---
 
-### 27 · DIAGRAM · A real project folder
+
+### 33 · DIAGRAM · A real project folder
 - Kicker: Real project · Urban Farm
 - Title: A real project folder
 - On-slide:
@@ -651,7 +836,8 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Cây thư mục thật (rút gọn) bên phải, bốn ô folder line-art bên trái.
 ---
 
-### 28 · MILESTONE · Keep or drop?
+
+### 34 · MILESTONE · Keep or drop?
 - Title: Keep or drop?
 - On-slide:
   - AI builds a screen nicer than your team's design system. Do you keep it, or make it redo the work?
@@ -670,7 +856,38 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Điểm dừng thảo luận. Nền tím, line-art hai màn hình.
 ---
 
-### 29 · DIAGRAM · A real rules file
+
+### 35 · NUMBERED · Which rules to set up
+- Kicker: Rules file
+- Title: Which rules to set up
+- On-slide:
+  - From the start: Scope, Tokens, Components, Done
+  - Second screen: Layout, Data and content
+  - Clickable: States
+  - Before testing: Accessibility
+- Ví dụ: Urban Farm.
+- Speaker notes:
+
+  - Rules là những điều AI phải theo mỗi lần dựng. Làm prototype thì viết rule nào, và viết lúc nào? Slide kế là một file rules thật.
+
+  1. Ngay từ đầu: Scope, Tokens, Components, Done. Mới làm thì bốn rule này là đủ.
+
+  2. Có màn thứ hai: Layout và Data and content, để các màn không lệch nhau.
+
+  3. Bấm được rồi: States.
+
+  4. Trước khi cho người khác dùng thử: Accessibility, theo WCAG 2.1 AA.
+
+  - Tám rule này lấy từ prototype Urban Farm.
+
+  - Khi làm với công cụ AI: sửa một layer mỗi lần, chỉ đính kèm file cần, lưu trước khi đổi cấu trúc.
+
+  > Câu hỏi cho lớp: Rule nào trong bốn rule đầu bạn chưa từng dặn AI?
+- 🎨 Visual hint: Bốn card line-art, mỗi card một giai đoạn, hiện theo bốn click.
+---
+
+
+### 36 · DIAGRAM · A real rules file
 - Kicker: Real project · Urban Farm
 - Title: A real rules file
 - On-slide:
@@ -689,36 +906,8 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Hai khung file chữ mono cùng cỡ: AGENTS.md và rules/tokens.md.
 ---
 
-### 30 · NUMBERED · Which rules to set up
-- Kicker: Rules file
-- Title: Which rules to set up
-- On-slide:
-  - From the start: Scope, Tokens, Components, Done
-  - Second screen: Layout, Data and content
-  - Clickable: States
-  - Before testing: Accessibility
-- Ví dụ: Urban Farm.
-- Speaker notes:
 
-  - Bạn đã biết rules là gì. Đây là câu tiếp theo: làm prototype thì viết rule nào, và viết lúc nào.
-
-  1. Ngay từ đầu: Scope, Tokens, Components, Done. Mới làm thì bốn rule này là đủ.
-
-  2. Có màn thứ hai: Layout và Data and content, để các màn không lệch nhau.
-
-  3. Bấm được rồi: States.
-
-  4. Trước khi cho người khác dùng thử: Accessibility, theo WCAG 2.1 AA.
-
-  - Tám rule này lấy từ prototype Urban Farm.
-
-  - Khi làm với công cụ AI: sửa một layer mỗi lần, chỉ đính kèm file cần, lưu trước khi đổi cấu trúc.
-
-  > Câu hỏi cho lớp: Rule nào trong bốn rule đầu bạn chưa từng dặn AI?
-- 🎨 Visual hint: Bốn card line-art, mỗi card một giai đoạn, hiện theo bốn click.
----
-
-### 31 · STATEMENT · Rules you rewrite are yours
+### 37 · STATEMENT · Rules you rewrite are yours
 - Kicker: Principle
 - Title: Rules you\n*rewrite* are yours
 - On-slide:
@@ -729,7 +918,7 @@ last_synced: 2026-12-08
 - Ví dụ: Không cần.
 - Speaker notes:
 
-  - Tám rule vừa rồi là bản khởi đầu, rút từ một dự án khác với dự án của bạn.
+  - Tám rule trong danh sách là bản khởi đầu, rút từ một dự án khác với dự án của bạn.
 
   - Dựng một lần, bạn sẽ thấy dòng nào AI vẫn vi phạm, dòng nào còn thiếu.
 
@@ -743,35 +932,34 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Có diagram SVG line-art. Nền tím, chữ trắng.
 ---
 
-### 32 · DIAGRAM · What is a design pattern?
+
+### 38 · DIAGRAM · Template or pattern?
 - Kicker: Pattern
-- Title: What is a *design pattern*?
+- Title: Template or *pattern*?
 - On-slide:
-  - A way to solve a problem that keeps coming back
-  - Search: How do I find one thing?
-  - Choose a time: How do I pick one slot?
-  - Empty state: Nothing here. What now?
-  - A component is one piece. A pattern is how pieces work together.
+  - Same screen, two different questions
+  - Template: Where does each thing go?
+  - Pattern: choose a time. How does the user pick a slot, and what if none fits?
+  - A template is a layout. A pattern solves a user task, on one screen or several.
 - Ví dụ: Không cần.
 - Speaker notes:
 
-  - Trước khi viết pattern thành luật, chúng ta thống nhất pattern là gì: cách giải một vấn đề cứ lặp lại.
+  - Template và pattern hay bị lẫn, nên chúng ta nhìn cùng một việc là chọn giờ giao.
 
-  1. Search: người dùng cần tìm một thứ. Pattern gồm ô tìm, danh sách kết quả và lúc không có kết quả.
+  1. Template trả lời “đặt ở đâu”: phần đầu trang, danh sách lựa chọn, tổng tiền, nút.
 
-  2. Choose a time: chọn một khung giờ trong nhiều khung.
+  2. Pattern trả lời “người dùng làm xong việc này thế nào”: có những lựa chọn nào, cái nào chọn sẵn, và khi hết khung giờ hợp, họ làm gì.
 
-  3. Empty state: chưa có gì để hiện thì nói cho người dùng bước tiếp theo.
+  3. Một pattern có thể đi qua nhiều màn, và dùng được trên nhiều template.
 
-  4. Component là một mảnh, ví dụ một nút. Pattern là cách các mảnh làm việc cùng nhau.
+  - GOV.UK Design System gọi pattern là cách làm tốt đã dùng được cho một việc của người dùng.
 
-  - Pattern ở đây khác với tên Design Pattern của ba layer ở đầu buổi: đây là cách một tương tác diễn ra.
-
-  > Câu hỏi cho lớp: Trong app của bạn, vấn đề nào lặp lại ở nhiều màn?
-- 🎨 Visual hint: Ba card line-art màn hình, bốn click.
+  > Câu hỏi cho lớp: Trong app của bạn, việc nào của người dùng lặp lại ở nhiều màn?
+- 🎨 Visual hint: Hai card: khung khối xám (template) và ảnh Grab chọn khung giờ (`assets/grab/pat-time.jpg`). Ba click.
 ---
 
-### 33 · DIAGRAM · Turn patterns into design laws
+
+### 39 · DIAGRAM · Turn patterns into design laws
 - Kicker: Use case
 - Title: Turn patterns into *design laws*
 - On-slide:
@@ -814,7 +1002,8 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: TYPOGRAPHIC. Tiêu đề, câu mô tả và một thẻ bốn dòng: When, Use, Because, Not for.
 ---
 
-### 34 · DIAGRAM · A real pattern file
+
+### 40 · DIAGRAM · A real pattern file
 - Kicker: Real project · Urban Farm
 - Title: A real pattern file
 - On-slide:
@@ -834,7 +1023,8 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Ảnh bốn dòng đầu của patterns/delivery-choice.md.
 ---
 
-### 35 · NUMBERED · Which skills to build
+
+### 41 · NUMBERED · Which skills to build
 - Kicker: Skills
 - Title: Which skills to build
 - On-slide:
@@ -864,8 +1054,59 @@ last_synced: 2026-12-08
 - 🎨 Visual hint: Trái: bốn card skill có line-art; phải: các bước của Build a screen; dưới: một câu phân biệt.
 ---
 
-### 36 · SECTION DIVIDER · Build and check
-- Kicker: 04
+
+### 42 · DIAGRAM · Which skills to build
+- Kicker: Example
+- Title: Which skills to build
+- On-slide:
+  - Design system: ds-audit, ds-extract-tokens, ds-wrap-component, ds-docs-page
+  - Prototype: prototype-setup, prototype-screen, prototype-verify, prototype-test-prep
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Đây là một ví dụ về bộ skill cho một prototype. Bạn không cần viết đủ tám cái ngay từ đầu.
+
+  1. Nhóm ds- lo design system: kiểm kê, lấy token, thêm component, làm trang tài liệu.
+
+  2. Nhóm prototype- lo việc làm prototype: dựng folder, thêm màn hình, kiểm tra, chuẩn bị usability test.
+
+  - Mới làm thì bắt đầu với prototype-screen và prototype-verify, tương ứng Build a screen và Review the prototype ở slide trước.
+
+  > Câu hỏi cho lớp: Trong tám skill này, việc nào bạn đang làm tay nhiều nhất?
+- 🎨 Visual hint: Hai ảnh bảng, hiện theo hai click.
+---
+
+
+### 43 · DIAGRAM · Tell AI what to follow
+- Kicker: Recap · Rules for AI
+- Title: Tell AI *what to follow*
+- On-slide:
+  - Rules hold the limits that are always true. Keep the ones you would still defend.
+  - A pattern is a decision: when, use, because, not for. An example alone does not tell AI when.
+  - A skill is steps you run again and again. Start with Build a screen and Review the prototype.
+  - Your turn · type it in chat: Which job have you told AI more than twice?
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Chúng ta dừng ở đây trước khi sang phần Build and check. Phần Rules cho AI có ba ý.
+
+  1. Rules giữ những giới hạn luôn đúng. Chúng ta chỉ giữ những rule còn bảo vệ được.
+
+  2. Pattern viết thành một quyết định bốn phần: when, use, because, not for. Chỉ đưa HTML mẫu thì AI chưa biết khi nào dùng.
+
+  3. Skill là các bước chúng ta lặp lại. Mới làm thì bắt đầu với hai skill: Build a screen và Review the prototype.
+
+  - Chỗ này dành cho câu hỏi của bạn. Câu nào còn lại, chúng ta để đến phần Q&A cuối buổi.
+
+  > Câu hỏi cho lớp: việc nào bạn đã dặn AI lại từ đầu hơn hai lần?
+
+- 🎨 Visual hint: Recap: ba card hàng ngang có line-art nhỏ, một ô tím nhạt cho câu hỏi gõ vào chat. Bốn click.
+
+---
+
+
+### 44 · SECTION DIVIDER · Build and check
+- Kicker: 05
 - Title: Build and check
 - On-slide:
   - From One View to a real prototype
@@ -874,81 +1115,220 @@ last_synced: 2026-12-08
 
   - Rules và skill đã có, giờ dựng prototype thật, kiểm tra và sửa.
 
-  - Trước hết là thứ tự làm: từ rules, shell, flow đến lúc review.
+  - Dựng hai lượt: One View từ concept page, rồi Second View từ One View và flow. Mỗi lượt đều có bước kiểm.
 - 🎨 Visual hint: Typographic / layout chữ
 
 ---
 
-### 37 · PROCESS · Rules, shell, flow, build, review
+
+### 45 · PROCESS · Build twice: One View, then Second View
 - Kicker: Process
-- Title: Rules, shell, flow, build, *review*
+- Title: Build twice: One View, then Second View
 - On-slide:
-  - 01
-  - Rules
-  - Write or adopt a rules file first
-  - 02
-  - Pattern
-  - Build screen zero, the empty frame
-  - 03
-  - Flow + Requirement
-  - Feed in the flow and requirements; don't let AI invent them
-  - 04
-  - Build
-  - AI builds the journey inside the shell
+  - One View, from concept pages: 01 Break down, 02 Build the parts, 03 Check the pages
+  - Second View, from One View and your flow: 01 Plan screens, 02 Build the journey, 03 Check and fix
 - Ví dụ: Không cần.
 - Speaker notes:
 
-  - Với delivery app, chúng ta đi từng bước rồi review ở cuối.
+  - Dựng prototype là dựng hai lượt, mỗi lượt một đầu vào.
 
-  1. Rules
+  1. Lượt một dựng One View từ concept page: các trang bạn đã thiết kế trong Figma hoặc có ảnh chụp. AI tách ra, bạn duyệt, rồi AI dựng từng bộ phận.
 
-  - Viết hoặc nhận rules file trước.
+  2. Lượt hai dựng Second View, tức prototype thật: lấy One View, thêm flow và requirement, rồi dựng từng màn của journey.
 
-  2. Pattern
+  - Rules và skill đã set up từ phần trước, cả hai lượt đều dùng.
 
-  - Dựng màn số 0 là shell trống, xem thử ở cả độ rộng điện thoại và máy tính.
+  - Thứ tự này là phương pháp của khoá, chưa có nguồn chính thức nào quy định và chưa có nghiên cứu đo hiệu quả.
 
-  3. Flow + Requirement
+  > Câu hỏi cho lớp: Team bạn đang có concept page ở đâu, Figma hay ảnh chụp?
 
-  - Đưa flow năm màn đã có từ tuần 4, vì đó là quyết định thiết kế của bạn.
-
-  4. Build
-
-  - AI dựng cả journey trong shell. Sau đó bạn mở từng file để review, và đây thường là bước dài nhất.
-
-  - Thứ tự này là phương pháp của chương trình, chưa có nghiên cứu đo hiệu quả.
-
-  - Skill prototype của toolkit có Check A đến E để kiểm từng bước, dùng ở Practice 5 nếu bạn muốn.
-
-  - Khi review, ngoài việc đối chiếu rules, nhìn thêm ba chỗ AI hay yếu theo NN/g: phân cấp, độ tương phản, khoảng cách.
-
-  > Câu hỏi cho lớp: Khi làm vội, bạn hay bỏ bước nào?
-- 🎨 Visual hint: Typographic / layout chữ. Nền đen, chữ trắng, bốn card trắng.
+- 🎨 Visual hint: Nền đen, hai hàng: tên lượt bên trái, ba card trắng bên phải.
 
 ---
 
-### 38 · DIAGRAM · Start building with two prompts
-- Kicker: Design system ready
-- Title: Start building with *two prompts*
+
+### 46 · IMAGE · Start from concept pages
+- Kicker: One View · input
+- Title: Start from concept pages
 - On-slide:
-  - 1. Plan first: ask for a Screen plan, no code yet; list the missing components
-  - 2. Then the shell: build it from the Screen plan, stop before screen 1
+  - From Figma or screenshots. Urban Farm: 11 screens
+  - Ảnh: 11 màn concept của Urban Farm
+- Ví dụ: Không cần.
 - Speaker notes:
 
-  - Có design system rồi thì đừng bảo AI “làm app này” ngay.
+  - Đầu vào của One View là các trang concept: bạn đã thiết kế xem app trông ra sao, chưa cần chạy được.
 
-  1. Prompt đầu chỉ xin Screen plan, chưa viết code. Bạn sửa plan ở đây vì sửa chữ rẻ hơn sửa màn. Component còn thiếu cũng lộ ra từ lúc này.
+  - Đây là 11 màn của Urban Farm, app đặt rau củ: trang chủ, khám phá, chi tiết túi rau, giỏ, thanh toán, giao hàng, tài khoản, hoạt động.
 
-  2. Prompt thứ hai chỉ dựng shell rồi dừng. Shell ổn thì mới dựng từng màn.
+  - Concept có thể là frame trong Figma, hoặc ảnh chụp từng màn. Có Figma thì AI đọc được màu và component. Chỉ có ảnh thì AI phải đoán, bạn nhớ dặn nó đánh dấu giá trị đoán.
 
-  - Chỗ trong ngoặc vuông là bạn điền: journey, người dùng, câu hỏi muốn kiểm.
+  - Đưa ảnh thì đưa từng màn, đừng dồn tất cả vào một ảnh như slide này. Ảnh quá to thì AI dễ bỏ sót chi tiết.
 
-  > Câu hỏi cho lớp: Journey của bạn viết trong một câu là gì?
-- 🎨 Visual hint: Hai hàng: trái là line-art và tên bước, phải là prompt vẽ thành ô chat. Hai click.
+  - Chưa cần đủ cả app. Bắt đầu với các màn chính của journey, thường năm đến mười màn là đủ để thấy chỗ lặp.
+
+  > Câu hỏi cho lớp: Trong 11 màn này, bạn thấy thứ gì lặp lại?
+
+- 🎨 Visual hint: Ảnh `assets/urban-farm/concept-pages.webp` full width.
 
 ---
 
-### 39 · IMAGE · Build prototype from a flow
+
+### 47 · NUMBERED · Ask AI to break them down
+- Kicker: How to
+- Title: Ask AI to break them down
+- On-slide:
+  - 01 Attach the pages; 02 Ask for a breakdown, no code yet; 03 Correct the list; 04 Then build
+  - Prompt: "Here are the concept pages of our app. I don’t code. Don’t build yet. Break them down for me: 1. Colours, text styles and spacing 2. Components that repeat 3. The shell: what stays on every screen 4. Templates: group pages with the same layout. Tell me what looks inconsistent or missing, and ask me."
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Đừng bảo AI “dựng app này” ngay. Xin nó đọc các trang và tách ra trước.
+
+  1. Đính các trang, mỗi màn một frame hoặc một ảnh.
+
+  2. Dán prompt. Ý chính: chưa dựng, hãy liệt kê token, component, shell và template.
+
+  3. Đọc danh sách và sửa. Hay gặp nhất: AI tạo mỗi trang một template. Một app cỡ này thường chỉ cần hai đến bốn template, bạn bảo nó gộp lại.
+
+  4. Duyệt xong mới cho dựng. Sửa một dòng trong danh sách rẻ hơn sửa mười một màn.
+
+  - Câu cuối của prompt quan trọng: concept thường có chỗ không khớp nhau. AI nên hỏi, đừng tự chọn.
+
+  > Câu hỏi cho lớp: Concept của bạn có chỗ nào hai màn làm khác nhau không?
+
+- 🎨 Visual hint: Layout How to: bên trái bốn bước đánh số, bên phải khung Prompt.
+
+---
+
+
+### 48 · DIAGRAM · 11 pages, one shell, a few templates
+- Kicker: One View · breakdown
+- Title: 11 pages, one shell, a few templates
+- On-slide:
+  - Browse (Main, Explore, Activities), Summary (Cart, Check out, Success), Form (Delivery type, Payment), You decide (Curated details, Account, Subscription)
+  - Shell: one for all pages, a header plus an optional bottom area
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Đây là bản phân rã gợi ý cho Urban Farm. Của bạn sẽ khác, quan trọng là nhìn theo bố cục, đừng nhìn theo nội dung.
+
+  1. Browse: trang chủ, khám phá, hoạt động. Người dùng lướt xem.
+
+  2. Summary: giỏ, thanh toán, đặt thành công. Đọc thông tin rồi làm một bước tiếp.
+
+  3. Form: cách giao và cách trả tiền. Chọn hoặc nhập rồi gửi.
+
+  4. Chi tiết túi rau, tài khoản, gói đăng ký chưa rõ thuộc nhóm nào. AI nên hỏi và bạn quyết: gộp vào template có sẵn hay thêm template mới.
+
+  5. Shell chỉ có một: thanh đầu trang, cộng phần đáy tuỳ màn.
+
+  - Prototype thật của Urban Farm có một shell và ba template tên Browse, Summary, Form. Browse hiện còn là bản nháp, chưa màn nào dùng. Cách xếp các màn vào nhóm ở đây là đề xuất để dạy.
+
+  > Câu hỏi cho lớp: Bạn sẽ xếp màn chi tiết túi rau vào đâu?
+
+- 🎨 Visual hint: Bốn card nhóm chứa ảnh cắt từng màn (nhóm "You decide" viền đứt), một thanh Shell ở dưới.
+
+---
+
+
+### 49 · DIAGRAM · Build from the bottom up
+- Kicker: One View · build
+- Title: Build from the bottom up
+- On-slide:
+  - 01 Parts: tokens and components; 02 Shell; 03 Templates; 04 Pages
+  - Stop after each step. Check, then say “next”.
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Nhìn trang để tách thì đi từ trên xuống. Còn dựng thì đi từ dưới lên.
+
+  1. Token và component trước. Phần này đã làm ở phần Design system, giờ bổ sung component concept cần mà chưa có.
+
+  2. Shell: một khung trống, xem ở cả độ rộng điện thoại và máy tính.
+
+  3. Template: mỗi kiểu trang một khung, bên trong là chỗ trống.
+
+  4. Page: đổ nội dung thật vào template rồi đặt cạnh concept. Lệch thì sửa ở bộ phận bên dưới, đừng vá riêng trang đó.
+
+  - Prompt cho cả bốn bước: “Build in this order: tokens, components, shell, templates, pages. Stop after each one. Show me the page next to my concept and wait.”
+
+  > Câu hỏi cho lớp: Nếu một page lệch concept, bạn sửa ở đâu trước?
+
+- 🎨 Visual hint: Bốn card line-art ngang hàng, một dòng nhắc ở dưới.
+
+---
+
+
+### 50 · DIAGRAM · One View is ready when…
+- Kicker: One View · check
+- Title: One View is ready when…
+- On-slide:
+  - Same parts; Real content; All states; One place to look
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Trước khi sang Second View, kiểm bốn điều.
+
+  1. Trang nào cũng ráp từ cùng bộ phận. Trang trông giống ảnh mà dùng nút riêng thì chưa đạt.
+
+  2. Thử nội dung thật: tên dài, giá thật, sản phẩm thiếu ảnh.
+
+  3. Concept thường chỉ vẽ đường thuận. Giỏ trống, đang tải, thanh toán lỗi phải thêm vào template.
+
+  4. Có một trang xem được hết token, component và template. Trong khoá, đó là design-system.html.
+
+  - Xong bốn điều này thì lượt hai nhanh hơn nhiều, vì AI chỉ còn việc ráp.
+
+  > Câu hỏi cho lớp: Concept của bạn đang thiếu trạng thái nào?
+
+- 🎨 Visual hint: Bốn card line-art ngang hàng.
+
+---
+
+
+### 51 · DIAGRAM · The Second View
+- Kicker: The real prototype
+- Title: The *Second View*
+- On-slide:
+  - A real prototype, built from One View
+  - Fix it in One View, then let the rules carry it across
+  - Only the token layer updates by itself
+  - Everything else takes a prompt with rules
+  - One View
+  - The Second View
+  - Token
+  - Component
+  - Template
+  - Token changed
+  - The real prototype
+  - rebuilt
+  - with a prompt
+  - automatic
+  - rules
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - One View xong rồi thì tới lượt dựng thứ hai.
+
+  - Đổi màu chính trong token thì nút ở cả năm màn đổi theo. Đổi tên một mục menu trong shell thì AI không tự biết.
+
+  - The Second View là prototype thật chạy trong trình duyệt. One View cho biết thế nào là đúng, còn đây là nơi áp vào flow của bạn.
+
+  - Chỉ token tự cập nhật, vì trang design-system.html và các màn cùng dùng tokens.css (theo lesson Scaling the Prototype).
+
+  - Component và template cần một prompt có quy tắc: sửa ở nguồn, dựng lại phần bị ảnh hưởng, rồi review.
+
+  - Nhiều demo nói “tự động cập nhật” mà không nói layer nào. Thứ chúng ta cần là cập nhật tin được.
+
+  Nếu có người hỏi sửa thẳng ở prototype được không: được, nhưng lỗi dễ quay lại.
+
+  > Câu hỏi cho lớp: Trong prototype của bạn, thay đổi nào sẽ phải đi qua prompt?
+- 🎨 Visual hint: Có diagram SVG line-art
+
+---
+
+
+### 52 · IMAGE · Build prototype from a flow
 
 - Kicker: Feed the build · 1
 - Title: Build prototype from a *flow*
@@ -960,7 +1340,7 @@ last_synced: 2026-12-08
   - Prompt mẫu
 - Speaker notes:
 
-- Shell ổn thì tới từng màn. AI cần biết đi đâu trước. User flow hoặc process map đã làm ở buổi 4 cho nó điều đó.
+- Dựng Second View thì AI cần biết đi đâu trước. User flow hoặc process map đã làm ở buổi 4 cho nó điều đó.
 1. Đây là process map của Travel Buddy: mỗi cột là một actor, mỗi ô là một bước.
 2. Steps and actors: ai làm gì, theo thứ tự nào. Từ đó AI biết cần những màn nào.
 3. Decisions: nhánh “có” và “không” đều phải dựng, không chỉ đường thuận.
@@ -974,7 +1354,8 @@ last_synced: 2026-12-08
 
 ---
 
-### 40 · IMAGE · Or build from a PRD
+
+### 53 · IMAGE · Or build from a PRD
 
 - Kicker: Feed the build · 2
 - Title: Or build from a *PRD*
@@ -999,7 +1380,8 @@ last_synced: 2026-12-08
 
 ---
 
-### 41 · DIAGRAM · Requirements tied to elements (skip)
+
+### 54 · DIAGRAM · Requirements tied to elements (skip)
 - Kicker: Use case
 - Title: Requirements tied to *elements*
 - On-slide:
@@ -1039,7 +1421,30 @@ last_synced: 2026-12-08
 
 ---
 
-### 42 · IMAGE · Design in Figma, built as prototype
+
+### 55 · DIAGRAM · Start building with two prompts
+- Kicker: One View ready · build the Second View
+- Title: Start building with *two prompts*
+- On-slide:
+  - 1. Plan first: ask for a Screen plan, no code yet; use the existing shell and templates
+  - 2. Then screen by screen: build screen 1 from the plan, stop to check before screen 2
+- Speaker notes:
+
+  - Có One View rồi thì cũng đừng bảo AI “làm cả journey” ngay.
+
+  1. Prompt đầu chỉ xin Screen plan, chưa viết code. Bạn sửa plan ở đây vì sửa chữ rẻ hơn sửa màn. Màn nào không có template hợp cũng lộ ra từ lúc này.
+
+  2. Prompt thứ hai dựng một màn rồi dừng. Màn đó ổn thì mới dựng màn tiếp.
+
+  - Chỗ trong ngoặc vuông là bạn điền: journey, người dùng, câu hỏi muốn kiểm.
+
+  > Câu hỏi cho lớp: Journey của bạn viết trong một câu là gì?
+- 🎨 Visual hint: Hai hàng: trái là line-art và tên bước, phải là prompt vẽ thành ô chat. Hai click.
+
+---
+
+
+### 56 · IMAGE · Design in Figma, built as prototype
 
 - Kicker: Real project · Urban Farm
 - Title: Design in Figma, built as prototype
@@ -1063,7 +1468,8 @@ last_synced: 2026-12-08
 
 ---
 
-### 43 · DIAGRAM · Orange buttons everywhere. Where do you fix it?
+
+### 57 · DIAGRAM · Orange buttons everywhere. Where do you fix it?
 
 - Kicker: Scenario
 - Title: Orange buttons everywhere. Where do you fix it?
@@ -1091,7 +1497,8 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 
 ---
 
-### 44 · COMPARE · Figma is green, the build is dark
+
+### 58 · COMPARE · Figma is green, the build is dark
 - Kicker: Real project · Urban Farm
 - Title: Figma is green, the build is dark
 - On-slide:
@@ -1115,46 +1522,8 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 
 ---
 
-### 45 · DIAGRAM · The Second View
-- Kicker: The real prototype
-- Title: The *Second View*
-- On-slide:
-  - A real prototype, built from One View
-  - Fix it in One View, then let the rules carry it across
-  - Only the token layer updates by itself
-  - Everything else takes a prompt with rules
-  - One View
-  - The Second View
-  - Token
-  - Component
-  - Template
-  - Token changed
-  - The real prototype
-  - rebuilt
-  - with a prompt
-  - automatic
-  - rules
-- Ví dụ: Không cần.
-- Speaker notes:
 
-  - Đổi màu chính trong token thì nút ở cả năm màn đổi theo. Đổi tên một mục menu trong shell thì AI không tự biết.
-
-  - The Second View là prototype thật chạy trong trình duyệt. One View cho biết thế nào là đúng, còn đây là nơi áp vào flow của bạn.
-
-  - Chỉ token tự cập nhật, vì trang design-system.html và các màn cùng dùng tokens.css (theo lesson Scaling the Prototype).
-
-  - Component và template cần một prompt có quy tắc: sửa ở nguồn, dựng lại phần bị ảnh hưởng, rồi review.
-
-  - Nhiều demo nói “tự động cập nhật” mà không nói layer nào. Thứ chúng ta cần là cập nhật tin được.
-
-  Nếu có người hỏi sửa thẳng ở prototype được không: được, nhưng lỗi dễ quay lại.
-
-  > Câu hỏi cho lớp: Trong prototype của bạn, thay đổi nào sẽ phải đi qua prompt?
-- 🎨 Visual hint: Có diagram SVG line-art
-
----
-
-### 46 · MILESTONE · Who catches it?
+### 59 · MILESTONE · Who catches it?
 
 - Kicker: (không có)
 - Title: Who catches it?
@@ -1172,7 +1541,8 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 
 ---
 
-### 47 · DIAGRAM · What is a hook?
+
+### 60 · DIAGRAM · What is a hook?
 - Kicker: Advanced
 - Title: What is a *hook*?
 - On-slide:
@@ -1205,7 +1575,8 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 
 ---
 
-### 48 · DIAGRAM · The system map
+
+### 61 · DIAGRAM · The system map
 - Kicker: Recap
 - Title: The system *map*
 - On-slide:
@@ -1238,7 +1609,36 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 
 ---
 
-### 49 · MILESTONE · Quick check
+
+### 62 · DIAGRAM · One View, then Second View
+- Kicker: Recap · Build and check
+- Title: One View, then *Second View*
+- On-slide:
+  - One View comes from concept pages: AI breaks them down first, then you build bottom up and stop after each step.
+  - The Second View is built from One View and your flow, one screen at a time.
+  - Fix at the widest layer where the error is still true. Only tokens update by themselves.
+  - Your turn · type it in chat: Which of your screens would share a template?
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Chúng ta dừng ở đây trước khi sang quiz. Phần Build and check có ba ý.
+
+  1. One View dựng từ concept page. AI tách ra trước, chúng ta duyệt, rồi dựng từ dưới lên và dừng sau mỗi bước.
+
+  2. The Second View dựng từ One View và flow, mỗi lần một màn.
+
+  3. Lỗi sửa ở layer rộng nhất mà nó còn đúng. Chỉ token tự cập nhật, còn component và template cần một prompt có quy tắc. Hook chỉ bắt được lỗi có đúng sai rõ.
+
+  - Chỗ này dành cho câu hỏi của bạn. Câu nào còn lại, chúng ta để đến phần Q&A cuối buổi.
+
+  > Câu hỏi cho lớp: những màn nào trong prototype của bạn dùng chung một template?
+
+- 🎨 Visual hint: Recap: ba card hàng ngang có line-art nhỏ, một ô tím nhạt cho câu hỏi gõ vào chat. Bốn click.
+
+---
+
+
+### 63 · MILESTONE · Quick check
 - Title: Quick check
 - On-slide: Không có câu phụ.
 - Ví dụ: Không cần.
@@ -1252,7 +1652,8 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 
 ---
 
-### 50 · NUMBERED · Quick check 2
+
+### 64 · NUMBERED · Quick check 2
 - Kicker: Quick check
 - Title: Which job suits *a hook?*
 - On-slide:
@@ -1279,38 +1680,9 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 
 ---
 
-### 51 · COMPARE · What a prototype is, and isn't
-- Kicker: Limits
-- Title: What a prototype is, *and isn't*
-- On-slide:
-  - A prototype is
-  - A reference for developers
-  - Something to test with users
-  - A prototype is not
-  - Production code, unless it meets code standards
-  - Proof the design is right
-- Ví dụ: Không cần.
-- Speaker notes:
 
-  - Trước khi gửi prototype cho người khác, chúng ta chốt xem nó là gì.
-
-  - Bạn bấm qua năm màn, đặt được một đơn giả. Vậy người dùng có hiểu màn chọn giờ giao không? Chưa biết.
-
-  - Prototype là bản tham chiếu cho developer và thứ để test. Buổi test ở tuần 6 mới cho biết thiết kế có ổn không.
-
-  - Khi chuyển cho người khác, gửi kèm link chạy được, rules file và danh sách điều chưa làm.
-
-  - Ví dụ thật: KNOWN-GAPS.md của Urban Farm ghi chưa dựng sửa số lượng trong giỏ, chưa có trường hợp thanh toán lỗi.
-
-  - Mức hoàn thiện để đem đi test sẽ chốt ở Practice 5. Plan ghi prototype “có thể là final design” [to confirm].
-
-  > Câu hỏi cho lớp: Stakeholder xem prototype chạy mượt rồi bảo “xong rồi, code thôi”, bạn trả lời sao?
-- 🎨 Visual hint: Typographic / layout chữ
-
----
-
-### 52 · SECTION DIVIDER · Share prototype
-- Kicker: 05
+### 65 · SECTION DIVIDER · Share prototype
+- Kicker: 06
 - Title: Share *prototype*
 - On-slide:
   - Getting the prototype to your team
@@ -1323,7 +1695,8 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 - 🎨 Visual hint: TYPOGRAPHIC. Section divider nền vàng, số 05 lớn.
 ---
 
-### 53 · COMPARE · Code prototypes aren't Figma
+
+### 66 · COMPARE · Code prototypes aren't Figma
 - Kicker: Why it matters
 - Title: Code prototypes *aren't Figma*
 - On-slide:
@@ -1351,7 +1724,8 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 - 🎨 Visual hint: TWO CARDS. So sánh Figma và Prototype code.
 ---
 
-### 54 · COMPARE · Three ways to share a prototype
+
+### 67 · COMPARE · Three ways to share a prototype
 - Kicker: Compare
 - Title: Three ways to *share a prototype*
 - On-slide:
@@ -1379,7 +1753,160 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 - 🎨 Visual hint: SCHEMATIC. Ba card line-art xếp từ đơn giản đến đầy đủ. Nền đen, chữ trắng, card trắng.
 ---
 
-### 55 · DIAGRAM · Share file HTML
+
+### 68 · MILESTONE · Send the link?
+- Title: Send the link?
+- On-slide:
+  - The prototype holds real customer data. A stakeholder needs to see it now. Do you send the link?
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Ví dụ: màn Orders của Delivery App đang hiện tên, số điện thoại và địa chỉ của khách thật.
+
+  - Bạn gõ “send” hoặc “don’t” vào chat, kèm một lý do.
+
+  - Link public thì ai có link cũng mở được, và link dễ bị chuyển tiếp.
+
+  - Cách làm nên theo: thay bằng dữ liệu giả hoặc đã ẩn danh rồi mới gửi. Đã lỡ đưa lên thì gỡ site và báo người phụ trách dữ liệu.
+
+  - Chuyện thật: hãng bảo mật RedAccess nói trong khoảng 380.000 app public do AI dựng, khoảng 5.000 app lộ dữ liệu nhạy cảm của công ty. Đây là số của chính hãng, không tả cách đo, và các nền tảng phản đối.
+
+  - Một nghiên cứu preprint kiểm 200 web app vibe-code đã deploy, 182 app có ít nhất một lỗ hổng. Cả hai nguồn đều không đo prototype HTML tĩnh.
+
+  > Câu hỏi cho lớp: Công ty bạn cho ai quyết định chuyện này?
+- 🎨 Visual hint: Điểm dừng thảo luận. Nền tím, line-art màn hình và link.
+---
+
+
+### 69 · DIAGRAM · Prototype hub
+- Kicker: Option 3
+- Title: Prototype *hub*
+- On-slide:
+  - One place for all the product's prototypes
+  - Each prototype has a link, an update date and an owner
+  - Use it when there are many prototypes and they're hard to find
+  - Prototype hub
+  - Onboarding
+  - link · date · owner
+  - Checkout
+  - link · date · owner
+  - Dashboard
+  - link · date · owner
+  - Prototype
+  - Prototype
+  - Prototype
+- Ví dụ: Hub liệt kê Onboarding, Checkout, Dashboard; mỗi dòng có link, ngày cập nhật và người phụ trách.
+- Speaker notes:
+
+  - Hub là một trang liệt kê mọi prototype, để team khỏi hỏi “link ở đâu”.
+
+  - Tuỳ chọn. Vài prototype thì live site là đủ.
+
+  - Có thể là một trang của One shared brain hoặc hub riêng [to confirm].
+
+  - Hết phần nội dung, chúng ta sang hỏi đáp.
+
+  - Nếu thiếu giờ, bạn có thể lướt qua slide này.
+
+  > Câu hỏi cho lớp: Product của bạn đang có bao nhiêu prototype?
+- 🎨 Visual hint: SCHEMATIC. Một thẻ hub liệt kê các prototype.
+
+---
+
+
+### 70 · DIAGRAM · One link everyone can open
+- Kicker: Recap · Share prototype
+- Title: One link *everyone can open*
+- On-slide:
+  - A code prototype is not a Figma file. It needs its own way to reach your team.
+  - Sending an HTML file is easy but hard to track. A live site is the default. A hub only when prototypes pile up.
+  - A public page opens for anyone with the link. Check the file list and keep only fake data before you push.
+  - Your turn · type it in chat: Where would your team find the latest version today?
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Chúng ta dừng ở đây trước khi sang phần Q&A và Practice. Phần Share prototype có ba ý.
+
+  1. Prototype viết bằng code không có link chia sẻ sẵn như Figma, nên cần một cách gửi riêng.
+
+  2. Gửi file HTML thì dễ nhưng khó biết bản nào mới nhất. Live site là mặc định. Prototype hub chỉ cần khi có nhiều prototype đến mức khó tìm.
+
+  3. Trang public thì ai có link cũng mở được. Trước khi push, chúng ta đọc lại danh sách file và chỉ để dữ liệu giả.
+
+  - Chỗ này dành cho câu hỏi của bạn. Câu nào còn lại, chúng ta để đến phần Q&A cuối buổi.
+
+  > Câu hỏi cho lớp: hiện giờ team bạn tìm bản prototype mới nhất ở đâu?
+
+- 🎨 Visual hint: Recap: ba card hàng ngang có line-art nhỏ, một ô tím nhạt cho câu hỏi gõ vào chat. Bốn click.
+
+---
+
+
+### 71 · STATEMENT · Q&A
+- Kicker: Your questions on
+- Title: Q&A
+- On-slide:
+  - Designing your system
+  - Writing rules for AI
+  - Building an AI prototype
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Bắt đầu với những câu đã ghi trong chat suốt buổi.
+
+  - Ưu tiên câu về design system và dữ liệu công ty.
+
+  - State, accessibility, principle audit: làm ở Practice 5.
+
+  - Số liệu hiệu quả: nói thẳng là chưa có số đo độc lập.
+
+  > Câu hỏi cho lớp: Câu hỏi đầu tiên là gì?
+- 🎨 Visual hint: Typographic / layout chữ. Nửa trái nền tím, chữ trắng; nửa phải trắng.
+---
+
+
+### 72 · PRACTICE · Build the prototype
+- Kicker: Practice
+- Title: Build the prototype
+- On-slide:
+  - Prepare (Homework)
+  - A design system in Figma (yours or an existing one)
+  - Choose a flow and the question it answers
+  - Concept design in Figma or AI-generated (up to 5 screens)
+  - Build one view (Homework)
+  - Build the design system in code
+  - Build the shell and templates
+  - Experience pattern (optional)
+  - Write a rules file (optional)
+  - Build prototype (In class)
+  - Build the journey prototype
+  - Package promising skills and processes
+  - Publish the prototype to GitHub
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  - Ở Practice 5, bạn dùng ba layer và các rule trên flow của chính mình.
+
+  1. Prepare (ở nhà).
+
+  2. Build one view (ở nhà): design system bằng code, shell và template.
+
+  3. Build prototype (trên lớp). Bước cuối là publish lên GitHub.
+
+  - Mang theo: design system trong Figma (token, component kèm trạng thái); hướng đã chọn; user flow hoặc process map tuần 4; nội dung thật; một AI coding tool công ty cho phép.
+
+  - Design system công ty có thể mật, không chắc thì dùng bản của giảng viên. Chưa có design system cũng dùng bộ của team hoặc giảng viên.
+
+  - Check A ở Step 3, B ở Step 4, C ở Screen plan của Step 6, D ở Step 7, E ở Step 8.
+
+  - Output: tokens.css, components.css, components.html, project-rules.md, file shell và template, file màn hình, work/prototype/index.md, _personal/learning-log.md, link GitHub Pages.
+
+  - Design system chưa đúng thì sửa trước, nếu không màn nào cũng sai theo.
+- 🎨 Visual hint: Typographic / layout chữ
+---
+
+
+### 73 · DIAGRAM · Share file HTML
 - Kicker: Option 1
 - Title: Share *file HTML*
 - On-slide:
@@ -1411,7 +1938,8 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 - 🎨 Visual hint: SCHEMATIC. Trái: ba dòng; phải: file prototype.html và các bản v1, v2, v3_final.
 ---
 
-### 56 · PROCESS · Live site on GitHub
+
+### 74 · PROCESS · Live site on GitHub
 - Kicker: Option 2
 - Title: Live site *on GitHub*
 - On-slide:
@@ -1451,124 +1979,4 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 
   > Câu hỏi cho lớp: Bạn đã có tài khoản GitHub chưa?
 - 🎨 Visual hint: SCHEMATIC. Bốn bước nối nhau từ Push đến Stakeholder mở link.
----
-
-### 57 · MILESTONE · Send the link?
-- Title: Send the link?
-- On-slide:
-  - The prototype holds real customer data. A stakeholder needs to see it now. Do you send the link?
-- Ví dụ: Không cần.
-- Speaker notes:
-
-  - Ví dụ: màn Orders của Delivery App đang hiện tên, số điện thoại và địa chỉ của khách thật.
-
-  - Bạn gõ “send” hoặc “don’t” vào chat, kèm một lý do.
-
-  - Link public thì ai có link cũng mở được, và link dễ bị chuyển tiếp.
-
-  - Cách làm nên theo: thay bằng dữ liệu giả hoặc đã ẩn danh rồi mới gửi. Đã lỡ đưa lên thì gỡ site và báo người phụ trách dữ liệu.
-
-  - Chuyện thật: hãng bảo mật RedAccess nói trong khoảng 380.000 app public do AI dựng, khoảng 5.000 app lộ dữ liệu nhạy cảm của công ty. Đây là số của chính hãng, không tả cách đo, và các nền tảng phản đối.
-
-  - Một nghiên cứu preprint kiểm 200 web app vibe-code đã deploy, 182 app có ít nhất một lỗ hổng. Cả hai nguồn đều không đo prototype HTML tĩnh.
-
-  > Câu hỏi cho lớp: Công ty bạn cho ai quyết định chuyện này?
-- 🎨 Visual hint: Điểm dừng thảo luận. Nền tím, line-art màn hình và link.
----
-
-### 58 · DIAGRAM · Prototype hub
-- Kicker: Option 3
-- Title: Prototype *hub*
-- On-slide:
-  - One place for all the product's prototypes
-  - Each prototype has a link, an update date and an owner
-  - Use it when there are many prototypes and they're hard to find
-  - Prototype hub
-  - Onboarding
-  - link · date · owner
-  - Checkout
-  - link · date · owner
-  - Dashboard
-  - link · date · owner
-  - Prototype
-  - Prototype
-  - Prototype
-- Ví dụ: Hub liệt kê Onboarding, Checkout, Dashboard; mỗi dòng có link, ngày cập nhật và người phụ trách.
-- Speaker notes:
-
-  - Hub là một trang liệt kê mọi prototype, để team khỏi hỏi “link ở đâu”.
-
-  - Tuỳ chọn. Vài prototype thì live site là đủ.
-
-  - Có thể là một trang của One shared brain hoặc hub riêng [to confirm].
-
-  - Hết phần nội dung, chúng ta sang hỏi đáp.
-
-  - Nếu thiếu giờ, bạn có thể lướt qua slide này.
-
-  > Câu hỏi cho lớp: Product của bạn đang có bao nhiêu prototype?
-- 🎨 Visual hint: SCHEMATIC. Một thẻ hub liệt kê các prototype.
-
----
-
-### 59 · STATEMENT · Q&A
-- Kicker: Your questions on
-- Title: Q&A
-- On-slide:
-  - Designing your system
-  - Writing rules for AI
-  - Building an AI prototype
-- Ví dụ: Không cần.
-- Speaker notes:
-
-  - Bắt đầu với những câu đã ghi trong chat suốt buổi.
-
-  - Ưu tiên câu về design system và dữ liệu công ty.
-
-  - State, accessibility, principle audit: làm ở Practice 5.
-
-  - Số liệu hiệu quả: nói thẳng là chưa có số đo độc lập.
-
-  > Câu hỏi cho lớp: Câu hỏi đầu tiên là gì?
-- 🎨 Visual hint: Typographic / layout chữ. Nửa trái nền tím, chữ trắng; nửa phải trắng.
----
-
-### 60 · PRACTICE · Build the prototype
-- Kicker: Practice
-- Title: Build the prototype
-- On-slide:
-  - Prepare (Homework)
-  - A design system in Figma (yours or an existing one)
-  - Choose a flow and the question it answers
-  - Concept design in Figma or AI-generated (up to 5 screens)
-  - Build one view (Homework)
-  - Build the design system in code
-  - Build the shell and templates
-  - Experience pattern (optional)
-  - Write a rules file (optional)
-  - Build prototype (In class)
-  - Build the journey prototype
-  - Package promising skills and processes
-  - Publish the prototype to GitHub
-- Ví dụ: Không cần.
-- Speaker notes:
-
-  - Ở Practice 5, bạn dùng ba layer và các rule trên flow của chính mình.
-
-  1. Prepare (ở nhà).
-
-  2. Build one view (ở nhà): design system bằng code, shell và template.
-
-  3. Build prototype (trên lớp). Bước cuối là publish lên GitHub.
-
-  - Mang theo: design system trong Figma (token, component kèm trạng thái); hướng đã chọn; user flow hoặc process map tuần 4; nội dung thật; một AI coding tool công ty cho phép.
-
-  - Design system công ty có thể mật, không chắc thì dùng bản của giảng viên. Chưa có design system cũng dùng bộ của team hoặc giảng viên.
-
-  - Check A ở Step 3, B ở Step 4, C ở Screen plan của Step 6, D ở Step 7, E ở Step 8.
-
-  - Output: tokens.css, components.css, components.html, project-rules.md, file shell và template, file màn hình, work/prototype/index.md, _personal/learning-log.md, link GitHub Pages.
-
-  - Design system chưa đúng thì sửa trước, nếu không màn nào cũng sai theo.
-- 🎨 Visual hint: Typographic / layout chữ
 ---

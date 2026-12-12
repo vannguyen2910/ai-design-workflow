@@ -181,6 +181,8 @@ AI soạn research question bằng prompt trung tính. Bạn cắt câu dẫn d�
 
 Break the brief cho bạn ba research question trở lên. Trước khi hẹn ai, lập một bảng cho cả giai đoạn Discover. **Mỗi research question chọn cách trả lời riêng, và interview không phải mặc định.**
 
+> **Tip:** Research plan cho bạn biết, để hoàn thành một project hay một task thì nên dùng method nào. Có plan rồi thì AI cũng lập kế hoạch tốt hơn, và có thể nhắc bạn bước tiếp theo khi làm research.
+
 ### 3.1 Chọn nguồn theo điều cần biết
 
 | Cần biết | Xem trước ở | Không trả lời được |
@@ -208,6 +210,10 @@ Bảng này là phần tổng hợp của khoá, dựa trên hai trục "nói v�
 **Timeline.** Cột `Effort and date` gom lại thành timeline của cả project: mỗi method một dòng, có ngày dự kiến, ngày bắt đầu, ngày xong và status. Thời hạn business đã ấn định thì ghi là ràng buộc trong scope.
 
 ![Ví dụ timeline giai đoạn Discovery](../assets/project-timeline-example.png)
+
+Project chỉ đánh giá trải nghiệm của một sản phẩm đang có thì plan hẹp hơn: không có phần tìm vấn đề từ đầu hay thiết kế giải pháp mới. Trong ví dụ dưới, viết research plan là một phase của plan cả project.
+
+![Ví dụ plan 13 phase của một project chỉ đánh giá trải nghiệm](../assets/project-timeline-evaluate-example.png)
 
 ### 3.3 Ba cách dùng AI
 

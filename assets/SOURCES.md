@@ -32,3 +32,12 @@ Screenshots of the Travel Buddy demo project (Winnie's own project, `workspace-t
 | `information-architecture.webp` | Information architecture of the app | |
 | `user-flow-swimlane.webp` | User flow (swimlane): on the trip, arrival and Connect | |
 | `prototype-welcome-screen.webp` | First screen of the prototype | **Check the licence of the background photo before wider promotion** |
+
+## Lesson 4 assets (added 2026-12-12)
+
+Sent by Winnie in chat with the caption "Mood board compiled by Tubik designer Ludmila Shevchenko". Original page URL not recorded: ask Winnie for the link.
+
+| File | Shows | Author / owner | Licence status | Reuse verdict |
+|---|---|---|---|---|
+| `lessons/04-explore-ideas/assets/moodboard-tubik-style-1.webp` | Style moodboard: web hero shots, flowers, flat illustrations, magazine covers, colour swatches | Tubik, designer Ludmila Shevchenko (the images inside are third-party works) | Unknown, `[to confirm]` | Teaching slide only with a credit line (Tubik, Ludmila Shevchenko) and link. Check licence before any public page |
+| `lessons/04-explore-ideas/assets/moodboard-tubik-ui-2.webp` | UI moodboard: dashboards, mobile cards, profile and verification screens | Tubik, designer Ludmila Shevchenko | Unknown, `[to confirm]` | Same as above |
