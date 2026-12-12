@@ -80,6 +80,9 @@ last_synced: 2026-12-12
   - Phần này mở lại map từ buổi 3 và thêm tầng solution
   - Mình không dựng map mới
   - Phần này gồm cả việc để AI mở rộng solution, sau khi chúng ta nghĩ trước
+  - Câu hỏi cho lớp: Mọi người đã nghe tới opportunity solution tree chưa?
+  - Câu hỏi cho lớp: Theo bạn, opportunity khác solution ở đâu?
+  - Câu hỏi cho lớp: Bạn thường nghĩ ý tưởng trước hay hỏi AI trước?
 
   > Mình mở lại map của buổi 3 trước.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper, số phần lớn.
@@ -395,6 +398,9 @@ last_synced: 2026-12-12
 - Speaker notes:
   - Solution đã chọn thì cần một flow để biết nó đi qua những bước nào, và concept sketch sẽ vẽ từ flow đó
   - Mình bắt đầu với user flow, rồi zoom out sang process map
+  - Câu hỏi cho lớp: Mọi người đã vẽ user flow hay process map bao giờ chưa?
+  - Câu hỏi cho lớp: Theo bạn, hai loại này khác nhau ở đâu?
+  - Câu hỏi cho lớp: Bạn dùng flow cho việc gì trong project, ví dụ?
 
   > Từ solution, chúng ta sang flow.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.
@@ -603,6 +609,9 @@ last_synced: 2026-12-12
   - Sau khi có flow, bước tiếp theo là chọn một khoảnh khắc trong flow và đưa nó ra giấy
   - Solution là hướng trả lời một opportunity; concept là một bản phác cụ thể của hướng đó, và một solution có thể có vài concept để so sánh
   - Phần này mình demo, không có activity trên lớp. Bạn tự sketch ở bài tập về nhà 1
+  - Câu hỏi cho lớp: Mọi người đã nghe concept sketch chưa?
+  - Câu hỏi cho lớp: Theo bạn, nó khác wireframe ở đâu?
+  - Câu hỏi cho lớp: Lần gần nhất bạn vẽ tay một ý tưởng là để làm gì?
 
   > Mình vẽ thử một cái trước.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.
@@ -867,6 +876,9 @@ last_synced: 2026-12-12
 - Speaker notes:
   - Chủ nhật chỉ dạy lý thuyết: moodboard với AI, rồi key screens từ concept sketch
   - Phần dựng key screens là homework 2
+  - Câu hỏi cho lớp: Mọi người đã làm moodboard bao giờ chưa?
+  - Câu hỏi cho lớp: Theo bạn, visual concept quyết định những gì?
+  - Câu hỏi cho lớp: Bạn lấy tham khảo hình ảnh ở đâu, ví dụ?
 
   > Concept sketch cho biết ý tưởng là gì. Giờ chúng ta chọn nó trông ra sao.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.

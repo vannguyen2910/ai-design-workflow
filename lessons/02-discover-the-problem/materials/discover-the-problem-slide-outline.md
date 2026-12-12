@@ -129,6 +129,9 @@ last_synced: 2026-12-10
     - Team đã có sẵn những tài liệu, dữ liệu và nguồn thông tin nào? Mỗi nguồn có điểm mạnh và giới hạn gì?
     - Làm thế nào để tập hợp, sắp xếp và cung cấp context cho AI theo cách có thể kiểm tra lại?
     - Nếu bắt đầu một project hoàn toàn mới, chưa có tài liệu hay dữ liệu gì, chúng ta nên bắt đầu từ đâu?
+  - Câu hỏi cho lớp: Mọi người đã nghe khái niệm context library chưa?
+  - Câu hỏi cho lớp: Theo bạn, nó gồm những gì?
+  - Câu hỏi cho lớp: Team bạn đang có tài liệu nào có thể đưa cho AI, ví dụ?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
 
 ---
@@ -365,6 +368,9 @@ last_synced: 2026-12-10
     - Research questions biến những điều chưa biết thành câu hỏi điều tra được.
   - Mỗi việc tạo ra một file trong hub, để AI đọc được và người khác kiểm tra được.
   - Trong ba việc này có ba cách dùng AI, là những việc AI làm tốt hơn người ở bước này. Phần method chúng ta chỉ nhắc nhanh, còn thời gian chủ yếu dành cho ba cách dùng đó.
+  - Câu hỏi cho lớp: Bạn đã từng nhận một brief mà giải pháp đã được đặt tên sẵn chưa?
+  - Câu hỏi cho lớp: Theo bạn, brief và problem khác nhau ở đâu?
+  - Câu hỏi cho lớp: Brief gần nhất bạn nhận viết gì?
 
   > Lần gần nhất chúng ta nhận một brief, chúng ta đã hỏi lại điều gì?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
@@ -785,6 +791,8 @@ last_synced: 2026-12-10
     - Research plan cho chúng ta biết, để hoàn thành một project hay một task thì nên dùng method nào.
     - Có plan rồi thì AI cũng lập kế hoạch tốt hơn.
     - Khi bạn làm research, AI còn có thể dựa vào plan để nhắc bước tiếp theo.
+  - Câu hỏi cho lớp: Mọi người đã từng viết research plan chưa?
+  - Câu hỏi cho lớp: Theo bạn, research plan dùng để làm gì?
 
   > lần gần nhất team bạn cần tìm hiểu một điều, ai chọn method và chọn dựa trên gì?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
@@ -966,6 +974,8 @@ last_synced: 2026-12-10
     - Cuối cùng là quy tắc dữ liệu trước khi đưa transcript cho AI.
   - Phần nền tảng phỏng vấn (user interview, interview plan, thói quen khi phỏng vấn, chạy thử) nằm ở Appendix, khi nào lớp cần ôn thì chúng ta mở ra.
   - Phần này đi tiếp ngay từ phần trước, vì mỗi interview question phải xuất phát từ một research question.
+  - Câu hỏi cho lớp: Đã ai từng phỏng vấn người dùng chưa?
+  - Câu hỏi cho lớp: Theo bạn, interview question khác research question ở đâu?
 
   > Chúng ta đã có research question nào để mang vào phỏng vấn chưa?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
@@ -1218,6 +1228,8 @@ last_synced: 2026-12-10
   - Phần này gồm bốn việc theo đúng thứ tự: phiên âm, ẩn danh trên máy, AI làm sạch, rồi kiểm tra bằng chương trình.
   - Đầu ra là một file transcript sạch cho mỗi buổi phỏng vấn, có mã và số lượt. Còn việc viết evidence note và rút insight từ các file này thuộc về Lesson 3.
   - Đây cũng là lần đầu chúng ta áp dụng quy tắc ở buổi 1: bản gốc không bị sửa, mỗi nguồn một mã, và lời người nói được giữ nguyên văn.
+  - Câu hỏi cho lớp: Mọi người đã nghe chữ ingest data chưa?
+  - Câu hỏi cho lớp: Theo bạn, vì sao không đưa thẳng bản phiên âm thô cho AI phân tích?
 
   > Trước buổi practice trên lớp, chúng ta sẽ có bao nhiêu transcript?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
@@ -1495,6 +1507,9 @@ last_synced: 2026-12-10
 - Speaker notes:
   - Đến đây chúng ta đã có tài liệu, scope và transcript sạch. Bước tiếp theo ở Lesson 3 là nhờ AI phân tích chúng, còn xác định vấn đề cần giải quyết vẫn là việc của team product. Muốn kiểm tra được AI, chúng ta cần một chuẩn để đối chiếu.
   - Phần này trả lời ba câu: chuẩn đó là gì, ai viết, và viết lúc nào. Nói ngắn gọn thì team product là người viết, và viết trước khi AI chạy.
+  - Câu hỏi cho lớp: Mọi người đã nghe tới design principles chưa?
+  - Câu hỏi cho lớp: Theo bạn, principles cho AI dùng để làm gì?
+  - Câu hỏi cho lớp: Team bạn đang dựa vào chuẩn nào để nói một output là đạt, ví dụ?
 
   > Khi chúng ta nhờ AI đánh giá một màn hình, AI đang so với chuẩn nào?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
