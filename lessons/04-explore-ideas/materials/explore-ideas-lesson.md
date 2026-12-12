@@ -314,7 +314,7 @@ Ask me up to 3 questions before you continue.
 
 Bạn kiểm: mô tả AI đưa ra có khớp điều bạn hình dung không; từ nào bị AI hiểu khác thì đổi từ. Không dùng được công cụ AI thì tự viết mỗi từ một dòng: màu, hình khối, kiểu chữ.
 
-Hai board mẫu trong [assets](../assets/): một style board và một UI board của Tubik, dùng để thấy board truyền thống trông ra sao. Cách bạn sắp xếp board (một hình chủ đạo ở giữa, nhóm hình theo từ mood) là việc của bạn, không có mẫu duy nhất.
+Hai board mẫu của Tubik, một [style board](../assets/moodboard-tubik-style-1.webp) và một [UI board](../assets/moodboard-tubik-ui-2.webp), dùng để thấy board truyền thống trông ra sao. Cách bạn sắp xếp board (một hình chủ đạo ở giữa, nhóm hình theo từ mood) là việc của bạn, không có mẫu duy nhất.
 
 ### 4.2 AI mở rộng sau khi bạn đã chọn
 
