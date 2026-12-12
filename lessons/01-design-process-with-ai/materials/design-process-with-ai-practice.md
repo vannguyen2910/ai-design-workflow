@@ -107,7 +107,6 @@ Cách sắp xếp folder và cách làm việc với AI là do bạn chọn.
 
 - Nhờ AI đọc project folder và những việc bạn đã làm, rồi đề xuất các skill có thể đóng gói.
 - Mỗi đề xuất ghi tên, khi nào dùng, input, output, và nó dựa trên việc nào bạn đã làm thật.
-- Chọn một skill đáng dựng trước và ghi lý do. Chưa cần dựng.
 
 ## Ví dụ tham khảo
 
