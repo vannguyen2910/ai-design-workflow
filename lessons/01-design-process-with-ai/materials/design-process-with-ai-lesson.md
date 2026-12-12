@@ -445,6 +445,17 @@ Tải một bản tóm tắt về, gửi email rồi chia sẻ link chat là đ�
 
 ### 8.3 Safe prompting
 
+**Dữ liệu nhạy cảm gồm gì.** Đây là các ví dụ hay gặp, chưa phải danh sách đầy đủ.
+
+| Loại | Ví dụ | Vì sao phải giữ |
+|---|---|---|
+| Access | Mật khẩu, API key, mã OTP | Ai có là vào được hệ thống |
+| Personal | Tên kèm số điện thoại hoặc email, số giấy tờ, bản ghi âm | Chỉ ra được một người |
+| Private life | Sức khoẻ, lương, tài khoản ngân hàng, vị trí | Lộ ra thì người đó chịu thiệt |
+| Company | Hợp đồng, code, số liệu chưa công bố | Bạn không tự quyết chia sẻ được |
+
+Xoá tên chưa chắc đã đủ: chức vụ, ngày và khu vực ghép lại vẫn có thể chỉ ra một người.
+
 #### 8.3.1 Green, amber, red
 
 Xác định màu trước khi paste.
@@ -456,6 +467,16 @@ Xác định màu trước khi paste.
 | **Red** | Mật khẩu, API key, dữ liệu khách hàng, hợp đồng, lương, sức khoẻ | Không đưa vào |
 
 Nếu chưa chắc, bạn coi là red và hỏi người phụ trách. Bảng ba màu là cách làm phổ biến nhưng chưa có nghiên cứu đo hiệu quả, và nó không chặn được ai paste.
+
+**Ba cổng chặn.** Bảng ba màu dựa vào trí nhớ. Ba cổng dưới đây chặn hộ bạn lúc bạn quên.
+
+| Cổng | Chặn lúc nào | Prompt mẫu |
+|---|---|---|
+| Rule: lời dặn trong file rule, AI vẫn có thể quên | Trước khi làm việc | “Add to the rules file: if I give you passwords, keys, customer data or contracts, stop and ask me.” |
+| Hook: script tự chạy, lần nào cũng kiểm | Trước khi đọc file hoặc chạy lệnh | “Set up a hook that blocks reading .env and the secrets/ folder. Show me the config first, then test it with a fake file.” |
+| Approval gate: AI chờ người bấm | Trước khi gửi, sửa, xoá | “Prepare it only. Before you send, edit or delete anything, show me what and to whom, then wait.” |
+
+Hook viết xong thì thử bằng một file `.env` giả: đọc được là hook chưa chạy đúng. Không phải công cụ nào cũng có hook, và hook không thay được sandbox. Với approval gate, câu mẫu chỉ dặn thêm, thứ chặn là setting duyệt tay.
 
 #### 8.3.2 Viết lại prompt
 
