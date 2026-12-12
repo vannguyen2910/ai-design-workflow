@@ -100,6 +100,8 @@ last_synced: 2026-12-11
   - Các lỗi trên bảng có chung một gốc: AI không có gì cố định để bám.
 
   - Để thấy rõ, bạn sắp tự tìm lỗi trên ba màn hình.
+  - Câu hỏi cho lớp: Bạn đã gặp cảnh mỗi màn hình AI dựng ra một kiểu chưa?
+  - Câu hỏi cho lớp: Theo bạn, vì sao các màn hình lại lệch nhau?
 - 🎨 Visual hint: Typographic / layout chữ
 ---
 
@@ -231,6 +233,9 @@ last_synced: 2026-12-11
   - AI cần thứ gì cố định để bám. Phần này đặt tên cho thứ đó.
 
   - Chúng ta đi từ token lên component, template, page, rồi xem chưa có design system thì lấy từ đâu.
+  - Câu hỏi cho lớp: Mọi người đã nghe tới design token chưa?
+  - Câu hỏi cho lớp: Theo bạn, token, component và template khác nhau ở đâu?
+  - Câu hỏi cho lớp: Team bạn đang có design system nào không?
 - 🎨 Visual hint: Typographic / layout chữ
 ---
 
@@ -529,6 +534,8 @@ last_synced: 2026-12-11
   - Chúng ta đã gọi tên được token, component, template và shell.
 
   - Giờ đưa chúng vào code. Có file Figma thì đi đường Figma, chưa có thì bắt đầu từ một open kit.
+  - Câu hỏi cho lớp: Mọi người đã từng đưa design system từ Figma vào code chưa?
+  - Câu hỏi cho lớp: Theo bạn, open kit là gì, dùng khi nào?
 - 🎨 Visual hint: Typographic / layout chữ
 ---
 
@@ -777,6 +784,9 @@ last_synced: 2026-12-11
   - Có design system rồi, chưa dựng vội.
 
   - Chúng ta chốt dựng journey nào, folder ra sao, rồi set up rules và skill. Lần thứ mười và người thứ hai trong team cũng phải dựng đúng.
+  - Câu hỏi cho lớp: Mọi người đã viết file rules hay skill cho AI bao giờ chưa?
+  - Câu hỏi cho lớp: Theo bạn, rules dùng để làm gì?
+  - Câu hỏi cho lớp: Có điều gì bạn phải nhắc AI đi nhắc lại, ví dụ?
 - 🎨 Visual hint: Typographic / layout chữ
 ---
 
@@ -1116,6 +1126,8 @@ last_synced: 2026-12-11
   - Rules và skill đã có, giờ dựng prototype thật, kiểm tra và sửa.
 
   - Dựng hai lượt: One View từ concept page, rồi Second View từ One View và flow. Mỗi lượt đều có bước kiểm.
+  - Câu hỏi cho lớp: Mọi người đã từng dựng prototype với AI chưa?
+  - Câu hỏi cho lớp: Theo bạn, kiểm một prototype AI dựng thì kiểm những gì?
 - 🎨 Visual hint: Typographic / layout chữ
 
 ---
@@ -1692,6 +1704,8 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
   - Prototype chạy được rồi thì đưa đến người cần xem.
 
   - Có ba cách, mỗi cách hợp một tình huống.
+  - Câu hỏi cho lớp: Bạn thường gửi prototype cho team bằng cách nào?
+  - Câu hỏi cho lớp: Theo bạn, gửi một đường link thì cần lưu ý gì?
 - 🎨 Visual hint: TYPOGRAPHIC. Section divider nền vàng, số 05 lớn.
 ---
 

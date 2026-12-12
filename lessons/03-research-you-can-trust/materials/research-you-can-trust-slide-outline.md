@@ -179,6 +179,9 @@ last_synced: 2026-11-30
 - Speaker notes:
   - Phần 1: từ transcript sạch, qua hai bước Theme và Insight, đến một insight đã kiểm tra, rồi lưu thành card trong hub.
   - Quy tắc xuyên suốt: mọi insight đều phải dẫn về một mã quote.
+  - Câu hỏi cho lớp: Mọi người đã từng synthesis research chưa?
+  - Câu hỏi cho lớp: Theo bạn, một insight khác một câu quote ở đâu?
+  - Câu hỏi cho lớp: Bạn từng lưu insight ở đâu để lần sau tìm lại được?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
 
 ---
@@ -694,6 +697,9 @@ last_synced: 2026-11-30
   - Phần 2 là nửa Hiểu của Define. Lesson 2 mở rộng, đi thu nhiều dữ liệu; ở đây chúng ta thu hẹp, gom insight đã kiểm tra thành một bức tranh người dùng.
   - Hai việc: persona điền chỗ “ai” trong câu insight, journey map điền chỗ “khi nào” và ở bước nào.
   - Mỗi dòng truy được về một insight ID. Dòng nào chưa có insight thì ghi assumption.
+  - Câu hỏi cho lớp: Mọi người đã làm persona hay journey map bao giờ chưa?
+  - Câu hỏi cho lớp: Theo bạn, hai thứ đó dùng để làm gì?
+  - Câu hỏi cho lớp: Lần gần nhất team bạn mở lại persona là khi nào?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
 
 ---
@@ -1185,6 +1191,9 @@ last_synced: 2026-11-30
   - Phần 3 là nửa Chọn của Define. Opportunity cho biết nhu cầu nào đáng giải; design challenge chốt việc team sẽ giải, ghi in the problem brief.
   - Câu kiểm tra cho cả phần: đây là nhu cầu của người dùng hay là một tính năng?
   - Chữ challenge ở đây khác bước Challenge của synthesis: bước đó that challenge an insight, còn design challenge là câu hỏi thiết kế.
+  - Câu hỏi cho lớp: Mọi người đã nghe opportunity và design challenge chưa?
+  - Câu hỏi cho lớp: Theo bạn, opportunity khác một tính năng ở đâu?
+  - Câu hỏi cho lớp: Team bạn thường chọn vấn đề để giải dựa trên gì, ví dụ?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
 
 ---

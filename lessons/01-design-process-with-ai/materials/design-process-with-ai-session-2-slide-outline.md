@@ -59,6 +59,9 @@ last_synced: 2026-12-12
 - Speaker notes:
   - Phần 01: AI agents.
   - From one chat to a whole team: từ một cuộc chat, chúng ta đi tới cả một đội agent.
+  - Câu hỏi cho lớp: Mọi người đã từng nghe khái niệm AI agent chưa?
+  - Câu hỏi cho lớp: Bạn hiểu agent là gì, khác với một cuộc chat ở đâu?
+  - Câu hỏi cho lớp: Bạn đã dùng hoặc muốn dùng agent cho việc gì? Cho một ví dụ được không?
   - Chuyển slide: Đầu tiên, xem một quy trình product có agent trông ra sao.
 - 🎨 Visual hint: Nền vàng, số phần rất lớn ở góc trên trái, title ở giữa, dòng mono nhỏ bên dưới.
 
@@ -427,6 +430,8 @@ last_synced: 2026-12-12
 - Speaker notes:
   - Phần 02: Why we hesitate.
   - Start with our own experience: bắt đầu từ trải nghiệm của chính chúng ta.
+  - Câu hỏi cho lớp: Đã bao giờ bạn định dùng AI cho một việc ở công ty rồi lại thôi chưa?
+  - Câu hỏi cho lớp: Lúc đó điều gì làm bạn chần chừ?
   - Chuyển slide: Bắt đầu bằng một câu hỏi cho bạn.
 
 ---
@@ -568,11 +573,13 @@ last_synced: 2026-12-12
 
 ### SECTION DIVIDER · Before you send
 - Num: 03
-- Title: Before you send
+- Title: Before you use AI
 - Sub: Habits for manual prompting
 - Speaker notes:
   - Phần 03: Before you send.
   - Habits for manual prompting: thói quen cho lúc bạn tự gõ prompt.
+  - Câu hỏi cho lớp: Mọi người đã từng nghe cách chia dữ liệu theo ba màu như đèn giao thông chưa?
+  - Câu hỏi cho lớp: Trước khi paste gì đó vào AI, bạn thường kiểm gì? Ví dụ?
   - Chuyển slide: Để quyết nhanh, chúng ta dùng ba màu.
 
 ---
@@ -905,6 +912,8 @@ last_synced: 2026-12-12
     - Nói xong những điều khiến chúng ta chần chừ, giờ chúng ta đi theo dữ liệu.
     - Bạn đoán trước rồi đối chiếu với sơ đồ. Sơ đồ này sẽ quay lại đến hết buổi.
     - (tùy chọn) Ví von cho dễ hình dung: gửi một prompt giống gửi một gói hàng. Bạn biết đã bỏ gì vào, nhưng cần biết thêm nó đi qua kho nào, ai mở được và cuối cùng nằm ở đâu.
+    - Câu hỏi cho lớp: Theo bạn, gửi prompt xong thì dữ liệu đi những đâu?
+    - Câu hỏi cho lớp: Trong công việc của bạn, AI đang đọc dữ liệu từ nguồn nào?
 
 ---
 
@@ -1056,6 +1065,8 @@ last_synced: 2026-12-12
 - Sub: Set once, protect every day
 - Speaker notes:
     - Ngày bận thì thói quen dễ bị quên, còn setting vẫn chạy.
+    - Câu hỏi cho lớp: Mọi người đã từng nghe đến guardrail cho AI chưa, bạn hiểu nó là gì?
+    - Câu hỏi cho lớp: Công cụ bạn đang dùng đã bật setting nào để chặn việc ngoài ý muốn?
 
 ---
 

@@ -47,6 +47,8 @@ Deck kết bằng Takeaway. Các slide đứng sau Takeaway đang ẩn: phần p
 - Speaker notes:
   - Trước khi vào nội dung, chúng ta làm quen và thống nhất cách học.
   - Có ba việc: giới thiệu mentor, vài ground rules khi học trên Zoom, rồi class channels, tức là chỗ tìm tài liệu và đặt câu hỏi.
+  - Câu hỏi cho lớp: Đã ai từng học một khoá online qua Zoom chưa?
+  - Câu hỏi cho lớp: Điều gì giúp bạn theo được một lớp online tới cuối?
 - 🎨 Visual hint: Section page nền vàng, số Syne lớn ở góc trên trái, tiêu đề hai dòng căn giữa.
 
 ---
@@ -186,6 +188,8 @@ Deck kết bằng Takeaway. Các slide đứng sau Takeaway đang ẩn: phần p
 - Speaker notes:
   - Làm quen xong, giờ tới câu hỏi: what this program solves, khoá học này giải quyết điều gì.
   - Câu trả lời nằm ở Mission và Vision.
+  - Câu hỏi cho lớp: Theo bạn, người làm product đang vướng chỗ nào nhất khi dùng AI?
+  - Câu hỏi cho lớp: Một khoá về AI design workflow nên giải quyết được việc gì, cho một ví dụ?
 - 🎨 Visual hint: Section page nền vàng, số Syne lớn ở góc trên trái, tiêu đề hai dòng căn giữa.
 
 ---
@@ -214,6 +218,9 @@ Deck kết bằng Takeaway. Các slide đứng sau Takeaway đang ẩn: phần p
 - Speaker notes:
   - Giờ chúng ta nghe thêm góc nhìn bên ngoài, ở thời đại AI này chúng ta sẽ không giữ lại cái mindset cũ
   - từ AI Outlook conference ở Australia, 2026.ổng hợp. Đây là góc nhìn của hội nghị, không phải số liệu đo được.
+  - Câu hỏi cho lớp: Gần đây bạn đã đổi cách làm nào vì có AI?
+  - Câu hỏi cho lớp: Theo bạn, AI mindset là gì?
+  - Câu hỏi cho lớp: Cách làm cũ nào bạn thấy không còn hợp, ví dụ?
 - 🎨 Visual hint: Section page nền vàng, số Syne lớn ở góc trên trái, tiêu đề hai dòng căn giữa.
 
 ---
@@ -296,6 +303,9 @@ Deck kết bằng Takeaway. Các slide đứng sau Takeaway đang ẩn: phần p
 - Speaker notes:
   - Giờ tới phần bạn chắc đang chờ: what’s in the curriculum, sáu tuần tới học gì.
   - Mỗi tuần một slide, từ Week 1 tới Week 6.
+  - Câu hỏi cho lớp: Mọi người đã nghe cụm AI design workflow chưa?
+  - Câu hỏi cho lớp: Theo bạn, một workflow như vậy gồm những bước nào?
+  - Câu hỏi cho lớp: Bạn mong học được gì để dùng ngay trong công việc?
 - 🎨 Visual hint: Section page nền vàng, số Syne lớn ở góc trên trái, tiêu đề hai dòng căn giữa.
 
 ---
@@ -423,6 +433,8 @@ Deck kết bằng Takeaway. Các slide đứng sau Takeaway đang ẩn: phần p
 - Speaker notes:
   - Biết học gì rồi, giờ nói chuyện how we learn together.
   - Có tools, weekly rhythm, tức là nhịp học mỗi tuần, và cách chúng ta theo dõi progress.
+  - Câu hỏi cho lớp: Đã ai từng học theo nhóm và nộp bài hằng tuần chưa?
+  - Câu hỏi cho lớp: Cách học nào giúp bạn theo được tới cuối khoá?
 - 🎨 Visual hint: Section page nền vàng, số Syne lớn ở góc trên trái, tiêu đề hai dòng căn giữa.
 
 ---
@@ -518,6 +530,8 @@ Deck kết bằng Takeaway. Các slide đứng sau Takeaway đang ẩn: phần p
 - Speaker notes:
   - Phần phụ lục: mở khi lớp muốn biết product work đang thay đổi ra sao.
   - Có vài con số, một chỗ pressure cho người mới vào nghề, và ba paths để bạn cân nhắc.
+  - Câu hỏi cho lớp: Bạn thấy công việc product đã đổi thế nào từ khi có AI?
+  - Câu hỏi cho lớp: Điều gì đang làm bạn thấy áp lực nhất, cho một ví dụ?
 - 🎨 Visual hint: Section page nền vàng, số Syne lớn ở góc trên trái, tiêu đề hai dòng căn giữa.
 
 ---

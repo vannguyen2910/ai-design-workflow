@@ -79,6 +79,9 @@ last_synced: 2026-12-03
 - Speaker notes:
   - Phần Files, folders and rules đi từ file đến folder rồi đến rules. Skill, agent và hub ở các phần sau đều là file nằm trong một folder và làm việc theo rules, nên đây là the foundation AI works from.
   - Thứ tự: markdown và HTML là hai loại file, project folder là nơi chứa chúng, rules là luật AI đọc khi mở folder.
+  - Câu hỏi cho lớp: Mọi người đã nghe tới context window hay file rules cho AI chưa?
+  - Câu hỏi cho lớp: Theo bạn, AI cần đọc gì để hiểu project của bạn?
+  - Câu hỏi cho lớp: Hiện giờ tài liệu project của bạn đang nằm ở đâu?
 - 🎨 Visual hint: Nền vàng, số phần rất lớn ở góc trên trái, title ở giữa, dòng mono nhỏ bên dưới.
 
 ---
@@ -427,6 +430,9 @@ last_synced: 2026-12-03
 - Speaker notes:
   - Rules là luật chung của project. Phần này thêm hai thứ: skill là cách làm một loại việc, connector là đường để AI tới dữ liệu thật trong công cụ của chúng ta. Đó là the methods and tools you give AI.
   - Bạn sẽ dùng lại hai thứ này ở Lesson 1.2, khi dựng agent.
+  - Câu hỏi cho lớp: Mọi người đã nghe tới skill và connector chưa?
+  - Câu hỏi cho lớp: Theo bạn, skill khác một câu prompt ở đâu?
+  - Câu hỏi cho lớp: Bạn muốn AI đọc dữ liệu từ công cụ nào, để làm việc gì?
 - 🎨 Visual hint: Nền vàng, số phần rất lớn ở góc trên trái, title ở giữa, dòng mono nhỏ bên dưới.
 
 ---
@@ -914,6 +920,9 @@ last_synced: 2026-12-03
 - Speaker notes:
   - Ý này có nhiều tên gọi: knowledge base, memory bank, LLM wiki, Knowledge Hub.
   - Context engineering là tên của cách chọn những gì AI được đọc. One shared brain là the outcome of this course.
+  - Câu hỏi cho lớp: Mọi người đã từng nghe khái niệm shared brain hay second brain chưa?
+  - Câu hỏi cho lớp: Theo bạn, nó khác một folder tài liệu chung ở đâu?
+  - Câu hỏi cho lớp: Nếu team bạn có một cái, bạn sẽ hỏi nó điều gì đầu tiên?
 - 🎨 Visual hint: Nền vàng, số phần rất lớn ở góc trên trái, title ở giữa, dòng mono nhỏ bên dưới.
 
 ---
@@ -1050,6 +1059,8 @@ last_synced: 2026-12-03
     - Chỉ phần cảnh báo: decision không có user need, hypothesis chưa test, link hỏng
     - Mở một item để thấy mỗi item là một file
   - Hub của chúng ta sẽ có cấu trúc này. Hôm nay chưa cần dựng hub, bài về nhà bắt đầu từ project folder, README và `AGENTS.md`.
+  - Câu hỏi cho lớp: Trong project gần nhất, bạn tìm lý do của một quyết định ở đâu?
+  - Câu hỏi cho lớp: Theo bạn, một hub cần cho thấy những gì thì đáng mở mỗi ngày?
 - 🎨 Visual hint: Nền vàng, biểu tượng phát ở góc trên trái, title Live demo ở giữa, dòng mono nhỏ bên dưới.
 
 ---

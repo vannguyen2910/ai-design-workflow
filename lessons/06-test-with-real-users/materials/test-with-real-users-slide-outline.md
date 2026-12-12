@@ -163,6 +163,9 @@ last_synced: 2026-11-27
 - Speaker notes:
   - Phần này đi sâu hơn vào heuristic evaluation và UX Audit. Đối tượng đánh giá là prototype của buổi 5.
   - Phần này dùng lại thang severity.
+  - Câu hỏi cho lớp: Mọi người đã nghe UX audit chưa?
+  - Câu hỏi cho lớp: Theo bạn, nó khác usability test ở đâu?
+  - Câu hỏi cho lớp: Bạn đã từng audit màn hình nào, tìm ra lỗi gì?
 
   > Hôm nay bạn sẽ đánh giá chính prototype của mình, dựa trên một bộ tiêu chí có sẵn.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.
@@ -542,6 +545,8 @@ last_synced: 2026-11-27
 
   - Phần này dạy accessibility theo hướng dùng được ngay: checklist là một file tiêu chí, và AI kiểm theo từng dòng.
   - Mình không dạy thuộc WCAG. Bạn chỉ cần biết đọc checklist và biết dòng nào AI kiểm được.
+  - Câu hỏi cho lớp: Mọi người đã nghe tới accessibility và WCAG chưa?
+  - Câu hỏi cho lớp: Theo bạn, ai gặp khó khi một màn hình thiếu accessibility, ví dụ?
 
   > **Prototype ở buổi 5 do AI dựng. AI dựng nhanh, nên lỗi accessibility cũng xuất hiện nhanh theo.**
 - 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper, số phần lớn.
@@ -736,6 +741,8 @@ last_synced: 2026-11-27
   - Phần này bắt đầu bằng Goals, Signals, Metrics: mình biến hypothesis từ buổi 4 và business question từ buổi 2 thành câu hỏi test được.
   - Sau đó là cách chuẩn bị và chạy một buổi moderated test với 3 đến 5 người.
   - A/B testing, concept testing và unmoderated test chỉ được nhắc tên.
+  - Câu hỏi cho lớp: Mọi người đã từng chạy usability test chưa?
+  - Câu hỏi cho lớp: Theo bạn, test với người dùng trả lời được câu hỏi gì mà audit không trả lời được?
 
   > **Audit xong, bạn cần biết mình test để trả lời câu hỏi gì. Người thử là người dùng thật mà bạn tự tìm.**
 - 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.
@@ -1087,6 +1094,8 @@ last_synced: 2026-11-27
 - Speaker notes:
 
   - Phần này gộp kết quả test vào audit report của phần 01, rồi dùng thang severity và layer ladder của buổi 5 để quyết định dev cần làm gì.
+  - Câu hỏi cho lớp: Sau một buổi test, bạn thường làm gì với đống ghi chú?
+  - Câu hỏi cho lớp: Theo bạn, lỗi nào nên sửa trước?
 
   > **Test xong, bạn đang có một chồng ghi chú. Phần này biến nó thành một danh sách việc cho dev.**
 - 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.
@@ -1183,6 +1192,8 @@ last_synced: 2026-11-27
 
   - Phần này đi từ việc sửa sang việc giữ UX foundation cho người implement sau.
   - Handoff pack và measurement plan kiểu cũ không còn trong chương trình.
+  - Câu hỏi cho lớp: Mọi người đã từng làm handoff cho dev chưa?
+  - Câu hỏi cho lớp: Theo bạn, handoff dùng để làm gì?
 
   > Prototype đã được test và sửa. Giờ sẽ có người implement nó, vậy họ cần biết điều gì?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.
