@@ -2,7 +2,7 @@
 title: "AI Agent and Data Safety"
 lesson_file: "design-process-with-ai-lesson.md"
 level: ""
-slide_count: 54
+slide_count: 52
 duration: "90 min (nửa lý thuyết, nửa practice)"
 status: draft
 built_deck: "https://claude.ai/artifact/RVnNdxjpRYLFYYQn8RS6qk"
@@ -624,38 +624,8 @@ last_synced: 2026-12-12
   - Chọn duyệt tay trong setting. Câu mẫu chỉ dặn thêm, setting mới là thứ chặn.
   - Trước khi bấm, đọc tên người nhận và nội dung.
   - Câu hỏi cho lớp: việc nào của bạn cần cổng nhất?
-  - Chuyển slide: Gói lại phần này.
+  - Chuyển slide: Sang phần AI on its own: ba thứ nào gộp lại thì nguy hiểm?
 - 🎨 Visual hint: Ba hàng, trái là tên cổng, phải là prompt trong khung chat (khuôn start-build của Lesson 5), hiện từng hàng theo click.
-
----
-
-### RECAP · Before you send
-- Kicker: Recap · Before you send
-- Title: Check the *colour first*
-- On-slide:
-  - Green: public information can go to any tool
-  - Amber: internal documents go to a company account only
-  - Red: keys, customer data and contracts are never entered
-  - Your turn · type it in chat: What colour was your last prompt?
-- Speaker notes:
-  - Chúng ta dừng ở đây một chút trước khi sang phần AI on its own.
-  - 1. Màu xanh là thông tin công khai, dùng công cụ nào cũng được.
-  - 2. Màu vàng là tài liệu nội bộ, chỉ đưa vào tài khoản công ty.
-  - 3. Màu đỏ như key, dữ liệu khách hàng và hợp đồng thì không nhập.
-  - Còn chỗ nào chưa rõ thì bạn hỏi luôn. Câu nào cần lâu hơn, chúng ta để đến Q&A cuối buổi.
-  - Câu hỏi cho lớp: Prompt gần nhất của bạn thuộc màu nào?
-- 🎨 Visual hint: Ba hàng khung viền ink, mỗi hàng một icon line-art, khung tím nhạt Your turn ở cuối, hiện từng khối theo click.
-
----
-
-### SECTION DIVIDER · AI on its own
-- Num: 04
-- Title: AI on its own
-- Sub: Nobody is watching each step
-- Speaker notes:
-  - Phần 04: AI on its own.
-  - Nobody is watching each step: không ai ngồi xem từng bước, khác với lúc bạn tự gõ.
-  - Chuyển slide: Trước hết là quyền: ba thứ nào gộp lại thì nguy hiểm?
 
 ---
 
