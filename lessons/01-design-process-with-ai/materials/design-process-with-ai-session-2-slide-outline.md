@@ -74,9 +74,9 @@ last_synced: 2026-12-12
   - All write to one shared design memory (.md)
   - You approve before each phase change
   - WHY
-  - AI quickly drafts the repetitive parts
-  - Every step leaves files and sources you can trace
-  - The decisions stay with you
+  - You stop re-explaining the process
+  - Each run follows the same steps and output format
+  - It does a whole job, then stops for your approval
   - WHEN
   - Your manual workflow already gives steady results
   - Outputs are quick to check
@@ -91,9 +91,10 @@ last_synced: 2026-12-12
   - Tất cả ghi vào một design memory chung (file .md).
   - Bạn duyệt trước khi sang phase mới.
   - 2. WHY
-  - AI soạn nháp nhanh phần lặp lại.
-  - Bước nào cũng để lại file và nguồn, nên lần ngược được.
-  - Quyết định vẫn là của bạn.
+  - Quy trình nằm sẵn trong file agent, bạn không phải dặn lại mỗi lần.
+  - Lần nào cũng đi cùng các bước, trả ra cùng một dạng output. Nội dung vẫn phải đọc lại.
+  - Ví dụ: agent tổng hợp research cho Delivery App lần nào cũng đọc transcript, gom theme, chọn quote, rồi trả ra một bảng theme kèm quote. Theme gom đúng chưa thì bạn vẫn phải đọc lại.
+  - Nó làm trọn một việc nhiều bước, để lại file, rồi dừng chờ bạn duyệt.
   - 3. WHEN
   - Bạn làm tay đã ra kết quả ổn.
   - Đầu ra check được nhanh.
