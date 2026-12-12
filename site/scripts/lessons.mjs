@@ -61,13 +61,13 @@ export function listLessons() {
 	return lessons.sort((a, b) => a.num - b.num);
 }
 
-// The "### 1. Title (Homework|In class)" headings under "## Việc cần làm" in a practice file.
+// The "### 1. Title (Homework|In class|Homework, sau buổi)" headings under "## Việc cần làm" in a practice file.
 export function parseWeekTasks(text) {
 	const section = (text || '').replace(/\r\n/g, '\n').split(/^## Việc cần làm[ \t]*$/m)[1]?.split(/^## /m)[0] || '';
 	return [...section.matchAll(/^###[ \t]+\d+\.[ \t]+(.+?)[ \t]*$/gm)].map(([, heading]) => {
-		const tag = heading.match(/^(.*?)\s*\((homework|in class)\)$/i);
-		if (!tag) console.warn(`week tasks: "${heading}" has no (Homework) or (In class) tag`);
-		return tag ? { title: tag[1], kind: tag[2].toLowerCase() === 'homework' ? 'homework' : 'inclass' } : { title: heading, kind: null };
+		const tag = heading.match(/^(.*?)\s*\((homework|in class|homework, sau buổi)\)$/i);
+		if (!tag) console.warn(`week tasks: "${heading}" has no (Homework), (In class) or (Homework, sau buổi) tag`);
+		return tag ? { title: tag[1], kind: { homework: 'homework', 'homework, sau buổi': 'after' }[tag[2].toLowerCase()] ?? 'inclass' } : { title: heading, kind: null };
 	});
 }
 
@@ -81,6 +81,7 @@ export function weekGroups(slug, tasks) {
 		{ kind: 'theory', title: 'Buổi 1', when: '', tasks: ['Học lý thuyết'] },
 		{ kind: 'homework', title: 'Homework', when: `Deadline: ${HOMEWORK_DUE}`, tasks: of('homework') },
 		{ kind: 'inclass', title: 'Buổi 2', when: '', tasks: [...(slug === 'design-process-with-ai' ? ['Học lý thuyết'] : []), ...of('inclass')] },
+		{ kind: 'after', title: 'Homework sau buổi 2', when: '', tasks: of('after') },
 		{ kind: 'other', title: 'Practice', when: '', tasks: of(null) },
 	].filter((g) => g.tasks.length);
 }

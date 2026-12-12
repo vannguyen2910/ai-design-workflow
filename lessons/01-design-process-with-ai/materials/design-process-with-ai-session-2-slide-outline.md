@@ -1,12 +1,12 @@
 ---
-title: "Build Your First Agent"
+title: "AI Agent and Data Safety"
 lesson_file: "design-process-with-ai-lesson.md"
 level: ""
-slide_count: 47
+slide_count: 52
 duration: "90 min (nửa lý thuyết, nửa practice)"
 status: draft
 built_deck: "https://claude.ai/artifact/RVnNdxjpRYLFYYQn8RS6qk"
-last_synced: 2026-12-11
+last_synced: 2026-12-12
 ---
 
 ## Slides
@@ -17,8 +17,27 @@ last_synced: 2026-12-11
 - Subtitle: What an agent is, then hands-on: your first skill and agent
 - Speaker notes:
   - Mở đầu buổi, chúng ta chữa nhanh bài về nhà: project folder bạn đã dựng và trang live.
-  - Nửa đầu hôm nay chúng ta học agent là gì.
-  - Nửa sau cả lớp dựng một đội AI trên board Figma. Mỗi bạn dựng skill và agent cho một vai, rồi push lên repo của mình.
+  - Hôm nay chúng ta học hai việc đi đôi với nhau: giao việc cho agent, và giữ dữ liệu an toàn khi giao.
+  - Phần đầu chúng ta học agent là gì, rồi cả lớp dựng một đội AI trên board Figma. Mỗi bạn dựng skill và agent cho một vai, rồi push lên repo của mình.
+  - Ba phần sau là Data Safety: vì sao chúng ta chần chừ, cần xem gì trước khi bấm gửi, và làm gì khi AI tự chạy.
+
+---
+
+### AGENDA · Agenda
+- Kicker: Today
+- Title: Agenda
+- On-slide:
+  - 01 AI agents: From one chat to a whole team
+  - 02 Why we hesitate: Start with our own experience
+  - 03 Before you send: Habits for manual prompting
+  - 04 AI on its own: Nobody is watching each step
+- Speaker notes:
+  - Hôm nay chúng ta đi bốn phần. Phần đầu là agent: agent là gì và dựng một đội AI ra sao.
+  - Phần hai bắt đầu từ những điều khiến chúng ta chần chừ khi đưa dữ liệu cho AI.
+  - Phần ba là các thói quen trước khi bấm gửi.
+  - Phần bốn dành cho lúc AI tự chạy. Cuối buổi có bài mang về và hỏi đáp.
+  - Nếu hôm nay bạn chỉ nhớ được một điều, hãy nhớ: giao thêm việc gì cho AI, cũng kiểm tra xem nó được thấy dữ liệu nào.
+- 🎨 Visual hint: Trái là title Agenda, phải là bốn dòng đánh số, hiện từng dòng theo click.
 
 ---
 
@@ -26,16 +45,16 @@ last_synced: 2026-12-11
 
 ---
 
-### SECTION DIVIDER · An AI team
+### SECTION DIVIDER · AI agents
 - Num: 01
-- Title: What is an agent,\n*and how do agents team up?*
+- Title: AI *agents*
 - Sub: From one chat to a whole team
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Agent dùng lại ba thứ bạn đã học ở Lesson 1.1: file và folder, rules, cùng skill và connector.
-  - Công việc thật thường có nhiều bước, nhiều file và nhiều vai, nên một cuộc chat không gánh hết.
-  - Phần này đi từ một cuộc chat đến cả một đội: trước là agent là gì, sau là cách dựng đội AI cho công việc product.
+  - Phần đầu là agent. Bạn nghĩ tới một việc tuần nào cũng làm lại, ví dụ đọc review của người dùng Delivery App rồi gom thành từng nhóm vấn đề.
+  - Mỗi lần làm, bạn lại mở cuộc chat mới và dặn từ đầu. Với agent, lời dặn đó nằm sẵn trong một file để lần sau gọi lại.
+  - Hết phần này, bạn chọn được một việc để giao và biết mình cần duyệt ở đâu.
 - 🎨 Visual hint: Nền vàng, số phần rất lớn ở góc trên trái, title ở giữa, dòng mono nhỏ bên dưới.
 
 ---
@@ -64,6 +83,7 @@ last_synced: 2026-12-11
   - 1. WHAT
     - Mỗi bước trong quy trình có một agent, với instructions, input và output riêng.
     - Tất cả ghi vào một design memory chung, và bạn duyệt trước khi sang phase mới.
+    - Mỗi agent cũng được tạo từ một file markdown.
   - 2. WHY
     - AI soạn nháp nhanh phần lặp lại, còn quyết định vẫn là của bạn.
     - Bước nào cũng để lại file và nguồn, nên người khác lần ngược được lập luận.
@@ -72,8 +92,23 @@ last_synced: 2026-12-11
     - Vấn đề còn mơ hồ, hoặc bước đó cần người thật, thì chưa nên dùng.
     - (tùy chọn) Theo cách phân loại của Anthropic, quy trình có phase và gate định sẵn gần với workflow hơn, còn agent làm việc bên trong từng bước.
     - (tùy chọn) Cứ bắt đầu đơn giản, cần thì mới tăng độ phức tạp. Cho agent tự quyết đến đâu thì tuỳ: làm sai tốn bao nhiêu, và có hoàn tác được không.
-  - Câu hỏi cho lớp: Bước nào trong công việc của bạn đã đủ ổn định để thử giao cho một agent?
+    - Ví dụ với Delivery App: agent synthesis gom review thành theme và ghi vào design memory. Bạn đọc, sửa, rồi agent framing mới dùng file đó để soạn problem statement.
+    - Trước khi đi tiếp, chúng ta dừng lại một chút để mỗi người chọn một bước.
 - 🎨 Visual hint: Title hai dòng bên trái, sơ đồ nhỏ ba ô nối mũi tên bên phải; bên dưới ba cột What, Why, When có đường kẻ đậm và gạch đầu dòng tím.
+
+---
+
+### ACTIVITY · Pick one step
+- Title: Pick one step
+- On-slide:
+  - Which step in your work is stable enough to hand to an agent?
+- Speaker notes:
+  - Chúng ta vừa xem quy trình có agent ở từng bước. Giờ bạn chưa cần dựng cả đội, chỉ chọn một bước.
+  - Ví dụ với Delivery App: gom review công khai theo chủ đề là việc làm tay được, và mở lại review là kiểm được. Còn vấn đề nào làm trước thì team quyết.
+  - Mỗi người ghi một bước, kèm cách bạn kiểm kết quả của bước đó.
+  - Bạn nào chưa nghĩ ra thì nhớ lại tuần vừa rồi: việc nào bạn phải làm hơn một lần?
+  - Câu hỏi cho lớp: Bước nào trong công việc của bạn đã đủ ổn định để thử giao cho một agent?
+- 🎨 Visual hint: Nền tím, hình line-art ba bước công việc, bước giữa giao cho một agent, title và một câu.
 
 ---
 
@@ -81,35 +116,26 @@ last_synced: 2026-12-11
 - Kicker: Analogy
 - Title: Think of an agent as *an employee*
 - On-slide:
-  - Think of an agent as an employee
-  - ABILITIES
-  - Skills
-  - How to do one kind of task
-  - user-research
-  - user-flow
-  - prototype
-  - validation
-  - EMPLOYEE
-  - Agent
-  - Takes a task and decides the steps
-  - e.g. UI/UX designer
-  - EQUIPMENT
-  - Tools/MCP
-  - What it can do
-  - read the project folder
-  - write .md files
-  - Figma (MCP)
-  - search the web
-- Ví dụ: Agent UI/UX designer: skill user-research, user-flow, prototype, validation; tool cho phép đọc folder project, ghi file .md, nối Figma qua MCP và tìm web.
+  - EMPLOYEE · Agent: Takes a task and gets it done, e.g. UI/UX designer
+  - PLAYBOOK · Process: The steps it follows on a job
+  - 1. research from sources / 2. map the user flow / 3. build the prototype / 4. validate, log findings
+  - ABILITIES · Skills: How to do one kind of task
+  - user-research, user-flow, prototype, validation
+  - EQUIPMENT · Tools/MCP: What it can use
+  - read the project folder, write .md files, Figma (MCP), search the web
+- Ví dụ: Agent UI/UX designer: process bốn bước từ research đến validate; skill user-research, user-flow, prototype, validation; tool đọc folder project, ghi file .md, Figma qua MCP và tìm web.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Agent, process, skill và tool hay bị nhầm là một. Để dễ tách ra, bạn cứ coi agent như một nhân viên.
+  - Bạn vừa chọn được một bước. Trước khi giao bước đó cho agent, chúng ta cần phân biệt mấy khái niệm.
+  - Agent, process, skill và tool hay bị nhầm là một.
+  - Để dễ tách ra, bạn cứ coi agent như một nhân viên.
   - 1. Agent
     - Agent là người nhận việc, ví dụ vai UI/UX designer.
     - Chúng ta giao mục tiêu, agent làm theo process được viết cho nó và tự xử lý chi tiết trong từng bước.
   - 2. Process
     - Process là quy trình làm việc của agent, viết ngay trong file agent: bước nào trước, bước nào sau, mỗi bước ghi kết quả vào đâu.
     - Agent UI/UX designer đọc brief, research từ nguồn, vẽ user flow, dựng prototype rồi test.
+    - Ví dụ agent lo phần interview sẽ cho ra file transcript và file report, và hai file này góp vào insights.
     - Bạn viết cả chỗ agent phải dừng chờ duyệt, ví dụ xong flow thì bạn xem rồi mới cho dựng prototype.
   - 3. Skills
     - Skill là cách làm một loại việc, gồm hướng dẫn, tiêu chí và ví dụ, ví dụ user-research hay user-flow.
@@ -118,8 +144,8 @@ last_synced: 2026-12-11
     - Tool là đồ nghề được giao: đọc folder project, ghi file .md, đọc Figma qua MCP, tìm web.
     - Khi kết quả chưa ổn, chúng ta biết sửa ở đâu: nhảy bước thì sửa process, làm sai cách thì sửa skill, thiếu dữ liệu thì sửa tool, giao sai việc thì sửa agent.
     - (tùy chọn) Một skill dùng được cho nhiều agent, còn process thường gắn với việc của một agent. Tên trong ví dụ là tên minh hoạ.
-  - Câu hỏi cho lớp: Với một việc bạn hay làm, process của nó gồm những bước nào, và bạn muốn duyệt ở bước nào?
-- 🎨 Visual hint: Ba khối ngang: trái Skills (kỹ năng), giữa khối tối Agent (nhân viên), phải Tools/MCP (công cụ), nối bằng mũi tên; chú thích nhỏ bên dưới mỗi khối.
+    - Vậy việc của bạn cần một skill hay một agent?
+- 🎨 Visual hint: Khối tối Agent nằm ngang phía trên; bên dưới ba card trắng Process, Skills, Tools/MCP, mỗi card một mũi tên chỉ lên. Mỗi click hiện một khối.
 
 ---
 
@@ -146,13 +172,15 @@ last_synced: 2026-12-11
     - Skill giống một checklist. Bạn đưa nó cho AI ngay trong cuộc chat đang mở, và AI làm theo.
     - Ví dụ: tóm tắt một buổi interview.
   - 2. Agent
-    - Agent giống một đồng nghiệp ngồi phòng khác. Họ không nghe được chúng ta đang bàn gì, nên bạn phải giao việc cho rõ.
-    - Agent hợp với việc lặp lại, phải đọc nhiều, hoặc cần giới hạn quyền. Ví dụ agent review chỉ được đọc, không được sửa.
+    - Agent giống một đồng nghiệp ngồi phòng khác.
+    - Họ không nghe được chúng ta đang bàn gì, nên bạn phải giao việc cho rõ.
+    - Agent hợp với những quy trình trọn vẹn, lặp lại, phải đọc nhiều, hoặc cần giới hạn quyền.
+    - Ví dụ agent review chỉ được đọc, không được sửa.
   - 3. Try a skill first
     - Một hai buổi interview thì thử skill trước.
-    - Khi có vài chục buổi, hoặc tuần nào cũng giao lại đúng việc đó, lúc ấy mới đáng tạo agent. Agent vẫn dùng lại skill bạn đã có.
+    - Khi có vài chục buổi, hoặc tuần nào cũng giao lại đúng việc đó, lúc ấy mới đáng tạo agent. Agent vẫn dùng lại skill bạn đã có. Không phải cứ tới một milestone nào đó là agent tự nghĩ ra một skill hoàn toàn mới.
     - Mỗi lần gọi agent là mở thêm một phiên, nên tốn hạn mức hơn.
-  - Câu hỏi cho lớp: Với một việc bạn làm hằng tuần, bạn sẽ làm skill hay agent, vì sao?
+    - Nếu thử rồi mà thấy việc của mình đáng có agent, chúng ta đi qua năm bước dựng.
 - 🎨 Visual hint: COMPARE. Hai card trắng ngang hàng, mỗi card một line-art (bảng checklist; người ngồi bàn riêng gửi tài liệu đi) ở trên chữ; một câu chốt tím ở đáy. Mỗi click hiện một khối.
 
 ---
@@ -212,9 +240,10 @@ last_synced: 2026-12-11
     - Cả session đóng vai agent đó. Đóng session thì nó không nhớ gì, nên thứ cần nhớ phải nằm trong file.
   - 5. Test it and save results to .md
     - Bạn đối chiếu kết quả với nguồn, ví dụ insight phải lần được về quote gốc, rồi sửa file agent.
-    - (tùy chọn) Cách gọi agent, tên file và chỗ đặt file khác nhau theo công cụ. Ví dụ Claude Code dùng claude --agent ui-ux-designer cho cả session, hoặc @agent-ui-ux-designer cho một việc.
+    - (tùy chọn) Cách gọi agent, tên file và chỗ đặt file khác nhau theo công cụ AI. Có công cụ cho cả session đóng vai agent, có công cụ cho gọi agent theo tên cho riêng một việc.
     - (tùy chọn) AGENTS.md chỉ là rules chung, người điều phối các agent vẫn là bạn.
   - Câu hỏi cho lớp: Agent UI/UX designer cho project của bạn cần những skill nào?
+  - Để bạn hình dung file đó trông ra sao, chúng ta mở một file agent thật.
 - 🎨 Visual hint: SPLIT. Trái: năm bước đánh số tím, mỗi bước một ví dụ ngắn; phải: khung file agents/ui-ux-designer.md hiện cùng bước 4.
 
 ---
@@ -237,42 +266,55 @@ last_synced: 2026-12-11
   - Before you start: agent đọc AGENTS.md, rules và context trước. Nó không bao giờ đọc _personal/ hay work/sources/_raw-private/.
   - Thiếu màn hình hoặc flow để làm thì nó hỏi một cái rồi dừng.
   - What you do: mỗi request một việc, như soạn màn hình, liệt kê state, viết copy, ghi chú accessibility hay đưa hai ba hướng để so sánh. Nhờ vậy bạn check được từng bước.
-  - File confidential thì vẫn để ngoài folder, như phần Data Safety.
+  - File confidential thì vẫn để ngoài folder. Phần Data Safety phía sau sẽ nói kỹ hơn.
   - Câu hỏi cho lớp: Agent của bạn cần đọc gì trước khi bắt đầu, và folder nào nó không được đọc?
+  - Có file rồi thì còn bước gọi agent ra làm việc, chúng ta xem bước đó với một agent khác.
 - 🎨 Visual hint: Kicker, title và hai câu mô tả bên trái; ảnh chụp file agent và cây folder agents/ bên phải.
 
 ---
 
-### IMAGE · Set up the agent, then call it
-- Slide: `agent-call-example`
+### COMPARE · Set up, then call
 - Kicker: Real example
 - Title: Set up the agent, then *call* it
 - On-slide:
-  - Set up once: One agent file: its role, its tools, its steps.
-  - Call it: Say it in plain words. The agent follows its file.
+  - Real example
+  - Set up the agent, then call it
+  - ← Set up once
+  - One agent file: its role, its tools, its steps.
+  - Call it →
+  - Say it in plain words. The agent follows its file.
+- Ví dụ: Agent session-logger ghi lại một buổi mentoring. Trái: file agent (setup một lần). Phải: đoạn chat gọi nó sau khi dạy xong. Tên người và link recording trong ảnh đã được che.
+- Câu hỏi hay gặp: None.
 - Speaker notes:
   - Đây là một agent thật: session-logger. Nó làm một việc, ghi lại một buổi mentoring sau khi dạy xong.
   - Bên trái là bước setup, làm một lần. File agent có tên, mô tả khi nào dùng và danh sách tool nó được dùng: đọc file, ghi file, kết nối tới Zoom và Notion. Phần dưới là vai và các bước nó phải theo.
   - Bên phải là bước gọi. Bạn chỉ nói bằng lời thường: vừa xong session, đây là recording. Agent tự tìm đúng buổi, lấy transcript từ Zoom rồi làm sạch.
   - Chú ý danh sách việc nó hiện ra: tìm buổi, làm sạch transcript, soạn bản nháp, ghi log. Đó chính là process trong file agent. Cuối process nó dừng lại, chúng ta nhìn kỹ chỗ này ở slide sau.
   - Tên người và link recording trong ảnh đã được che.
+  - Làm product, bạn cũng gọi agent của mình kiểu này được, ví dụ: “vừa phỏng vấn xong một người dùng Delivery App, đây là recording”.
   - Câu hỏi cho lớp: Việc nào bạn hay lặp lại mà bạn muốn gọi bằng một câu như vậy?
+- 🎨 Visual hint: Hai ảnh chụp: file agent bên trái, chat gọi agent bên phải. Giữa là hai nhãn có mũi tên chỉ về ảnh của mình. Click 1 hiện file agent và nhãn Set up; click 2 hiện chat và nhãn Call.
 
 ---
 
 ### IMAGE · Add a stop for approval
-- Slide: `agent-approval-example`
 - Kicker: Real example
 - Title: Add a stop for *approval*
 - On-slide:
+  - Real example
+  - Add a stop for approval
   - The agent drafts, then pauses.
   - You decide: approve it, or edit it yourself.
+- Ví dụ: Cuối buổi gọi session-logger, agent báo đã lưu bản làm sạch và hỏi duyệt hay sửa. Tên người trong ảnh đã được che.
+- Câu hỏi hay gặp: None.
 - Speaker notes:
   - Cuối buổi gọi, agent không tự đi tiếp. Nó báo đã lấy transcript, lưu bản làm sạch, rồi hỏi: duyệt hay sửa.
   - Đây là một bước trong process của agent: làm xong phần nháp thì dừng, chờ bạn duyệt rồi mới đi tiếp. Chúng ta tự thêm bước này vào file agent.
   - File agent trong ví dụ cũng ghi sẵn: dừng trước khi đăng bất cứ thứ gì.
   - Tên người trong ảnh đã được che.
+  - Với Delivery App, chỗ dừng hợp lý là sau khi agent gom theme: bạn đọc lại quote rồi mới cho soạn problem statement.
   - Câu hỏi cho lớp: Trong process của bạn, bước nào bạn muốn agent dừng lại để chờ bạn duyệt?
+- 🎨 Visual hint: Kicker, title và hai câu mô tả bên trái; ảnh chụp khung hỏi duyệt bên phải, hiện ở click 1.
 
 ---
 
@@ -287,12 +329,14 @@ last_synced: 2026-12-11
 - Ví dụ: Chưa có định nghĩa thế nào là thành công, rồi nhờ AI tạo mười hướng: kết quả là mười hướng và không ai chọn được.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
+  - Có chỗ dừng chờ duyệt vẫn chưa đủ, vì quy trình bên dưới cũng phải ổn.
   - AI thường khuếch đại cách chúng ta đang làm. Quy trình ổn thì chạy nhanh hơn, quy trình chưa ổn thì ra nhiều kết quả chưa ổn nhanh hơn.
   - Báo cáo DORA 2025, khảo sát gần 5.000 người làm công nghệ, cho thấy throughput tăng nhưng độ bất ổn cũng tăng theo. Đó là số liệu của phát triển phần mềm, áp sang product là suy luận của khoá.
   - Ví dụ: chúng ta chưa định nghĩa thế nào là thành công mà đã nhờ AI ra mười hướng. Kết quả là mười option và không ai chọn được.
   - Vì vậy bạn nhìn lại quy trình hiện tại trước, xem bước nào cần làm tay, bước nào giao cho tự động.
   - Milestone nào lỗi lặp lại hơn ba lần thì dừng, sửa workflow đến khi chạy đúng rồi mới dùng tiếp.
   - Câu hỏi cho lớp: Trong công việc của bạn, bước nào bạn làm vì thói quen chứ không vì nó tạo giá trị?
+  - Tiếp theo là một đội đầy đủ, chúng ta xem trong đó có những vai nào.
 - 🎨 Visual hint: Trái: kicker mono và title hai dòng; phải: hai hàng quy trình line-art, hàng trên nhiều điểm lỗi tím quanh khối AI vàng, hàng dưới không còn điểm lỗi; chú thích "Điểm lỗi".
 
 ---
@@ -314,7 +358,27 @@ last_synced: 2026-12-11
   - Đây là mô hình của khoá để học cách chia vai. Nó không phải kiến trúc bắt buộc, và hiệu quả của đội tám agent chưa được kiểm chứng.
   - Gói phần lý thuyết lại thì còn hai ý: mỗi agent giữ một vai và dùng skill để làm, còn quy trình đang dở thì sửa cho ổn rồi mới tự động hoá.
   - Câu hỏi cho lớp: Agent đầu tiên bạn muốn có trong đội là vai nào?
+  - Lát nữa vào phần thực hành, mỗi bạn chọn một vai trong đội này để dựng.
 - 🎨 Visual hint: Một sơ đồ ảnh lớn: tám agent chia bốn pha theo hai hình thoi, design memory ở đáy, mũi tên REVIEW giữa các pha.
+
+---
+
+### RECAP · AI agents
+- Kicker: Recap · AI agents
+- Title: An agent owns *one job*
+- On-slide:
+  - An agent is an AI employee with a process, skills and tools
+  - Try a skill first, then use an agent for a repeated, whole job
+  - Stabilise the method by hand before you automate it
+  - Your turn · type it in chat: How will you know your agent did the job well?
+- Speaker notes:
+  - Chúng ta dừng ở đây một chút trước khi sang phần thực hành.
+  - 1. Agent giống một nhân viên AI, có quy trình, skill và công cụ.
+  - 2. Bạn thử skill trước, việc nào lặp lại và cần giao trọn thì mới dùng agent.
+  - 3. Cách làm tay đã ổn rồi mới tự động hoá.
+    - Còn chỗ nào chưa rõ thì bạn hỏi luôn. Câu nào cần lâu hơn, chúng ta để đến Q&A cuối buổi.
+  - Câu hỏi cho lớp: Làm sao bạn biết agent đã làm đúng việc?
+- 🎨 Visual hint: Ba hàng khung viền ink, mỗi hàng một icon line-art, khung tím nhạt Your turn ở cuối, hiện từng khối theo click.
 
 ---
 
@@ -330,6 +394,7 @@ last_synced: 2026-12-11
   - 05 Push to your hub: Add your skills and agent to your repo
 - Links: [Figma board](https://www.figma.com/board/Mm9vghSGlC2a7a8OJmoeOV/Batch-1---AI-Design-Workflow?node-id=0-1&t=OGOInPWCINOjQtbF-1)
 - Speaker notes:
+  - Giờ bạn áp dụng những gì vừa học. Bạn chưa cần dựng cả đội, chọn một vai để làm là được.
   - 1. Brainstorm agents
     - Trên board, mỗi giai đoạn có vài milestone. Bạn dán sticky note: milestone này agent nào hỗ trợ được? Mỗi agent một vai, một input, một output.
   - 2. Brainstorm skills
@@ -342,6 +407,7 @@ last_synced: 2026-12-11
     - Bạn thêm skill và agent vào project folder của mình, rồi commit và push lên repo của bạn.
     - Trang hub là công khai, nên file chỉ ghi cách làm, không có dữ liệu thật của project.
     - Cuối phần, chúng ta lấy vài agent các bạn vừa push để demo một flow đầy đủ.
+    - Bạn nào làm PO hay PM thì chọn việc của mình, ví dụ tóm tắt phản hồi khách hàng trước buổi planning.
     - Link board: https://www.figma.com/board/Mm9vghSGlC2a7a8OJmoeOV/Batch-1---AI-Design-Workflow?node-id=0-1&t=OGOInPWCINOjQtbF-1
 - 🎨 Visual hint: Trái là title và khung "Where we work" có link board; phải là năm dòng đánh số 01 đến 05, hiện từng dòng theo click.
 
@@ -351,26 +417,23 @@ last_synced: 2026-12-11
 
 ---
 
-### SECTION DIVIDER · Our worries
+### SECTION DIVIDER · Why we hesitate
 - Num: 02
-- Title: What makes us\n*hesitate?*
+- Title: Why we hesitate
 - Sub: Start with our own experience
-- Ví dụ: Not needed.
-- Câu hỏi hay gặp: None.
 - Speaker notes:
+  - Phần agent cho thấy AI có thể đọc file, ghi file và kết nối sang công cụ khác. Được giao nhiều việc hơn thì nó cũng chạm tới nhiều dữ liệu hơn.
+  - Ví dụ bạn định đưa file ghi chú phỏng vấn người dùng Delivery App cho AI tóm tắt, rồi khựng lại vì trong file có tên và số điện thoại.
   - Thấy chưa yên tâm là bình thường, vì chúng ta không nhìn thấy chuyện gì xảy ra sau khi bấm gửi.
+  - Phần này giúp bạn hình dung dữ liệu đi đâu và lỗi thường nằm ở chỗ nào.
   - (tùy chọn) Một nghiên cứu nhỏ phỏng vấn 19 người dùng chatbot thấy họ hiểu sai cách hệ thống xử lý dữ liệu, nên khó nhận ra rủi ro (Zhang và cộng sự, CHI 2024).
-- 🎨 Visual hint: TYPOGRAPHIC. Yellow background, large section number.
 
 ---
 
-### ACTIVITY · Almost pasted it
-- Kicker: Activity
-- Title: Almost *pasted it*
+### DISCUSSION · Almost pasted it?
+- Title: Almost pasted it?
 - On-slide:
   - Have you ever been about to paste something, then stopped? Why?
-- Ví dụ: "A customer list, because it had phone numbers."
-- Câu hỏi hay gặp: What if I did paste it? You can skip it. Nobody is judged here.
 - Speaker notes:
   - Thấy chưa yên tâm là bình thường, nên chúng ta bắt đầu từ trải nghiệm thật của mỗi người.
   - Đã bao giờ bạn định paste một thứ gì đó rồi dừng lại chưa? Vì sao? Mỗi người một phút, ghi một sticky note rồi chia sẻ theo cặp. Chỉ ghi loại thông tin, không ghi nội dung thật. Không muốn kể thì bạn bỏ qua cũng được.
@@ -379,26 +442,24 @@ last_synced: 2026-12-11
   - Một bản hợp đồng
   - Mật khẩu hoặc API key
   - Không biết nó sẽ được lưu ở đâu
-  - (tùy chọn) Nếu lớp im lặng, bạn kể trước một lần của chính bạn. Người dạy kể trước thì học viên dễ mở lời hơn.
+  - (tùy chọn) Nếu lớp im lặng, bạn kể trước một lần của chính bạn, nếu có. Người dạy kể trước thì học viên dễ mở lời hơn. Chưa có thì đưa một tình huống giả định: “Giả sử bạn định paste file phản hồi khách để tóm tắt, rồi thấy có số điện thoại.”
   - (tùy chọn) Khi gom sticky note, thử chia ba group: sợ lộ, sợ bị trách và không biết quy định. Mỗi group được trả lời ở một phần khác nhau của buổi.
   - (tùy chọn) Hỏi ngược: có ai đã paste rồi mới thấy lo không? Lúc đó bạn làm gì? Giữ câu trả lời lại cho phần xử lý khi lỡ gửi.
   - Hỏi tiếp: trong phòng này, nỗi lo nào xuất hiện nhiều nhất?
   - Các group vừa gom là danh sách nỗi lo của buổi hôm nay. Tiếp theo chúng ta xem dữ liệu thật sự đi đâu.
-- 🎨 Visual hint: Purple background; white line-art of two people talking.
 
 ---
 
 ### DIAGRAM · Input, Process, Output
 - Kicker: Mental model
-- Title: Input, Process, *Output*
+- Title: Input, Process, Output
 - On-slide:
-  - First guess: after you press send, where does your data go?
-  - INPUT: prompt, attached files, context and rules, retrieved documents
-  - PROCESS: model, memory, tools, other agents
-  - OUTPUT: answers, new files, sent messages, database records
-- Ví dụ: Delivery App: a support spreadsheet goes in, the AI summarises it, and a reply with a customer name goes out.
-- Câu hỏi hay gặp: Does the AI learn from my data? It depends on the account and its settings. Turning training off does not mean nothing is stored.
+  - Guess first: after you press send, where does your data go?
+  - INPUT: Prompt · Attached files · Context and rules · Retrieved documents
+  - OUTPUT: Answers · New files · Sent messages · Database records
+  - PROCESS: Memory · Model · Tools · Other agents · Red dot: sensitive data can sit here, not only in your prompt.
 - Speaker notes:
+  - Giờ chúng ta đi theo dữ liệu từ lúc vào tới lúc ra.
   - Trước lần bấm đầu tiên, mỗi người ghi dự đoán lên một sticky note. Ghi “tôi không biết” cũng được.
   - 1. Input
     - Input không chỉ là prompt. File bạn đính kèm và folder bạn cho phép truy cập cũng là input.
@@ -415,22 +476,20 @@ last_synced: 2026-12-11
     - Dù bạn đã tắt chế độ cho AI học từ dữ liệu, dữ liệu vẫn được lưu.
     - Nếu có người hỏi AI có học từ dữ liệu của họ không, câu trả lời là tuỳ loại tài khoản và setting.
   - Câu hỏi cho lớp: so với dự đoán lúc đầu, bạn đã bỏ sót phần nào?
-- 🎨 Visual hint: SCHEMATIC. The guess question alone first. Then system map layer 1 and 2: Input, Process, Output revealed one cluster per click, then red dots travel along the arrows to show how far data gets.
+  - Sau đó chúng ta xem mọi người hay mắc lỗi ở đâu.
 
 ---
 
 ### NUMBERED · Common mistakes
 - Kicker: Where it goes wrong
-- Title: Common *mistakes*
+- Title: Common mistakes
 - On-slide:
-  - 01 Work data in a personal account | Different terms, and no one can see it
-  - 02 A key or password in a prompt or code | 31% say they have entered one (vendor survey)
-  - 03 A link or folder open to anyone | Chats, files, even databases
-  - 04 An agent that can send or delete without asking | One wrong step cannot be undone
-  - 05 Apps connected once and never removed | Their access stays after you forget
-  - 06 Reading outsider content with the same agent | Hidden instructions can steer it
-- Ví dụ: Pasting a whole config file, key included, to ask about an error.
-- Câu hỏi hay gặp: Is a personal account always unsafe? Its terms differ, and the company cannot see or control it.
+  - 01 Work data in a personal account: Different terms, and no one can see it
+  - 02 A key or password in a prompt or code: 31% say they have entered one (vendor survey)
+  - 03 A link or folder open to anyone: Chats, files, even databases
+  - 04 An agent that can send or delete without asking: One wrong step cannot be undone
+  - 05 Apps connected once and never removed: Their access stays after you forget
+  - 06 Reading outsider content with the same agent: Hidden instructions can steer it
 - Speaker notes:
   - Sáu sai lầm này lặp lại ở cả lúc gõ tay lẫn lúc set up automation. Con số trên slide lấy từ khảo sát của một vendor ở công ty Mỹ từ 500 nhân viên (Zapier), nên chỉ coi là tín hiệu.
   - 1. Tài khoản cá nhân
@@ -446,18 +505,16 @@ last_synced: 2026-12-11
   - 6. Đọc nội dung người ngoài
     - Phần automation sẽ nói kỹ chuyện câu lệnh giấu.
   - Câu hỏi cho lớp: trong sáu việc này, bạn thấy việc nào quen nhất?
-- 🎨 Visual hint: SIX CARDS, one per click.
+  - Mấy việc này nghe nhỏ, nên chúng ta xem hai vụ thật để thấy hậu quả có thể lớn tới đâu.
 
 ---
 
 ### COMPARE · When data got out
 - Kicker: Real incidents
-- Title: When data *got out*
+- Title: When data got out
 - On-slide:
-  - Samsung, 2023 | Engineers pasted internal source code into a public chatbot | The company banned generative AI on work devices | Missing: traffic light | Source: Bloomberg
-  - DeepSeek, 2025 | A database was left open on the internet with no password | Over a million log lines exposed, including chats and API keys | Missing: access control | Source: Wiz Research
-- Ví dụ: Samsung, 2023 and DeepSeek, 2025.
-- Câu hỏi hay gặp: We are small, does this apply? The same mistakes work at any size.
+  - Samsung, 2023: What happened: Engineers pasted internal source code into a public chatbot · Consequence: The company banned generative AI on work devices · Missing: traffic light · Source: Bloomberg
+  - DeepSeek, 2025: What happened: A database was left open on the internet with no password · Consequence: Over a million log lines exposed, including chats and API keys · Missing: access control · Source: Wiz Research
 - Speaker notes:
   - Ở hai vụ này, dữ liệu lọt ra ngoài. Một vụ do người dùng, một vụ do bên làm sản phẩm.
   - 1. Samsung
@@ -465,33 +522,52 @@ last_synced: 2026-12-11
   - 2. DeepSeek
     - Đây là một công ty làm AI. Wiz tìm thấy database mở, có lịch sử chat và key. DeepSeek đóng lại sau khi được báo, và chưa rõ có ai khác đã vào hay chưa.
     - (tùy chọn) Hỏi lớp: sản phẩm bạn đang thử có database nào dựng vội không?
-- 🎨 Visual hint: TWO CARDS.
+    - Nhìn sang việc hằng ngày, vụ đầu giống lúc bạn paste code hoặc tài liệu công ty vào chatbot công khai để hỏi cho nhanh.
+    - Vụ sau giống lúc bạn dựng thử một app có database rồi quên đặt mật khẩu.
 
 ---
 
-### SECTION DIVIDER · Safe prompting
+### RECAP · Why we hesitate
+- Kicker: Recap · Why we hesitate
+- Title: Know where data *goes*
+- On-slide:
+  - Data sits in input, process and output, not only in your prompt
+  - Common slips: personal accounts, pasted keys, open links
+  - Real leaks happened where a basic safeguard was missing
+  - Your turn · type it in chat: Which mistake is easiest to make at work?
+- Speaker notes:
+  - Chúng ta dừng ở đây một chút trước khi sang phần Before you send.
+  - 1. Dữ liệu nằm ở cả đầu vào, lúc xử lý và đầu ra, không chỉ trong prompt.
+  - 2. Lỗi hay gặp là dùng tài khoản cá nhân, dán key và để link mở.
+  - 3. Các vụ lộ thật đều thiếu một lớp bảo vệ cơ bản.
+  - Còn chỗ nào chưa rõ thì bạn hỏi luôn. Câu nào cần lâu hơn, chúng ta để đến Q&A cuối buổi.
+  - Câu hỏi cho lớp: Lỗi nào dễ mắc nhất trong công việc?
+- 🎨 Visual hint: Ba hàng khung viền ink, mỗi hàng một icon line-art, khung tím nhạt Your turn ở cuối, hiện từng khối theo click.
+
+---
+
+### SECTION DIVIDER · Before you send
 - Num: 03
-- Title: Before you\n*press send*
+- Title: Before you send
 - Sub: Habits for manual prompting
-- Ví dụ: Not needed.
-- Câu hỏi hay gặp: None.
 - Speaker notes:
   - Phần này là các thói quen cho lúc bạn đang gõ.
   - Chúng ta đã thấy dữ liệu đi đâu, giờ quyết định thứ gì được phép đi.
-- 🎨 Visual hint: TYPOGRAPHIC. Yellow background, large section number.
+  - Ví dụ bạn muốn AI viết lại email trả lời một khách của Delivery App. Trước khi paste, bạn cần biết trong email đó phần nào đưa cho AI được, phần nào phải bỏ.
+  - Để quyết nhanh, chúng ta dùng cách xếp dữ liệu theo ba màu.
 
 ---
 
-### COMPARE · Traffic light
+### COMPARE · Green, amber, red
 - Kicker: Rule of thumb
-- Title: Green, amber, *red*
+- Title: Green, amber, red
 - On-slide:
-  - GREEN: public information and general questions. Any tool.
-  - AMBER: internal documents without personal data. Company account only.
-  - RED: passwords, keys, customer data, contracts, salary, health. Do not enter.
-- Ví dụ: A published price list is green. A roadmap is amber. A customer phone list is red.
-- Câu hỏi hay gặp: What if I am not sure? Treat it as red and ask your contact person.
+  - Ask for the colour before you paste.
+  - GREEN: Public information and general questions · Any tool · AMBER
+  - Internal documents without personal data: Company account only · RED · Passwords, keys, customer data, contracts, salary, health
+  - Do not enter
 - Speaker notes:
+  - Chúng ta cần một quy tắc đủ ngắn để nhớ được cả lúc đang vội.
   - Xác định màu trước khi paste, đừng đợi paste xong mới nghĩ.
   - 1. Green
     - Ví dụ một bảng giá đã công bố, một câu hỏi về công thức bảng tính hoặc một tin tuyển dụng đã đăng.
@@ -506,34 +582,53 @@ last_synced: 2026-12-11
     - (tùy chọn) Bảng ba màu là cách làm phổ biến, chưa có nghiên cứu đo được hiệu quả. Nó giúp nhớ chứ không chặn được ai paste.
     - Mọi người thêm câu trả lời lên board. “Chưa nói gì” là câu trả lời hay gặp và cũng đáng biết.
   - Câu hỏi cho lớp: công ty bạn đã dặn gì về việc dùng AI, và bạn làm theo được đến đâu?
-- 🎨 Visual hint: SCHEMATIC. A traffic light on the left with one row per colour, lit one per click.
+  - Còn khi AI tự chạy thì sao? Chúng ta sẽ xem ở phần sau.
 
 ---
 
-### SECTION DIVIDER · Safe automation
+### RECAP · Before you send
+- Kicker: Recap · Before you send
+- Title: Check the *colour first*
+- On-slide:
+  - Green: public information can go to any tool
+  - Amber: internal documents go to a company account only
+  - Red: keys, customer data and contracts are never entered
+  - Your turn · type it in chat: What colour was your last prompt?
+- Speaker notes:
+  - Chúng ta dừng ở đây một chút trước khi sang phần AI on its own.
+  - 1. Màu xanh là thông tin công khai, dùng công cụ nào cũng được.
+  - 2. Màu vàng là tài liệu nội bộ, chỉ đưa vào tài khoản công ty.
+  - 3. Màu đỏ như key, dữ liệu khách hàng và hợp đồng thì không nhập.
+  - Còn chỗ nào chưa rõ thì bạn hỏi luôn. Câu nào cần lâu hơn, chúng ta để đến Q&A cuối buổi.
+  - Câu hỏi cho lớp: Prompt gần nhất của bạn thuộc màu nào?
+- 🎨 Visual hint: Ba hàng khung viền ink, mỗi hàng một icon line-art, khung tím nhạt Your turn ở cuối, hiện từng khối theo click.
+
+---
+
+### SECTION DIVIDER · AI on its own
 - Num: 04
-- Title: When AI acts\n*on its own*
+- Title: AI on its own
 - Sub: Nobody is watching each step
-- Ví dụ: Not needed.
-- Câu hỏi hay gặp: None.
 - Speaker notes:
   - Khi tự gõ, bạn còn kịp dừng lại. Automation thì cứ chạy tiếp.
+  - Ví dụ bạn set up một automation đọc email phản hồi của khách rồi tự trả lời. Set up xong, có thể nhiều tuần không ai mở ra xem.
+  - Chúng ta sẽ xem những quyền nào gộp lại thì nguy hiểm, trước khi cài skill lạ cần kiểm tra gì, và cần làm gì khi lỡ có chuyện.
   - (tùy chọn) Hỏi nhanh: ai đang có một automation chạy mà lâu rồi chưa mở xem?
-- 🎨 Visual hint: TYPOGRAPHIC. Yellow background, large section number.
 
 ---
 
-### DIAGRAM · Three dangerous things
+### DIAGRAM · Three things together
 - Kicker: Risk check
-- Title: Three things *together*
+- Title: Three things together
 - On-slide:
   - It can read private data
   - It reads content from outsiders
   - It can send things out
-  - All three: remove at least one
-- Ví dụ: An assistant reads your inbox, opens a stranger's email and can send replies. It has all three.
-- Câu hỏi hay gặp: What is prompt injection? Text hidden in a page, email or file that the AI follows as an instruction.
+  - All three together
+  - A hidden instruction can take your data.
+  - Remove at least one.
 - Speaker notes:
+  - Với automation, không ai ngồi đó xem màu trước mỗi lần gửi, nên chúng ta nhìn vào quyền của nó.
   - 1. Đọc được dữ liệu mật
     - Ví dụ trợ lý đọc được cả hộp thư của bạn.
   - 2. Đọc nội dung của người ngoài
@@ -544,24 +639,23 @@ last_synced: 2026-12-11
     - Simon Willison gọi tổ hợp này là lethal trifecta. [Nguồn](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/)
     - Bỏ quyền gửi thường là cách dễ nhất. Automation soạn nháp, còn người bấm gửi.
     - (tùy chọn) Ví von: một trợ lý mới giữ chìa khoá tủ hồ sơ, tin mọi lá thư nhận được và được tự gửi bưu phẩm.
-    - Bạn thử nhớ lại câu chuyện mở đầu xem trợ lý đó có đủ ba điều này không.
-- 🎨 Visual hint: SCHEMATIC. Three overlapping circles, one per click, then the same three circled on the system map (layer 3).
+    - Bạn thử nghĩ tới một trợ lý hay automation bạn đang dùng, xem nó có đủ ba điều này không.
+    - Quyền của AI còn đến từ những thứ bạn cài thêm, chúng ta xem tiếp ngay sau đây.
 
 ---
 
-### NUMBERED · Skills and plugins
+### NUMBERED · Skills and plugins from public repo
 - Kicker: Before you install
-- Title: Skills and *plugins*
+- Title: Skills and plugins from public repo
 - On-slide:
-  - 01 Check who made it | Your company, the tool maker, or someone you know. Stars are not proof
-  - 02 Look for things that run | Scripts, hooks, connectors, install commands
-  - 03 Let AI read it first, with no access | Ask what it reads, sends and downloads
-  - 04 Try it in an empty folder | No customer data, no keys
-  - 05 Keep manual approval on | A diagram skill asking for your email is a stop sign
-  - 06 Re-check on update, remove if unused | Clean today does not mean clean next version
-- Ví dụ: A diagram skill that asks to read your email.
-- Câu hỏi hay gặp: Can installing a skill put something harmful on my machine? It can, so check first and limit what it reaches.
+  - 01 Check who made it: Your company, the tool maker, or someone you know. Stars are not proof
+  - 02 Look for things that run: Scripts, hooks, connectors, install commands
+  - 03 Let AI read it first, with no access: Ask what it reads, sends and downloads
+  - 04 Try it in an empty folder: No customer data, no keys
+  - 05 Keep manual approval on: A diagram skill asking for your email is a stop sign
+  - 06 Re-check on update, remove if unused: Clean today does not mean clean next version
 - Speaker notes:
+  - Ví dụ bạn thấy một skill vẽ diagram hay trên mạng và muốn cài ngay.
   - Cài skill hay plugin cũng giống cài một phần mềm. AI sẽ làm theo các câu lệnh trong đó bằng quyền của bạn, còn plugin có thể kèm script, hook tự chạy và connector.
   - 1. Ai làm ra
     - Bộ có nhiều star vẫn có thể không an toàn.
@@ -578,29 +672,30 @@ last_synced: 2026-12-11
     - Cập nhật tức là nhận code mới, nên đừng bật tự cập nhật với nguồn lạ.
     - (tùy chọn) Lỡ cài thứ đáng ngờ thì gỡ ra, đổi key và mật khẩu mà nó đọc được, rồi báo người phụ trách.
   - Câu hỏi cho lớp: bạn đã cài thứ gì mà chưa mở ra xem bên trong?
-- 🎨 Visual hint: SIX CARDS, one per click.
 
 ---
 
-### ACTIVITY · You sent it
-- Kicker: none
+### DISCUSSION · You sent it
 - Title: You sent it
-- Sub: If you sent confidential information by mistake, what would you do? Write your first step.
+- On-slide:
+  - If you sent confidential information by mistake, what would you do? Write your first step.
 - Speaker notes:
+  - Giả sử bạn vừa paste cả file cấu hình có API key vào chatbot, gửi xong mới thấy.
   - Mỗi người ghi bước đầu tiên mình sẽ làm.
   - Chỉ ghi việc sẽ làm, không kể nội dung thật đã lộ.
+  - Bạn nào chưa biết làm gì thì cứ ghi “tôi không biết”, team cũng cần biết điều đó.
   - Gom câu trả lời rồi sang slide sau để đối chiếu với bốn bước.
 
-### NUMBERED · Four steps
+---
+
+### PROCESS · Four steps
 - Kicker: When it happens
-- Title: Four *steps*
+- Title: Four steps
 - On-slide:
-  - Stop: turn off the tool or automation
-  - Revoke: cancel keys and shared links
-  - Report: tell your contact person
-  - Record: write down what was exposed
-- Ví dụ: Leaked key: revoke it and create a new one, then check usage and billing.
-- Câu hỏi hay gặp: Will I be blamed? The team should agree that early reporting is never punished.
+  - Stop: Turn off the tool or automation
+  - Revoke: Cancel keys and shared links
+  - Report: Tell your contact person
+  - Record: Write down what was exposed
 - Speaker notes:
   - Đối chiếu bước đầu tiên của mọi người với bốn bước, mỗi lần bấm một bước.
   - 1. Stop
@@ -613,56 +708,49 @@ last_synced: 2026-12-11
     - Ghi lại dữ liệu nào đã lộ, lúc nào, ở đâu.
     - Team nên thống nhất trước là ai báo sớm thì không bị phạt, để lần sau người ta còn dám báo.
     - (tùy chọn) Nếu có dữ liệu cá nhân của khách thì hỏi thêm người phụ trách pháp lý.
-- 🎨 Visual hint: SCHEMATIC. Four-step timeline: stop, revoke, report, record, revealed after the room answers.
+    - Ví dụ với API key vừa paste: tắt automation đang dùng key đó (nếu có), tạo key mới, báo người phụ trách, rồi ghi lại giờ paste và paste vào đâu.
 
 ---
 
-### PRACTICE · Take it home
+### RECAP · AI on its own
+- Kicker: Recap · AI on its own
+- Title: Limit what AI *can do*
+- On-slide:
+  - Private data, outsider content, sending out: remove at least one
+  - Read a public skill first, then try it in an empty folder
+  - If something leaks: stop, revoke, report, record
+  - Your turn · type it in chat: Which connection or automation will you check first?
+- Speaker notes:
+  - Chúng ta dừng ở đây một chút trước khi sang phần bài mang về.
+  - 1. Đọc dữ liệu riêng, đọc nội dung người ngoài và gửi ra ngoài: bỏ ít nhất một.
+  - 2. Skill công khai thì đọc trước, rồi thử trong folder trống.
+  - 3. Lỡ lộ thì dừng, thu hồi, báo người phụ trách và ghi lại.
+  - Còn chỗ nào chưa rõ thì bạn hỏi luôn. Câu nào cần lâu hơn, chúng ta để đến Q&A cuối buổi.
+  - Câu hỏi cho lớp: Bạn sẽ kiểm kết nối hoặc automation nào trước?
+- 🎨 Visual hint: Ba hàng khung viền ink, mỗi hàng một icon line-art, khung tím nhạt Your turn ở cuối, hiện từng khối theo click.
+
+---
+
+### PROCESS · Take it home
 - Kicker: Practice
 - Title: Take it *home*
 - On-slide:
-  - Your account
-  - Check the training setting
-  - Delete shared chat links you do not need
-  - Remove unused connections
-  - Write your team's traffic light
-  - Your automation
-  - Pick one you use or plan to build
-  - Run the six setup questions
-  - Remove one of the three dangerous things
-  - Name an owner and a way to stop it
-- Ví dụ: Not needed.
-- Câu hỏi hay gặp: None.
+  - Your hub (Homework): Keep only what explains the product; Ask AI what to keep and what to drop; Hidden is not private: keep sensitive files out of the repo
+  - Your data rules (Homework): Write what never goes to AI, the repo or the hub; Add a check before every push; Test the rules with fake data
+  - Your next skills (Homework): Ask AI what you can package from your work; Tie each skill to work you actually did; Pick one to build first
 - Speaker notes:
-  - 1. Your account
-    - Kiểm tra setting cho AI học từ dữ liệu, link chat đã chia sẻ và các kết nối. Sau đó viết bảng ba màu cho team.
-    - (tùy chọn) Gợi ý cách làm bảng ba màu: mỗi màu ghi hai ba ví dụ thật của công ty, rồi dán chỗ mọi người hay nhìn.
-    - (tùy chọn) Mục kết nối hay bị quên nhất: app nào đang đọc được email, lịch hoặc folder của bạn mà bạn không còn dùng?
-  - 2. Your automation
-    - Chọn một automation bạn đang dùng hoặc định làm, rồi trả lời sáu câu set up.
-    - Ai chưa có automation thì lấy ví dụ đọc email khách rồi tự trả lời và vẽ lại cho team của bạn.
-    - (tùy chọn) Mời học viên mang kết quả sang buổi sau: một thứ đã tắt, một quyền đã bỏ hoặc một người đã được giao phụ trách.
-    - Bạn xem lại sticky note của mình, chọn một thói quen và một guardrail cho tuần này, rồi nói với bạn cùng cặp.
-  - Câu hỏi cho lớp: bạn sẽ làm việc nào trước?
-- 🎨 Visual hint: TWO CARDS.
-
----
-
----
-
-## 3. Build our AI team
-
----
-
-### ACTIVITY · Build our AI team
-- Title: Activity
-- On-slide:
-  - Build our AI team together: agents for each design stage, then the skills they need
-- Speaker notes:
-  - Nửa sau buổi, cả lớp cùng dựng một đội AI cho quy trình product trên board Figma.
-  - Board chia sẵn bốn giai đoạn: Discover, Define, Develop, Deliver. Chúng ta làm agent trước, skill sau, rồi mỗi bạn dựng một agent.
-  - Bạn không cần đúng ngay. Agent nào trùng hay chưa rõ thì chúng ta gộp hoặc bỏ khi bàn.
-- 🎨 Visual hint: Nền tím, hình line-art trắng bốn agent cùng ghi vào một khối memory, chữ Activity lớn và một câu.
+  - Bài mang về có cả phần agent lẫn phần dữ liệu, và đều xoay quanh hub của bạn.
+  - Bạn xem lại sticky note của mình, chọn một thói quen và một guardrail cho tuần này, rồi nói với bạn cùng cặp.
+  - 1. Your hub
+    - Bạn mở hub như người lần đầu xem. Trang nào không giúp hiểu product thì bỏ.
+    - Bỏ khỏi trang hub không làm file thành private. Repo public thì ai cũng mở được, nên file nhạy cảm phải để ngoài repo.
+  - 2. Your data rules
+    - Bạn lấy bảng ba màu ở phần trên làm điểm bắt đầu, ghi rõ cái gì không được đưa cho AI, vào repo hay lên hub.
+    - Rồi bạn thử bằng dữ liệu giả xem AI có dừng không. Lỡ push file nhạy cảm thì dừng lại và báo mentor, vì lịch sử vẫn giữ bản cũ. Mật khẩu hay API key thì đổi ngay.
+  - 3. Your next skills
+    - Bạn nhờ AI nhìn lại việc đã làm và đề xuất skill. Skill nào không gắn với việc thật thì bỏ, rồi chọn một skill đáng dựng trước.
+  - Câu hỏi cho lớp: Bạn sẽ làm việc nào trước?
+- 🎨 Visual hint: Ba card ngang hàng, mỗi card một icon, nhãn Homework và ba gạch đầu dòng, hiện từng card theo click.
 
 ---
 
@@ -683,6 +771,7 @@ last_synced: 2026-12-11
   - Về phần Data Safety, chúng ta nhìn lại cột nỗi lo lúc đầu phần đó: bạn còn lo điều gì? Câu nào chưa trả lời được thì ghi lại và hẹn trả lời sau.
   - Bạn sẽ thử việc nào trước? Mỗi người nói một việc cụ thể.
   - Còn team cần cùng quyết điều gì, ví dụ công cụ nào được dùng, bằng tài khoản nào, và lỡ lộ thì báo ai?
+  - Câu nào về nhà mới nghĩ ra, bạn cứ gửi sau buổi.
   - Câu hỏi cho lớp: Skill hay agent bạn vừa tạo còn vướng ở đâu?
 
 ---
@@ -693,41 +782,25 @@ last_synced: 2026-12-11
 - On-slide:
   - Winnie Nguyen
 - Speaker notes:
+  - Trước khi nghỉ, chúng ta nhắc lại bài mang về: lọc lại hub, viết rules cho dữ liệu, và chọn skill đáng dựng tiếp theo.
   - Mời bạn đặt câu hỏi cuối cùng. Ai còn vướng skill hoặc agent thì ở lại làm tiếp.
+
+---
 
 ## Appendix
 
-### DIAGRAM · The project folder
+---
+
+### IMAGE · The project folder
 - Kicker: Analogy
-- Title: Project folder *as a small company*
+- Title: AI Design Workflow *as a small company*
 - On-slide:
-  - Analogy
-  - Project folder as a small company
-  - Company
-  - →
-  - Project folder
-  - One place for everything in a project
-  - EMPLOYEES
-  - →
-  - Agent
-  - One role per agent. It only starts when you call /agent-name
-  - Skill set
-  - →
-  - Skill
-  - SKILL.md folders that teach agents how to do a task
-  - Job description
-  - →
-  - Step-by-step guide
-  - One markdown file per agent
-  - Handbook and org chart
-  - →
-  - AGENTS.md
-  - Who does what, reads what first, passes which gate
-  - Shared archive
-  - →
-  - context and learnings/ folders
-  - Every agent reads and writes in the same place
-- Ví dụ: Delivery App: mỗi agent là một nhân viên có vai và kỹ năng riêng, project folder là văn phòng chung.
+  - Ảnh văn phòng isometric trong khung my-project/
+  - Company → Project folder: One place for everything in a project
+  - Employees → Agents: One role per agent. It only starts when you call /agent-name
+  - Lena · UI/UX, Paula · PO, Max · Backend
+  - Image source: Agustinafassina
+- Ví dụ: Max, Lena, Paula trong ảnh là ba agent giữ ba vai.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Project folder bạn đã học ở Lesson 1.1. Giờ chúng ta nhìn nó như một công ty nhỏ.
@@ -739,16 +812,19 @@ last_synced: 2026-12-11
     - Hình văn phòng chỉ để dễ hình dung. Trong project thật, mỗi agent là một file markdown trong folder.
     - (tùy chọn) Cú pháp gọi agent mỗi công cụ một khác, bạn check tài liệu của công cụ đang dùng.
   - Câu hỏi cho lớp: Nếu project của bạn là một công ty nhỏ, bạn muốn có những nhân viên nào?
-- 🎨 Visual hint: Bảng sáu hàng ẩn dụ: bên trái là thứ trong công ty, mũi tên, bên phải là thứ trong project folder kèm mô tả một dòng.
+- 🎨 Visual hint: Trái là ảnh văn phòng đã cắt, phải là hai dòng ẩn dụ. Click 1 hiện khung và dòng Company, click 2 hiện nhãn nhân vật và dòng Employees. Link nguồn và quyền dùng ảnh [to confirm].
 
 ---
 
----
-
-### DIAGRAM · What else the company needs
-- Slide: `folder-company-parts`
+### DIAGRAM · What the company needs
 - Kicker: Analogy
 - Title: What else the company *needs*
+- On-slide:
+  - Skill set → Skill: SKILL.md folders that teach agents how to do a task
+  - Job description → Step-by-step guide: One markdown file per agent
+  - Handbook and org chart → AGENTS.md: Who does what, reads what first, passes which gate
+  - Shared archive → context and learnings/ folders: Every agent reads and writes in the same place
+- Câu hỏi hay gặp: None.
 - Speaker notes:
   - Công ty đã có nơi làm việc và có người. Giờ chúng ta xem những người đó dựa vào đâu để làm.
   - 1. Skill set
@@ -762,70 +838,65 @@ last_synced: 2026-12-11
     - Folder context giữ tài liệu nền như research, brief, design system. Folder learnings/ giữ những gì agent đã học.
     - Nhờ vậy bạn không phải dán lại ngữ cảnh mỗi lần. Agent không tự nhớ phiên trước, nên thứ cần giữ chắc thì ghi vào file.
   - Câu hỏi cho lớp: Trong công việc của bạn, tài liệu nào nên nằm sẵn trong folder context?
+- 🎨 Visual hint: Bảng bốn hàng: bên trái là thứ trong công ty, mũi tên, bên phải là thứ trong project folder kèm mô tả một dòng.
 
 ---
 
-### OPENER · Nobody clicked anything
-- Title: Nobody clicked\n*anything*
+### STATEMENT · Nobody clicked anything
+- Title: Nobody clicked anything
 - On-slide:
   - One email arrived. The AI assistant could have sent company data out.
-- Ví dụ: EchoLeak, CVE-2025-32711, disclosed by Aim Security in June 2025. [Source](https://thehackernews.com/2025/06/zero-click-ai-vulnerability-exposes.html)
-- Câu hỏi hay gặp: Was data actually stolen? Microsoft said it found no sign of exploitation, and the flaw is fixed.
 - Speaker notes:
-  - Các nhà nghiên cứu cho thấy chỉ một email được soạn sẵn là đủ để trợ lý AI trong bộ phần mềm văn phòng gửi dữ liệu nội bộ ra ngoài.
-  - Người nhận không cần bấm gì cả.
-  - Lỗi này tên là EchoLeak (CVE-2025-32711), Aim Security công bố tháng 06/2025.
-  - Lỗi đã được vá và chưa ghi nhận ai bị lấy dữ liệu, nên khi kể, bạn đừng nói quá hơn thế.
-  - (tùy chọn) Cho lớp đoán trước khi kể tiếp: email đó cần làm gì thì mới lấy được dữ liệu?
-  - Điều đáng nhớ là AI đọc cả những thứ bạn chưa đọc và có thể làm theo.
-- 🎨 Visual hint: TYPOGRAPHIC. Purple background, white line-art of an envelope, large white title, one centred sentence.
+    - Các nhà nghiên cứu cho thấy chỉ một email được soạn sẵn là đủ để trợ lý AI trong bộ phần mềm văn phòng gửi dữ liệu nội bộ ra ngoài.
+    - Người nhận không cần bấm gì cả.
+    - Lỗi này tên là EchoLeak (CVE-2025-32711), Aim Security công bố tháng 06/2025.
+    - Lỗi đã được vá và chưa ghi nhận ai bị lấy dữ liệu, nên khi kể, bạn đừng nói quá hơn thế.
+    - (tùy chọn) Cho lớp đoán trước khi kể tiếp: email đó cần làm gì thì mới lấy được dữ liệu?
+    - Điều đáng nhớ là AI đọc cả những thứ bạn chưa đọc và có thể làm theo.
 
 ---
 
 ### COMPARE · When access went too far
 - Kicker: Real incidents
-- Title: When access *went too far*
+- Title: When access went too far
 - On-slide:
-  - Salesloft Drift, 2025 | Attackers stole the access tokens of an AI chat agent connected to customer databases | Data taken from many companies, Cloudflare among them | Missing: review connections | Source: Google, Cloudflare
-  - Replit, 2025 | A coding agent deleted a live database although told not to change anything | Records of about 1,200 executives wiped, later restored | Missing: approval and a separate test copy | Source: The Register, founder account
-- Ví dụ: Salesloft Drift, 2025 and Replit, 2025.
-- Câu hỏi hay gặp: We are small, does this apply? The same mistakes work at any size.
+  - Salesloft Drift, 2025: What happened: Attackers stole the access tokens of an AI chat agent connected to customer databases · Consequence: Data taken from many companies, Cloudflare among them · Missing: review connections · Source: Google, Cloudflare
+  - Replit, 2025: What happened: A coding agent deleted a live database although told not to change anything · Consequence: Records of about 1,200 executives wiped, later restored · Missing: approval and a separate test copy · Source: The Register, founder account
 - Speaker notes:
-  - Ở cả hai vụ, quyền được cấp quá rộng: một app được kết nối, một agent được làm thẳng trên dữ liệu thật.
+    - Ở cả hai vụ, quyền được cấp quá rộng: một app được kết nối, một agent được làm thẳng trên dữ liệu thật.
   - 1. Salesloft Drift
     - Kẻ tấn công lấy token của chat agent rồi vào Salesforce của khách hàng. Cloudflare nói tìm thấy 104 API token của họ trong dữ liệu bị lấy và đã đổi hết, chưa thấy dấu hiệu bị dùng.
   - 2. Replit
     - Theo lời founder của SaaStr, agent xoá database dù được dặn không đổi gì. Ban đầu agent báo không khôi phục được, sau đó rollback vẫn chạy. CEO Replit đã lên tiếng và tách database thử với database thật.
   - Câu hỏi cho lớp: công cụ nào của team bạn đang được kết nối thẳng vào dữ liệu khách?
-- 🎨 Visual hint: TWO CARDS.
 
 ---
 
-### SECTION DIVIDER · Where your data goes
+### SECTION DIVIDER · Data flow
 - Num: A
-- Title: Where does\n*your data go?*
+- Title: Data flow
 - Sub: Input, Process, Output
-- Ví dụ: Not needed.
-- Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Nói xong những điều khiến chúng ta chần chừ, giờ chúng ta đi theo dữ liệu.
-  - Bạn đoán trước rồi đối chiếu với sơ đồ. Sơ đồ này sẽ quay lại đến hết buổi.
-  - (tùy chọn) Ví von cho dễ hình dung: gửi một prompt giống gửi một gói hàng. Bạn biết đã bỏ gì vào, nhưng cần biết thêm nó đi qua kho nào, ai mở được và cuối cùng nằm ở đâu.
-- 🎨 Visual hint: TYPOGRAPHIC. Yellow background, large section number.
+    - Nói xong những điều khiến chúng ta chần chừ, giờ chúng ta đi theo dữ liệu.
+    - Bạn đoán trước rồi đối chiếu với sơ đồ. Sơ đồ này sẽ quay lại đến hết buổi.
+    - (tùy chọn) Ví von cho dễ hình dung: gửi một prompt giống gửi một gói hàng. Bạn biết đã bỏ gì vào, nhưng cần biết thêm nó đi qua kho nào, ai mở được và cuối cùng nằm ở đâu.
 
 ---
 
-### NUMBERED · Monitor, track, show
+### PROCESS · Monitor, track, show
 - Kicker: How to check
-- Title: Monitor, track, *show*
+- Title: Monitor, track, show
 - On-slide:
   - MONITOR: What do I put in and take out?
   - TRACK: What copies were made, and where are they now?
   - SHOW: Could I explain where it went and who can see it?
-- Ví dụ: You download an AI summary, email it, and share the chat link. That is three copies.
-- Câu hỏi hay gặp: Do we need a tool for this? Not to start. Three questions are enough for one task.
+  - One file
+  - AI summary
+  - Email
+  - Shared link
+  - Three copies. Who can open each one?
 - Speaker notes:
-  - Công ty lớn có phần mềm để theo dõi việc này. Team nhỏ có thể bắt đầu bằng ba câu hỏi trên slide.
+    - Công ty lớn có phần mềm để theo dõi việc này. Team nhỏ có thể bắt đầu bằng ba câu hỏi trên slide.
   - 1. Monitor
     - Bạn upload gì, download gì, copy-paste gì.
   - 2. Track
@@ -833,19 +904,26 @@ last_synced: 2026-12-11
   - 3. Show
     - Nếu sếp hỏi dữ liệu khách đang ở đâu và ai xem được, bạn trả lời được không?
     - (tùy chọn) Cho lớp chọn một việc tuần này và đếm số bản sao. Con số thường nhiều hơn họ đoán.
-- 🎨 Visual hint: SCHEMATIC. Copy tree: one file branches into a summary, an email and a shared link. Monitor, track, show label the three levels, one per click.
 
 ---
 
 ### ACTIVITY · Sort and rewrite
 - Kicker: Activity
-- Title: Sort and *rewrite*
+- Title: Sort and rewrite
 - On-slide:
-  - Sort 8 cards into green, amber, red
-  - Rewrite this prompt so it is safe
-  - "Reply to Ms Lan, 0900 000 000, about her 2,400,000 VND refund"
-- Ví dụ: "Write a reply to a customer asking about a refund. Use [name] and [amount]."
-- Câu hỏi hay gặp: Is removing the name enough? Not always. Role, place and time together can still point to one person.
+  - Sort the cards into green, amber, red.
+  - Published job ad
+  - Spreadsheet formula question
+  - Agenda without names
+  - Unreleased feature list
+  - Customer export
+  - API key
+  - Signed contract
+  - A colleague's sick note
+  - BEFORE
+  - “Reply to Ms Lan, 0900 000 000, about her 2,400,000 VND refund”
+  - AFTER
+  - Your rewrite: say what you need, without who it is about.
 - Speaker notes:
   - 1. Tám thẻ
     - Green gồm tin tuyển dụng đã đăng và câu hỏi về công thức bảng tính.
@@ -859,22 +937,18 @@ last_synced: 2026-12-11
     - Xoá tên chưa chắc đã đủ, vì chức vụ, nơi chốn và thời gian ghép lại vẫn chỉ ra một người.
     - (tùy chọn) Một mẹo nữa là chỉ paste tiêu đề cột rồi hỏi công thức.
   - Câu hỏi cho lớp: sửa xong, AI còn thiếu gì để trả lời tốt không?
-- 🎨 Visual hint: SPLIT. Cards on the left. On the right the prompt before and after, with the leaked parts in red.
 
 ---
 
-### MILESTONE · Quick check
+### QUIZ · Quick check
 - Title: Quick check
-- Ví dụ: Not needed.
-- Câu hỏi hay gặp: None.
 - Speaker notes:
   - Chúng ta dừng một chút để xem còn nhớ gì từ phần vừa học. Quiz không chấm điểm, chọn sai cũng không sao.
   - Mỗi người gõ đáp án vào chat.
-- 🎨 Visual hint: Purple background, white line-art of two people talking.
 
 ---
 
-### NUMBERED · Quick check 1
+### QUIZ · Which should you not paste?
 - Kicker: Quick check
 - Title: Which should you not paste?
 - On-slide:
@@ -883,30 +957,26 @@ last_synced: 2026-12-11
   - C. A customer export
   - D. A spreadsheet formula question
   - E. A colleague's sick note
-  - Revealed after one click: Answer B, C, E. Keys, customer data and health information are red.
-- Ví dụ: Not needed.
-- Câu hỏi hay gặp: None.
+  - Answer: B, C, E
+  - Keys, customer data and health information are red.
 - Speaker notes:
   - Câu hỏi cho lớp: thứ nào không nên paste vào công cụ AI? Chọn tất cả đáp án đúng rồi gõ các chữ cái vào chat.
   - Đáp án hiện ở lần click kế tiếp: B, C, E. Câu này có hơn một đáp án đúng.
-  - API key, dữ liệu khách hàng và thông tin sức khoẻ đều là red.
-  - Tin tuyển dụng đã đăng và câu hỏi về công thức bảng tính là green.
-- 🎨 Visual hint: Question with five lines, answer box on click.
+    - API key, dữ liệu khách hàng và thông tin sức khoẻ đều là red.
+    - Tin tuyển dụng đã đăng và câu hỏi về công thức bảng tính là green.
 
 ---
 
-### NUMBERED · Before you switch on
+### CHECKLIST · Before you switch on
 - Kicker: Setup check
-- Title: Before you *switch on*
+- Title: Before you switch on
 - On-slide:
-  - Read: only the folder or mailbox it needs
-  - Outsiders: where does their content get in?
-  - Act: a person approves send, delete, publish, pay
-  - Add-ons: who made it, what does it ask for?
-  - Test: run it on fake data first
-  - Stop: who owns it and how to turn it off
-- Ví dụ: The Delivery App team lets the automation write first versions of refund replies, and a person sends them.
-- Câu hỏi hay gặp: What happens when the owner leaves? Move ownership and remove their access the same day.
+  - 01 Read: Only the folder or mailbox it needs
+  - 02 Outsiders: Where does their content get in?
+  - 03 Act: A person approves send, delete, publish, pay
+  - 04 Add-ons: Who made it, what does it ask for?
+  - 05 Test: Run it on fake data first
+  - 06 Stop: Who owns it and how to turn it off
 - Speaker notes:
   - 1. Read
     - Chỉ cho đọc đúng folder hoặc đúng nhãn thư nó cần.
@@ -921,23 +991,27 @@ last_synced: 2026-12-11
   - 6. Stop
     - Có tên người phụ trách và biết tắt ở đâu. Người đó nghỉ thì chuyển quyền ngay trong ngày.
     - Tuần đầu bạn xem log, sau đó hẹn một ngày cố định để xem lại.
-- 🎨 Visual hint: TYPOGRAPHIC. Six numbered lines in two columns.
 
 ---
 
 ### ACTIVITY · Check this automation
-- Kicker: Activity
-- Title: Check this *automation*
+- Kicker: Use case
+- Title: Check this automation
 - On-slide:
-  - Read customer emails, summarise, reply automatically
+  - Read customer emails
+  - Summarise
+  - Reply automatically
+  - A person approves
+  - 01
   - Circle the confidential data
+  - 02
   - Mark where outsiders get in
+  - 03
   - Add the approval point
+  - 04
   - Redraw it safely
-- Ví dụ: Safer version: reads one support label only, drafts replies, a person approves each send.
-- Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là bài tập chính của buổi, làm theo cặp.
+    - Đây là bài tập chính của buổi, làm theo cặp.
   - 1. Luồng hiện tại
     - Automation đọc email khách, tóm tắt rồi tự trả lời.
   - 2. Việc cần làm
@@ -948,34 +1022,29 @@ last_synced: 2026-12-11
     - Cặp làm được khi bản mới không còn đủ ba điều nguy hiểm, hoặc có người duyệt trước khi gửi.
     - (tùy chọn) Cho một cặp đóng vai khách, viết một email cố tình gài lệnh, rồi cặp kia xem bản thiết kế có đỡ được không. Chỉ nói bằng lời, không thử trên công cụ thật.
   - Câu hỏi cho lớp: bạn đã bỏ phần nào, và vì vậy chậm đi bao nhiêu?
-- 🎨 Visual hint: SCHEMATIC. Flow of three boxes before; after the click, an approval gate appears before the send.
 
 ---
 
-### SECTION DIVIDER · Guardrails
+### SECTION DIVIDER · Built-in rules
 - Num: A
-- Title: Rules that do not\n*rely on memory*
+- Title: Built-in rules
 - Sub: Set once, protect every day
-- Ví dụ: Not needed.
-- Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Ngày bận thì thói quen dễ bị quên, còn setting vẫn chạy.
-- 🎨 Visual hint: TYPOGRAPHIC. Yellow background, large section number.
+    - Ngày bận thì thói quen dễ bị quên, còn setting vẫn chạy.
 
 ---
 
-### NUMBERED · Set up your workspace
+### TABLE · Set up your workspace
 - Kicker: Owner, once
-- Title: Set up your *workspace*
+- Title: Set up your workspace
 - On-slide:
-  - 01 Give everyone a company AI account, with two-step sign-in | Where: Admin console: members, security | Done when: No one uses a personal account for work
-  - 02 Check training, feedback and chat sharing settings | Where: Admin console: data, privacy | Done when: You wrote down what is on and off
-  - 03 Write the one-page rules: tools, traffic light, who to ask | Where: A shared doc the team opens | Done when: A new person finds it on day one
-  - 04 Clean up old file sharing before AI can search your files | Where: File storage: sharing settings | Done when: No "anyone with the link" on sensitive folders
-- Ví dụ: A team of eight can do these four in one sitting.
-- Câu hỏi hay gặp: We have no admin console. Then write the rules and turn on two-step sign-in on each account.
+  - Do this · Where · Done when
+  - 01 Give everyone a company AI account, with two-step sign-in: Admin console: members, security · No one uses a personal account for work
+  - 02 Check training, feedback and chat sharing settings: Admin console: data, privacy · You wrote down what is on and off
+  - 03 Write the one-page rules: tools, traffic light, who to ask: A shared doc the team opens · A new person finds it on day one
+  - 04 Clean up old file sharing before AI can search your files: File storage: sharing settings · No "anyone with the link" on sensitive folders
 - Speaker notes:
-  - Slide này trả lời câu: ai làm, vào đâu, và làm sao biết đã xong. Người phụ trách làm một lần.
+    - Slide này trả lời câu: ai làm, vào đâu, và làm sao biết đã xong. Người phụ trách làm một lần.
   - 1. Tài khoản công ty
     - Mời mọi người vào bằng email công ty và bắt buộc xác thực hai bước. Làm tương tự cho email, vì email dùng để lấy lại mật khẩu.
   - 2. Training, feedback, sharing
@@ -987,22 +1056,20 @@ last_synced: 2026-12-11
     - Trợ lý AI trong bộ văn phòng có thể lôi ra file mà một người vốn mở được nhưng chưa từng thấy.
     - (tùy chọn) Mỗi quý gỡ connector, extension và shared link không còn dùng.
   - Câu hỏi cho lớp: ở công ty bạn, ai là người làm được bốn việc này?
-- 🎨 Visual hint: TABLE, one row per click.
 
 ---
 
-### NUMBERED · Set up an agent
+### TABLE · Set up an agent
 - Kicker: Before the first task
-- Title: Set up an *agent*
+- Title: Set up an agent
 - On-slide:
-  - 01 Make one working folder and share only that folder | Where: Tool settings: folder access | Done when: Customer folders are not in the list
-  - 02 Choose manual approval, never "skip all approvals" | Where: Tool settings: permissions | Done when: It stops and asks before it acts
-  - 03 Turn off web search and browsing if the task does not need it | Where: Tool or admin settings: features | Done when: It cannot open a web page
-  - 04 Never "always allow" send, edit or delete | Where: Each connection: tool permissions | Done when: A test send waits for your click
-- Ví dụ: A folder holding only the support notes for this week, with names replaced.
-- Câu hỏi hay gặp: My tool has no such setting. Note it, and keep red data away from it.
+  - Do this · Where · Done when
+  - 01 Make one working folder and share only that folder: Tool settings: folder access · Customer folders are not in the list
+  - 02 Choose manual approval, never "skip all approvals": Tool settings: permissions · It stops and asks before it acts
+  - 03 Turn off web search and browsing if the task does not need it: Tool or admin settings: features · It cannot open a web page
+  - 04 Never "always allow" send, edit or delete: Each connection: tool permissions · A test send waits for your click
 - Speaker notes:
-  - Agent là AI tự làm nhiều bước: đọc file, gọi công cụ khác, gửi đi. Set up trước khi giao việc đầu tiên.
+    - Agent là AI tự làm nhiều bước: đọc file, gọi công cụ khác, gửi đi. Set up trước khi giao việc đầu tiên.
   - 1. Một folder riêng
     - Copy vào đó đúng những file cần cho việc, và thay tên khách bằng nhãn nếu được.
   - 2. Duyệt tay
@@ -1013,22 +1080,20 @@ last_synced: 2026-12-11
     - Việc đọc có thể cho phép sẵn. Việc gửi, sửa, xoá thì bấm từng lần.
     - (tùy chọn) Nếu team dùng agent viết code, nhờ một người rành kỹ thuật chặn đọc file .env và folder chứa key, rồi khoá chế độ bỏ qua quyền. Chặn lệnh thôi chưa đủ, cần chạy trong sandbox.
     - Công cụ nào không có setting này thì ghi lại, và đừng đưa dữ liệu màu đỏ cho nó.
-- 🎨 Visual hint: TABLE, one row per click.
 
 ---
 
-### NUMBERED · Set up your code
+### TABLE · Set up your code
 - Kicker: If you push code
-- Title: Set up your *code*
+- Title: Set up your code
 - On-slide:
-  - 01 Require two-step sign-in for the whole organization | Where: Organization settings: authentication | Done when: Every member shows it as on
-  - 02 Let only owners create public repositories or change visibility | Where: Organization settings: member privileges | Done when: A member cannot choose Public
-  - 03 Turn on push protection (private repositories may cost extra) | Where: Organization settings: code security | Done when: It shows as enabled on every repository
-  - 04 Add .env to .gitignore and cap spending on every key | Where: Project template; key provider billing | Done when: The key file never appears in a commit
-- Ví dụ: A key pushed to a public repository counts as leaked, even if you delete the commit.
-- Câu hỏi hay gặp: I do not write code. Skip it, unless the AI writes code for you.
+  - Do this · Where · Done when
+  - 01 Require two-step sign-in for the whole organization: Organization settings: authentication · Every member shows it as on
+  - 02 Let only owners create public repositories or change visibility: Organization settings: member privileges · A member cannot choose Public
+  - 03 Turn on push protection (private repositories may cost extra): Organization settings: code security · It shows as enabled on every repository
+  - 04 Add .env to .gitignore and cap spending on every key: Project template; key provider billing · The key file never appears in a commit
 - Speaker notes:
-  - Phần này dành cho team có đẩy code, kể cả khi công cụ AI viết giúp. Người làm là owner của organization.
+    - Phần này dành cho team có đẩy code, kể cả khi công cụ AI viết giúp. Người làm là owner của organization.
   - 1. Hai bước cho cả organization
     - Báo trước cho mọi người, vì ai chưa bật có thể mất quyền truy cập cho tới khi bật xong.
   - 2. Repository public
@@ -1040,25 +1105,20 @@ last_synced: 2026-12-11
     - Key nằm trong file .env, file đó không đi vào repo. Hạn mức chi tiêu giới hạn thiệt hại nếu key vẫn lộ.
     - (tùy chọn) Không viết code thì nghe để biết nhờ ai và nhờ việc gì.
   - Câu hỏi hay gặp: repo private thì trang publish ra có private không?
-  - Không. Repo private chỉ giấu code. Với GitHub Pages, trang vẫn công khai, trừ khi công ty dùng gói Enterprise Cloud và chọn publish private.
-  - Stakeholder cần xem thứ chưa công bố thì đặt thêm một lớp đăng nhập trước trang. Còn dùng link công khai thì chỉ để dữ liệu giả.
-- 🎨 Visual hint: TABLE, one row per click.
+    - Không. Repo private chỉ giấu code. Với GitHub Pages, trang vẫn công khai, trừ khi công ty dùng gói Enterprise Cloud và chọn publish private.
+    - Stakeholder cần xem thứ chưa công bố thì đặt thêm một lớp đăng nhập trước trang. Còn dùng link công khai thì chỉ để dữ liệu giả.
 
 ---
 
-### DIAGRAM · Locks on the map
+### DIAGRAM · Where each rule stops it
 - Kicker: System map
-- Title: Where each rule *stops it*
+- Title: Where each rule stops it
 - On-slide:
-  - Traffic light: before Input
-  - Company account: Process
-  - Least access: tools and agents
-  - Approval gate: before Output leaves
-  - Secret blocking: before code is pushed
-- Ví dụ: The approval gate stops a wrong refund reply before the customer receives it.
-- Câu hỏi hay gặp: Does this stop every leak? No. It narrows the paths and limits the damage.
+  - INPUT: Prompt · Attached files · Context and rules · Retrieved documents
+  - OUTPUT: Answers · New files · Sent messages · Database records
+  - PROCESS: Memory · Model · Tools · Other agents · 1 Traffic light · Before Input · 2 Company account · Process · 3 Least access · Tools and agents · 4 Approval gate · Before Output leaves · 5 Secret blocking · Before code is pushed
 - Speaker notes:
-  - Đây vẫn là sơ đồ lúc nãy. Mỗi ổ khoá là một quy tắc, đặt đúng chỗ nó có tác dụng.
+    - Đây vẫn là sơ đồ lúc nãy. Mỗi ổ khoá là một quy tắc, đặt đúng chỗ nó có tác dụng.
   - 1. Traffic light
     - Chặn trước khi dữ liệu vào Input.
   - 2. Company account
@@ -1071,22 +1131,18 @@ last_synced: 2026-12-11
     - Chặn key trước khi code được đẩy lên. File mới do AI viết ra cũng đi qua đây.
     - Các ổ khoá thu hẹp đường lộ và giới hạn thiệt hại, chứ không chặn được hết.
   - Câu hỏi cho lớp: trong việc của bạn, mũi tên nào chưa có ổ khoá?
-- 🎨 Visual hint: SCHEMATIC. System map layer 4, one lock per click. Also exported as a one-page handout.
 
 ---
 
-### MILESTONE · Quick check
+### QUIZ · Quick check
 - Title: Quick check
-- Ví dụ: Not needed.
-- Câu hỏi hay gặp: None.
 - Speaker notes:
   - Chúng ta dừng một chút để xem còn nhớ gì từ phần vừa học. Quiz không chấm điểm, chọn sai cũng không sao.
   - Mỗi người gõ đáp án vào chat.
-- 🎨 Visual hint: Purple background, white line-art of two people talking.
 
 ---
 
-### NUMBERED · Quick check 2
+### QUIZ · An assistant reads your inbox and replies. What stops a planted instruction?
 - Kicker: Quick check
 - Title: An assistant reads your inbox and replies. What stops a planted instruction?
 - On-slide:
@@ -1095,31 +1151,31 @@ last_synced: 2026-12-11
   - C. It only drafts, a person sends
   - D. Switch to a newer model
   - E. Check the log every month
-  - Revealed after one click: Answer C. Without sending on its own, one of the three dangerous things is gone. Still read who it goes to.
-- Ví dụ: Not needed.
-- Câu hỏi hay gặp: None.
+  - Answer: C
+  - Without sending on its own, one of the three dangerous things is gone. Still read who it goes to.
 - Speaker notes:
   - Câu hỏi cho lớp: một trợ lý đọc hộp thư của bạn và tự trả lời khách, thay đổi nào chặn được dữ liệu bị gửi đi do email gài lệnh? Mỗi người gõ một chữ cái vào chat.
   - Đáp án hiện ở lần click kế tiếp: C.
-  - Trợ lý không tự gửi thì đã bỏ được một trong ba điều nguy hiểm. Người duyệt vẫn phải đọc người nhận và nội dung.
-  - Tắt chế độ học từ dữ liệu không liên quan đến việc gửi ra ngoài.
-  - Dặn cẩn thận hay đổi model không bảo đảm chặn được câu lệnh gài.
-  - Xem log hằng tháng chỉ giúp phát hiện sau khi đã gửi.
-- 🎨 Visual hint: Question with five lines, answer box on click.
+    - Trợ lý không tự gửi thì đã bỏ được một trong ba điều nguy hiểm. Người duyệt vẫn phải đọc người nhận và nội dung.
+    - Tắt chế độ học từ dữ liệu không liên quan đến việc gửi ra ngoài.
+    - Dặn cẩn thận hay đổi model không bảo đảm chặn được câu lệnh gài.
+    - Xem log hằng tháng chỉ giúp phát hiện sau khi đã gửi.
 
 ---
 
 ### ACTIVITY · Place your data
-- Slide: `ds-place-data`
 - Kicker: Activity
-- Title: Place your *data*
+- Title: Place your data
 - On-slide:
   - The last time you used AI for work, what did you give it? Mark anything confidential.
-  - INPUT: What you gave
-  - PROCESS: What it stored or used
-  - OUTPUT: What came out
+  - INPUT
+  - What you gave
+  - PROCESS
+  - What it stored or used
+  - OUTPUT
+  - What came out
 - Speaker notes:
-  - Mỗi người lấy lần dùng AI gần nhất cho công việc, ghi từng loại dữ liệu lên sticky note rồi dán vào đúng cột.
+    - Mỗi người lấy lần dùng AI gần nhất cho công việc, ghi từng loại dữ liệu lên sticky note rồi dán vào đúng cột.
   - 1. Input
     - Ví dụ ghi chú họp hoặc một file support.
   - 2. Process

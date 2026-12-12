@@ -4,7 +4,7 @@ import { weekGroups } from '../../scripts/lessons.mjs';
 
 interface Props {
 	lesson: string;
-	tasks: { title: string; kind: 'homework' | 'inclass' | null }[];
+	tasks: { title: string; kind: 'homework' | 'inclass' | 'after' | null }[];
 }
 const { lesson, tasks } = Astro.props;
 ---
@@ -119,6 +119,7 @@ const { lesson, tasks } = Astro.props;
 	h3.inclass::before {
 		background: var(--status-inclass);
 	}
+	h3.after::before,
 	h3.homework::before {
 		background: var(--status-homework);
 	}

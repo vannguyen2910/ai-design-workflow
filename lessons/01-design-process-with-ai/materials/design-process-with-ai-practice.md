@@ -1,6 +1,6 @@
 ---
 title: "Skill, Agent and Hub"
-summary: "Dựng project folder và bật trang live trước buổi, rồi cùng lớp dựng một đội AI, tạo skill và agent cho một vai và push lên repo của mình."
+summary: "Dựng project folder và bật trang live trước buổi, rồi cùng lớp dựng một đội AI, tạo skill và agent cho một vai và push lên repo của mình. Sau buổi, lọc lại hub, viết rules về data safety và tìm skill nên đóng gói."
 type: practice
 program: ai-design-workflow
 lesson: design-process-with-ai
@@ -18,8 +18,9 @@ Video dài 3 phút rưỡi, hướng dẫn phần Homework: dựng project folde
 - GitHub repo của folder đó
 - Một agent và các skill của nó, đã chạy thử và đã push lên repo của bạn
 - Một trang live, link hub đã share trong chat
+- Hub đã lọc, data rules đã thử, và danh sách skill nên đóng gói
 
-Trước buổi 2 (hạn 20:00 thứ 7), bạn dựng folder, push lên Git và bật trang live. Trên lớp, cả lớp brainstorm agent và skill trên board Figma, mỗi bạn dựng một agent rồi push lên repo của mình.
+Trước buổi 2 (hạn 20:00 thứ 7), bạn dựng folder, push lên Git và bật trang live. Trên lớp, cả lớp brainstorm agent và skill trên board Figma, mỗi bạn dựng một agent rồi push lên repo của mình. Sau buổi, bạn lọc lại hub, viết rules về data safety và tìm skill nên đóng gói.
 
 | Phần | Làm ở đâu |
 |---|---|
@@ -30,6 +31,9 @@ Trước buổi 2 (hạn 20:00 thứ 7), bạn dựng folder, push lên Git và 
 | 5. Dựng skill cho agent bạn chọn | In class |
 | 6. Dựng agent | In class |
 | 7. Push lên repo và hub của bạn | In class |
+| 8. Lọc lại hub | Homework, sau buổi |
+| 9. Viết rules về data safety | Homework, sau buổi |
+| 10. Hỏi AI skill nào đóng gói được | Homework, sau buổi |
 
 ## Trước khi bắt đầu
 
@@ -84,6 +88,27 @@ Cách sắp xếp folder và cách làm việc với AI là do bạn chọn.
 - Trang hub là công khai, nên file skill và agent chỉ ghi cách làm, không có dữ liệu thật của project.
 - Cuối buổi, mentor lấy vài agent các bạn vừa push để demo một full flow.
 
+### 8. Lọc lại hub (Homework, sau buổi)
+
+- Mở trang hub như người xem lần đầu. Trang nào không giúp họ hiểu product thì bỏ khỏi hub.
+- Giữ lại những gì trả lời được các câu: product dành cho ai, đang giải vấn đề gì, đã biết gì, đã quyết gì, còn chưa rõ gì.
+- Nhờ AI đề xuất danh sách giữ và bỏ, kèm lý do. Bạn là người quyết.
+
+> Bỏ khỏi trang hub không làm file thành private. Repo public thì ai cũng mở được mọi file trong đó, và trang live có thể mở cả file không gắn link trên hub, kể cả khi repo để private. File không được công khai thì để ngoài repo.
+
+### 9. Viết rules về data safety (Homework, sau buổi)
+
+- Bổ sung data rules đã viết ở mục 1: cái gì không được đưa cho AI, không được vào repo, không được lên hub.
+- Thêm bước kiểm trước khi push: AI liệt kê các file sắp đưa lên và chờ bạn đồng ý.
+- Ghi việc cần làm khi lỡ đưa lên: dừng lại và báo mentor. Nếu là mật khẩu hoặc API key thì thu hồi hoặc đổi ngay. Xoá file ở commit sau chưa đủ, vì lịch sử vẫn giữ bản cũ.
+- Ghi vào `AGENTS.md`, rồi thử bằng dữ liệu giả: bảo AI làm một việc bị cấm và xem nó có dừng không. Rules chỉ là lời dặn, nên bạn vẫn tự kiểm.
+
+### 10. Hỏi AI skill nào đóng gói được (Homework, sau buổi)
+
+- Nhờ AI đọc project folder và những việc bạn đã làm, rồi đề xuất các skill có thể đóng gói.
+- Mỗi đề xuất ghi tên, khi nào dùng, input, output, và nó dựa trên việc nào bạn đã làm thật.
+- Chọn một skill đáng dựng trước và ghi lý do. Chưa cần dựng.
+
 ## Ví dụ tham khảo
 
 Đây là những thứ mentor đã dựng sẵn. Bạn dùng, đổi hoặc bỏ.
@@ -110,6 +135,9 @@ Cách sắp xếp folder và cách làm việc với AI là do bạn chọn.
 - [ ] Skill và agent của bạn đã được push lên repo của bạn.
 - [ ] Trang live mở được trên browser và chỉ có dữ liệu giả.
 - [ ] Mở chat mới, đưa folder vào, AI nói đúng về project.
+- [ ] Người lạ mở hub là hiểu product đang giải vấn đề gì.
+- [ ] Bạn đã thử rules bằng một yêu cầu bị cấm.
+- [ ] Mỗi skill đề xuất chỉ ra được một việc bạn đã làm thật.
 
 ## Troubleshooting
 

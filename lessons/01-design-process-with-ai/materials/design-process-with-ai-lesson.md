@@ -580,6 +580,12 @@ Bài về nhà, làm trước buổi Chủ nhật:
 - **Dựng project folder (Homework):** tạo folder trên máy, thêm context về sản phẩm, để AI soạn nháp README và AGENTS.md.
 - **Push lên Git và bật trang live (Homework):** tạo repository cho project folder, push folder lên, bật GitHub Pages rồi share link (mục 6.4). Chỉ làm khi folder toàn dữ liệu giả; nếu bạn làm project thật và không muốn công khai thì báo mentor.
 
+Bài làm sau buổi 2:
+
+- **Lọc lại hub (Homework):** chỉ giữ những gì giúp người xem hiểu product.
+- **Viết rules về data safety (Homework):** ghi rõ cái gì không được đưa cho AI, vào repo hay lên hub, rồi thử bằng dữ liệu giả (mục 8).
+- **Tìm skill nên đóng gói (Homework):** hỏi AI về các skill rút ra được từ việc bạn đã làm, chọn một (mục 3).
+
 ---
 
 ## Phụ lục. What AI is good at, and where it falls short
