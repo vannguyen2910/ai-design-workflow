@@ -75,3 +75,11 @@ test('lesson 0 is the program intro, with theory and slides only', () => {
 	assert.deepEqual([intro.num, intro.slug, first.num], [0, 'program-intro', 1]);
 	assert.deepEqual(lessonPages(intro).map(([page]) => page), ['lesson', 'slides']);
 });
+
+test('after-session homework tasks get their own group after the in-class one', () => {
+	const tasks = parseWeekTasks('## Việc cần làm\n### 8. A (Homework, sau buổi)\n');
+	assert.deepEqual(tasks, [{ title: 'A', kind: 'after' }]);
+	assert.deepEqual(weekGroups('design-process-with-ai', tasks)[1], {
+		kind: 'after', title: 'Practice sau buổi (Homework)', when: 'Sau Chủ nhật', tasks: ['A'],
+	});
+});

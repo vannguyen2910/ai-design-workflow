@@ -18,7 +18,7 @@ Mọi chữ tiếng Việt trong repo này (lesson, slide outline, practice, và
 
 Deck, slide outline và lesson của cùng một buổi phải khớp nhau. Sửa một bên thì sửa hai bên còn lại trong cùng lượt.
 
-Deck practice và file practice `.md` của cùng một buổi cũng phải khớp nhau, nhất là phần nào làm ở nhà và phần nào làm trên lớp. Mỗi mục trong "Việc cần làm" ghi "(Homework)" hoặc "(In class)" đúng như deck. Đổi cách chia trên deck thì đổi nhãn trong file practice trong cùng lượt.
+Deck practice và file practice `.md` của cùng một buổi cũng phải khớp nhau, nhất là phần nào làm ở nhà và phần nào làm trên lớp. Mỗi mục trong "Việc cần làm" ghi "(Homework)", "(In class)" hoặc "(Homework, sau buổi)" đúng như deck. Đổi cách chia trên deck thì đổi nhãn trong file practice trong cùng lượt.
 
 ## Git
 

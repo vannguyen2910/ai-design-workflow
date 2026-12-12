@@ -1,7 +1,7 @@
 ---
 title: "Set Up Your AI Workspace"
-summary: "Nền file, folder và rules, skill và connector, One shared brain, GitHub và publish hub thành live site, data safety, agent và đội AI."
-subtitle: "The files, folders and rules AI works from, skills and connectors, the hub every later lesson builds on, how to publish it with GitHub, and your first agent"
+summary: "Nền folder, file và rules, skill và connector, One shared brain, GitHub và publish hub thành live site, data safety, agent và đội AI."
+subtitle: "The folders, files and rules AI works from, skills and connectors, the hub every later lesson builds on, how to publish it with GitHub, and your first agent"
 type: lesson
 program: ai-design-workflow
 tags: [ai, design-process, terminology, context, markdown, rules, skills, agents, github, data-safety, hub, schema, foundational]
@@ -13,7 +13,7 @@ slides: "https://claude.ai/artifact/Dmc6zgaZrHQYunwHCeCVXa"
 previous-session: ""
 next-session: "Discover the Problem"
 ---
-Buổi này đi theo thứ tự phụ thuộc, mỗi phần dùng thứ đã học ở phần trước: khái niệm làm việc với AI, file, folder và rules, skill và connector, hub, GitHub và publish, dữ liệu nào được đưa cho AI, rồi agent.
+Buổi này đi theo thứ tự phụ thuộc, mỗi phần dùng thứ đã học ở phần trước: khái niệm làm việc với AI, folder, file và rules, skill và connector, hub, GitHub và publish, dữ liệu nào được đưa cho AI, rồi agent.
 
 Bài học trong hai buổi. Buổi 1 đi mục 1 đến 7. Buổi 2, vào Chủ nhật, đầu buổi chữa nhanh bài về nhà (project folder và trang live); nửa đầu là mục 8 về agent; nửa sau cả lớp dựng một đội AI trên board Figma, mỗi bạn dựng skill và agent cho một vai rồi push lên repo của mình ([bài practice](design-process-with-ai-practice.md)).
 
@@ -22,11 +22,11 @@ Bài học trong hai buổi. Buổi 1 đi mục 1 đến 7. Buổi 2, vào Chủ
 ## Nội dung buổi học
 
 1. Working with AI: bốn khái niệm
-2. Files, folders and rules: markdown, HTML, project folder, rules
+2. Folders, files and rules: project folder, GitHub, markdown, HTML, rules
 3. Skills and connectors: skill, cách tạo, connector (MCP)
 4. One shared brain: ba lớp, ba quy tắc và schema file
 5. One hub or many: nhiều hub nối nhau bằng ID chung
-6. GitHub and publishing: từ vựng, repo, publish hub thành live site
+6. GitHub and publishing: thêm từ vựng, repo, publish hub thành live site
 7. Data safety: ba nhóm tài liệu
 8. Agents and an AI team: agent, skill và tool, khi nào nên automate, đội AI
 
@@ -78,11 +78,57 @@ Một cuộc hội thoại AI mới không biết gì về project, nên đính 
 
 ---
 
-## 2. Files, folders and rules
+## 2. Folders, files and rules
 
 Mục này là nền cho mọi thứ sau: skill, agent và hub đều là file nằm trong một folder và làm việc theo rules.
 
-### 2.1 Markdown and HTML
+**Context window** là bộ nhớ làm việc của AI trong một session. Tin nhắn, file và ảnh bạn gửi vào, câu trả lời, phần AI suy nghĩ, kết quả từ tool, rules và skill đều chiếm chỗ trong đó, và được đo bằng **token** (những mẩu chữ nhỏ, có thể là một từ hoặc một phần của từ). Chỗ này có giới hạn, nên thêm nhiều context chưa chắc đã tốt hơn.
+
+**Vì sao chỉ chat thôi thì chưa đủ:**
+
+- **Đầy dần:** session càng dài thì chi tiết cũ càng mờ đi hoặc bị tóm tắt lại.
+- **Bắt đầu lại từ đầu:** chat mới không có đoạn chat cũ, nên bạn lại phải dán brief, rules và ghi chú.
+- **Nằm một chỗ:** đồng đội và công cụ AI khác thường không thấy được đoạn chat đó, cũng không biết ai đã đổi gì.
+
+Vì vậy, hãy giữ những thứ quan trọng trong file. Mỗi bước chỉ đưa cho AI phần cần dùng và nói rõ nó nên dựa vào nguồn nào. Các file đó cần một chỗ ở: project folder.
+
+### 2.1 The project folder
+
+Project folder (root folder) là một thư mục bình thường trên máy bạn, gom mọi thứ AI cần: tài liệu research, brief, file hướng dẫn, và chỗ để AI ghi kết quả. Folder này đặt ranh giới cho project và là phạm vi làm việc bạn giao cho công cụ AI. Khi mở công cụ AI trong đó, AI tìm và đọc được những file mà việc đang làm cần, thay vì chỉ thấy đoạn bạn dán vào chat. Kiến thức nằm trong file, ngoài context window (externalised memory), nên session khác và công cụ khác đọc cùng một nguồn. Thường có bốn nhóm: tài liệu nền, file đang làm, thư mục `learnings/` ghi điều đã học, và `README.md`. AI không tự nhớ phiên trước; thứ cần giữ chắc thì ghi vào file.
+
+- Project nằm trong một folder local, không đặt trong Google Drive, iCloud, OneDrive hay Dropbox, vì thư mục đồng bộ có thể làm hỏng file khi AI ghi.
+- Bạn tự sắp xếp folder, miễn là mỗi nhóm có chỗ riêng và rules ghi rõ chỗ đó.
+- Hub mặc định là private.
+
+Mở một folder lạ, bạn chỉ thấy tên file. `README.md`, một file chữ dạng markdown (mục 2.3), là cổng vào:
+
+| File | Ai đọc | Chứa gì | Vì sao cần |
+|---|---|---|---|
+| `README.md` | Người, và AI khi bắt đầu | Folder này là gì, nên đọc file nào trước, bắt đầu từ đâu | Người mới và AI mở folder lần đầu cần một cổng vào, không thì phải mở từng file để đoán |
+
+Một README tốt ngắn: nó trả lời "đây là gì, bắt đầu từ đâu" và dẫn sang các file khác, không chép lại nội dung của chúng. Các nguồn không thống nhất README phải có những mục nào, nên chương trình dùng README làm Index của hub, theo nghĩa ở 5.2.
+
+Thử ngay: mở `README.md` của workspace template và trả lời: folder này là gì, nên đọc file nào trước, file nào dặn AI?
+
+### 2.2 GitHub: folder trên mạng, kèm lịch sử
+
+GitHub là website lưu folder project của bạn trên mạng, kèm lịch sử mọi thay đổi. Lý do dùng: nhiều người và nhiều công cụ AI cùng làm trên một bản, và có chỗ để review, góp ý, phân quyền. Hình dung GitHub như Google Drive dành cho cả folder project, nhưng chưa đúng hoàn toàn: lịch sử chỉ có khi bạn chủ động lưu một phiên bản. Git là công cụ ghi lịch sử chạy trên máy, GitHub là website dùng nó.
+
+**Vì sao không dùng luôn Google Drive?** Mỗi commit (một lần lưu phiên bản) lưu cả folder kèm lời nhắn, nên AI sửa hỏng thì bạn quay về được; Drive cũng có version history, nhưng theo từng file. Bạn thử thay đổi trên một bản nháp riêng và xem xong mới đưa vào bản chính. Nhiều công cụ AI cùng làm trên một repo, và GitHub Pages biến repo thành trang web (bản miễn phí chỉ chạy với repo Public). Folder project cũng không nên đặt trong thư mục đồng bộ, vì file có thể hỏng khi AI ghi. Drive vẫn dùng tốt để đọc và chia sẻ tài liệu. Chọn GitHub là lựa chọn của khoá, chưa có nghiên cứu so sánh trong công việc design.
+
+**Repository là gì.** Repository (repo) là đơn vị cơ bản nhất trên GitHub: folder project cùng lịch sử sửa của từng file, kèm chỗ trao đổi và theo dõi công việc. Repo Public thì ai cũng xem được; repo Private chỉ bạn và người được cấp quyền, trong tổ chức có thể thêm một số thành viên. Mở một repo lạ, đọc `README.md` trước rồi lướt tên folder và file (nguồn: GitHub Docs, "About repositories").
+
+Ba từ cần nhớ trước:
+
+| Từ | Nghĩa |
+|---|---|
+| **Repo** | Folder của cả project |
+| **Main** | Bản cả team đang dùng |
+| **Branch** | Bản nháp chạy song song, bản chính vẫn nguyên |
+
+### 2.3 Markdown and HTML
+
+Folder đã có chỗ ở. Nhiều file bên trong không phải Word hay PDF như bạn quen dùng, mà là markdown và HTML.
 
 **Markdown (`.md`)** là văn bản thuần, người và AI cùng đọc được. Lý do dùng với AI: nhẹ hơn PDF hoặc Word nên tốn ít token, mở và sửa được bằng mọi công cụ, Git theo dõi được từng thay đổi. Hầu hết những gì bạn viết cho AI là markdown: rules file, `SKILL.md`, ghi chú research, cả output AI trả về. Bạn không cần nhớ cú pháp; AI viết được markdown, bạn chỉ cần đọc và chỉnh.
 
@@ -96,7 +142,7 @@ Khi mở một file `.md`, bạn gặp sáu thứ. Bạn chỉ cần nhìn ra fi
 - **Code block:** khối giữa hai dòng ba dấu huyền, dùng cho ví dụ hoặc lệnh.
 
 
-**HTML (`.html`)** là file mở bằng trình duyệt. Markdown cho AI đọc, HTML cho người xem: không cần cài đặt, một file là chia sẻ được, và gần sản phẩm thật hơn ảnh tĩnh. Dùng cho prototype tương tác, slide deck, dashboard, báo cáo nghiên cứu. AI viết giúp, bạn chỉ cần xem và chỉnh.
+**HTML (`.html`)** là file mở bằng trình duyệt. Markdown cho AI đọc, HTML cho người xem: không cần cài đặt, một file là chia sẻ được, và gần sản phẩm thật hơn ảnh tĩnh. Dùng cho prototype tương tác, slide deck, dashboard, báo cáo nghiên cứu. AI viết giúp, bạn chỉ cần xem và chỉnh. Nếu trang dùng ảnh hay font nằm ngoài file, nhờ AI gói hết vào một file rồi mở thử trên máy khác. Prototype HTML trông như thật nhưng thường chưa có dữ liệu thật hay backend.
 
 ![Trang web whiteboard heuristic evaluation: ảnh màn hình một app giao đồ ăn xếp theo journey, kèm sticky note theo mức độ nghiêm trọng](../assets/html-example-heuristic-whiteboard.webp)
 
@@ -114,25 +160,7 @@ Khi mở một file `.md`, bạn gặp sáu thứ. Bạn chỉ cần nhìn ra fi
 
 Markdown là nguồn sự thật, dễ đọc và dễ sửa; HTML là bản xuất ra và dựng lại được bất cứ lúc nào. Ví dụ trong Delivery App: bạn viết brief và danh sách năm màn hình bằng markdown, đưa cho AI, nhận lại một file HTML bấm qua được từng màn; muốn đổi thứ tự màn, bạn sửa dòng trong `.md` rồi dựng lại. File HTML do AI viết vẫn có thể sai hoặc bịa, nên bạn đối chiếu với file `.md` trước khi gửi cho người khác. Cùng mô hình này cho phép xem một hub như một trang web (mục 6.4).
 
-### 2.2 The project folder
-
-Project folder (root folder) là một thư mục bình thường trên máy bạn, gom mọi thứ AI cần: tài liệu research, brief, file hướng dẫn, và chỗ để AI ghi kết quả. Khi mở AI coding tool trong folder này, AI đọc được cả folder thay vì một đoạn bạn dán vào chat. Thường có bốn nhóm: tài liệu nền, file đang làm, thư mục `learnings/` ghi điều đã học, và `README.md`. AI không tự nhớ phiên trước; thứ cần giữ chắc thì ghi vào file.
-
-- Project nằm trong một folder local, không đặt trong Google Drive, iCloud, OneDrive hay Dropbox, vì thư mục đồng bộ có thể làm hỏng file khi AI ghi.
-- Bạn tự sắp xếp folder, miễn là mỗi nhóm có chỗ riêng và rules ghi rõ chỗ đó.
-- Hub mặc định là private.
-
-Mở một folder lạ, bạn chỉ thấy tên file. `README.md` là cổng vào:
-
-| File | Ai đọc | Chứa gì | Vì sao cần |
-|---|---|---|---|
-| `README.md` | Người, và AI khi bắt đầu | Folder này là gì, nên đọc file nào trước, bắt đầu từ đâu | Người mới và AI mở folder lần đầu cần một cổng vào, không thì phải mở từng file để đoán |
-
-Một README tốt ngắn: nó trả lời "đây là gì, bắt đầu từ đâu" và dẫn sang các file khác, không chép lại nội dung của chúng. Các nguồn không thống nhất README phải có những mục nào, nên chương trình dùng README làm Index của hub, theo nghĩa ở 5.2.
-
-Thử ngay: mở `README.md` của workspace template và trả lời: folder này là gì, nên đọc file nào trước, file nào dặn AI?
-
-### 2.3 Rules
+### 2.4 Rules
 
 **Rules** là một file ngắn ghi luật chung của project, AI đọc ở đầu mỗi session. Tên file tuỳ công cụ (`AGENTS.md`, `CLAUDE.md`, Cursor rules); chương trình dùng `AGENTS.md`. Trong file có: thứ tự đọc file, folder không được đọc, ghi vào đâu, và quy tắc cứng.
 
@@ -174,7 +202,7 @@ Một skill là một folder. File bắt buộc là `SKILL.md`, mở đầu bằ
 
 ### 3.3 Creating, calling and finding skills
 
-**Skill là gì, vì sao, khi nào.** Skill là cách bạn làm một loại việc, viết lại thành chỉ dẫn để AI mở ra khi cần: khi nào dùng, các bước, đầu ra thế nào là đạt. AI không tự nhớ lần trước bạn làm thế nào, nên có skill thì không phải giải thích lại, kết quả đều hơn và cả team dùng chung được. Tạo skill khi bạn đã làm việc đó một hai lần và biết sẽ còn làm lại.
+**Skill là gì, vì sao, khi nào.** Skill là cách bạn làm một loại việc, viết lại thành chỉ dẫn để AI mở ra khi cần: khi nào dùng, các bước, đầu ra thế nào là đạt. AI không tự nhớ lần trước bạn làm thế nào, nên có skill thì không phải giải thích lại, kết quả đều hơn và cả team dùng chung được. Tạo skill khi bạn đã làm việc đó một hai lần và biết sẽ còn làm lại. Ví dụ trong Delivery App: skill tổng hợp phỏng vấn dùng khi có transcript mới, gồm các bước lấy quote, group theo vấn đề, ghi số người gặp, và chỉ đạt khi insight nào cũng có quote làm bằng chứng. Làm product thì ví dụ tương tự là skill viết user story theo mẫu của team, kèm acceptance criteria.
 
 **Hai cách tạo.** (1) Từ một ý tưởng: mô tả việc, nhờ AI tạo skill, dùng trên một việc thật, kiểm tra kết quả rồi sửa. (2) Từ việc đang làm: cứ làm quy trình hằng ngày cùng AI; khi thấy nó lặp lại một hai lần thì nhờ AI package thành skill, rồi thử trên việc mới. Ví dụ: brainstorm xong activity cho một bài học thì package cách làm đó để bài sau dùng lại. Khi được nhờ package, AI sẽ rà lại các skill đang có trước: có skill gần giống thì thêm một dòng vào skill đó, chưa có thì gợi ý tạo skill mới. Vị trí đặt skill khác nhau theo công cụ. Nhiều công cụ AI có sẵn hoặc cho cài thêm một skill giúp viết skill.
 
@@ -189,13 +217,15 @@ Một skill là một folder. File bắt buộc là `SKILL.md`, mở đầu bằ
 - Skill sai thì sai ở mọi lần chạy, và cũ đi khi quy trình hoặc principles đổi, nên cần rà định kỳ.
 - Skill từ nguồn lạ có thể chứa chỉ dẫn gây hại hoặc gửi dữ liệu ra ngoài. Đọc `SKILL.md` và file đi kèm trước khi dùng.
 
-Nếu công ty không cho tải skill bên ngoài, đó là chính sách an toàn dữ liệu: hỏi IT có kho skill nội bộ đã duyệt không, nếu không thì tự viết từ quy trình của mình. Skill không bảo đảm kết quả; bạn vẫn kiểm tra output. Skill, `AGENTS.md` hay ghi chú research đều là file trong folder, nên cần một nơi lưu lịch sử: GitHub, ở mục 6.
+Nếu công ty không cho tải skill bên ngoài, đó là chính sách an toàn dữ liệu: hỏi IT có kho skill nội bộ đã duyệt không, nếu không thì tự viết từ quy trình của mình. Skill không bảo đảm kết quả; bạn vẫn kiểm tra output. Skill, `AGENTS.md` hay ghi chú research đều là file trong folder, nên cần một nơi lưu lịch sử: GitHub (mục 2.2 và mục 6).
 
 ### 3.5 Connectors (MCP)
 
 **Connector** là một kết nối giữa AI và công cụ hay nguồn dữ liệu bên ngoài, như Figma, Drive, Notion, Slack. **MCP** (Model Context Protocol) là chuẩn mở đứng sau, giống một ổ cắm chung: mỗi công cụ làm một lần theo chuẩn này, AI nào hỗ trợ chuẩn cũng nối vào được. Không có connector, AI chỉ thấy những gì bạn dán vào chat.
 
-Hai loại việc: đọc (file Figma, tài liệu Drive hay Notion, ticket Jira hoặc Linear, analytics) và ghi (đăng lên Slack, tạo ticket). Việc ghi tác động ra bên ngoài nên để AI hỏi lại bạn trước khi ghi. Connector nào có sẵn tuỳ công cụ và gói đang dùng. Chỉ nối phần cần thiết và không nối dữ liệu nhạy cảm (mục 7). Bạn vẫn kiểm tra kết quả với nguồn.
+Hai loại việc: đọc (file Figma, tài liệu Drive hay Notion, ticket Jira hoặc Linear, analytics) và ghi (đăng lên Slack, tạo ticket). Việc ghi tác động ra bên ngoài nên để AI hỏi lại bạn trước khi ghi. Connector nào có sẵn tuỳ công cụ và gói đang dùng. Chỉ nối phần cần thiết và không nối dữ liệu nhạy cảm (mục 7). Bạn vẫn kiểm tra kết quả với nguồn. Nội dung từ nguồn lạ mà AI đọc vào cũng có thể chứa chỉ dẫn cài sẵn để lái AI làm việc khác.
+
+**Câu hỏi thảo luận.** Có ý kiến cho rằng MCP đang mất dần giá trị, vì AI làm được ngày càng nhiều ngay trên markdown, HTML và repo. Đây là góc nhìn để thảo luận: chúng ta chưa thấy Anthropic nói muốn bỏ công cụ bên ngoài, và tháng 12/2025 họ đã trao MCP cho Agentic AI Foundation thuộc Linux Foundation để làm chuẩn mở chung. Trong công việc của bạn, việc nào vẫn cần connector, việc nào đã chuyển sang file trong repo?
 
 ### 3.6 Plugin
 
@@ -206,6 +236,8 @@ Cách set up: gom đồ nghề vào một folder, rồi nhờ AI đóng gói fol
 Ví dụ: một kho skills để công khai trên GitHub. Hãy hình dung nó như một tủ đồ nghề, mỗi ngăn là một gói cho một nhóm việc. Một gói không chỉ có skill, mà còn có thể chứa agent, connector và hook. Bạn set up một lần: kết nối công cụ AI với kho này rồi chọn gói bạn cần. Nếu cài ở scope user thì mọi repo trên máy đều dùng được. Khi đọc tài liệu, bạn sẽ gặp ba từ: repo là kho chứa một dự án (kho skills này cũng là một repo), plugin là từng gói (trong folder `plugins`), còn marketplace là danh sách các gói (trong folder `.claude-plugin`).
 
 Trong khoá này bạn chưa cần tạo plugin. Khi phải copy cùng một bộ skill sang repo thứ hai, thứ ba, hoặc muốn cả team dùng chung, hãy nghĩ tới plugin. Plugin từ nguồn lạ cũng rủi ro như skill lạ: đọc bên trong trước khi cài.
+
+**Khám phá plugin của người khác.** Nhiều repo công khai chia sẻ plugin và skill, ví dụ [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design), một skill vẽ diagram (MIT license). Trước khi cài, đọc bên trong, xem license và quy định của công ty. Trong một tổ chức, có thể để một team build và bảo trì plugin trong một repo nội bộ cho cả công ty cài, có người chịu trách nhiệm, có review và ghi version.
 
 ### 3.7 Ba file AI đọc trước
 
@@ -225,6 +257,8 @@ Mục này nói One shared brain là gì và theo quy tắc nào. Trong bài, �
 **Vấn đề.** Thiếu context thì solution chỉ là đoán. AI chỉ biết những gì bạn đưa cho nó, nên câu trả lời nghe hợp lý nhưng dễ trật.
 
 **One shared brain là gì.** Một folder chung chứa context của product và outcome của cả quá trình làm việc, gồm luật làm việc chung và kiến thức tích luỹ dần. Người và AI cùng đọc, cùng ghi. Nhờ vậy AI có đủ context hơn để đề xuất solution, việc sau dùng tiếp được kết quả của việc trước và cả team dựa vào cùng một nguồn.
+
+**Ví dụ thật.** Hub của project mẫu Travel Buddy được dựng thành trang web: trang Overview đếm opportunity, hypothesis, decision, evidence và cho biết gate nào còn mở; trang Insights hiện từng mục dưới dạng card liên kết nhau, kể cả chỗ chưa có bằng chứng từ người dùng thật.
 
 **Khi nào dùng và cập nhật.** Bắt đầu từ ngày đầu làm quen với product. Đầu session, AI đọc luật và mục lục, cần gì mới mở thêm. Làm xong thì ghi lại outcome và điều học được, kèm nguồn và mức đã kiểm chứng. Điều đã cũ thì xoá hoặc sửa trước khi viết thêm, và người kiểm tra lại trước khi lưu. Không đưa mật khẩu và dữ liệu cá nhân vào folder. Luật trong file chỉ là lời dặn, AI vẫn có thể làm sai. Các gợi ý này theo kinh nghiệm của một tác giả và tài liệu công cụ, chưa phải nghiên cứu trong công việc design.
 
@@ -251,7 +285,7 @@ Ba quy tắc này nằm trong schema và giữ cho hub đáng tin.
 
 ### 4.4 The schema file
 
-Schema chính là rules file ở mục 2.3 (trong chương trình là `AGENTS.md`) với ba quy tắc trên làm phần cứng.
+Schema chính là rules file ở mục 2.4 (trong chương trình là `AGENTS.md`) với ba quy tắc trên làm phần cứng.
 
 ---
 
@@ -287,20 +321,16 @@ Các hub cũng cần vài field chung, ví dụ owner, status, version.
 
 ## 6. GitHub and publishing
 
-Mọi thứ bạn dựng cho AI như `AGENTS.md`, skill hay ghi chú research đều là file trong một folder, hub cũng vậy. Folder đó cần một nơi để tồn tại, lưu lịch sử và chia sẻ: GitHub. Mục tiêu là hiểu đủ để đọc và trao đổi với engineer, không phải để tự thao tác.
+Mọi thứ bạn dựng cho AI như `AGENTS.md`, skill hay ghi chú research đều là file trong một folder, hub cũng vậy. Folder đó nằm trên GitHub để lưu lịch sử và chia sẻ (mục 2.2). Mục tiêu là hiểu đủ để đọc và trao đổi với engineer, không phải để tự thao tác.
 
-### 6.1 What GitHub is, and six words
+### 6.1 Four more words
 
-GitHub là website lưu folder project của bạn trên mạng, kèm lịch sử mọi thay đổi. Lý do dùng: nhiều người và nhiều công cụ AI cùng làm trên một bản, và có chỗ để review, góp ý, phân quyền. Hình dung GitHub như Google Drive dành cho cả folder project, nhưng chưa đúng hoàn toàn: lịch sử chỉ có khi bạn chủ động chốt một phiên bản. Git là công cụ ghi lịch sử chạy trên máy, GitHub là website dùng nó.
-
-**Vì sao không dùng luôn Google Drive?** Mỗi commit chốt cả folder kèm lời nhắn, nên AI sửa hỏng thì bạn quay về được; Drive cũng có version history, nhưng theo từng file. Bạn thử thay đổi trên một bản nháp riêng và xem xong mới đưa vào bản chính. Nhiều công cụ AI cùng làm trên một repo, và GitHub Pages biến repo thành trang web (bản miễn phí chỉ chạy với repo Public). Folder project cũng không nên đặt trong thư mục đồng bộ, vì file có thể hỏng khi AI ghi. Drive vẫn dùng tốt để đọc và chia sẻ tài liệu. Chọn GitHub là lựa chọn của khoá, chưa có nghiên cứu so sánh trong công việc design.
+Ba từ Repo, Main và Branch đã có ở mục 2.2. Bốn từ còn lại:
 
 | Từ | Nghĩa |
 |---|---|
-| **Repo** | Folder của cả project |
-| **Commit** | Một lần chốt phiên bản, kèm lời nhắn |
+| **Commit** | Một lần lưu phiên bản, kèm lời nhắn |
 | **Push** | Gửi các commit từ máy lên GitHub. Trước khi push, mọi thứ chỉ nằm trên máy bạn |
-| **Branch** | Bản nháp chạy song song, bản chính vẫn nguyên |
 | **Pull request** | Đề nghị ghép bản nháp vào bản chính; chỗ bạn review output của AI |
 | **Run localhost** | Chạy và xem phiên bản trên máy ở địa chỉ dạng `localhost:3000`, chỉ bạn thấy được |
 
@@ -308,7 +338,7 @@ GitHub là website lưu folder project của bạn trên mạng, kèm lịch s�
 
 Bạn chỉ đạo AI coding tool; AI sửa file trong folder project trên máy bạn. Bạn xem thử bằng run localhost; chưa ổn thì bảo AI sửa tiếp. Chỉ khi ổn bạn mới push lên repo. AI không tự push, nên bạn là điểm dừng kiểm tra duy nhất giữa AI và những người khác. Teammate pull về để dùng, hoặc gửi pull request để review.
 
-Khi AI mở một repo, nó đọc ba file đầu tiên: `README.md`, `AGENTS.md` và `SKILL.md`, đều là markdown mà bạn nhờ AI viết rồi đọc lại. Điều bạn cần biết: repo là folder của project, commit là một lần chốt, pull request là chỗ review output của AI, và đọc được `README.md` và `AGENTS.md`. Chưa cần gõ lệnh terminal hay giải xung đột branch.
+Khi AI mở một repo, nó đọc ba file đầu tiên: `README.md`, `AGENTS.md` và `SKILL.md`, đều là markdown mà bạn nhờ AI viết rồi đọc lại. Điều bạn cần biết: repo là folder của project, commit là một lần lưu phiên bản, pull request là chỗ review output của AI, và đọc được `README.md` và `AGENTS.md`. Chưa cần gõ lệnh terminal hay giải xung đột branch.
 
 ### 6.3 Why folder and GitHub, not Notion
 
@@ -316,7 +346,7 @@ Notion vẫn dùng tốt để đọc tài liệu, và nếu tài liệu đã n�
 
 ### 6.4 Publishing the hub as a live site
 
-Push đưa file lên GitHub, còn publish là cho người khác mở bằng link. Trình duyệt hiện file `.md` như chữ thường, nên cần một bước chuyển markdown sang HTML (mục 2.1). Bạn nhờ AI dựng `index.html`.
+Push đưa file lên GitHub, còn publish là cho người khác mở bằng link. Trình duyệt hiện file `.md` như chữ thường, nên cần một bước chuyển markdown sang HTML (mục 2.3). Bạn nhờ AI dựng `index.html`.
 
 Chọn nhánh bằng một câu hỏi: **toàn bộ project có được phép công khai không?** Không chắc thì chọn nhánh không công khai.
 
@@ -383,11 +413,13 @@ Với một số công cụ, bấm like hoặc dislike có thể gửi cả cu�
 
 Agent dùng ba thứ đã học ở các mục trước: file và folder, rules, và skill cùng connector. Ở nửa sau buổi 2, cả lớp brainstorm agent cho từng milestone và skill cho mỗi agent, rồi mỗi bạn dựng một agent cùng các skill của nó và push lên repo của mình ([bài practice](design-process-with-ai-practice.md)).
 
+**Project folder như một công ty nhỏ.** Cả công ty là project folder, và mỗi nhân viên là một agent giữ một vai, chỉ làm khi bạn gọi. Skill set của nhân viên là các skill, job description là file markdown ghi các bước, handbook và sơ đồ tổ chức là `AGENTS.md`, còn kho tài liệu chung là folder `context/` và `learnings/`.
+
 **Workflow làm product với agent (What, Why, When).** What: mỗi quy trình giao cho một agent; mỗi agent có instruction, input và output riêng, ghi vào một design memory dùng chung (file markdown), và bạn duyệt trước mỗi lần chuyển phase. Why: AI soạn nháp nhanh phần lặp lại, mỗi bước để lại file và nguồn để truy vết, và quyết định vẫn ở bạn. When: workflow truyền thống đã ổn và đầu ra kiểm tra được nhanh; chưa dùng khi vấn đề còn mơ hồ hoặc cần người thật. Bắt đầu đơn giản, tăng độ phức tạp khi cần, và chọn mức tự chủ theo chi phí khi sai và khả năng hoàn tác.
 
 **Agent.** Theo cách phân loại của Anthropic, workflow là hệ thống mà mô hình và tool được điều phối theo đường đi định sẵn trong code, còn agent là hệ thống trong đó mô hình tự quyết định quy trình và việc dùng tool khi chạy, đến khi xong hoặc cần hỏi người. Một lượt hỏi đáp trong AI chat tool không phải agent. Câu trả lời của agent chỉ là bản tóm tắt, kết quả thật nằm ở các file nó đã sửa, nên việc kiểm tra là kiểm tra file.
 
-**Agent, skill và tool.** Agent là nhân viên: nhận việc và tự quyết các bước (ai làm). Skill là kỹ năng được dạy: cách làm một loại việc (làm thế nào). Tool là công cụ được giao: đọc file, tìm web, kết nối Figma qua MCP (có gì trong tay). Làm sai cách thì sửa skill, không với tới dữ liệu thì sửa tool hoặc kết nối, giao sai việc thì sửa agent.
+**Agent, process, skill và tool.** Agent là nhân viên: nhận việc và làm đến khi đạt mục tiêu (ai làm). Process là quy trình viết trong file agent: bước nào trước, bước nào sau, và dừng ở đâu chờ bạn duyệt. Skill là kỹ năng được dạy: cách làm một loại việc (làm thế nào). Tool là công cụ được giao: đọc file, tìm web, kết nối Figma qua MCP (có gì trong tay). Agent nhảy bước thì sửa process, làm sai cách thì sửa skill, không với tới dữ liệu thì sửa tool hoặc kết nối, giao sai việc thì sửa agent.
 
 **Skill hay agent?** Skill là cách làm một loại việc, AI làm theo ngay trong cuộc chat đang mở. Agent giống một nhân viên nhận cả một việc, làm trong phiên riêng rồi gửi kết quả về, và vẫn dùng được skill. Agent đáng tạo khi việc lặp lại, phải đọc nhiều hoặc cần giới hạn quyền. Một hai buổi user interview thì skill là đủ; vài chục buổi thì tạo agent. Agent chạy thêm một phiên nên tốn thêm hạn mức, nên bạn thử bằng skill trước.
 
@@ -425,6 +457,12 @@ Bài về nhà, làm trước buổi Chủ nhật:
 - **Dựng project folder (Homework):** tạo folder trên máy, thêm context về sản phẩm, để AI soạn nháp README và AGENTS.md.
 - **Push lên Git và bật trang live (Homework):** tạo repository cho project folder, push folder lên, bật GitHub Pages rồi share link (mục 6.4). Chỉ làm khi folder toàn dữ liệu giả; nếu bạn làm project thật và không muốn công khai thì báo mentor.
 
+Bài làm sau buổi 2:
+
+- **Lọc lại hub (Homework):** chỉ giữ những gì giúp người xem hiểu product.
+- **Viết rules về data safety (Homework):** ghi rõ cái gì không được đưa cho AI, vào repo hay lên hub, rồi thử bằng dữ liệu giả (mục 7).
+- **Tìm skill nên đóng gói (Homework):** hỏi AI về các skill rút ra được từ việc bạn đã làm, chọn một (mục 3).
+
 ---
 
 ## Phụ lục. What AI is good at, and where it falls short
@@ -453,7 +491,7 @@ Nhận định "AI mạnh hay yếu" chỉ đúng với một loại task và m�
 - **Dữ liệu đưa vào có thể bị lưu lại.** Áp dụng data rules ở mỗi lần dùng.
 - **Giới hạn của evidence.** Số liệu về năng lực AI ở Phụ lục đến từ nghiên cứu trên những mô hình tại thời điểm đó và đổi nhanh.
 - **Mô hình hub.** Ba lớp ở mục 4 dựa trên mô tả của Karpathy và các hướng dẫn thực hành; quy tắc về ID và quote là quy ước của chương trình, chưa có nghiên cứu đo hiệu quả. Mô hình nhiều hub ở mục 5 chưa có case công khai; ý về ID mượn từ requirements traceability, không phải chuẩn cho design.
-- **Đọc và publish file markdown.** Nội dung về README (2.2) và bốn cách đưa markdown lên web (7.4) lấy từ tìm kiếm web, chưa đọc toàn văn từng nguồn.
+- **Đọc và publish file markdown.** Nội dung về README (2.1) và bốn cách đưa markdown lên web (6.4) lấy từ tìm kiếm web, chưa đọc toàn văn từng nguồn.
 - **Giới hạn của chương trình.** Chương trình không dạy thiết kế sản phẩm AI.
 - **Skill, connector và GitHub.** Mục 3 và mục 6 dựa trên tài liệu của Anthropic (Agent Skills, MCP) và của GitHub; cách gọi và vị trí đặt skill khác nhau theo công cụ. Chưa có nghiên cứu đo hiệu quả của rules file, skill hay hub trong công việc design.
 - **Giới hạn của evidence về agent.** Evidence về AI như bộ khuếch đại đến từ phát triển phần mềm, áp vào design là suy luận.
