@@ -16,6 +16,8 @@
 	--status-inclass: var(--indigo);
 	--status-homework: var(--pink);
 	--status-neutral: var(--ink-55);
+	--deadline-bg: var(--chartreuse);
+	--deadline-text: var(--on-chartreuse);
 	--primary-bg: var(--ink);
 	--primary-text: var(--paper);
 	--logo-bg: var(--indigo);

@@ -18,7 +18,7 @@ lesson_file: "explore-ideas-lesson.md"
 - Moodboard và visual direction
 - 5 đến 7 key screens
 
-Bài tập về nhà 1 làm trước buổi Chủ nhật. Chủ nhật có phần review nhanh bài 1, rồi bạn làm bài 2 ở nhà.
+Bài tập về nhà 1 làm trước buổi Chủ nhật (hạn 20:00 thứ 7). Chủ nhật có phần review nhanh bài 1, rồi bạn làm bài 2 ở nhà.
 
 | Phần | Làm ở đâu |
 |---|---|

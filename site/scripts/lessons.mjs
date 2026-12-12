@@ -71,12 +71,15 @@ export function parseWeekTasks(text) {
 	});
 }
 
+// When homework is due, every week: shown on the week card, the Practice tab and the sidebar
+export const HOMEWORK_DUE = '20:00 Thứ 7 hằng tuần';
+
 // The groups of the week card. Session 1 is theory and session 2 is practice; in Lesson 1 session 2 also covers agent theory.
 export function weekGroups(slug, tasks) {
 	const of = (kind) => tasks.filter((t) => t.kind === kind).map((t) => t.title);
 	return [
 		{ kind: 'theory', title: 'Buổi 1', when: '', tasks: ['Học lý thuyết'] },
-		{ kind: 'homework', title: 'Homework', when: 'Trước Buổi 2', tasks: of('homework') },
+		{ kind: 'homework', title: 'Homework', when: `Deadline: ${HOMEWORK_DUE}`, tasks: of('homework') },
 		{ kind: 'inclass', title: 'Buổi 2', when: '', tasks: [...(slug === 'design-process-with-ai' ? ['Học lý thuyết'] : []), ...of('inclass')] },
 		{ kind: 'other', title: 'Practice', when: '', tasks: of(null) },
 	].filter((g) => g.tasks.length);

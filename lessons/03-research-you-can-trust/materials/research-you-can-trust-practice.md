@@ -14,7 +14,7 @@ draft: true
 - Persona, journey map, opportunity và design challenge
 - Insight Hub để cả team tìm được
 
-Bạn làm trước ở nhà, gửi bản nháp trước buổi practice, rồi làm tiếp và sửa trên lớp.
+Bạn làm trước ở nhà, gửi bản nháp trước buổi practice (hạn 20:00 thứ 7), rồi làm tiếp và sửa trên lớp.
 
 | Phần | Làm ở đâu |
 |---|---|
