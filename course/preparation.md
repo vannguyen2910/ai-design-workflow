@@ -21,16 +21,18 @@ Bạn hãy dành khoảng 30 phút để đọc và làm theo checklist để đ
 <div class="prep-card">
 <p class="prep-card__kicker">🗓️ Lịch học</p>
 <p class="prep-card__title">2 buổi/tuần</p>
-<p class="prep-card__text">Thứ 5: 19h30 - 21h (theory)<br>Chủ nhật: 14h - 15h30 (practice)<br>Online qua Zoom</p>
+<p class="prep-card__text">Thứ 5: 19h30 - 21h (lesson lẻ)<br>Chủ nhật: 14h - 15h30 (lesson chẵn)<br>Online qua Zoom</p>
 </div>
 </div>
 
 <a class="prep-link-card" href="https://us06web.zoom.us/j/86858277138"><span class="prep-link-card__icon">🔗</span><span class="prep-link-card__body"><strong>Vào lớp học qua Zoom tại đây</strong><span>Meeting ID: 868 5827 7138</span></span><span class="prep-link-card__arrow">→</span></a>
 
-- Hai buổi theory của tuần 3 và tuần 4 (24/12 và 31/12) dời sang **thứ 4 (23/12 và 30/12)** để các bạn nghỉ lễ, vẫn giữ giờ 19h30.
+- Lesson 5 và Lesson 7 (24/12 và 31/12) dời sang **thứ 4 (23/12 và 30/12)** để các bạn nghỉ lễ, vẫn giữ giờ 19h30.
 - Team sẽ gửi **🗓️ calendar invite** (2 cái cho 2 buổi học), bạn hãy bấm **“YES”** trên invite để được nhắc đi học nhé.
-- Mỗi tuần, đề practice sẽ được giao vào thứ 5. Bạn cần làm bài ở nhà và nộp bản nháp trước 20:00 thứ 7. Buổi chủ nhật cả lớp sẽ sửa bài, thảo luận và feedback chéo.
-- Riêng tuần 1, Chủ nhật 13/12 là buổi thứ hai của Lesson 1: nửa đầu học về agent, nửa sau practice tạo skill và agent. Trước buổi này, bạn dựng project folder, push lên Git và bật trang live.
+- Mỗi tuần, bài về nhà được giao vào thứ 5. Bạn nộp bản nháp trước 20:00 thứ 7. Đầu buổi Chủ nhật cả lớp chữa bài, rồi học thêm một đoạn lý thuyết ngắn và practice.
+- Chủ nhật 13/12 là Lesson 2: nửa đầu học về agent, nửa sau practice tạo skill và agent. Trước buổi này, bạn dựng project folder, push lên Git và bật trang live.
+- Chủ nhật 20/12 là Lesson 4: cả lớp xem lại buổi phỏng vấn đã làm ở nhà, học ingest data và principles, rồi làm sạch transcript trên lớp. Transcript sạch và principles nộp trước 20:00 thứ 5 24/12.
+- Chủ nhật 27/12 là Lesson 6: cả lớp chữa bài của Lesson 5 (nộp trước 20:00 thứ 7 26/12), học về insight hub, rồi dựng hub trên lớp.
 - Toàn bộ nội dung các buổi đều có ghi hình. Bạn có thể xem lại video trên [trang Batch 1](/ai-design-workflow/classes/batch-1/).
 
 ## 2. Giao tiếp qua Discord
@@ -99,7 +101,7 @@ Trước buổi học đầu tiên, bạn chuẩn bị sẵn các tài khoản d
 
 <div class="prep-checklist">
 <label class="prep-check"><input type="checkbox" data-key="figma"><span><strong>Figma</strong>một tài khoản <a href="https://www.figma.com">Figma</a>.</span></label>
-<label class="prep-check"><input type="checkbox" data-key="github"><span><strong>GitHub</strong>một tài khoản <a href="https://github.com">GitHub</a>, và cài sẵn <a href="https://desktop.github.com">GitHub Desktop</a>. Sau Lesson 1.2, bạn sẽ lưu project lên GitHub và bật trang live cho Knowledge Hub. Không cần biết code. Chưa quen GitHub thì đọc <a href="https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/guides/01-getting-started.md">Getting started</a> trước.</span></label>
+<label class="prep-check"><input type="checkbox" data-key="github"><span><strong>GitHub</strong>một tài khoản <a href="https://github.com">GitHub</a>, và cài sẵn <a href="https://desktop.github.com">GitHub Desktop</a>. Trước Lesson 2, bạn sẽ lưu project lên GitHub và bật trang live cho Knowledge Hub. Không cần biết code. Chưa quen GitHub thì đọc <a href="https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/toolkit/guides/01-getting-started.md">Getting started</a> trước.</span></label>
 <label class="prep-check"><input type="checkbox" data-key="ai"><span><strong>Công cụ AI</strong>gói Pro của một công cụ AI, ví dụ Claude, Codex, etc. Tụi mình khuyến nghị dùng Claude Code.</span></label>
 </div>
 

@@ -19,22 +19,23 @@ Muốn hiểu thêm về đề tài? Đọc [Project context](context.md): bối
 
 ## Practice flow
 
-- **Thứ Năm:** buổi lý thuyết. Giảng viên đưa đề bài practice của tuần đó.
-- **Thứ Năm đến Thứ 7:** làm practice ở nhà. Mỗi bước có một file, lưu trong folder project của bạn.
+- **Thứ Năm (lesson lẻ):** nặng lý thuyết. Giảng viên đưa bài về nhà.
+- **Thứ Năm đến Thứ 7:** làm bài ở nhà. Mỗi bước có một file, lưu trong folder project của bạn.
 - **Trước 20:00 Thứ 7:** nộp file.
-- **Chủ nhật:** Mentor sửa bài và chọn những bài để showcase, để cả lớp cùng học từ các bài hay và các bài nổi bật.
+- **Chủ nhật (lesson chẵn):** chữa bài, một đoạn lý thuyết ngắn, rồi practice trên lớp. Sau buổi có thêm bài về nhà.
 
 ## Sáu tuần
 
-| Tuần | Lesson                 | Practice   | Việc trên đề tài                                                                                                                                      |
-| ---- | ---------------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1    | Set Up Your AI Workspace, buổi 1 | Không có buổi riêng | Dựng project folder. Viết bản nháp đầu tiên về sản phẩm, người dùng và job chính. Viết data rules bằng lời của bạn. Push lên Git và bật trang live trước buổi 2.                                             |
-| 1    | Set Up Your AI Workspace, buổi 2 | Nửa sau của buổi | Tạo một skill và một agent trong project folder. |
-| 2    | Discover the problem   | Practice 2 | Viết bộ nguyên tắc và business question. Phỏng vấn 2 đến 3 người đã từng đi chơi nhóm. Rút insight có source ID.                                      |
-| 3    | Research you can trust | Practice 3 | Làm persona, journey map từ lúc ứng tiền đến lúc chốt tiền, và opportunity. Viết problem brief.                                                       |
-| 4    | Explore ideas          | Practice 4 | Viết ít nhất ba solution cho một opportunity. Sketch hai concept khác nhau về giả định, chọn một hướng và viết lý do. Làm user flow 5 đến 7 màn hình. |
-| 5    | AI prototyping         | Practice 5 | Dựng prototype chạy được trên trình duyệt cho flow đã chọn, kèm design system tối thiểu và rules file.                                                |
-| 6    | Test with real users   | Practice 6 | Audit prototype cùng AI, test với 3 đến 5 người thật, sửa đúng layer, và đóng gói handoff.                                                            |
+| Tuần | Lesson | Tên | Việc trên đề tài |
+|---|---|---|---|
+| 1 | 1 | Set Up Your AI Workspace | Dựng project folder. Viết bản nháp đầu tiên về sản phẩm, người dùng và job chính. Viết data rules bằng lời của bạn. Push lên Git và bật trang live trước Lesson 2. |
+| 1 | 2 | AI Agent | Tạo một skill và một agent trong project folder. |
+| 2 | 3 | Break the Brief | Viết business question, scope, assumption và research question. Phỏng vấn 2 đến 3 người đã từng đi chơi nhóm. |
+| 2 | 4 | Ingest Data & AI Principles | Làm sạch transcript và viết bộ nguyên tắc. |
+| 3 | 5, 6 | Insights You Can Trust | Làm persona, journey map từ lúc ứng tiền đến lúc chốt tiền, và opportunity. Viết problem brief. |
+| 4 | 7, 8 | Explore Ideas, Visual Direction | Viết ít nhất ba solution cho một opportunity. Sketch hai concept khác nhau về giả định, chọn một hướng và viết lý do. Làm user flow 5 đến 7 màn hình. |
+| 5 | 9, 10 | Design System in Code, Build the Prototype | Dựng prototype chạy được trên trình duyệt cho flow đã chọn, kèm design system tối thiểu và rules file. |
+| 6 | 11, 12 | Audit & Test Plan; Test, Report & Wrap-up | Audit prototype cùng AI, test với 3 đến 5 người thật, sửa đúng layer, và đóng gói handoff. |
 
 Chi tiết từng bước nằm trong file practice của từng lesson. Bảng trên chỉ cho bạn thấy đề tài của mình ở mỗi tuần.
 

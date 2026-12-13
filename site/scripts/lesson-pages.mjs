@@ -1,5 +1,5 @@
 // The generated pages, as text: a lesson's overview (week checklist) and Slides tab, and a class playback's tabs.
-import { parseWeekTasks, playbackVideos, sessionLesson, weekLabel } from './lessons.mjs';
+import { parseWeekTasks, playbackVideos } from './lessons.mjs';
 
 export const esc = (s = '') => s.replace(/[&<>{}]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '{': '&#123;', '}': '&#125;' })[c]);
 const attr = (s) => esc(s).replace(/"/g, '&quot;');
@@ -29,7 +29,7 @@ const videoFrame = (v, title) =>
 		? `<iframe class="hub-video" src="${attr(v.embed)}" title="${attr(title)}" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>`
 		: `<p><a href="${attr(v.url)}" target="_blank" rel="noopener">Xem video buổi học ↗</a></p>`;
 
-// the recordings of a week, each headed by its lesson; the batch is named only when more than one batch has recordings
+// the recordings of a lesson, each headed by the lesson; the batch is named only when more than one batch has recordings
 const videoFrames = (l) => {
 	const videos = l.videos || [];
 	const batches = new Set(videos.map((v) => v.batch)).size;
@@ -61,11 +61,11 @@ ${videoFrames(l)}
 
 `
 		: '';
-	return `${frontmatterBlock(`${weekLabel(l.num)}: ${l.lesson.title}`, describe(l))}
+	return `${frontmatterBlock(`Lesson ${l.num}: ${l.lesson.title}`, describe(l))}
 import WeekCard from '../../../site/src/components/WeekCard.astro';
 
 ${videos}<div class="hub not-content">
-<WeekCard lesson={${JSON.stringify(l.slug)}} week={${l.num}} tasks={${JSON.stringify(parseWeekTasks(l.practiceText))}} />
+<WeekCard lesson={${JSON.stringify(l.slug)}} num={${l.num}} tasks={${JSON.stringify(parseWeekTasks(l.practiceText))}} />
 </div>
 `;
 }
@@ -75,15 +75,8 @@ ${videos}<div class="hub not-content">
 export function renderSlidesPage(l) {
 	const deck = l.lesson.slides || '';
 	if (!isWeb(deck)) return null;
-	const deck2 = l.lesson['slides-session-2'] || '';
 	const frame = (dir, title) => `<iframe class="hub-slides" src="../../../decks/${dir}/index.html" title="${title}" allow="fullscreen" allowfullscreen></iframe>\n\n`;
-	if (isWeb(deck2)) {
-		const part = (heading, dir, copy, url) => `### ${heading}\n\n${copy ? frame(dir, `Slide deck, ${heading}`) : ''}${deckButton(url, `Mở slide deck ${heading.toLowerCase()}`)}\n`;
-		return `${frontmatterBlock('Slides', describe(l))}
-${part(`Lesson ${sessionLesson(l.num, 1)}`, l.slug, l.deckCopy, deck)}
-${part(`Lesson ${sessionLesson(l.num, 2)}`, `${l.slug}-session-2`, l.deckCopy2, deck2)}`;
-	}
-	const copy = l.deckCopy ? frame(l.slug, `Slide deck, ${weekLabel(l.num)}`) : '';
+	const copy = l.deckCopy ? frame(l.slug, `Slide deck, Lesson ${l.num}`) : '';
 	return `${frontmatterBlock('Slides', describe(l))}
 ${copy}${deckButton(deck, 'Mở slide deck của buổi này')}
 `;
@@ -91,7 +84,7 @@ ${copy}${deckButton(deck, 'Mở slide deck của buổi này')}
 
 // one class of one batch, from course/classes/<batch>/playback/NN-<lesson>.md. Its body is the notes tab.
 export function renderPlayback(p) {
-	// one week can have two recordings, one per lesson; each is headed by its lesson when there are two
+	// one playback file can have two recordings, one per lesson; each is headed by its lesson when there are two
 	const videos = playbackVideos(p);
 	const video = videos.length
 		? videos.map((v) => `${videos.length > 1 ? `<p class="week-video__batch">Lesson ${v.lesson}</p>\n` : ''}${videoFrame(v, `Video Lesson ${v.lesson}`)}`).join('\n\n')

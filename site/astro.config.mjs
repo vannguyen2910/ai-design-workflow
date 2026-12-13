@@ -1,11 +1,11 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
-import { lessonPages, listBatches, listLessons, weekLabel } from './scripts/lessons.mjs';
+import { lessonPages, listBatches, listLessons } from './scripts/lessons.mjs';
 import remarkLinks from './scripts/remark-links.mjs';
 
 // one entry per lesson (its first page), used for page order; src/components/Sidebar.astro draws the sidebar
-const lessons = listLessons().map((l) => ({ label: weekLabel(l.num), slug: `lessons/${l.slug}/${lessonPages(l)[0][0]}` }));
+const lessons = listLessons().map((l) => ({ label: `Lesson ${l.num}`, slug: `lessons/${l.slug}/${lessonPages(l)[0][0]}` }));
 // one link per batch, newest first; playback and mentees are sections of the batch page
 const classes = listBatches().map((b) => ({ label: b.label, slug: `classes/${b.slug}` }));
 

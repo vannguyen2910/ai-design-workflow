@@ -1,7 +1,7 @@
 ---
 // Top bar of the content panel: back, breadcrumb and search.
 import Search from 'virtual:starlight/components/Search';
-import { LESSON_ROUTE, PLAYBACK_ROUTE, weekLabel, lessonPages, listBatches, listLessons } from '../../scripts/lessons.mjs';
+import { LESSON_ROUTE, PLAYBACK_ROUTE, lessonPages, listBatches, listLessons } from '../../scripts/lessons.mjs';
 
 const { id, entry } = Astro.locals.starlightRoute;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -17,10 +17,10 @@ const playback = p && batch?.playbacks.find((x) => x.slug === p[2]);
 let crumbs: [string, string?][] = home ? [['Giới thiệu chương trình']] : [[entry.data.title]];
 if (lesson) {
 	const first = lessonPages(lesson)[0][0];
-	crumbs = [['Weeks'], [weekLabel(lesson.num), m![2] === first ? undefined : `${base}/lessons/${lesson.slug}/${first}/`]];
+	crumbs = [['Lessons'], [`Lesson ${lesson.num}`, m![2] === first ? undefined : `${base}/lessons/${lesson.slug}/${first}/`]];
 } else if (batch) {
 	crumbs = [['Classes'], [batch.label, c![2] ? `${base}/classes/${batch.slug}/` : undefined]];
-	if (playback) crumbs.push([weekLabel(playback.num), p![3] ? `${base}/classes/${batch.slug}/playback/${playback.slug}/` : undefined]);
+	if (playback) crumbs.push([`Lesson ${playback.num}`, p![3] ? `${base}/classes/${batch.slug}/playback/${playback.slug}/` : undefined]);
 	else if (c![2]) crumbs.push([entry.data.title]);
 } else if (id.startsWith('project/')) {
 	crumbs = [['Project'], [entry.data.title]];

@@ -20,7 +20,7 @@ Bạn nào chưa có link thì ghi "chưa nộp link", không đi tìm repo củ
 
 ## Chấm theo cái gì
 
-Chỉ lấy các mục "(Homework)" trong "Việc cần làm". Trong "Tự kiểm trước khi nộp", chỉ giữ các dòng thuộc phần Homework. Phần "(In class)" chưa học thì không tính là thiếu.
+Chỉ lấy các mục "(Homework)" và "(Homework, sau buổi)" trong "Việc cần làm". Trong "Tự kiểm trước khi nộp", chỉ giữ các dòng thuộc phần Homework. Phần "(In class)" chưa học thì không tính là thiếu.
 
 Mỗi dòng có một trong ba kết quả:
 

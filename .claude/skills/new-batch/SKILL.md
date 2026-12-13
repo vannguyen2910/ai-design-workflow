@@ -26,7 +26,7 @@ Không tạo sẵn `playback/`, `qa/` hay `private/`. Sidebar tự hiện đợt
 |---|---|
 | `site/src/components/Sidebar.astro`, mảng `links` | Zoom, Discord, board Practice, Feedback |
 | `course/preparation.md` | Ngày khai giảng, link Zoom và Discord, tên đợt trong các bước vào Discord |
-| `lessons/01-design-process-with-ai/materials/` | Link board Figma trong file practice và outline buổi 2, rồi sửa deck cho khớp |
+| `lessons/02-ai-agent/materials/` | Link board Figma trong file practice và slide outline, rồi sửa deck cho khớp |
 
 Sidebar và trang chuẩn bị chỉ có **một** bộ link. Đợt cũ còn đang học thì hỏi người dùng trước khi đổi.
 

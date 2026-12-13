@@ -10,6 +10,7 @@ const literal = 'Research & <Ideas> "q" {x} \\ y';
 test('overview passes practice tasks to the week card as literal strings', () => {
 	const out = renderOverview(lesson({ practiceText: '## Việc cần làm\n### 1. A {x} <b> & "q" (Homework)\n' }));
 	assert.match(out, /<WeekCard /);
+	assert.match(out, /num=\{3\}/);
 	const tasks = JSON.parse(out.match(/tasks=\{(\[.*\])\}/)[1]);
 	assert.deepEqual(tasks, [{ title: 'A {x} <b> & "q"', kind: 'homework' }]);
 });
@@ -32,10 +33,10 @@ test('a week shows its recordings above the week card, each named by its lesson;
 	assert.equal((two.match(/<iframe /g) || []).length, 2);
 });
 
-test('the overview of week 3 is titled by its week and its card counts lessons 5 and 6', () => {
+test('the overview is titled by its lesson number and passes it to the card', () => {
 	const out = renderOverview(lesson({ num: 3 }));
-	assert.match(out, /^title: "Week 3: Title"$/m);
-	assert.match(out, /<WeekCard lesson=\{"a"\} week=\{3\}/);
+	assert.match(out, /^title: "Lesson 3: Title"$/m);
+	assert.match(out, /<WeekCard lesson=\{"a"\} num=\{3\}/);
 });
 
 test('page lead keeps &, < and quotes literal (it is shown as text under the title)', () => {
@@ -53,9 +54,9 @@ test('playback pages: video, slides and a link to the notes', () => {
 	assert.doesNotMatch(pages.video, /week-video__batch/, 'one recording needs no lesson heading');
 });
 
-test('a playback with two recordings shows both, headed Lesson 2N-1 and Lesson 2N', () => {
+test('a playback with two recordings shows both, headed by its lesson and the next', () => {
 	const pages = renderPlayback(playback({ video: 'https://youtu.be/aaaaaaaaaaa', 'video-session-2': 'https://youtu.be/bbbbbbbbbbb' }));
-	assert.match(pages.video, />Lesson 5<\/p>[\s\S]*embed\/aaaaaaaaaaa[\s\S]*>Lesson 6<\/p>[\s\S]*embed\/bbbbbbbbbbb/);
+	assert.match(pages.video, />Lesson 3<\/p>[\s\S]*embed\/aaaaaaaaaaa[\s\S]*>Lesson 4<\/p>[\s\S]*embed\/bbbbbbbbbbb/);
 });
 
 test('playback pages without a video or slides say so, and never use unsafe links', () => {
@@ -86,14 +87,6 @@ test('a lesson with a copy of its deck shows it in the page and still opens the 
 	assert.match(out, /<iframe class="hub-slides" src="..\/..\/..\/decks\/program-intro\/index.html" title="Slide deck, Lesson 0"/);
 	assert.match(out, /href="https:\/\/claude\.ai\/artifact\/x"/);
 	assert.doesNotMatch(renderSlidesPage({ ...l, deckCopy: false }), /<iframe/);
-});
-
-test('a lesson with two session decks shows both, each with its own button', () => {
-	const l = lesson({ num: 1, slug: 'x', deckCopy: true, deckCopy2: false, lesson: { title: 'T', slides: 'https://claude.ai/artifact/a', 'slides-session-2': 'https://claude.ai/artifact/b' } });
-	const out = renderSlidesPage(l);
-	assert.match(out, /### Lesson 1[\s\S]*decks\/x\/index.html[\s\S]*artifact\/a[\s\S]*### Lesson 2[\s\S]*artifact\/b/);
-	assert.equal((out.match(/<iframe/g) || []).length, 1);
-	assert.equal((renderSlidesPage({ ...l, deckCopy2: true }).match(/<iframe/g) || []).length, 2);
 });
 
 test('playback Slides tab shows the deck copy in the page when the site has one', () => {
