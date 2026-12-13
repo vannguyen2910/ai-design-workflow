@@ -1,7 +1,8 @@
 ---
-title: "Playback · Lesson 1"
-description: "Video, slides và ghi chú sau buổi học Lesson 1, Batch 1."
+title: "Playback · Week 1"
+description: "Video, slides và ghi chú sau buổi học Week 1, Batch 1."
 video: "https://youtu.be/7ceOPYPirsI"
+video-session-2: "https://youtu.be/qkin4gUavkA"
 slides: "https://claude.ai/artifact/Dmc6zgaZrHQYunwHCeCVXa"
 ---
 

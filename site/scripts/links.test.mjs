@@ -42,12 +42,12 @@ test('no broken internal page links', { skip }, () => {
 // every page of a lesson shows the lesson's name as its heading, so search needs the page's own name
 test('search results name the lesson page, not only the lesson', { skip }, () => {
 	const html = readFileSync(join(DIST, 'lessons/research-you-can-trust/practice/index.html'), 'utf8');
-	assert.match(html, /data-pagefind-meta="title:Thực hành · Lesson 3"/);
+	assert.match(html, /data-pagefind-meta="title:Thực hành · Week 3"/);
 });
 
 test('the week card starts with learning the theory in class', { skip }, () => {
 	const html = readFileSync(join(DIST, 'lessons/research-you-can-trust/overview/index.html'), 'utf8');
-	assert.match(html, /<h3 class="theory[ "][\s\S]*?Buổi 1[\s\S]*?Học lý thuyết[\s\S]*?<h3 class="homework[ "][\s\S]*?<h3 class="inclass[ "]/);
+	assert.match(html, /<h3 class="theory[ "][\s\S]*?Lesson 5[\s\S]*?Học lý thuyết[\s\S]*?<h3 class="homework[ "][\s\S]*?<h3 class="inclass[ "]/);
 	assert.doesNotMatch(html, /Trước buổi học/);
 });
 
@@ -95,6 +95,8 @@ test('a lesson with a recording has a Video tab and shows the video on its overv
 test('every page links to the batch recordings, which list each playback', { skip }, () => {
 	const videos = readFileSync(join(DIST, 'classes/batch-1/videos/index.html'), 'utf8');
 	assert.match(videos, /href="\.\.\/playback\/design-process-with-ai\/video\/"/);
+	// Week 1 has two recordings, one card each
+	assert.match(videos, /Week 1 · Lesson 1[\s\S]*Week 1 · Lesson 2/);
 	for (const page of ['index.html', 'preparation/index.html', 'lessons/discover-the-problem/overview/index.html'])
 		assert.match(readFileSync(join(DIST, page), 'utf8'), /href="\/ai-design-workflow\/classes\/batch-1\/videos\/"/, page);
 });
