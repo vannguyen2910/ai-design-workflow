@@ -53,24 +53,24 @@ Khoá này chưa phù hợp nếu bạn:
 ## Cách học
 
 - **12 buổi trong 6 tuần.** Mỗi tuần có hai buổi online, mỗi buổi 90 phút, trong lớp 7 đến 8 người.
-- **Mỗi tuần là một cặp buổi.** Buổi theory dạy khái niệm và có một activity ngắn. Đến buổi practice, bạn làm trên project của mình, được coaching theo nhóm nhỏ và review chéo.
-- **Tuần 6 hơi khác.** Sau buổi theory về test, bạn test với người dùng thật trong một ngày. Buổi cuối dành cho reflection và wrap-up.
+- **Mỗi tuần là hai lesson.** Lesson lẻ (thứ Năm) nặng lý thuyết và có bài về nhà. Lesson chẵn (Chủ nhật) mở bằng phần chữa bài 15 đến 20 phút, sau đó là một đoạn lý thuyết ngắn, rồi bạn practice ngay trên project của mình.
+- **Tuần 6 hơi khác.** Lesson 12 dành phần lớn thời gian cho test, report và wrap-up.
 - **Giữa các buổi** chỉ có việc nhỏ dưới 20 phút để bạn tiếp tục phần đã làm.
 - **Tiến bộ được theo dõi ở ba tầng:**
   - KNOW: bạn giải thích được khái niệm bằng lời của mình.
   - DO: sau mỗi buổi có một file trong project folder.
-  - SHOW: bạn trình bày và review chéo ở buổi practice và buổi cuối.
+  - SHOW: bạn trình bày và review chéo ở các lesson chẵn.
 
 ## Lộ trình
 
-| Tuần | Buổi theory, rồi practice | Giai đoạn | Cuối tuần, bạn nhận được |
+| Tuần | Lesson | Giai đoạn | Cuối tuần, bạn nhận được |
 |---|---|---|---|
-| 1 | Set Up Your AI Workspace | Nền tảng | Project folder sẵn sàng để làm việc với AI, quy tắc dữ liệu của riêng bạn và hướng đi nghề nghiệp bạn chọn |
-| 2 | Discover the Problem | Discover | Bộ nguyên tắc để AI đối chiếu. Thêm các file bóc tách brief: câu hỏi nghiên cứu, đánh giá trải nghiệm, những điều đang tin và đối thủ |
-| 3 | Insights You Can Trust | Discover, Define | Insight, persona, journey map và opportunity mà dòng nào cũng chỉ ra được nguồn. Thêm một design challenge và bản problem brief đầu tiên |
-| 4 | Explore Ideas | Define, Develop | Giả thuyết kiểm chứng được, ba hướng khác nhau thật sự, và một hướng đã chọn kèm lý do và luồng trải nghiệm |
-| 5 | AI Prototyping | Develop | Prototype dựng bằng AI theo design system của riêng bạn, sẵn sàng đem đi test |
-| 6 | Test with Real Users, rồi wrap-up | Develop, Deliver | Kết quả test với người dùng thật, prototype đã sửa theo finding, bài trình bày project và hub hoàn chỉnh |
+| 1 | 1 Set Up Your AI Workspace<br>2 AI Agent | Nền tảng | Project folder sẵn sàng để làm việc với AI, quy tắc dữ liệu của riêng bạn và hướng đi nghề nghiệp bạn chọn |
+| 2 | 3 Break the Brief<br>4 Ingest Data & AI Principles | Discover | Bộ nguyên tắc để AI đối chiếu. Thêm các file bóc tách brief: câu hỏi nghiên cứu, đánh giá trải nghiệm, những điều đang tin và đối thủ |
+| 3 | 5 và 6 Insights You Can Trust | Discover, Define | Insight, persona, journey map và opportunity mà dòng nào cũng chỉ ra được nguồn. Thêm một design challenge và bản problem brief đầu tiên |
+| 4 | 7 và 8 Explore Ideas | Define, Develop | Giả thuyết kiểm chứng được, ba hướng khác nhau thật sự, và một hướng đã chọn kèm lý do và luồng trải nghiệm |
+| 5 | 9 và 10 AI Prototyping | Develop | Prototype dựng bằng AI theo design system của riêng bạn, sẵn sàng đem đi test |
+| 6 | 11 và 12 Test with Real Users | Develop, Deliver | Kết quả test với người dùng thật, prototype đã sửa theo finding, bài trình bày project và hub hoàn chỉnh |
 
 ## Bạn mang về những gì
 

@@ -39,5 +39,5 @@ Sent by Winnie in chat with the caption "Mood board compiled by Tubik designer L
 
 | File | Shows | Author / owner | Licence status | Reuse verdict |
 |---|---|---|---|---|
-| `lessons/04-explore-ideas/assets/moodboard-tubik-style-1.webp` | Style moodboard: web hero shots, flowers, flat illustrations, magazine covers, colour swatches | Tubik, designer Ludmila Shevchenko (the images inside are third-party works) | Unknown, `[to confirm]` | Teaching slide only with a credit line (Tubik, Ludmila Shevchenko) and link. Check licence before any public page |
-| `lessons/04-explore-ideas/assets/moodboard-tubik-ui-2.webp` | UI moodboard: dashboards, mobile cards, profile and verification screens | Tubik, designer Ludmila Shevchenko | Unknown, `[to confirm]` | Same as above |
+| `lessons/07-explore-ideas/assets/moodboard-tubik-style-1.webp` | Style moodboard: web hero shots, flowers, flat illustrations, magazine covers, colour swatches | Tubik, designer Ludmila Shevchenko (the images inside are third-party works) | Unknown, `[to confirm]` | Teaching slide only with a credit line (Tubik, Ludmila Shevchenko) and link. Check licence before any public page |
+| `lessons/07-explore-ideas/assets/moodboard-tubik-ui-2.webp` | UI moodboard: dashboards, mobile cards, profile and verification screens | Tubik, designer Ludmila Shevchenko | Unknown, `[to confirm]` | Same as above |

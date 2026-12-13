@@ -4,15 +4,16 @@ import { weekGroups } from '../../scripts/lessons.mjs';
 
 interface Props {
 	lesson: string;
+	num: number;
 	tasks: { title: string; kind: 'homework' | 'inclass' | 'after' | null }[];
 }
-const { lesson, tasks } = Astro.props;
+const { lesson, num, tasks } = Astro.props;
 ---
 
 <section class="week" data-lesson={lesson} aria-labelledby="week-title">
-	<h2 id="week-title">Tuần này bạn cần</h2>
+	<h2 id="week-title">Lesson này bạn cần</h2>
 	{
-		weekGroups(lesson, tasks).map((group) => (
+		weekGroups(num, tasks).map((group) => (
 			<>
 				<h3 class={group.kind}>
 					<span>{group.title}</span>

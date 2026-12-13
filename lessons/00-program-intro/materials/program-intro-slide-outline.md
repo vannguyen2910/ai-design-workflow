@@ -467,20 +467,20 @@ Deck kết bằng Takeaway. Các slide đứng sau Takeaway đang ẩn: phần p
 - Title: How class *runs*
 - On-slide:
   - 01
-  - Theory session
-  - Learn the concepts and do a short activity.
+  - Odd lesson
+  - Mostly theory, with homework.
   - 02
   - At home
   - Keep working on your own project.
   - 03
-  - Practice session
-  - Keep building. Small-group coaching and peer review.
+  - Even lesson
+  - Homework review, short theory, practice in class.
   - Repeats every week
   - 12 sessions · 6 weeks
 - Speaker notes:
-  - Tuần nào cũng bắt đầu bằng theory session: học khái niệm, làm một activity ngắn.
-  - At home, tức là giữa hai buổi, bạn làm tiếp trên project của mình ở nhà. Practice 1 là dựng project folder, làm ngay sau hôm nay, chi tiết ở cuối Lesson 1. Khối lượng bài ở nhà xem theo Lesson 1.
-  - Practice session là lúc làm tiếp, có small-group coaching và peer review. Lớp nhỏ nên project của ai cũng được góp ý.
+  - Tuần nào cũng bắt đầu bằng lesson lẻ: phần lớn là lý thuyết, kèm bài về nhà.
+  - At home, tức là giữa hai buổi, bạn làm tiếp trên project của mình ở nhà. Bài về nhà đầu tiên là dựng project folder, làm ngay sau hôm nay, chi tiết ở cuối Lesson 1. Khối lượng bài ở nhà xem theo Lesson 1.
+  - Lesson chẵn mở bằng phần chữa bài, học thêm một đoạn lý thuyết ngắn, rồi practice có small-group coaching và peer review. Lớp nhỏ nên project của ai cũng được góp ý.
   - Cứ vậy lặp lại: 12 buổi trong sáu tuần, mỗi buổi 90 phút, học online, lớp 7 đến 8 người.
 - 🎨 Visual hint: Ba thẻ ngang nối bằng mũi tên, mỗi thẻ có số, icon line-art (quyển sách, laptop, hai người trao đổi) và một câu. Dòng nhỏ dưới cùng: 12 buổi · 6 tuần. Hiện dần theo click: thẻ 1, mũi tên và thẻ 2, mũi tên và thẻ 3, rồi vòng lặp cùng dòng nhỏ.
 
@@ -497,7 +497,7 @@ Deck kết bằng Takeaway. Các slide đứng sau Takeaway đang ẩn: phần p
   - DO
   - Your project folder gains new files after every session.
   - SHOW
-  - You present and get peer review in practice sessions and the final session.
+  - You present and get peer review in even lessons.
 - Speaker notes:
   - No exams: chúng ta không chấm chuyện thuộc khái niệm. Cái được nhìn vào là what you make, file bạn làm ra, và cách bạn giải thích nó.
   - KNOW là bạn nói lại được in your own words. DO là sau mỗi buổi, project folder có thêm file. SHOW là bạn trình bày và nhận peer review.
@@ -514,7 +514,7 @@ Deck kết bằng Takeaway. Các slide đứng sau Takeaway đang ẩn: phần p
   - Winnie Nguyen
   - Nguyenphuctuongvan@gmail.com
 - Speaker notes:
-  - Nhắc cả lớp: viết xong product context ở Practice 1 thì gửi cây folder và file product context theo kênh của lớp, để được góp ý sớm.
+  - Nhắc cả lớp: viết xong product context ở bài về nhà của Lesson 1 thì gửi cây folder và file product context theo kênh của lớp, để được góp ý sớm.
   - Mời đặt câu hỏi.
   - Ai cần giúp dựng project folder thì ở lại.
   - Giờ chúng ta vào Lesson 1, bắt đầu bằng ice breaker sáu phút.

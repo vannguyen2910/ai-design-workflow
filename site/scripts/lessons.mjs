@@ -51,8 +51,6 @@ export function listLessons() {
 				reference: !!read(slug, 'reference'),
 				// a copy of the deck made with import-deck.mjs, shown inside the Slides tab
 				deckCopy: existsSync(join(ROOT, 'site/public/decks', slug, 'index.html')),
-				// a lesson taught in two sessions can carry a second deck: `slides-session-2` in the lesson file, copy in decks/<slug>-session-2
-				deckCopy2: existsSync(join(ROOT, 'site/public/decks', `${slug}-session-2`, 'index.html')),
 				// class recordings of this lesson, from every batch's playback file
 				videos: lessonVideos(slug),
 			};
@@ -74,14 +72,21 @@ export function parseWeekTasks(text) {
 // When homework is due, every week: shown on the week card, the Practice tab and the sidebar
 export const HOMEWORK_DUE = '20:00 Thứ 7 hằng tuần';
 
-// The groups of the week card. Session 1 is theory and session 2 is practice; in Lesson 1 session 2 also covers agent theory.
-export function weekGroups(slug, tasks) {
+// Six weeks of two lessons each: 1-2 are week 1, 11-12 are week 6. Lesson 0 belongs to no week.
+export const WEEK_TITLES = ['AI Foundation', 'Discover the Problem', 'Turn Research into Insights You Can Trust', 'Explore Ideas', 'AI Prototyping', 'Test with Real Users'];
+export const weekOf = (num) => Math.ceil(num / 2);
+
+// The groups of the week card. An odd lesson is theory plus homework; an even one reviews that homework, then theory and practice.
+// An odd folder that still holds its whole week also has in-class tasks, shown as the second session.
+export function weekGroups(num, tasks) {
 	const of = (kind) => tasks.filter((t) => t.kind === kind).map((t) => t.title);
+	const even = num % 2 === 0;
+	const inclass = of('inclass');
 	return [
-		{ kind: 'theory', title: 'Buổi 1', when: '', tasks: ['Học lý thuyết'] },
+		{ kind: 'theory', title: inclass.length ? 'Buổi 1' : 'Trên lớp', when: '', tasks: even ? [] : ['Học lý thuyết'] },
 		{ kind: 'homework', title: 'Homework', when: `Deadline: ${HOMEWORK_DUE}`, tasks: of('homework') },
-		{ kind: 'inclass', title: 'Buổi 2', when: '', tasks: [...(slug === 'design-process-with-ai' ? ['Học lý thuyết'] : []), ...of('inclass')] },
-		{ kind: 'after', title: 'Homework sau buổi 2', when: '', tasks: of('after') },
+		{ kind: 'inclass', title: even ? 'Trên lớp' : 'Buổi 2', when: '', tasks: even ? ['Review homework', 'Học lý thuyết', ...inclass] : inclass },
+		{ kind: 'after', title: even ? 'Homework' : 'Homework sau buổi 2', when: '', tasks: of('after') },
 		{ kind: 'other', title: 'Practice', when: '', tasks: of(null) },
 	].filter((g) => g.tasks.length);
 }

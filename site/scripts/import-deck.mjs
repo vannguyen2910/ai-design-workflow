@@ -1,5 +1,6 @@
 // Turns a downloaded slide deck into a self-contained viewer page that the site can show in an iframe.
-//   node site/scripts/import-deck.mjs <download folder> <name>
+//   node site/scripts/import-deck.mjs <download folder or exported .html> <name>
+// An exported .html is Export > HTML in the deck, with "Include speaker notes" off.
 // <download folder> holds project/ (deck.json, slides/, fonts) and the deck's image assets (<id>.<ext>).
 // Output: site/public/decks/<name>/. It is PUBLIC, so speaker notes and hidden slides are left out.
 // Run it again whenever the deck changes.
@@ -110,11 +111,27 @@ show(0);
 `;
 }
 
+// The deck's own HTML export is already a self-contained viewer; only keep it out of search engines.
+export function fromExport(html) {
+	if (/<aside/i.test(html)) throw new Error('the export has speaker notes: turn "Include speaker notes" off');
+	if (!html.includes('<meta charset="utf-8">')) throw new Error('not a deck HTML export');
+	return html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">');
+}
+
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
 	const [from, name] = process.argv.slice(2);
 	if (!from || !/^[a-z0-9-]+$/.test(name || '')) {
-		console.error('usage: node site/scripts/import-deck.mjs <download folder> <name: a-z, 0-9, ->');
+		console.error('usage: node site/scripts/import-deck.mjs <download folder or .html> <name: a-z, 0-9, ->');
 		process.exit(1);
+	}
+	if (from.endsWith('.html')) {
+		const html = fromExport(readFileSync(from, 'utf8'));
+		const to = join(ROOT, 'site/public/decks', name);
+		rmSync(to, { recursive: true, force: true });
+		mkdirSync(to, { recursive: true });
+		writeFileSync(join(to, 'index.html'), html);
+		console.log(`${to}/index.html`);
+		process.exit(0);
 	}
 	const read = (p) => readFileSync(join(from, p), 'utf8');
 	const deck = JSON.parse(read('project/deck.json'));

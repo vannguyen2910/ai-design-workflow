@@ -7,7 +7,7 @@ description: "Chương trình 12 buổi trong 6 tuần cho designer mid và seni
 
 # AI Design Workflow
 
-Chương trình 12 buổi trong 6 tuần dành cho designer mid và senior. Mỗi tuần hai buổi 90 phút: một buổi theory rồi một buổi practice. Tuần 6 kết bằng một ngày test và buổi reflection và wrap-up. Học viên làm một project, một workflow AI dùng lại được, và một Knowledge Hub dựng dần theo từng trang. Không có Check point.
+Chương trình 12 buổi trong 6 tuần dành cho designer mid và senior. Mỗi tuần hai buổi 90 phút: một lesson lẻ nặng lý thuyết, rồi một lesson chẵn có chữa bài và practice. Tuần 6 kết bằng một ngày test và buổi reflection và wrap-up. Học viên làm một project, một workflow AI dùng lại được, và một Knowledge Hub dựng dần theo từng trang. Không có Check point.
 
 ## Bắt đầu nhanh
 
@@ -38,18 +38,20 @@ Danh sách đầy đủ nằm trong README của repo `skills`. Bạn cũng có 
 
 ## Lessons
 
-Mỗi buổi theory là một lesson. Buổi practice đi liền sau mỗi lesson, không có lesson riêng nhưng có deck riêng (cột Practice). Tên thư mục có tiền tố là số lesson (01 đến 06). Số lesson khác số buổi: lesson 2 là buổi 3 trong dãy 12 buổi.
+Mỗi buổi là một lesson, 12 lesson trong 6 tuần. Tiền tố của tên thư mục là số lesson. Lesson 6, 8, 10 và 12 chưa tách: nội dung còn nằm ở lesson lẻ cùng tuần.
 
-| Tuần | Lesson | Nội dung | Deck | Practice | Trạng thái |
+| Tuần | Lesson | Thư mục | Nội dung | Deck | Trạng thái |
 |---|---|---|---|---|---|
-| 1 | [`design-process-with-ai`](lessons/01-design-process-with-ai/materials/design-process-with-ai-lesson.md) | Quy trình thiết kế với AI: khái niệm AI cốt lõi, file, folder và rules, skill, agent, Knowledge Hub, GitHub, data safety | [Slides](https://claude.ai/artifact/Dmc6zgaZrHQYunwHCeCVXa) | [Slides](https://claude.ai/artifact/AdnDHENVQKxefsyHDLbjus) | 🚧 Đang soạn |
-| 2 | [`discover-the-problem`](lessons/02-discover-the-problem/materials/discover-the-problem-lesson.md) | Design principles, break the brief, hiểu người dùng, ingest data (ẩn danh, AI làm sạch transcript, kiểm bằng chương trình) | [Slides](https://claude.ai/artifact/5imC8V6rhuh6XrztMw32F6) | [Slides](https://claude.ai/artifact/JTUcHD6X2rccouLmAYjZ1Z) | 🚧 Đang soạn |
-| 3 | [`research-you-can-trust`](lessons/03-research-you-can-trust/materials/research-you-can-trust-lesson.md) | Evidence note có mã, synthesis, persona, journey map, opportunity, insight hub; mỗi dòng dẫn về nguồn | [Slides](https://claude.ai/artifact/4AFDgey1QNAkFuXdiRGvvu) | [Slides](https://claude.ai/artifact/1YqHKZFxW2hzqxwhzRPap1) | 🚧 Đang soạn |
-| 4 | [`explore-ideas`](lessons/04-explore-ideas/materials/explore-ideas-lesson.md) | Từ opportunity đến solution, concept sketching, user flow và process map, package thành skill (100 phút) | [Slides](https://claude.ai/artifact/4w6AdUVyfeuq8A3RJeMV18) | [Slides](https://claude.ai/artifact/2zoZFXBkwpb1DKTnGJvWnU) | 🚧 Đang soạn |
-| 5 | [`ai-prototyping`](lessons/05-ai-prototyping/materials/ai-prototyping-lesson.md) | Design system, pattern, template, rules file, prototype sẵn sàng test | [Slides](https://claude.ai/artifact/XeNWGZiasHHRgF1Sai5bak) | [Slides](https://claude.ai/artifact/WXz6yTMvjSHV3pT8jx3WLW) | 🚧 Đang soạn |
-| 6 | [`test-with-real-users`](lessons/06-test-with-real-users/materials/test-with-real-users-lesson.md) | UX audit với tiêu chí markdown, accessibility, test plan, SUS, audit report, ticket cho dev, hub | [Slides](https://claude.ai/artifact/XnVV5JPT8DdVUhCyCKop2v) | [Slides](https://claude.ai/artifact/JP7ZHchipQZvPpbCJ5ASdz) | 🚧 Đang soạn |
+| 1 | 1 | [`design-process-with-ai`](lessons/01-design-process-with-ai/materials/design-process-with-ai-lesson.md) | Khái niệm AI cốt lõi, file, folder và rules, skill, Knowledge Hub, GitHub | [Slides](https://claude.ai/artifact/Dmc6zgaZrHQYunwHCeCVXa) | 🚧 Đang soạn |
+| 1 | 2 | [`ai-agent`](lessons/02-ai-agent/materials/ai-agent-lesson.md) | Agent, đội AI, data safety | [Slides](https://claude.ai/artifact/RVnNdxjpRYLFYYQn8RS6qk) | 🚧 Đang soạn |
+| 2 | 3 | [`discover-the-problem`](lessons/03-discover-the-problem/materials/discover-the-problem-lesson.md) | Context library, break the brief, research plan, phỏng vấn user | [Slides](https://claude.ai/artifact/5imC8V6rhuh6XrztMw32F6) | 🚧 Đang soạn |
+| 2 | 4 | [`ingest-data`](lessons/04-ingest-data/materials/ingest-data-lesson.md) | Ingest data, design principles | chưa có | 🚧 Đang soạn |
+| 3 | 5 | [`research-you-can-trust`](lessons/05-research-you-can-trust/materials/research-you-can-trust-lesson.md) | Evidence note có mã, synthesis, persona, journey map, opportunity, insight hub; mỗi dòng dẫn về nguồn | [Slides](https://claude.ai/artifact/4AFDgey1QNAkFuXdiRGvvu) | 🚧 Đang soạn |
+| 4 | 7 | [`explore-ideas`](lessons/07-explore-ideas/materials/explore-ideas-lesson.md) | Từ opportunity đến solution, concept sketching, user flow và process map, package thành skill (100 phút) | [Slides](https://claude.ai/artifact/4w6AdUVyfeuq8A3RJeMV18) | 🚧 Đang soạn |
+| 5 | 9 | [`ai-prototyping`](lessons/09-ai-prototyping/materials/ai-prototyping-lesson.md) | Design system, pattern, template, rules file, prototype sẵn sàng test | [Slides](https://claude.ai/artifact/XeNWGZiasHHRgF1Sai5bak) | 🚧 Đang soạn |
+| 6 | 11 | [`test-with-real-users`](lessons/11-test-with-real-users/materials/test-with-real-users-lesson.md) | UX audit với tiêu chí markdown, accessibility, test plan, SUS, audit report, ticket cho dev, hub | [Slides](https://claude.ai/artifact/XnVV5JPT8DdVUhCyCKop2v) | 🚧 Đang soạn |
 
-Tuần 6 còn một buổi test trong một ngày và buổi 12 reflection và wrap-up, đều không có lesson riêng. Chi tiết từng lesson nằm trong [`docs/research/lesson-details.md`](docs/research/lesson-details.md) (còn lesson 4 đến 11 cũ, chưa gộp theo bảng trên).
+Lesson 12 là buổi test, report và wrap-up. Chi tiết từng lesson nằm trong [`docs/research/lesson-details.md`](docs/research/lesson-details.md) (còn đánh số theo cấu trúc cũ).
 
 ## Layout
 

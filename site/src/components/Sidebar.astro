@@ -1,6 +1,6 @@
 ---
 // Week-based sidebar: every lesson, with the open one expanded to its pages.
-import { lessonPages, listBatches, listLessons, parseWeekTasks } from '../../scripts/lessons.mjs';
+import { lessonPages, listBatches, listLessons, parseWeekTasks, weekOf, WEEK_TITLES } from '../../scripts/lessons.mjs';
 
 const { id, sidebar } = Astro.locals.starlightRoute;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -34,8 +34,10 @@ const links = [
 const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
 	// weeks with homework tag their Thực hành page with the deadline
 	const homework = parseWeekTasks(l.practiceText).some((t) => t.kind === 'homework');
-	return { num: l.num, open: l.slug === openSlug, href: `${base}/lessons/${l.slug}/`, pages: lessonPages(l), homework };
+	return { num: l.num, week: weekOf(l.num), open: l.slug === openSlug, href: `${base}/lessons/${l.slug}/`, pages: lessonPages(l), homework };
 });
+// a week shows up once it has a lesson
+const weeks = WEEK_TITLES.map((title, i) => ({ n: i + 1, title, lessons: lessons.filter((l) => l.week === i + 1) })).filter((w) => w.lessons.length);
 ---
 
 <div class="sb">
@@ -71,33 +73,39 @@ const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
 		</li>
 	</ul>
 
-	<p class="group" id="sb-lessons">Weeks</p>
-	<ul aria-labelledby="sb-lessons">
-		{
-			lessons.map((l) => (
-				<li>
-					<a class:list={['item', { open: l.open }]} href={`${l.href}${l.pages[0][0]}/`}>
-						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-							<path d={ICON.lesson} />
-						</svg>
-						Week {l.num}
-					</a>
-					{l.open && (
-						<ul class="sub">
-							{l.pages.map(([page, label]) => (
-								<li>
-									<a href={`${l.href}${page}/`} aria-current={page === openPage ? 'page' : undefined}>
-										{label}
-										{page === 'practice' && l.homework && <span class="due-tag" title="Deadline homework: 20:00 Thứ 7 hằng tuần">20:00 Thứ 7</span>}
-									</a>
-								</li>
-							))}
-						</ul>
-					)}
-				</li>
-			))
-		}
-	</ul>
+	{
+		weeks.map((w) => (
+			<>
+				<p class="group" id={`sb-week-${w.n}`}>Tuần {w.n}: {w.title}</p>
+				<ul aria-labelledby={`sb-week-${w.n}`}>
+					{
+					w.lessons.map((l) => (
+						<li>
+							<a class:list={['item', { open: l.open }]} href={`${l.href}${l.pages[0][0]}/`}>
+								<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+									<path d={ICON.lesson} />
+								</svg>
+								Lesson {l.num}
+							</a>
+							{l.open && (
+								<ul class="sub">
+									{l.pages.map(([page, label]) => (
+										<li>
+											<a href={`${l.href}${page}/`} aria-current={page === openPage ? 'page' : undefined}>
+												{label}
+												{page === 'practice' && l.homework && <span class="due-tag" title="Deadline homework: 20:00 Thứ 7 hằng tuần">20:00 Thứ 7</span>}
+											</a>
+										</li>
+									))}
+								</ul>
+							)}
+						</li>
+					))
+				}
+				</ul>
+			</>
+		))
+	}
 
 	{
 		project?.type === 'group' && (
