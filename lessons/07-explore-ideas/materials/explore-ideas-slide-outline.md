@@ -1,12 +1,12 @@
 ---
-title: "Explore Ideas and Pick a Direction"
+title: "Explore Ideas"
 lesson_file: "explore-ideas-lesson.md"
 level: ""
-slide_count: 55
-duration: "2 buổi: Thứ 4 và Chủ nhật"
+slide_count: 39
+duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/4w6AdUVyfeuq8A3RJeMV18"
-last_synced: 2026-12-12
+last_synced: 2026-12-13
 ---
 
 ## Session metadata
@@ -14,12 +14,12 @@ last_synced: 2026-12-12
 | Field | Value |
 |---|---|
 | Program | AI Design Workflow |
-| Track / session | Buổi 4 của series, hai buổi online: Thứ 4 30/12/2026 (lý thuyết) và Chủ nhật 03/01/2027 (lý thuyết); 7 đến 8 người (designer, PO, PM) |
+| Track / session | Lesson 7, online, Thứ 4 30/12/2026, 90 phút; 7 đến 8 người (designer, PO, PM) |
 | Stage | Develop |
-| Prior session | Buổi 3: Turn Research into Insights You Can Trust |
-| Next session | Buổi 5: AI Prototyping |
+| Prior session | Lesson 6: Insight Hub |
+| Next session | Lesson 8: Visual Direction |
 | Running example | project Delivery App hư cấu: IN-01 và IN-02 cùng dẫn về bước chọn và đổi khung giờ giao; opportunity "khách mới gặp khó khi muốn đổi hoặc huỷ đơn vì không thấy cut-off" |
-| Chia giờ `[to confirm]` | Thứ 4: ice breaker 6, mở lại map 8, solution 6, activity 10, AI sinh solution 10, user flow 12, process map 10, concept sketching 17, hỏi đáp và close 10, cộng ba recap cuối mục 2 phút mỗi slide (tổng khoảng 95). Chủ nhật: review homework 1 20, moodboard 30, key screens 28, recap 2, Q&A và giao homework 2 10 (ước tính, chưa dạy thử; key screens bớt 2 phút để nhường recap) |
+| Chia giờ `[to confirm]` | ice breaker 6, mở lại map 8, solution 6, activity 10, AI sinh solution 10, user flow 12, process map 10, concept sketching 17, hỏi đáp và close 10, cộng ba recap cuối mục (tổng khoảng 95, cần cắt 5) |
 
 ---
 
@@ -43,10 +43,9 @@ last_synced: 2026-12-12
   - 01 · Từ opportunity đến solution
   - 02 · User flow và process map
   - 03 · Concept sketching
-  - 04 · Visual concept ideation (Chủ nhật)
 - Ví dụ: Không cần. Slide định hướng.
 - Câu hỏi hay gặp: None.
-- 🎨 Visual hint: TYPOGRAPHIC. Bốn dòng đánh số lớn, dòng 04 ghi rõ buổi Chủ nhật.
+- 🎨 Visual hint: TYPOGRAPHIC. Ba dòng đánh số lớn.
 
 ---
 
@@ -77,14 +76,14 @@ last_synced: 2026-12-12
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Phần này mở lại map từ buổi 3 và thêm tầng solution
+  - Phần này mở lại map từ Lesson 5 và thêm tầng solution
   - Mình không dựng map mới
   - Phần này gồm cả việc để AI mở rộng solution, sau khi chúng ta nghĩ trước
   - Câu hỏi cho lớp: Mọi người đã nghe tới opportunity solution tree chưa?
   - Câu hỏi cho lớp: Theo bạn, opportunity khác solution ở đâu?
   - Câu hỏi cho lớp: Bạn thường nghĩ ý tưởng trước hay hỏi AI trước?
 
-  > Mình mở lại map của buổi 3 trước.
+  > Mình mở lại map của Lesson 5 trước.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper, số phần lớn.
 
 ---
@@ -93,17 +92,17 @@ last_synced: 2026-12-12
 - Kicker: Bản đồ
 - Title: Map thêm một tầng solution
 - On-slide:
-  - Buổi 3: Goal hoặc Problem, rồi đến Opportunity
-  - Buổi 4: thêm Solution dưới mỗi Opportunity
+  - Lesson 5: Goal hoặc Problem, rồi đến Opportunity
+  - Lesson 7: thêm Solution dưới mỗi Opportunity
   - Mỗi opportunity vẫn dẫn về insight ID
 - Ví dụ: có (Delivery App: opportunity về cut-off khung giờ giao, dẫn về IN-01 và IN-02, chưa có solution nào)
 - Câu hỏi hay gặp:
   - Map của mình chưa có insight ID thì sao? Sửa opportunity trước khi nghĩ solution. Solution dựng trên opportunity chưa có căn cứ chỉ là đoán.
 - Speaker notes:
 
-  > Đây là map bạn đã có từ buổi 3. Hôm nay mình không dựng lại, chỉ thêm một tầng ở dưới.
+  > Đây là map bạn đã có từ Lesson 5. Hôm nay mình không dựng lại, chỉ thêm một tầng ở dưới.
 
-  - Hình `map-extension.html`: tầng trên là buổi 3, tầng dưới là buổi 4
+  - Hình `map-extension.html`: tầng trên là Lesson 5, tầng dưới là Lesson 7
   - Cấu trúc này là Opportunity Solution Tree của Torres. Goal và opportunity giữ nguyên
   - Opportunity nào chưa có insight ID thì sửa trước
   - Khoảng 4 phút cho slide này
@@ -782,7 +781,7 @@ last_synced: 2026-12-12
   2. Dựng và xin feedback liên tục: một product manager, ba engineer và một designer dựng trong codebase thật; hai tính năng lên production trong tám ngày làm việc
   3. Lộ ra điều mockup tĩnh không thấy: thời gian, chuyển động, phản hồi, trạng thái; cộng tác với engineer tăng lên
   - Tác giả nói nền tảng của nghề không đổi, và còn câu hỏi mở về nhịp làm việc và khi nào quy trình truyền thống vẫn tốt hơn
-  - Phần dựng prototype nằm ở buổi 5. Khoảng 2 phút cho slide này
+  - Phần dựng prototype nằm ở Lesson 9 và 10. Khoảng 2 phút cho slide này
 
   > Nếu AI dựng được phần còn lại, sketch của bạn cần chứa những gì?
 - 🎨 Visual hint: STEPS. Trái: logo Adobe đỏ và tiêu đề căn giữa theo chiều dọc; phải: ba dòng, không số, đường kẻ mảnh giữa các dòng; hiện dần theo click.
@@ -805,7 +804,7 @@ last_synced: 2026-12-12
 
   1. Solution: hướng trả lời một opportunity trên map
   2. Sketch và concept: bản thô, nhiều bản, chưa cần design system. Người xem phản ứng với ý tưởng
-  3. Prototype: một bản đủ trạng thái, người xem làm thử một việc. Phần này nằm ở buổi 5
+  3. Prototype: một bản đủ trạng thái, người xem làm thử một việc. Phần này nằm ở Lesson 9 và 10
   4. WRI Product Studio (2026-09): một concept được 11 phiếu “giá trị nhất” và không phiếu nào “ít giá trị nhất”. Đây là bản cập nhật dự án, chưa phải nghiên cứu
   5. Adobe Firefly: sketch ít, dựng thật để thấy timing, trạng thái, accessibility. Một đội, tác giả nói chưa có playbook hoàn chỉnh
 
@@ -837,7 +836,7 @@ last_synced: 2026-12-12
 
 ---
 
-### PRACTICE · Homework 1
+### PRACTICE · Homework
 - Kicker: Practice
 - Title: From a map to\n*a concept sketch*
 - On-slide:
@@ -854,290 +853,15 @@ last_synced: 2026-12-12
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Trước khi sang phần Chủ nhật, đây là bài tập về nhà 1. Làm trên project của bạn.
+  > Đây là bài tập về nhà. Làm trên project của bạn.
 
   - Chi tiết từng bước nằm trong practice sheet
   - Thêm solution dưới mỗi opportunity, chọn hướng và ghi lý do
   - Dựng user flow hoặc process map theo solution đã chọn, chỗ chưa biết ghi unknown
-  - Vẽ concept sketch cho hai solution trên giấy từ một khoảnh khắc trong flow, mang đến Chủ nhật; Chủ nhật có review nhanh bài này
+  - Vẽ concept sketch cho hai solution trên giấy từ một khoảnh khắc trong flow, mang đến Lesson 8; đầu buổi đó chúng ta chữa bài này
 
-  > **Concept sketch vẽ từ flow, và là input của Chủ nhật.**
+  > **Concept sketch vẽ từ flow, và là input của Lesson 8.**
 - 🎨 Visual hint: THREE CARDS. Ba card có icon outline, nhãn pill Homework, tiêu đề và hai bullet mỗi card.
-
----
-
-### SECTION DIVIDER · Visual concept ideation
-- Num: 04
-- Kicker: Session break
-- Title: Visual concept\n*ideation*
-- Sub: Choose how it looks, then build the key screens.
-- Ví dụ: Không cần. Slide chuyển phần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Chủ nhật chỉ dạy lý thuyết: moodboard với AI, rồi key screens từ concept sketch
-  - Phần dựng key screens là homework 2
-  - Câu hỏi cho lớp: Mọi người đã làm moodboard bao giờ chưa?
-  - Câu hỏi cho lớp: Theo bạn, visual concept quyết định những gì?
-  - Câu hỏi cho lớp: Bạn lấy tham khảo hình ảnh ở đâu, ví dụ?
-
-  > Concept sketch cho biết ý tưởng là gì. Giờ chúng ta chọn nó trông ra sao.
-- 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.
-
----
-
-### PROCESS · From sketch to key screens
-- Kicker: The chain
-- Title: Each step feeds the next
-- On-slide:
-  - 01 Sketch + flow in, moodboard out
-  - 02 Moodboard in, visual direction out
-  - 03 Sketch + flow + direction in (one pack)
-  - 04 5 to 7 key screens out
-- Ví dụ: có (bản nháp, Urban Farming hoặc project của học viên, demo chưa chốt)
-- Câu hỏi hay gặp:
-  - Key screens có phải prototype không? Không. Là 5 đến 7 màn hình tĩnh; prototype ở buổi 5.
-- Speaker notes:
-  - Mỗi bước dùng output của bước trước làm input: sketch và flow vào moodboard, moodboard ra visual direction, sketch cộng visual direction ra key screens
-  - Output của buổi này là input của buổi 5
-
-  > **Output của bước này là input của bước sau.**
-- 🎨 Visual hint: SCHEMATIC. Process bốn bước ngang, mũi tên input và output giữa các bước.
-
----
-
-### NUMBERED · What is a moodboard
-- Kicker: Definition
-- Title: What is a\n*moodboard?*
-- On-slide:
-  - What: A collage of images, patterns or words that shows a feeling at a glance
-  - Why: The team agrees on the feeling before anyone builds a screen
-  - When: Early, after the concept sketch and before key screens; about looks, not features
-- Ví dụ: Không cần. Slide định nghĩa.
-- Câu hỏi hay gặp:
-  - Moodboard khác wireframe thế nào? Moodboard nói về hình ảnh và cảm giác, không nói về tính năng hay layout.
-- Speaker notes:
-  - Nguồn: NN/g, Lillian Yang, 2023; board dùng sớm khi làm sản phẩm mới hoặc đổi lớn sản phẩm cũ
-  - Board chỉ nói về hình ảnh, không phải tính năng
-
-  > Moodboard trả lời câu hỏi: sản phẩm này nên cho người dùng cảm giác gì?
-- 🎨 Visual hint: What/Why/When theo template Method; icon line-art.
-
----
-
-### DIAGRAM · Build a moodboard
-- Kicker: How to
-- Title: Build a *moodboard*
-- On-slide:
-  - 01 Pick 4 to 5 mood words. From your sketch and your flow
-  - 02 Describe each in colour, shape, type. One line per word
-  - 03 Paste the prompt. AI checks if two words pull apart
-  - 04 Collect images, one line each. At least two sources, note why and where from
-  - Prompt: I am designing [product, one line] for [who]. My concept sketch shows [one line].
-  - Here are my mood words: [4 to 5 words].
-  - Do not suggest images yet. For each word, tell me what it looks like in colour, shape and type, and tell me if any two words pull in different directions. Ask me up to 3 questions before you continue.
-  - No AI? Write each word with one line for colour, shape and type yourself.
-- Ví dụ: có (bản nháp, Urban Farming: tươi, êm, địa phương, ấm; demo chưa chốt)
-- Câu hỏi hay gặp:
-  - Cần bao nhiêu hình? Khoảng 8 đến 12 là đủ để thấy một hướng `[to confirm]`.
-  - Làm một board hay nhiều? NN/g khuyên làm nhiều board để thử nhiều mood.
-- Speaker notes:
-  - Bốn đến năm từ mood và nhiều board lấy theo NN/g; tám đến mười hai hình là con số của chương trình, chưa phải của nguồn
-  - Prompt chỉ kiểm từ mood, chưa tìm hình: bạn chọn hình sau, từ ít nhất hai nguồn
-  - Bạn kiểm: mô tả AI đưa ra có khớp điều bạn hình dung không; từ nào bị hiểu khác thì đổi từ
-  - Mỗi hình có một dòng lý do và ghi nguồn
-
-  > **Board không có từ mood chỉ là một bộ sưu tập hình đẹp.**
-- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
-
----
-
-### CARDS · Where to look
-- Kicker: Sources
-- Title: Where designers\n*look*
-- On-slide:
-  - Pinterest: explore styles and feelings
-  - Dribbble, Behance: finished work with context
-  - Mobbin and UI galleries: how real screens are built
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đây là các bài hướng dẫn của người làm nghề, chưa phải nghiên cứu; một nghiên cứu về 51 web designer cho thấy Behance, Dribbble, Pinterest là nơi phổ biến để gom cảm hứng `[to confirm]` (chưa đọc nguyên bài)
-  - Lấy từ ít nhất hai nguồn để board không chỉ phản ánh một phong cách
-  - Học vì sao một hình hợp mood, thay vì chép
-- 🎨 Visual hint: THREE CARDS. Icon line-art, không card nổi bật.
-
----
-
-### IMAGE · Traditional boards
-- Kicker: Examples
-- Title: A board before AI
-- On-slide: Two boards compiled by a designer (credit and link on the slide)
-- Ví dụ: có (hai ảnh Tubik trong assets: moodboard-tubik-style-1.webp, moodboard-tubik-ui-2.webp; link bài gốc chưa có `[to confirm]`)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Hai board mẫu: một board phong cách, một board giao diện, để thấy board truyền thống trông ra sao
-  - Ảnh bên trong là tác phẩm của người khác, chỉ dùng làm ví dụ trên slide, ghi credit
-- 🎨 Visual hint: IMAGE. Hai ảnh cạnh nhau, dòng credit nhỏ phía dưới.
-
----
-
-### COMPARE · Pick first, AI after
-- Kicker: Evidence
-- Title: You choose first,\n*AI adds after*
-- On-slide:
-  - You first: your references and mood words set the direction
-  - AI first: the first image becomes the idea
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp:
-  - Vậy không dùng AI để tìm hình à? Dùng, nhưng sau khi bạn có board và từ mood của mình.
-- Speaker notes:
-  - CHI 2024, 60 người: nhóm dùng AI tạo ảnh bám vào ví dụ đầu nhiều hơn, ra ít ý hơn và ít đa dạng hơn
-  - Ranscombe và cộng sự, Design Society 2024: board do AI tạo ảnh ra nhiều hình nhưng đa dạng hạn chế so với cách truyền thống `[to confirm]` (chỉ đọc abstract)
-  - Đây là nghiên cứu nhỏ, chỉ là tín hiệu; thứ tự bạn trước AI sau là suy luận của chương trình
-
-  > **Bạn chọn trước. AI mở rộng sau.**
-- 🎨 Visual hint: COMPARE. Hai cột, cột "You first" là hướng nên làm; không dùng card nổi bật.
-
----
-
-### DIAGRAM · Extend your board
-- Kicker: How to
-- Title: Extend your *board*
-- On-slide:
-  - 01 Finish your own board first, with a reason for each image
-  - 02 Attach the board and your reasons
-  - 03 Paste the prompt, then send
-  - 04 Keep or drop each idea, and write why
-  - Prompt: Here is my moodboard [attach images] and my one-line reason for each [paste].
-  - 1. Variants: describe three variants of image [n] that keep the same mood.
-  - 2. Opposite: describe a board for the opposite of my words, so I can see what I am leaving out.
-  - 3. Patterns: what do my images share (colour, layout, rhythm), and which image does not fit my words?
-  - Do not add images to my board. I decide what to keep.
-  - Can't attach images? Paste a short description of each image instead.
-- Ví dụ: có (bản nháp, Urban Farming: biến thể của một ảnh rau theo mùa; mood ngược lại của "tươi, êm, địa phương, ấm")
-- Câu hỏi hay gặp:
-  - AI đề xuất một hình rất đẹp thì sao? Nó chỉ vào board khi bạn gắn được với một từ mood.
-- Speaker notes:
-  - Ba việc trong một prompt: biến thể, mood ngược lại, gom pattern; thử theo thứ tự đó
-  - Bạn kiểm: mỗi biến thể có gắn được với một từ mood không; mood ngược lại cho bạn thấy mình đang loại bỏ điều gì
-  - Cách nhờ này là thiết kế của chương trình, chưa có nghiên cứu đo riêng
-
-  > **Bạn quyết định giữ hay bỏ.**
-- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
-
----
-
-### NUMBERED · What is a visual direction
-- Kicker: Definition
-- Title: What is a\n*visual direction?*
-- On-slide:
-  - What: One page that records what the board settled
-  - Why: Someone else can build screens from it without asking
-  - When: After the board, before key screens
-- Ví dụ: có (bản nháp, Urban Farming: bốn từ mood, bảng màu đất, một kiểu chữ, bo góc, ít bóng đổ, mỗi lựa chọn kèm lý do)
-- Câu hỏi hay gặp:
-  - Visual direction có phải design system không? Không. Nó là input của design system ở buổi 5.
-- Speaker notes:
-  - Một trang: 4 đến 5 từ mood, bảng màu, kiểu chữ, phong cách hình (bo góc, đổ bóng, mật độ), lý do cho từng lựa chọn
-  - Là input của key screens và một phần input của design system
-
-  > **Đủ để người khác dựng màn hình mà không phải hỏi lại.**
-- 🎨 Visual hint: What/Why/When theo template Method.
-
----
-
-### DIAGRAM · Write the visual direction
-- Kicker: How to
-- Title: Visual *direction*
-- On-slide:
-  - 01 Finish the board, with a reason for each image
-  - 02 Attach the board, your mood words and your reasons
-  - 03 Paste the prompt, then send
-  - 04 Check each choice points back to an image on your board
-  - Prompt: Here is my moodboard [attach], my mood words [paste] and my reasons [paste].
-  - Write a one-page visual direction: mood words, colour palette with roles (primary, background, text, accent), two type styles (heading, body), shape (corner radius, shadow, density), and one line of why for each choice.
-  - Use only what you can see on my board. If something is missing, ask me.
-  - End with the parts that repeat (buttons, cards, inputs) and the closest open design kit, so I can carry them to the next lesson.
-  - No AI? Write the page yourself, then ask AI only to spot what is missing.
-- Ví dụ: có (bản nháp, Urban Farming: bốn từ mood, bảng màu đất, một kiểu chữ, bo góc, ít đổ bóng, mỗi lựa chọn kèm lý do)
-- Câu hỏi hay gặp:
-  - Visual direction có phải design system không? Không. Phần "Carry to Lesson 5" ở cuối trang chỉ là hạt giống của token.
-- Speaker notes:
-  - Cuối trang có khối Carry to Lesson 5: token hạt giống, thành phần lặp lại, open kit gần nhất
-  - Chỗ AI tự thêm mà board không có thì xoá
-  - Visual direction là input của key screens và một phần input của design system ở buổi 5
-
-  > **Đủ để người khác dựng màn hình mà không phải hỏi lại.**
-- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
-
----
-
-### DIAGRAM · Build key screens
-- Kicker: How to
-- Title: Build *key screens*
-- On-slide:
-  - 01 Gather the input pack. Labelled sketch, flow rows, visual direction
-  - 02 Choose your path. Figma, or AI with the prompt
-  - 03 Paste the prompt with your pack, then send
-  - 04 Check each screen against the sketch and the direction
-  - Prompt: Here is my concept sketch with labels [attach], the flow rows for these steps [paste] and my visual direction [paste].
-  - Before you build, ask me what is unclear.
-  - Then build [5 to 7] static screens as web pages I can open, one per key moment in the flow.
-  - For each screen, say which step of the flow it comes from and which part of the direction it uses. Do not add features that are not on my sketch.
-  - Prefer Figma? Build from the same three inputs.
-- Ví dụ: có (bản nháp, Urban Farming: màn chọn gói theo mùa, màu đất, bo tròn, đúng như trang visual direction)
-- Câu hỏi hay gặp:
-  - Cần bao nhiêu màn? 5 đến 7 màn cho các khoảnh khắc chính, không phải cả app.
-  - Thiếu một trong ba input thì sao? Quay lại bước trước làm cho xong; bước này không chạy một mình.
-- Speaker notes:
-  - Bộ input giống nhau cho cả Figma lẫn AI
-  - Kiểm từng màn với sketch: đúng khoảnh khắc không, có nhãn nào bị bỏ, có theo visual direction không
-  - Chưa phải prototype bấm được và chưa phải design system
-  - Công cụ AI không đọc được ảnh sketch thì viết ra mỗi nhãn một dòng và dán vào
-
-  > **Mỗi màn ghi rõ nó đến từ bước nào của flow.**
-- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
-
----
-
-### COMPARE · Two ways to build
-- Kicker: Choose your path
-- Title: Figma or *AI*
-- On-slide:
-  - Figma: you build from the sketch, apply colour, type and style from the direction
-  - AI: give sketch, direction and flow; ask it to ask questions before building
-- Ví dụ: có (bản nháp, cùng một màn "chọn gói theo mùa" làm bằng hai cách)
-- Câu hỏi hay gặp:
-  - Chọn cách nào? Designer muốn tự dựng thì Figma; muốn dựng nhanh thì AI. Cả hai cần cùng input.
-- Speaker notes:
-  - Bằng chứng còn mỏng: Politecnico di Torino (13 người) cho thấy vẽ phác trực quan hơn còn vẽ ngữ nghĩa cho chất lượng cao hơn `[to confirm]` (chưa đọc bài); Sketch2Code cho thấy mô hình đọc layout từ sketch thô chưa chính xác
-  - Suy ra của chương trình: sketch có nhãn, ghi chú ý đồ, visual direction và bước cho AI hỏi lại sẽ ổn hơn sketch trơn
-  - Khi lấy cảm hứng: học vì sao hình hợp mood, đổi ít nhất hai yếu tố, ghi nguồn
-
-  > **Hai đường, cùng một input.**
-- 🎨 Visual hint: COMPARE. Hai cột bằng nhau, không card nổi bật.
-
----
-### RECAP · Visual direction
-- Kicker: Recap · Visual direction
-- Title: Visual direction,\n*in three lines*
-- On-slide:
-  - You pick the words and images, AI extends
-  - One page of direction, a reason for each choice
-  - One input pack in, five to seven screens out
-  - Your turn · type it in chat: Which of the three inputs is missing from your pack?
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - - Chúng ta dừng ở đây một chút trước khi sang phần Q&A.
-  - 1. Bạn chọn trước, AI mở rộng sau. Từ mood và hình trên board là của chúng ta, AI thêm biến thể, mood ngược lại và pattern.
-  - 2. Một trang visual direction. Màu, chữ, hình khối, mỗi lựa chọn có lý do, cuối trang có khối Carry to Lesson 5.
-  - 3. Một bộ input, ra 5 đến 7 màn. Sketch có nhãn, đoạn flow và visual direction đi vào cùng lúc.
-  - - Bạn nào còn thắc mắc thì hỏi bây giờ. Câu nào còn lại, chúng ta để đến Q&A cuối buổi.
-  - Câu hỏi cho lớp: Which of the three inputs is missing from your pack?
-
-  > Bộ input của bạn thiếu thứ nào trong ba thứ?
-- 🎨 Visual hint: RECAP. Ba hàng viền đậm nền trắng, mỗi hàng một icon line-art và một câu; khung tím nhạt "Your turn · type it in chat" ở cuối; một click mỗi hàng.
 
 ---
 
@@ -1154,51 +878,21 @@ last_synced: 2026-12-12
 
   > Về solution, concept hay flow, bạn còn điều gì chưa chắc không?
 
-  - Mười phút cho phần hỏi đáp cuối buổi Chủ nhật
-  - Câu hay gặp: solution của AI hay hơn thì giữ thế nào, sketch khi không biết vẽ, khi nào cần process map, chọn Figma hay AI để dựng key screens
+  - Mười phút cho phần hỏi đáp cuối buổi
+  - Câu hay gặp: solution của AI hay hơn thì giữ thế nào, sketch khi không biết vẽ, khi nào cần process map
   - Câu hỏi mở ra một chủ đề mới được ghi vào parking lot và trả lời sau buổi
 - 🎨 Visual hint: SPLIT. Q&A layout cố định: panel trái nền tím chữ trắng với "Q&A" cỡ lớn; panel phải có kicker và ba card (Nội dung hôm nay, Hướng đi nghề nghiệp, Khoá học).
-
----
-
-### PRACTICE · Homework 2 and next session
-- Kicker: Practice
-- Title: Moodboard to\n*key screens*
-- On-slide:
-  - Card 1, Moodboard (Homework):
-    - Pick mood words, choose your references first
-    - Let AI extend the board after
-  - Card 2, Visual direction (Homework):
-    - Write one visual direction page
-    - Colour, type, style, and why
-  - Card 3, Key screens (Homework):
-    - 5 to 7 screens from your sketch + moodboard
-    - Figma, or feed moodboard + sketch to AI
-- Ví dụ: Không cần. Slide giao việc.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-
-  > Bài tập về nhà 2 sau buổi Chủ nhật. Làm trên project của bạn, từ concept sketch của bài 1.
-
-  - Chi tiết từng bước nằm trong practice sheet
-  - Moodboard: chọn từ mood và reference trước, rồi nhờ AI thêm biến thể
-  - Visual direction: một trang gồm màu, chữ, phong cách và lý do
-  - Key screens: 5 đến 7 màn hình từ concept sketch và moodboard. Designer có thể dựng trong Figma; ai muốn dựng nhanh thì đưa moodboard và concept sketch vào AI
-  - Output là đầu vào của buổi 5: key screens và visual direction
-
-  > **Key screens và visual direction là đầu vào của buổi prototype.**
-- 🎨 Visual hint: THREE CARDS. Ba card có icon outline, nhãn pill Homework, tiêu đề và hai bullet mỗi card.
 
 ---
 
 ### STATEMENT · Closing line
 - Kicker: Kết lại
 - Title: AI soạn nháp.\nBạn kiểm tra.\n*Bạn quyết định.*
-- On-slide: Mỗi bước dùng output của bước trước làm input: solution, flow, sketch, moodboard, key screens
+- On-slide: Mỗi bước dùng output của bước trước làm input: solution, flow, sketch
 - Ví dụ: Không cần. Slide kết.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Ba điều để mang về: flow có trước sketch, bạn chọn reference trước và AI mở rộng sau, và key screens bám vào sketch cộng visual direction
+  - Ba điều để mang về: opportunity trước solution, bạn nghĩ trước và AI mở rộng sau, và flow có trước sketch
   - Bạn nghĩ trước, AI đến sau
 
   > **AI soạn nháp. Bạn kiểm tra. Bạn quyết định.**
@@ -1208,9 +902,9 @@ last_synced: 2026-12-12
 
 ### END
 - Kicker: Kết thúc
-- Title: Từ solution\n*đến key screens*
+- Title: Từ solution\n*đến concept sketch*
 - Sign: AI Design Workflow
-- Contact: Buổi tiếp theo: AI Prototyping
+- Contact: Buổi tiếp theo: Visual Direction
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -1233,7 +927,7 @@ last_synced: 2026-12-12
   - AI trích ID sai thì sao? Mở opportunity đó và đối chiếu. Một ID có thật chưa chắc đã đúng ý.
 - Speaker notes:
 
-  > Quy tắc của buổi 3 vẫn áp dụng ở đây: không có ID thì không vào chuỗi.
+  > Quy tắc của Lesson 5 vẫn áp dụng ở đây: không có ID thì không vào chuỗi.
 
   - Một số nghiên cứu về agent trong design workflow mô tả AI đọc tài liệu của bạn qua retrieval hoặc MCP. Mình chỉ nhắc như một hướng đi, chưa phải quy trình đã thử `[to confirm]`
   - Số solution AI đề xuất đã giữ và số đã loại được đếm

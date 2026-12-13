@@ -59,33 +59,6 @@ Với từng dòng của checklist, trả một dòng trong bảng: ID, kết qu
 - Cuối cùng liệt kê riêng các dòng "cần người" làm danh sách việc cho lượt kiểm bằng tay.
 ```
 
-### 3. Gộp kết quả test vào audit report
-
-```markdown
-Đây là audit-report.md và các finding từ test (kèm participant code, timestamp và lời trích nguyên văn).
-1. Khớp từng finding của test với finding của audit theo màn và ID tiêu chí. Nêu căn cứ khớp.
-2. Finding audit được test xác nhận: đổi cột Nguồn thành "cả hai" và đề xuất severity mới kèm lý do. Không tự đổi; chỉ đề xuất.
-3. Điều test thấy mà audit không thấy: thêm một dòng mới, Nguồn "test", kèm timestamp và lời trích nguyên văn.
-4. Finding audit mà test không thấy: giữ nguyên, ghi "mẫu test chưa cho thấy".
-5. Cuối cùng liệt kê điều participant nói hoặc làm mà chưa được đưa vào finding nào.
-Không gộp hai finding chỉ vì giống nhau về chữ; chỉ gộp khi cùng nguyên nhân.
-```
-
-### 4. Soạn ticket cho dev
-
-```markdown
-Đây là audit-report.md đã chốt severity. Nhóm finding theo layer cần sửa, rồi soạn một ticket cho mỗi finding hoặc nhóm finding cùng nguyên nhân.
-Mỗi ticket có: tiêu đề, lỗi ở đâu (màn, evidence), layer cần sửa, điều kiện nghiệm thu dẫn ID tiêu chí (ví dụ "P33 pass trên mọi màn"), severity và việc dev làm theo bảng severity của nhóm.
-Không đổi severity. Nếu hai finding có vẻ cùng nguyên nhân nhưng bạn không chắc, để riêng và ghi câu hỏi.
-```
-
-### 5. Tóm tắt trang Findings cho hub
-
-```markdown
-Từ audit-report.md, soạn phần tóm tắt cho trang Findings gồm: số finding theo severity; ba rủi ro lớn nhất; trạng thái accessibility (ba lượt đã làm gì, dòng nào còn "cần người"); điều đã sửa; điều chưa sửa; quyết định đang chờ stakeholder.
-Giữ ID tiêu chí trong text. Chỉ dùng điều có trong báo cáo; không thêm số liệu hay kết luận mới.
-```
-
 ## Nguồn các ví dụ thật trong lesson
 
 Các con số đều do chính tổ chức công bố, trừ khi ghi khác.
@@ -114,5 +87,3 @@ Các con số đều do chính tổ chức công bố, trừ khi ghi khác.
 - [Concept testing](../../../assets/method-cards/04-deliver/01-test/concept-testing.md)
 - [Internal feedback session](../../../assets/method-cards/04-deliver/01-test/internal-feedback-session.md)
 - [A/B testing](../../../assets/method-cards/04-deliver/01-test/ab-testing.md)
-- [Handoff pack](../../../assets/method-cards/04-deliver/02-handoff/handoff-pack.md)
-- [Measurement plan](../../../assets/method-cards/04-deliver/02-handoff/measurement-plan.md)

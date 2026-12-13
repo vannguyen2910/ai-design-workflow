@@ -1,33 +1,29 @@
 ---
-title: "Test with Real Users"
-summary: "Audit prototype do AI dựng với bốn bộ tiêu chí, kiểm accessibility, test với người thật, gộp thành một audit report, rồi làm việc với dev theo severity."
-subtitle: "Audit what AI built, check accessibility, test it with real users, merge it into one report, and hand over the UX foundation"
+title: "Audit & Test Plan"
+summary: "Audit prototype do AI dựng với bốn bộ tiêu chí, kiểm accessibility, rồi chuẩn bị test với người thật."
+subtitle: "Audit what AI built, check accessibility, and plan a test with real users"
 type: lesson
 program: ai-design-workflow
-tags: [deliver, validate, ux-audit, accessibility, usability-testing, handoff, ai-workflow]
+tags: [deliver, validate, ux-audit, accessibility, usability-testing, ai-workflow]
 level: intermediate
 duration: "90 min"
 date: 2026-11-08
 draft: true
 slides: "https://claude.ai/artifact/XnVV5JPT8DdVUhCyCKop2v"
 practice_slides: "https://claude.ai/artifact/JP7ZHchipQZvPpbCJ5ASdz"
-previous-session: "AI Prototyping"
-next-session: "Audit, test and fix your prototype"
+previous-session: "Build the Prototype"
+next-session: "Test, Report & Wrap-up"
 ---
-Ở Lesson 9, bạn dựng một prototype chạy được từ design system của mình. Buổi này kiểm tra nó: viết tiêu chí thành file markdown, nhờ AI audit theo từng dòng, kiểm accessibility theo ba lượt, rồi test với 3 đến 5 người thật bạn tự tìm. Mọi kết quả đi vào một audit report duy nhất, severity quyết định việc dev làm, và cuối cùng bạn gom gói handoff và đưa kết quả lên hub.
+Ở Lesson 10, bạn dựng một prototype chạy được. Buổi này kiểm tra nó: viết tiêu chí thành file markdown, nhờ AI audit theo từng dòng, kiểm accessibility theo ba lượt, rồi chuẩn bị test với 3 đến 5 người thật bạn tự tìm. [Lesson 12](../../12-report-handoff/materials/report-handoff-lesson.md) đi tiếp: chạy test, gộp report, sửa và handoff.
 
 > AI soạn bản nháp, bạn kiểm tra rồi quyết định. AI giúp bạn rà nhanh và gom ghi chú, nhưng không thay người dùng thật và không chấm severity thay bạn.
 
 ## Nội dung buổi học
 
-*Trên slide, buổi học có năm phần đánh số 01 đến 05, ứng với mục 2 đến 6 dưới đây. Mục 1 là phần mở đầu và không có slide chuyển phần riêng.*
-
 1. Validate sau khi AI build: vì sao verification là nút thắt
 2. UX Audit với AI: bốn bộ tiêu chí là bốn file markdown
 3. Accessibility với AI: checklist, ba lượt kiểm, và khi nào tin AI
 4. Usability test với người thật: Goals, Signals, Metrics, rồi test với participant bạn tự tìm
-5. Một report, làm việc với dev và chia sẻ trên hub: gộp finding, chốt severity, sửa đúng layer, soạn ticket, tóm tắt cho stakeholder
-6. Handoff và nhìn lại cả khoá: bàn giao UX foundation, và nhìn lại đóng góp của từng lesson
 
 ## Sau buổi học, bạn có thể
 
@@ -35,9 +31,6 @@ next-session: "Audit, test and fix your prototype"
 2. Viết tiêu chí audit thành file markdown có ID, và chạy một UX Audit với AI: lọc finding qua ba cổng, chấm severity, và đếm finding AI sai hoặc bỏ sót
 3. Đọc một checklist accessibility, biết dòng nào AI kiểm được và dòng nào chỉ người kiểm được, rồi chạy ba lượt kiểm trên prototype
 4. Viết Goals, Signals, Metrics cho một test, và chuẩn bị usability test với participant bạn tự tìm mà không để AI đóng vai người dùng
-5. Gộp kết quả test vào audit report, kiểm phần phân tích của AI với ghi chú gốc, và xếp finding theo severity
-6. Biến severity thành việc cho dev: sửa ở đúng layer, soạn ticket với AI, và test lại
-7. Gom gói handoff, đưa trang Findings lên hub, và nêu mỗi lesson đóng góp gì cho design outcome và business outcome (đóng góp có thể có, chưa phải kết quả đã đo)
 
 ---
 
@@ -107,7 +100,7 @@ Bốn bộ tiêu chí cho biết dùng thước nào; layer cho biết nhìn và
 | Nội dung | Nhãn và thông báo có nhất quán với content voice không? | Chỗ gọi "Đơn hàng", chỗ gọi "Order" |
 | Flow | Có khớp requirement và flow đã chọn ở Lesson 7 không? | Thiếu bước hiển thị cut-off trước khi thanh toán |
 
-Sáu layer này là góc nhìn để audit, khác với layer ladder ở mục 5.3 (token, component, shell, template, màn hình) là chỗ để sửa. Cột "Layer cần sửa" trong finding thuộc loại thứ hai. Bạn không cần audit đủ sáu layer: chọn layer phù hợp với flow và ghi rõ layer nào chưa rà.
+Sáu layer này là góc nhìn để audit, khác với layer ladder ở Lesson 12 (token, component, shell, template, màn hình) là chỗ để sửa. Cột "Layer cần sửa" trong finding thuộc loại thứ hai. Bạn không cần audit đủ sáu layer: chọn layer phù hợp với flow và ghi rõ layer nào chưa rà.
 
 
 ### 2.4 Thang severity
@@ -355,7 +348,7 @@ Rules ép transcript giữ đúng những thứ bạn cần kiểm sau này: l�
 
 - **Finding** kèm timestamp và lời trích nguyên văn. Finding không dẫn về được timestamp thì chưa phải finding.
 - **Điểm SUS** của từng người và trung bình, cùng task success của từng task. SUS có công thức cố định (câu lẻ lấy điểm trừ 1, câu chẵn lấy 5 trừ điểm, cộng lại rồi nhân 2,5); bạn tự kiểm phép tính của một participant trước khi dùng cả bảng.
-- **Recommendation** kèm layer cần sửa (xem mục 5.3).
+- **Recommendation** kèm layer cần sửa (xem Lesson 12).
 
 **Bước 4: bạn quyết định.** Mở timestamp của các finding quan trọng, nhờ AI liệt kê điều participant nói hoặc làm mà chưa vào finding (vì đọc danh sách chỉ bắt được điều viết sai, không bắt được điều thiếu), rồi chọn recommendation nào làm. Chấm severity và gộp vào audit report ở mục 5.
 
@@ -381,118 +374,6 @@ Một Senior Product Designer ở một ngân hàng cần test nhanh ngay trong 
 
 Giới hạn: đồng nghiệp giúp thấy sớm lỗi usability nhưng chưa cho biết user thật có cần sản phẩm hay không; A/B testing với vài người chỉ cho tín hiệu; tool chưa ghi data (nếu ghi cần consent, ẩn danh và theo policy công ty); chưa có số đo cho thấy cách này nhanh hơn bao nhiêu.
 
-
----
-
-## 5. One report, working with dev, and sharing on the hub
-
-Mọi thứ đi quanh một file `audit-report.md`, và AI giúp ở ba việc: gộp kết quả test (5.1), soạn ticket cho dev (5.4) và tóm tắt cho stakeholder trên hub (5.5). Severity (5.2) và layer (5.3) là phần bạn quyết định ở giữa.
-
-### 5.1 Kéo kết quả test vào audit report
-
-Bạn không viết báo cáo test riêng. Finding từ test đi vào cùng bảng với finding từ audit, thêm hai cột: **nguồn** (audit, test hoặc cả hai) và **trạng thái**.
-
-1. Đưa AI `audit-report.md` và các finding đã có timestamp từ test.
-2. AI khớp từng finding của test với finding của audit theo màn và ID tiêu chí.
-3. Finding audit mà test xác nhận: nguồn thành "cả hai", và AI đề xuất nâng severity kèm lý do.
-4. Điều test thấy mà audit không thấy: một dòng mới, nguồn "test", kèm timestamp và lời trích nguyên văn.
-5. Finding audit mà test không thấy: giữ nguyên, ghi "mẫu test chưa cho thấy". Không xoá, vì test chỉ có 3 đến 5 người.
-6. Bạn mở timestamp của mọi dòng đổi, rồi chốt severity.
-
-Ví dụ trong Delivery App: audit ghi F1 "không hiện cut-off" ở mức 3. Hai trong năm participant thanh toán xong rồi hỏi "sao không đổi được giờ", ở P2-08:15 và P4-11:40. AI đề xuất nâng F1 lên 4; bạn xem lại video rồi đồng ý.
-
-Xếp finding theo severity, không theo số người nhắc: một vấn đề chỉ một người gặp nhưng khiến họ bỏ dở task vẫn quan trọng hơn một khó chịu nhỏ năm người cùng nhắc. Mỗi finding đi kèm một dòng nêu mẫu của bạn không cho biết điều gì, và ý kiến trái chiều giữ cùng trang.
-
-### 5.2 Severity thành việc cho dev
-
-*[to confirm]* Bảng này là mặc định của chương trình. Nhóm của bạn có thể có quy tắc riêng.
-
-| Severity | Việc dev làm |
-|---|---|
-| 4 | Chặn release; sửa trước khi phát hành |
-| 3 | Sửa trước khi flow đó ra |
-| 2 | Vào backlog; sửa khi chạm đến màn đó |
-| 1 | Tuỳ chọn, khi còn thời gian |
-| 0 | Bỏ khỏi báo cáo |
-
-Với sản phẩm bị quy định (healthcare, finance), một đề xuất là lỗi accessibility mức A hoặc AA ở flow chính tối thiểu là severity 3, vì có thể là rủi ro pháp lý. Bạn đề xuất cùng PO; dev nêu chi phí sửa.
-
-### 5.3 Sửa ở đúng layer
-
-Dùng lại layer ladder ở Lesson 9 (chỗ sửa, không phải sáu layer audit ở 2.3). Hỏi: lỗi này có sai ở nhiều hơn một màn không?
-
-| Lỗi lặp ở nhiều màn | Sửa ở |
-|---|---|
-| Màu, cỡ chữ, khoảng cách sai | Token |
-| Một component hoạt động sai | Component |
-| Điều hướng sai ở mọi màn | Shell |
-| Cả loại trang sai bố cục | Template |
-| Chỉ một màn hình | Màn hình đó |
-
-```mermaid
-flowchart LR
-  T["Token<br/>mọi màn"] --> C["Component<br/>mọi chỗ dùng"] --> SH["Shell<br/>mọi loại màn"] --> TP["Template<br/>mọi màn cùng loại"] --> SC["Màn hình<br/>chỉ màn đó"]
-```
-
-Chọn bậc rộng nhất mà lỗi còn đúng (đọc từ trái sang phải). Hai cách sai: **fix too low** (sửa từng màn, các bản lệch nhau thêm) và **push too high** (đưa vào hệ thống thứ chỉ một màn cần). Sau khi sửa ở nguồn, dựng lại phần bị ảnh hưởng và test lại đường chính một lần ngắn.
-
-Atlassian là ví dụ ở quy mô lớn. Theo blog của Atlassian (tháng 12/2025), họ audit toàn hệ thống component, ưu tiên component dùng nhiều nhất, và sửa ở token màu và chữ để component sau tự thừa hưởng; họ công bố hơn 6.000 issue được xử lý từ tháng 6/2024 đến tháng 6/2025. Con số do Atlassian tự công bố, không chia theo mức nghiêm trọng, và bài không nhắc đến AI.
-
-### 5.4 Để AI soạn ticket cho dev
-
-1. Đưa AI `audit-report.md` đã chốt severity.
-2. AI nhóm finding theo layer (ba lỗi focus ở ba màn thường là một việc ở token), rồi soạn một ticket cho mỗi finding hoặc nhóm.
-3. Mỗi ticket có ba thứ: lỗi ở đâu, sửa ở layer nào, khi nào coi là xong. Điều kiện nghiệm thu dẫn ID tiêu chí, ví dụ "P33 pass trên mọi màn".
-4. Bạn đọc lại, kiểm xem AI gộp finding có cùng nguyên nhân không; dev thêm chi phí sửa.
-5. Sau khi dev sửa, bạn dựng lại phần bị ảnh hưởng và chạy lại đúng dòng tiêu chí đó.
-
-Cập nhật `design-system-notes.md` và rules file trong cùng lượt khi đổi token hoặc component.
-
-### 5.5 Chia sẻ trên hub
-
-Audit report nằm trong markdown để AI đọc; hub là chỗ đưa nó ra cho stakeholder và team. Trang Findings nhận phần tóm tắt từ `audit-report.md`:
-
-- Số finding theo severity, và các rủi ro lớn nhất.
-- Trạng thái accessibility: ba lượt đã làm gì, và dòng nào còn "cần người".
-- Điều đã sửa, điều chưa sửa, và quyết định đang chờ stakeholder (ví dụ "PO chọn mức hành động cho F5").
-
-Principle dùng ID (P1, P33…), nên hub tự nối finding với principle và cảnh báo khi có chỗ gãy. AI có thể soạn phần tóm tắt; bạn đọc lại như một stakeholder và bỏ những gì dễ gây hiểu nhầm.
-
----
-
-## 6. Handoff and the whole course
-
-### 6.1 Handoff không còn là bàn giao màn hình
-
-Handoff pack và measurement plan kiểu cũ không còn trong chương trình. Điều cần bàn giao là **UX foundation**, vì người implement sau (developer, product owner hay chính AI của họ) dễ chồng tính năng lên nhau mà không biết nền UX đang giữ điều gì.
-
-| Mục | Dùng để |
-|---|---|
-| Rules file, design system (token, component) và các file tiêu chí (principle, accessibility) | Người implement dùng đúng nền, và AI của họ kiểm theo cùng tiêu chí bạn đã dùng |
-| Decision log | Biết vì sao chọn hướng này, để không đảo quyết định vô tình |
-| Audit report, kèm finding chưa sửa và trạng thái accessibility | Biết vấn đề nào còn tồn tại, và dòng nào của checklist chưa được kiểm bằng người |
-| Danh sách điều chưa làm (state, nội dung, màn thiếu) | Không nhầm một bản chưa xong là bản hoàn chỉnh |
-| Một câu "điều không được phá" cho mỗi flow | Có chuẩn để kiểm khi thêm tính năng |
-
-Người implement cho AI của họ đọc chính gói này, như bạn đưa rules file cho AI ở Lesson 9. Sau khi bản build ra, bạn có thể audit lại bằng cùng quy trình ở mục 2; đây là phần mở rộng, chưa phải nội dung chính.
-
-### 6.2 Cả khoá: mỗi lesson đóng góp gì
-
-Lesson này là lesson cuối. Bảng dưới nối từng lesson với business question của Delivery App từ Lesson 3 (khách mới không đặt lại sau đơn đầu tiên; tỷ lệ đặt đơn thứ hai trong 30 ngày là 41%). Bản một trang: [course-contribution.html](../assets/course-contribution.html).
-
-| Lesson | Đóng góp cho design outcome | Đóng góp cho business outcome |
-|---|---|---|
-| 1 | Làm việc với AI trong một workspace có thể dùng lại, không đưa dữ liệu nhạy cảm vào công cụ AI công khai | Giảm rủi ro dữ liệu và tuân thủ, để công ty dùng AI một cách an toàn |
-| 2 | Biết đúng vấn đề đáng giải và có chuẩn chung để đánh giá thiết kế | Thống nhất business question và metric với business trước khi build, tránh build sai vấn đề |
-| 3 | Hiểu người dùng bằng persona, journey map, opportunity có evidence | Quyết định dựa trên evidence thay vì niềm tin của team (ví dụ "giá là lý do chính") |
-| 4 | Chọn được hướng giải pháp có lý do và vẽ rõ flow phía sau màn hình | Chọn hướng trước khi tốn công của developer, thấy sớm việc chạm đến team nào |
-| 5 | Trải nghiệm nhất quán nhờ design system và rules file | Có prototype nhanh để test sớm, giảm làm lại giữa design và developer |
-| 6 | Bắt lỗi UX và accessibility trước khi ship, và giữ UX foundation khi người khác implement | Giảm lỗi sau launch và tránh chồng tính năng lên nền yếu; có tín hiệu về task success cho quyết định đầu tư |
-
-Bảng này nói **đóng góp có thể có**, không phải kết quả đã đo: prototype đã test cho tín hiệu về trải nghiệm nhưng không chứng minh tỷ lệ đặt đơn thứ hai tăng; điều đó phải đo sau launch, ngoài phạm vi khoá.
-
-Điều bạn làm được bây giờ: cùng product và business xác định vấn đề cần giải quyết, dùng AI để làm nhanh mà vẫn tự kiểm tra và tự quyết định.
-
 ---
 
 ## Common mistakes
@@ -503,9 +384,6 @@ Bảng này nói **đóng góp có thể có**, không phải kết quả đã �
 | Hỏi AI chung chung | "Audit màn này giúp mình" cho ra nhận xét không kiểm lại được | Đưa các file tiêu chí và yêu cầu finding có ID, evidence |
 | Chỉ chạy công cụ tự động rồi coi accessibility xong | Báo cáo "đạt" nhưng chưa ai bấm Tab hay nghe screen reader | Làm đủ ba lượt; ghi rõ dòng nào còn "cần người" |
 | Câu hỏi dẫn dắt | "Bạn có thấy nút này dễ bấm không?" | Hỏi về điều đã xảy ra, không hỏi ý kiến |
-| Xếp finding theo số người nhắc | Vấn đề nghiêm trọng một người gặp bị bỏ | Xếp theo severity |
-| Sửa từng màn | Lỗi lặp lại sau khi sửa | Sửa ở layer rộng nhất mà lỗi còn đúng |
-| Bàn giao chỉ màn hình | Người implement chồng tính năng, nền UX mất | Bàn giao cả gói UX foundation |
 
 ---
 
@@ -518,6 +396,4 @@ Bảng này nói **đóng góp có thể có**, không phải kết quả đã �
 - Các con số của Atlassian, REI và Deque do chính họ công bố; bài REI ghi hai con số về phần tự động không được đối chiếu; bài Deque không nêu mẫu hay baseline; GOV.UK và REI không nhắc đến AI.
 - Bài NN/g năm 2023 là một mốc thời điểm; công cụ đã cải thiện từ đó.
 - Con số "3 đến 5 người", điểm SUS tham chiếu và khung HEART là kiến thức chung của ngành, chưa mở lại bản gốc để kiểm. Mẫu test nhỏ chỉ cho tín hiệu định tính.
-- Bảng severity thành việc cho dev ở mục 5.2 đang chờ Winnie xác nhận.
-- Bảng đóng góp ở mục 6.2 là suy luận của chương trình, chưa đo.
 - Delivery App và các ví dụ là hư cấu, do chương trình tự dựng.

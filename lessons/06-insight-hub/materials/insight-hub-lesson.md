@@ -1,0 +1,126 @@
+---
+title: "Insight Hub"
+summary: "Đưa insight đã kiểm tra vào một hub cho cả team, rồi biết khi nào dùng và khi nào không dùng AI cho research."
+subtitle: "Put checked insights into a hub the whole team can search, then decide when to use AI in research and when to leave it out"
+type: lesson
+program: ai-design-workflow
+tags: [define, insight-hub, evidence, ai-workflow]
+level: intermediate
+duration: "90 min"
+date: 2026-12-13
+draft: true
+previous-session: "Insights, Persona & Opportunity"
+next-session: "Explore Ideas"
+---
+Buổi này đầu giờ chữa bài về nhà của [Lesson 5](../../05-research-you-can-trust/materials/research-you-can-trust-lesson.md). Sau đó bạn học cách lưu insight vào insight hub (mục 1) và bốn câu hỏi về giới hạn của AI trong research (mục 2), rồi dựng hub của mình trên lớp ([bài practice](insight-hub-practice.md)).
+
+## Nội dung buổi học
+
+1. Insight hub
+2. Bốn câu hỏi về giới hạn của AI trong research
+
+## Sau buổi học, bạn có thể
+
+1. Dựng một insight hub cho cả team từ các insight đã kiểm tra và opportunity đã xếp hạng, có tìm và lọc, và tìm trong hub trước khi hỏi lại
+2. Quyết định khi nào dùng và khi nào bỏ AI cho một bộ dữ liệu
+
+---
+
+## 1. Insight hub
+
+Insight hub là một phần của One shared brain của project (thư mục `insights/`), không phải một công cụ repository riêng.
+
+| | |
+|---|---|
+| **What** | Nơi lưu các insight đã kiểm tra, mỗi insight có ID, evidence, ngày và tag |
+| **Why** | Tránh làm lại research cho cùng một câu hỏi, giữ insight khi người thay đổi, và nối insight với các quyết định về sau |
+| **When** | Đóng góp sau khi insight đã qua kiểm tra; tìm trong hub trước khi lên kế hoạch research mới |
+| **How with AI** | AI giúp tìm entry liên quan, gợi ý tag, và thêm hoặc gộp card theo rule bạn viết. Chỉ được trích entry có ID |
+| **AI không làm** | Đưa insight chưa qua Challenge vào hub, hoặc tự quyết khi insight mâu thuẫn |
+
+**Ví dụ hub thật.** Hai ảnh trên lớp lấy từ hub của project demo Travel Buddy: trang Insights liệt kê card theo loại, tìm được theo ID, và trang một finding cho thấy các đường nối từ opportunity qua hypothesis và evidence.
+
+**Phát hiện.** Atomic research được đề xuất năm 2018 sau khi một team làm lại nghiên cứu vì không tìm được câu trả lời cũ. NN/g ghi nhận chỉ một tỷ lệ nhỏ tổ chức có vai trò riêng quản lý repository. Nguồn về atomic research chủ yếu là blog của agency và vendor.
+
+**Thói quen** (xem [insight-hub-loop.html](../assets/insight-hub-loop.html)):
+
+- Đóng góp mỗi insight đã kiểm tra thành một entry gồm insight ID, mã quote dẫn về, ngày, độ mạnh evidence, tag và người phụ trách.
+- Tìm trước khi hỏi.
+- Cập nhật khi có evidence mới thay vì thêm bản trùng.
+- Có người chăm sóc hub (với người làm một mình, chính là bạn).
+
+**Dựng hub theo rule.** Bạn viết bộ rule một lần, rồi đưa cho AI cùng một folder các insight đã qua Challenge, mỗi insight là một file card có ID:
+
+1. **Giống một card cũ:** gộp nguồn mới vào card đó. Gộp là gộp nguồn, không gộp lời và không xoá ý kiến trái chiều.
+2. **Insight mới:** thêm một card mới.
+3. **Mâu thuẫn hoặc không chắc:** dừng và báo bạn. Decision và thứ hạng do bạn quyết, AI không tự đặt decision thành accepted.
+
+Sau đó script dựng một trang từ các card để cả team lọc theo loại, tag và mức mạnh. Trước mỗi lần chạy, lưu một checkpoint (commit hoặc copy folder) và cho AI ghi log card nào được thêm hay gộp, để hoàn tác được. Workflow `add-insights` của workspace duyệt từng dòng trước khi tạo card. Dùng rule như trên thì ít duyệt hơn, nên hãy thử trên một folder nhỏ trước.
+
+**Insight hub ở practice.** Bạn dựng một hub cho cả team từ các card đã duyệt, gồm insight và opportunity (thêm persona và journey map nếu muốn). Hub cần ô tìm theo ID và từ khoá, bộ lọc theo loại card, tag, mức mạnh evidence, và liên kết giữa các card. Hub mở được bằng link hoặc file. Bạn kiểm tra bằng cách tìm ba mục theo ba cách, chạy kiểm tra liên kết, và nhờ một người khác tìm một insight mà không hướng dẫn.
+
+Công cụ nào cũng được (Notion, Obsidian, Figma, thư mục md), miễn là mỗi insight một card có ID, có rule rõ cho gộp, thêm mới và dừng, và có một trang cả team lọc được. Đây là cách làm của khoá, chưa có nguồn ngoài so sánh với cách khác.
+
+---
+
+## 2. Four questions about AI in research
+
+Bốn câu hỏi còn lại nảy ra khi dùng AI cho research. Năm câu đầu của danh sách chín câu (được đưa dữ liệu vào AI không, làm sao biết không bịa nguồn, còn phải đọc research không, insight còn của người làm không, AI có làm phẳng khách hàng không) đã được trả lời ở Lesson 5.
+
+| # | Câu hỏi | Trả lời ngắn |
+|---|---|---|
+| 1 | Đưa gì cho lead? | Một trang: quyết định, insight, evidence (bao nhiêu người, bao nhiêu mã quote), điều dữ liệu không nói, ý kiến trái chiều giữ lại, việc đã kiểm tra |
+| 2 | Tiết kiệm bao nhiêu thời gian? | Bước phân tích theme giảm rất mạnh trong một nghiên cứu (khoảng 20 phút so với 567 phút) nhưng trên 40 tin nhắn SMS, mô hình đời 2024; cả quy trình gồm kiểm tra chưa ai đo |
+| 3 | Khi nào không dùng AI? | Dữ liệu chưa được phép đưa vào; mẫu nhỏ đọc hết được; nhóm dễ tổn thương; theme trừu tượng; quyết định lớn chỉ có bản AI chưa kiểm tra |
+| 4 | Dùng công cụ nào? | Không có so sánh độc lập về độ chính xác; chọn theo tiêu chí: dữ liệu, truy được nguồn, nói được unknown, công ty cho phép, xuất được dữ liệu |
+
+### 2.1 What goes in front of the lead
+
+Một trang gồm:
+
+1. Quyết định mà insight phục vụ.
+2. Insight, do bạn viết.
+3. Evidence: bao nhiêu người, bao nhiêu lượt transcript, các insight ID và mã quote.
+4. Điều dữ liệu không cho biết.
+5. Ý kiến trái chiều đã giữ lại.
+6. AI đã làm gì, bạn đã kiểm tra gì, và số lỗi đã đếm.
+7. Việc tiếp theo đề xuất.
+
+Hướng dẫn thực hành khuyên nêu method và cỡ mẫu từ đầu, tập trung 3 đến 5 insight và không ngụ ý chắc chắn thống kê. Danh sách này là đề xuất của chương trình, chưa có nguồn cho thấy lead muốn đọc nó.
+
+### 2.2 How much time does it save
+
+Một nghiên cứu năm 2024 (JMIR AI, 40 tin nhắn SMS) đo phân tích theme mất khoảng 20 phút với AI so với khoảng 567 phút của người. Theme của AI khớp 71% (5 trên 7) theme của người ở cách quy nạp, 50 đến 58% ở cách diễn dịch, còn đồng thuận khi gắn code chỉ 36 đến 47%. Dữ liệu ngắn và mô hình đời 2024, nên đừng suy sang bộ phỏng vấn dài. Trong bảng task của chương trình, việc loại soạn nháp và kiểm tra tiết kiệm khoảng 25 đến 55% khi đã tính bước kiểm tra.
+
+Chưa có nguồn đo cả quy trình này (suy luận), nên bạn tự bấm giờ từng bước và so với cách làm tay.
+
+### 2.3 When to leave AI out
+
+Danh sách dưới đây là suy luận từ các nguồn, không có nguồn đo riêng.
+
+| Không nên dùng khi | Vì sao |
+|---|---|
+| Chưa chắc được phép đưa dữ liệu vào | Quyền của participant đi trước lợi ích tốc độ |
+| Mẫu nhỏ, tự đọc hết được trong cùng thời gian | Lợi ích thời gian nhỏ, rủi ro lệch vẫn còn |
+| Nhóm dễ tổn thương hoặc chủ đề nhạy cảm | Bất đồng giữa người và AI rõ nhất ở trải nghiệm sống |
+| Mục tiêu là hiểu cảm xúc, bối cảnh, theme trừu tượng | AI yếu ở theme diễn giải |
+| Mới bắt đầu, chưa tự đọc dữ liệu | Mất cơ hội hình thành cảm nhận ban đầu |
+| Quyết định lớn mà chỉ có bản AI chưa kiểm tra | Output trơn tru khiến lỗi khó thấy |
+| Cần kết luận về tỷ lệ hoặc mức độ phổ biến | Mẫu định tính không cho phép, AI không sửa được |
+
+### 2.4 Which tool
+
+Chưa có đánh giá độc lập so sánh độ chính xác giữa các công cụ phân tích định tính. Vì vậy khoá chọn "AI chat tool đã được công ty cho phép" theo năm tiêu chí:
+
+1. **Dữ liệu:** có huấn luyện trên dữ liệu không, tắt được không; lưu bao lâu; xoá có tới bản sao lưu; có hợp đồng xử lý dữ liệu; có chế độ chạy trên máy.
+2. **Truy được nguồn:** mỗi output dẫn về insight ID, mã quote hoặc mốc thời gian, để kiểm tra từng dòng.
+3. **Nói được unknown:** từ chối khi dữ liệu thiếu.
+4. **Được công ty cho phép** và có người chịu trách nhiệm.
+5. **Xuất được dữ liệu**, để insight không bị khoá trong công cụ và nối được với insight hub.
+
+---
+
+## Giới hạn của bài học
+
+- Evidence về AI gắn code và tổng hợp đến từ nghiên cứu nhỏ ở các lĩnh vực khác (tin nhắn SMS, sức khoẻ, sinh viên khuyết tật, review sản phẩm). Áp vào phỏng vấn UX bằng tiếng Việt là suy luận, và chưa có số đo cho tiếng Việt (giọng vùng miền, từ tiếng Anh chen vào).
+- Một số nguồn mới được đọc qua kết quả tìm kiếm, chưa mở bản gốc.

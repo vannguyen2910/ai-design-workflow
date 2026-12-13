@@ -33,9 +33,9 @@ Muốn hiểu thêm về đề tài? Đọc [Project context](context.md): bối
 | 2 | 3 | Break the Brief | Viết business question, scope, assumption và research question. Phỏng vấn 2 đến 3 người đã từng đi chơi nhóm. |
 | 2 | 4 | Ingest Data & AI Principles | Làm sạch transcript và viết bộ nguyên tắc. |
 | 3 | 5, 6 | Insights You Can Trust | Làm persona, journey map từ lúc ứng tiền đến lúc chốt tiền, và opportunity. Viết problem brief. |
-| 4 | 7, 8 | Explore Ideas | Viết ít nhất ba solution cho một opportunity. Sketch hai concept khác nhau về giả định, chọn một hướng và viết lý do. Làm user flow 5 đến 7 màn hình. |
-| 5 | 9, 10 | AI Prototyping | Dựng prototype chạy được trên trình duyệt cho flow đã chọn, kèm design system tối thiểu và rules file. |
-| 6 | 11, 12 | Test with Real Users | Audit prototype cùng AI, test với 3 đến 5 người thật, sửa đúng layer, và đóng gói handoff. |
+| 4 | 7, 8 | Explore Ideas, Visual Direction | Viết ít nhất ba solution cho một opportunity. Sketch hai concept khác nhau về giả định, chọn một hướng và viết lý do. Làm user flow 5 đến 7 màn hình. |
+| 5 | 9, 10 | Design System in Code, Build the Prototype | Dựng prototype chạy được trên trình duyệt cho flow đã chọn, kèm design system tối thiểu và rules file. |
+| 6 | 11, 12 | Audit & Test Plan; Test, Report & Wrap-up | Audit prototype cùng AI, test với 3 đến 5 người thật, sửa đúng layer, và đóng gói handoff. |
 
 Chi tiết từng bước nằm trong file practice của từng lesson. Bảng trên chỉ cho bạn thấy đề tài của mình ở mỗi tuần.
 

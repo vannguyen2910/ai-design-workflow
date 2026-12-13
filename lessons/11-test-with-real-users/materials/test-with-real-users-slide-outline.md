@@ -1,12 +1,12 @@
 ---
-title: "Test with Real Users"
+title: "Audit & Test Plan"
 lesson_file: "test-with-real-users-lesson.md"
 level: ""
-slide_count: 64
+slide_count: 44
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/XnVV5JPT8DdVUhCyCKop2v"
-last_synced: 2026-11-27
+last_synced: 2026-12-13
 ---
 
 ## Session metadata
@@ -14,12 +14,12 @@ last_synced: 2026-11-27
 | Field | Value |
 |---|---|
 | Program | AI Design Workflow |
-| Track / session | Buổi 11 của series, 90 phút, online, 7 đến 8 người (designer, PO, PM); sau đó là buổi practice |
+| Track / session | Lesson 11, online, 90 phút; 7 đến 8 người (designer, PO, PM) |
 | Stage | Deliver |
-| Prior session | Buổi 9: AI Prototyping |
-| Next session | Buổi practice, rồi buổi 12: reflection và wrap-up |
-| Running example | project Delivery App hư cấu: audit và test màn "Chọn thời gian giao" và "Huỷ đơn"; business question từ buổi 2 (khách mới không đặt lại sau đơn đầu tiên, 41% đặt đơn thứ hai trong 30 ngày); ví dụ accessibility cần khác bối cảnh thì dùng một màn healthcare hoặc finance hư cấu, ghi rõ là hư cấu |
-| Chia giờ `[to confirm]` | ice breaker 5, mở đầu validate 6, UX Audit 21, accessibility 15, usability test 19, một report, làm việc với dev và hub 8, handoff và cả khoá 9, hỏi đáp 6, close 1. Tổng khoảng 90 phút theo ghi chú từng slide (đã chuyển Uber và Audit Hunt xuống Appendix), chưa tính thời gian thảo luận câu hỏi cho lớp, nên vẫn không còn buffer; chưa chạy thử với lớp |
+| Prior session | Lesson 10: Build the Prototype |
+| Next session | Lesson 12: Test, Report & Wrap-up |
+| Running example | project Delivery App hư cấu: audit và test màn "Chọn thời gian giao" và "Huỷ đơn"; business question từ Lesson 3 (khách mới không đặt lại sau đơn đầu tiên, 41% đặt đơn thứ hai trong 30 ngày); ví dụ accessibility cần khác bối cảnh thì dùng một màn healthcare hoặc finance hư cấu, ghi rõ là hư cấu |
+| Chia giờ `[to confirm]` | UX Audit 25, accessibility 20, usability test 30, hỏi đáp, practice và close 15 |
 | Không có trong buổi | Reflection cá nhân; slide reflection nằm ở buổi 12 |
 
 ---
@@ -29,8 +29,8 @@ last_synced: 2026-11-27
 ### COVER
 - Year: 2026 · UX Level Up
 - Stage: Deliver
-- Title: Validate solution\n*with AI*
-- Subtitle: Bạn sẽ audit, kiểm tra accessibility, test và handoff UX foundation cho product của mình.
+- Title: Audit &\n*Test Plan*
+- Subtitle: Audit prototype, kiểm accessibility và chuẩn bị test với người thật
 - Ví dụ: Không cần. Slide chào và giới thiệu buổi.
 - Câu hỏi hay gặp: None.
 - Right panel photo: Ảnh bàn tay cầm sticky note "Run a usability test" (david-travis, Unsplash)
@@ -44,22 +44,18 @@ last_synced: 2026-11-27
   - 01 · UX Audit cùng AI
   - 02 · Accessibility cùng AI
   - 03 · Usability test với người thật
-  - 04 · Gộp report, làm việc với dev và chia sẻ trên hub
-  - 05 · Handoff và nhìn lại cả khoá
 - Ví dụ: Không cần. Slide định hướng.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Buổi này có năm phần. Mình đi từ UX Audit cùng AI đến lúc đưa kết quả lên hub cho stakeholder xem.
+  > Buổi này có ba phần. Chúng ta đi từ UX Audit cùng AI đến lúc viết xong test plan.
 
   1. Mình làm UX Audit cùng AI, dựa trên bốn bộ tiêu chí, mỗi bộ là một file markdown.
   2. Với accessibility, mình dùng một checklist, kiểm ba lượt, và bàn xem khi nào nên tin kết quả của AI.
   3. Usability test với người thật, từ test plan đến lúc có recording.
-  4. Mình gộp kết quả test vào một audit report, chốt severity, làm việc với dev rồi chia sẻ trên hub.
-  5. Cuối buổi là handoff UX foundation và nhìn lại cả khoá.
 
   > Bạn đã có ai để mời test chưa?
-- 🎨 Visual hint: TYPOGRAPHIC. Năm dòng đánh số lớn.
+- 🎨 Visual hint: TYPOGRAPHIC. Ba dòng đánh số lớn.
 
 ---
 
@@ -161,7 +157,7 @@ last_synced: 2026-11-27
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Phần này đi sâu hơn vào heuristic evaluation và UX Audit. Đối tượng đánh giá là prototype của buổi 5.
+  - Phần này đi sâu hơn vào heuristic evaluation và UX Audit. Đối tượng đánh giá là prototype của Lesson 10.
   - Phần này dùng lại thang severity.
   - Câu hỏi cho lớp: Mọi người đã nghe UX audit chưa?
   - Câu hỏi cho lớp: Theo bạn, nó khác usability test ở đâu?
@@ -219,8 +215,8 @@ last_synced: 2026-11-27
 
   > Khi audit, bạn không hỏi AI “màn này có ổn không”. Bạn đưa cho nó các bộ tiêu chí và nhờ nó đối chiếu từng dòng. Slide này có ba thẻ: Heuristics, Principles và Accessibility. Bộ thứ tư là quy tắc riêng của công ty, thêm vào từ P47.
 
-  - Heuristics và principle riêng nằm trong principle-checks.md, mỗi dòng đã có ID từ buổi 2.
-  - Thẻ Principles gồm principle riêng của product và ràng buộc từ phía business. Business principle đến từ buổi 2. Nếu chưa có business thật thì bạn ghi “assumed”.
+  - Heuristics và principle riêng nằm trong principle-checks.md, mỗi dòng đã có ID từ Lesson 4.
+  - Thẻ Principles gồm principle riêng của product và ràng buộc từ phía business. Business principle đến từ Lesson 4. Nếu chưa có business thật thì bạn ghi “assumed”.
   - Accessibility nằm trong accessibility-rules.md, mình sẽ mở file này ở phần 02.
   - ID là thứ nối mọi thứ lại với nhau: finding dẫn về ID, và trên hub, ID tự biến thành link.
   - AI đối chiếu từng màn với từng dòng nhanh hơn một người. Nhưng tiêu chí nào áp dụng cho sản phẩm của bạn thì AI không quyết định được.
@@ -314,7 +310,7 @@ last_synced: 2026-11-27
   - Finding nào không qua được cổng nào thì bỏ, hoặc đổi thành hypothesis để hỏi ở usability test.
   - Số lỗi của AI cho bạn biết mức độ đáng tin của nó với loại task này.
   - Mẫu prompt nằm trong tài liệu tham khảo.
-  - Việc đếm lỗi của AI bạn làm ở buổi practice trên chính prototype của mình. Audit Hunt trong Appendix là bản tập trước nếu lớp còn thời gian.
+  - Việc đếm lỗi của AI bạn làm ở bài về nhà trên chính prototype của mình. Audit Hunt trong Appendix là bản tập trước nếu lớp còn thời gian.
   - Khoảng 4 phút cho slide này
 
   > Flow chính trong prototype của bạn có bao nhiêu màn cần audit?
@@ -454,8 +450,8 @@ last_synced: 2026-11-27
   > Đây là một dòng trong audit-report.md. Nhìn vào đó, developer biết lỗi ở đâu, vi phạm tiêu chí nào và cần sửa ở layer nào.
 
   - Bảng có các cột: màn, finding, tiêu chí (ID), nguồn, evidence, severity kèm lý do, layer cần sửa, trạng thái.
-  - Cột nguồn ghi audit, test hoặc cả hai. Mình sẽ quay lại cột này ở phần 04.
-  - Layer cần sửa là chỗ sửa: token, component, shell, template hay một màn riêng. Mình dạy cách chọn ở phần 04, bây giờ bạn chỉ cần biết cột này có.
+  - Cột nguồn ghi audit, test hoặc cả hai. Mình sẽ quay lại cột này ở Lesson 12.
+  - Layer cần sửa là chỗ sửa: token, component, shell, template hay một màn riêng. Mình dạy cách chọn ở Lesson 12, bây giờ bạn chỉ cần biết cột này có.
   - Evidence phải mở ra xem được: một đoạn code, một vùng trên ảnh, hoặc một timestamp.
   - Template deliver-audit-report.md đã có sẵn các cột này.
   - Khoảng 2 phút cho slide này
@@ -533,7 +529,6 @@ last_synced: 2026-11-27
 
 ---
 
-
 ### SECTION DIVIDER · Accessibility with AI
 - Num: 02
 - Kicker: Chuyển phần
@@ -548,7 +543,7 @@ last_synced: 2026-11-27
   - Câu hỏi cho lớp: Mọi người đã nghe tới accessibility và WCAG chưa?
   - Câu hỏi cho lớp: Theo bạn, ai gặp khó khi một màn hình thiếu accessibility, ví dụ?
 
-  > **Prototype ở buổi 5 do AI dựng. AI dựng nhanh, nên lỗi accessibility cũng xuất hiện nhanh theo.**
+  > **Prototype ở Lesson 10 do AI dựng. AI dựng nhanh, nên lỗi accessibility cũng xuất hiện nhanh theo.**
 - 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper, số phần lớn.
 
 ---
@@ -595,7 +590,7 @@ last_synced: 2026-11-27
   - Nhắc accessibility trong prompt có giúp không? Bài chỉ nói trang vẫn trượt dù đã được nhắc. Bài không so sánh trường hợp có nhắc và không nhắc, nên chưa kết luận được.
 - Speaker notes:
 
-  > Bài này do chính vendor tài trợ và mẫu chỉ có 15 trang. Mình dùng nó để nhắc rằng prototype AI dựng ở buổi 5 cần được kiểm, chứ không phải để nói AI dở đến đâu.
+  > Bài này do chính vendor tài trợ và mẫu chỉ có 15 trang. Mình dùng nó để nhắc rằng prototype AI dựng ở Lesson 10 cần được kiểm, chứ không phải để nói AI dở đến đâu.
 
   - Báo cáo trung bình 55 issue mỗi trang, và 91% issue ở mức vừa hoặc cao
   - Brief yêu cầu mức AA, nhưng kết quả chính lại báo Level A. Bài không giải thích vì sao
@@ -738,7 +733,7 @@ last_synced: 2026-11-27
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  - Phần này bắt đầu bằng Goals, Signals, Metrics: mình biến hypothesis từ buổi 4 và business question từ buổi 2 thành câu hỏi test được.
+  - Phần này bắt đầu bằng Goals, Signals, Metrics: mình biến hypothesis từ Lesson 7 và business question từ Lesson 3 thành câu hỏi test được.
   - Sau đó là cách chuẩn bị và chạy một buổi moderated test với 3 đến 5 người.
   - A/B testing, concept testing và unmoderated test chỉ được nhắc tên.
   - Câu hỏi cho lớp: Mọi người đã từng chạy usability test chưa?
@@ -795,7 +790,7 @@ last_synced: 2026-11-27
 
   > Có người viết “người dùng thấy dễ dùng”. Câu đó không đo được. Goal, signal, metric là ba bước để biến nó thành câu đo được.
 
-  - Goal lấy từ hypothesis ở buổi 4 và business question ở buổi 2.
+  - Goal lấy từ hypothesis ở Lesson 7 và business question ở Lesson 3.
   - Signal là thứ bạn nhìn thấy khi quan sát: họ dừng ở đâu, hỏi gì, làm gì.
   - Metric gồm task success (hoàn thành mà không cần trợ giúp), time on task, errors và SUS.
   - Khung HEART của Google gợi ý năm nhóm, và test ngắn chủ yếu dùng hai nhóm.
@@ -853,7 +848,7 @@ last_synced: 2026-11-27
 
   - Năm bước trên slide: chọn 3 đến 5 người đúng nhóm và hỏi hai câu lọc, dùng AI soạn test plan và script, nói rõ chuyện ghi hình và xin đồng ý, đưa task rồi im lặng quan sát, cuối buổi cho làm SUS và hỏi một hai câu hỏi mở.
   - Không chọn người cùng làm project với mình.
-  - Consent: nói rõ ghi hình để làm gì và ai xem, chỉ ghi khi họ đồng ý. Ẩn danh bằng participant code (P1, P2) trên máy trước khi đưa ghi chú cho AI, theo data rules buổi 1, và hỏi công ty có cho dùng công cụ AI đó không.
+  - Consent: nói rõ ghi hình để làm gì và ai xem, chỉ ghi khi họ đồng ý. Ẩn danh bằng participant code (P1, P2) trên máy trước khi đưa ghi chú cho AI, theo data rules ở Lesson 1, và hỏi công ty có cho dùng công cụ AI đó không.
   - Đầu buổi nói rõ bạn test prototype chứ không test họ, và không có câu trả lời sai. Mỗi quan sát ghi kèm participant code và thứ tự, ví dụ P1-03.
   - Template deliver-test-plan.md có hypothesis, task, participant, script, metric. AI soạn nháp từ goal, signal, metric và không đóng vai người dùng.
   - Khoảng 3 phút cho slide này
@@ -884,7 +879,7 @@ last_synced: 2026-11-27
   > Câu hỏi dẫn dắt cho bạn đúng câu trả lời bạn muốn nghe, chứ chưa chắc là câu trả lời đúng.
 
   - Bạn hỏi về điều đã xảy ra, đừng hỏi ý kiến về ý tưởng.
-  - Quy tắc hỏi trung tính từ buổi 2 áp dụng nguyên vẹn ở đây.
+  - Quy tắc hỏi trung tính từ Lesson 3 áp dụng nguyên vẹn ở đây.
   - Task là một việc người dùng thử làm, và bạn không nói trước cách làm.
   - AI giúp được ở đâu: soạn nháp script và các nhánh follow-up. AI không quyết định câu nào là dẫn dắt.
   - Khoảng 2 phút cho slide này
@@ -1050,6 +1045,8 @@ last_synced: 2026-11-27
   > Project của bạn cần dữ liệu gì sau launch để biết prototype có tác động kinh doanh hay không?
 - 🎨 Visual hint: TYPOGRAPHIC. Statement layout; accent ở "chưa phải kết quả đã đo".
 
+---
+
 ### MILESTONE · Quick check
 - Title: Quick check
 - On-slide: Không có câu phụ.
@@ -1059,6 +1056,8 @@ last_synced: 2026-11-27
   - Chúng ta dừng một chút để xem còn nhớ gì từ phần vừa học. Quiz không chấm điểm, chọn sai cũng không sao.
   - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
 - 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
+
+---
 
 ### NUMBERED · Quick check 2
 - Kicker: Quick check
@@ -1084,323 +1083,30 @@ last_synced: 2026-11-27
 
 ---
 
-### SECTION DIVIDER · Analysis and fixing
-- Num: 04
-- Kicker: Chuyển phần
-- Title: Iterate
-- Sub: Finalise testing report and iterate
-- Ví dụ: Không cần. Slide chuyển phần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-
-  - Phần này gộp kết quả test vào audit report của phần 01, rồi dùng thang severity và layer ladder của buổi 5 để quyết định dev cần làm gì.
-  - Câu hỏi cho lớp: Sau một buổi test, bạn thường làm gì với đống ghi chú?
-  - Câu hỏi cho lớp: Theo bạn, lỗi nào nên sửa trước?
-
-  > **Test xong, bạn đang có một chồng ghi chú. Phần này biến nó thành một danh sách việc cho dev.**
-- 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.
-
----
-
-### PROCESS · One report, three jobs with AI
-- Kicker: Use case
-- Title: Một report, ba việc cùng AI
-- On-slide:
-  - 01 · Gộp kết quả test: AI khớp finding của test với finding audit và đề xuất nâng severity kèm lý do; bạn mở timestamp và quyết định.
-  - 02 · Soạn ticket cho dev: AI nhóm finding theo layer rồi soạn ticket, mỗi ticket dẫn ID tiêu chí làm điều kiện nghiệm thu.
-  - 03 · Tóm tắt cho hub: AI soạn phần tóm tắt cho trang Findings, bạn đọc lại như một stakeholder trước khi chia sẻ.
-- Ví dụ: có (trong Delivery App, audit ghi F1 “không hiện cut-off” severity 3; hai trong năm người dùng thanh toán xong mới hỏi “sao không đổi được giờ” (P2-08:15 và P4-11:40), nên AI đề xuất nâng F1 lên 4 và bạn đồng ý sau khi xem lại video. Ba finding về focus ở ba màn gộp thành một ticket “đặt focus visible ở token”. Trang Findings có bốn finding mức 4 và 3, accessibility còn hở ở P32 và P42, và một dòng “cần PO quyết định mức hành động cho F5”.)
-- Câu hỏi hay gặp:
-  - Vì sao không làm hai báo cáo? Có hai báo cáo thì dev và stakeholder phải tự ghép lại, severity cũng dễ lệch nhau. Một bảng cho ra một danh sách việc.
-  - Finding audit mà test không thấy thì sao? Giữ nguyên, nguồn vẫn là audit, và ghi thêm là mẫu test chưa cho thấy. Đừng xoá, vì test chỉ có 3 đến 5 người.
-  - Dev không dùng bảng markdown thì sao? Ticket là nội dung để dán vào công cụ của dev, và bạn giữ ID cùng evidence trong ticket.
-  - Stakeholder đọc gì trước? Số finding nặng, điều còn hở và điều cần họ quyết. Bảng đầy đủ nằm bên dưới.
-- Speaker notes:
-
-  > Mình không viết nhiều báo cáo riêng. Mọi thứ đi quanh một file audit-report.md, và AI giúp ở ba việc.
-
-  - Gộp kết quả test: test và audit vào cùng một bảng finding, có cột nguồn (audit, test hoặc cả hai) và cột trạng thái (nâng severity, xác nhận, mới). Test xác nhận một finding thì severity thường tăng; AI chỉ đề xuất, bạn mở timestamp rồi chốt.
-  - Soạn ticket: mỗi ticket có lỗi ở đâu, sửa ở layer nào và khi nào coi là xong. AI nhóm finding theo layer trước; điều kiện nghiệm thu dẫn ID tiêu chí, ví dụ “P33 pass trên mọi màn”.
-  - Tóm tắt cho hub: số finding theo severity, rủi ro lớn nhất, trạng thái accessibility, việc đã sửa và chưa sửa. Bạn đọc lại như một stakeholder.
-  - Severity cuối, thứ tự sửa và điều stakeholder cần quyết vẫn là của bạn.
-  - Khoảng 4 phút cho slide này
-
-  > Trong ba việc này, việc nào đang tốn thời gian nhất ở project của bạn?
-- 🎨 Visual hint: THREE CARDS. Line-art feature card, ba thẻ cùng cấp (gộp kết quả test, soạn ticket cho dev, tóm tắt cho hub): minh hoạ line-art lớn, số, tiêu đề và mô tả.
-
----
-
-### DIAGRAM · Layer ladder
-- Kicker: Chỗ sửa
-- Title: Sửa ở layer *rộng nhất*
-- On-slide: Sửa một layer là sửa mọi thứ nằm bên trong nó. Lỗi lặp lại thì sửa lên layer ngoài; lỗi chỉ ở một màn thì sửa ngay màn đó.
-- Ví dụ: có (trong Delivery App, nút Xác nhận sai màu ở bốn màn nên sửa ở token hoặc component; thiếu trạng thái hết khung giờ chỉ ở một màn nên sửa ngay ở màn đó)
-- Câu hỏi hay gặp:
-  - Sửa quá thấp và đẩy quá cao là gì? Sửa quá thấp là sửa lại ở từng màn, nên các bản càng lệch nhau. Đẩy quá cao là đưa vào hệ thống một thứ mà chỉ một màn cần.
-- Speaker notes:
-
-  > Lỗi này có xuất hiện ở nhiều hơn một màn không? Câu trả lời cho bạn biết nên sửa ở layer nào.
-
-  - Layer ở đây là chỗ sửa, từ token đến màn hình. Nó khác với sáu layer để audit (heuristic, accessibility, design system, state, nội dung, flow).
-  - Layer ladder lấy từ buổi 5, đi từ rộng đến hẹp. Các layer lồng nhau, nên sửa một layer là sửa mọi thứ nằm bên trong nó.
-  - Sau khi sửa ở nguồn, bạn dựng lại phần bị ảnh hưởng rồi test lại đường chính một lượt ngắn.
-  - Khi đổi token hoặc component, cập nhật luôn design-system-notes.md và rules file trong cùng một lượt.
-  - Khoảng 2 phút cho slide này
-
-  > **Sửa ở layer rộng nhất mà lỗi còn đúng.**
-
-  > Finding nào của bạn lặp lại ở nhiều màn?
-- 🎨 Visual hint: DIAGRAM. Các layer lồng nhau, từ token ở ngoài cùng đến màn hình ở trong cùng.
-
----
-
-### NUMBERED · A real fix at the foundation
-- Kicker: Ví dụ
-- Title: Atlassian
-- On-slide:
-  - 01 · Atlassian audit toàn bộ component và ưu tiên component được dùng nhiều nhất.
-  - 02 · Họ sửa màu và chữ ở token để các component sau tự thừa hưởng.
-  - 03 · Atlassian báo cáo hơn 6.000 issue được xử lý từ 6/2024 đến 6/2025.
-  - 04 · Họ có bộ annotation trong Figma và có Accessibility Design Specialists trong team.
-- Ví dụ: có (blog Atlassian, 12/2025; bài IT Brief, 02/2026; ví dụ date picker: nhập năm bằng bàn phím giảm từ 52 xuống 12 phím; con số do Atlassian công bố)
-- Câu hỏi hay gặp:
-  - Atlassian có dùng AI cho việc này không? Hai bài mình đọc không nhắc đến AI. Đây là ví dụ về việc sửa đúng layer.
-  - 6.000 issue gồm những mức nào? Bài không chia theo mức hay theo component.
-- Speaker notes:
-
-  > Atlassian có một đội accessibility trong design system. Họ không đi sửa từng màn. Họ sửa token và component, rồi các màn dùng chúng được sửa theo.
-
-  - Audit hệ thống tìm ra những vấn đề lặp lại như tương phản, focus và cách validation hiển thị.
-  - Sửa ở token màu và chữ thì mọi component sau đó đều thừa hưởng, đúng với nguyên tắc “sửa ở layer rộng nhất”.
-  - Bộ annotation trong Figma giúp designer ghi alt text, thứ tự tab và cấu trúc ngay lúc thiết kế.
-  - Con số hơn 6.000 do Atlassian tự công bố, chưa có phân tích độc lập và cũng không chia theo mức nghiêm trọng.
-  - Khoảng 2 phút cho slide này
-
-  > Finding nào của bạn có thể sửa một lần ở token thay vì sửa ở mười màn?
-- 🎨 Visual hint: TYPOGRAPHIC. Numbered, bốn dòng, hai con số lớn (6.000 và 52 xuống 12).
-
----
-
-### SECTION DIVIDER · A new way to hand off
-- Num: 05
-- Kicker: Chuyển phần
-- Title: Handoff\n*kiểu mới*
-- Sub: Handoff UX foundation, rồi nhìn lại cả khoá.
-- Ví dụ: Không cần. Slide chuyển phần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-
-  - Phần này đi từ việc sửa sang việc giữ UX foundation cho người implement sau.
-  - Handoff pack và measurement plan kiểu cũ không còn trong chương trình.
-  - Câu hỏi cho lớp: Mọi người đã từng làm handoff cho dev chưa?
-  - Câu hỏi cho lớp: Theo bạn, handoff dùng để làm gì?
-
-  > Prototype đã được test và sửa. Giờ sẽ có người implement nó, vậy họ cần biết điều gì?
-- 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.
-
----
-
-### NUMBERED · AI in Deliver
-- Kicker: AI làm được gì · 04/04
-- Title: Deliver
-- On-slide: AI soạn nháp, bạn kiểm tra: ghi chú handoff, tài liệu component, script và danh sách task, phân tích unmoderated test, alt text, design rationale, changelog và outline thuyết trình
-- Ví dụ: Không cần. Slide tổng hợp theo loạt "AI làm được gì".
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-
-  - Slide này có cùng định dạng với ba slide “AI làm được gì” của các giai đoạn trước.
-  - Ở giai đoạn Deliver, AI soạn nháp ghi chú handoff, tài liệu component, script, alt text, design rationale và changelog. Bạn kiểm tra rồi chốt.
-
-  > Việc nào trong danh sách này bạn đang tự viết tay mà có thể nhờ AI soạn nháp?
-- 🎨 Visual hint: SCHEMATIC. Danh sách việc AI soạn nháp.
-
----
-
-### NUMBERED · UX foundation package
-- Kicker: Bàn giao
-- Title: Gói handoff UX foundation
-- On-slide:
-  - 01 · Rules file, design system và các file tiêu chí (principle, accessibility)
-  - 02 · Decision log
-  - 03 · Audit report, kèm finding chưa sửa và trạng thái accessibility
-  - 04 · Danh sách những điều chưa làm
-  - 05 · Một câu “điều không được phá” cho mỗi flow
-- Ví dụ: có (trong Delivery App, câu “điều không được phá” của flow đặt đơn là “khách luôn thấy cut-off trước khi thanh toán”)
-- Câu hỏi hay gặp:
-  - Developer không đọc gói này thì sao? Họ có thể cho AI của họ đọc. Gói này được viết để AI đọc được, giống rules file ở buổi 5.
-  - Gói này thay handoff pack cũ à? Không. Chương trình không còn dạy handoff pack, chỉ giữ gói UX foundation ngắn này.
-- Speaker notes:
-
-  > Người implement sau có thể là developer, product owner, hoặc chính AI của họ. Nếu không biết UX foundation đang giữ điều gì, họ rất dễ chồng tính năng này lên tính năng khác.
-
-  - Rules file, design system và các file tiêu chí giúp người implement dùng đúng nền, và AI của họ kiểm theo cùng tiêu chí bạn đã dùng.
-  - Decision log cho họ biết vì sao chọn hướng này, để không vô tình đảo ngược quyết định.
-  - Audit report kèm finding chưa sửa và trạng thái accessibility cho họ biết vấn đề nào còn tồn tại, và dòng nào của checklist chưa được người kiểm.
-  - Danh sách những điều chưa làm giúp họ không nhầm bản chưa xong với bản hoàn chỉnh.
-  - Một câu “điều không được phá” cho mỗi flow là chuẩn để kiểm khi thêm tính năng.
-  - Khoảng 2 phút cho slide này
-
-  > Mục nào trong gói này project của bạn đã có, và mục nào chưa?
-- 🎨 Visual hint: TYPOGRAPHIC. Numbered, năm mục với số lớn.
-
----
-
-### COMPARE · Real handoff status
-- Kicker: Ví dụ thật · Travel Buddy
-- Title: Handoff thật còn *thiếu gì*
-- On-slide:
-  - Đã có
-  - Wireframe và prototype cuối
-  - Bảy quyết định kèm lý do
-  - Ghi chú nghiệm thu, ví dụ: nhấn Save khi chưa có tài khoản thì mở form đăng ký
-  - Còn mở
-  - Chỉ tab Explore có PRD, còn Plan, Connect, Journal chưa có
-  - Bốn câu hỏi cho developer, ví dụ: crowd signal là dữ liệu người dùng báo hay điểm thuật toán?
-  - Chưa có chủ sở hữu và ngày review cho measurement plan
-- Ví dụ: có (dự án mẫu Travel Buddy, trạng thái "chưa sẵn sàng")
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-
-  > Slide trước là gói handoff UX foundation. Đây là handoff thật của Travel Buddy, ghi thẳng trạng thái: chưa sẵn sàng.
-
-  > Hai cột:
-
-  - Đã có: wireframe và prototype cuối, bảy quyết định kèm lý do, và các ghi chú nghiệm thu. Ví dụ một ghi chú nghiệm thu: khi khách chưa có tài khoản nhấn Save thì mở form đăng ký
-  - Còn mở: chỉ tab Explore có tài liệu yêu cầu; Plan, Connect, Journal chưa có. Có bốn câu hỏi cho developer, như crowd signal là dữ liệu người dùng báo hay điểm thuật toán. Measurement plan chưa có chủ sở hữu và ngày review
-
-  > **Handoff tốt không giấu chỗ còn thiếu. Developer thấy rõ điều gì chưa quyết và hỏi đúng người.**
-
-  > Gói handoff của bạn còn câu hỏi mở nào mà developer chắc chắn sẽ hỏi?
-- 🎨 Visual hint: SCHEMATIC. Hai card, card "Còn mở" nền tối.
-
----
-
-### DIAGRAM · One-page cheat sheet
-- Kicker: Tóm tắt
-- Title: Cheat sheet một trang
-- On-slide:
-  - Các bộ tiêu chí và dải ID
-  - Checklist accessibility và ba lượt kiểm
-  - Thang severity và việc dev làm
-  - Goals, Signals, Metrics và các bước chạy test
-- Ví dụ: Không cần. Slide tóm tắt.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-
-  > Đây là bốn thứ bạn mang về để làm practice.
-
-  - Mình sẽ gửi cheat sheet sau buổi học.
-  - Mỗi mục là một ô trên trang, nhìn một lần là đọc được.
-  - Khoảng 1 phút cho slide này
-- 🎨 Visual hint: SCHEMATIC. Bốn ô 2 nhân 2, mỗi ô một mục của cheat sheet. Nền đen, chữ trắng, card trắng.
-
----
-
-### DIAGRAM · What each lesson contributes
-- Kicker: Nhìn lại cả khoá
-- Title: Mỗi lesson đóng góp gì
-- On-slide:
-  - 1 · Làm việc với AI an toàn; giảm rủi ro dữ liệu
-  - 2 · Biết đúng vấn đề; thống nhất business question và metric
-  - 3 · Hiểu người dùng có evidence; quyết định dựa trên evidence
-  - 4 · Chọn hướng có lý do; chọn trước khi tốn công của developer
-  - 5 · Trải nghiệm nhất quán; prototype nhanh để test sớm
-  - 6 · Bắt lỗi UX trước khi ship; giữ UX foundation
-- Ví dụ: có (trong Delivery App, business question từ buổi 2 là khách mới không đặt lại sau đơn đầu tiên, 41% đặt đơn thứ hai trong 30 ngày)
-- Câu hỏi hay gặp:
-  - Bảng này là kết quả đã đo à? Không. Đây là những đóng góp có thể có, suy ra từ mục tiêu của từng lesson.
-- Speaker notes:
-
-  > Mỗi dòng có hai vế: lesson đó giúp design outcome thế nào, và giúp business outcome thế nào.
-
-  - Lesson 1: workspace dùng lại được, không đưa dữ liệu nhạy cảm vào công cụ AI công khai; giảm rủi ro dữ liệu và tuân thủ.
-  - Lesson 2: biết đúng vấn đề cần giải quyết và có chuẩn chung; thống nhất business question và metric trước khi build.
-  - Lesson 3: persona, journey map, opportunity có evidence; quyết định dựa trên evidence thay vì niềm tin của team.
-  - Lesson 4: hướng giải pháp có lý do, flow rõ; chọn hướng trước khi tốn công của developer.
-  - Lesson 5: trải nghiệm nhất quán nhờ design system; prototype nhanh để test sớm, giảm làm lại.
-  - Lesson 6: bắt lỗi UX trước khi ship, giữ UX foundation; giảm lỗi sau launch và có tín hiệu cho quyết định đầu tư.
-  - Hình course-contribution.html trình bày cùng nội dung dưới dạng một bảng.
-  - Khoảng 2 phút cho slide này
-
-  > **Mỗi lesson đóng góp ở cả hai phía: design và business.**
-
-  > Lesson nào đóng góp nhiều nhất cho business question của project bạn?
-- 🎨 Visual hint: SCHEMATIC. Bảng sáu hàng hai cột, mỗi hàng là một lesson.
-
-
----
-
 ### Q&A
-- Kicker: Bạn muốn hỏi về
 - Title: Q&A
-- On-slide:
-  - Nội dung hôm nay
-  - Hướng đi nghề nghiệp
-  - Khoá học
-- Ví dụ: Không cần. Câu hỏi đến từ học viên.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-
-  > Về audit, test hay handoff, bạn còn điều gì chưa chắc không?
-
-  - Phần hỏi đáp dài sáu phút.
-  - Những câu hay gặp: không tìm được người test thì phải làm sao, AI chấm severity khác mình thì giữ bên nào, và có audit được bản developer build không.
-  - Câu hỏi nào mở ra một chủ đề mới thì mình ghi vào parking lot và trả lời sau buổi học.
-- 🎨 Visual hint: SPLIT. Q&A layout cố định: panel trái nền tím chữ trắng với "Q&A" cỡ lớn; panel phải có kicker và ba card (Nội dung hôm nay, Hướng đi nghề nghiệp, Khoá học).
+- On-slide: audit, accessibility, test, khoá học
 
 ---
 
-### PRACTICE · Audit, test and fix
+### PRACTICE · Audit, then plan the test
 - Kicker: Practice
-- Title: Prototype đã audit,\n*test và sửa*
+- Title: Audit, then plan the test
 - On-slide:
   - Card 1, Audit prototype (Homework):
     - Audit prototype với các principles
     - Chạy checklist accessibility cùng AI
-  - Card 2, Test, synthesis và report (In class):
-    - Test theo cặp trong breakout room
-    - Synthesis transcript cùng AI
-    - Gộp vào một audit report và chốt severity
-  - Card 3, Lưu vào project (In class):
-    - Audit report và test plan dưới dạng markdown
-    - Prototype đã sửa đúng layer
-    - Review và update Insight Hub
-- Ví dụ: Không cần. Slide giao việc.
-- Câu hỏi hay gặp: None.
+  - Card 2, Plan the test (Homework):
+    - Viết Goals, Signals, Metrics và task
+    - Hẹn 3 đến 5 người test
 - Speaker notes:
-
-  > Ở buổi practice, bạn làm trên chính prototype của mình: audit cùng AI, kiểm accessibility, test, rồi gộp thành một báo cáo và đưa lên hub.
-
-  - Audit prototype và checklist accessibility làm ở nhà. Test theo cặp, synthesis và lưu vào project làm trên lớp.
-  - Chi tiết từng bước nằm trong practice sheet.
-  - Mọi thứ bạn làm đều là file markdown, để AI đọc lại được ở bước sau.
-  - Ở buổi practice trên lớp, chúng ta góp ý vài bản nháp bạn đã gửi, rồi bạn tự kiểm theo checklist.
-  - Test theo cặp với bạn cùng lớp chưa chắc là user thật; nếu có người đúng nhóm người dùng test ngoài lớp thì gộp thêm. Ba participant là mức tối thiểu, năm participant là mức lý tưởng.
-  - Bài tập về nhà dưới 20 phút: liệt kê 3 đến 5 người bạn có thể mời, viết hai câu lọc, ghi một câu hypothesis cần test, và xem project đã có file principle-checks.md và accessibility-rules.md chưa.
-
-  > **Tìm participant trước buổi practice.**
-- 🎨 Visual hint: THREE CARDS. Ba card có icon outline, nhãn pill Homework hoặc In class, tiêu đề và các bullet.
+  - Làm ở nhà, mang đến Lesson 12; đầu buổi đó chúng ta chữa bài này
 
 ---
 
-### STATEMENT · Closing line
-- Kicker: Takeaway
-- Title: Handoff rules\ngiữ AI build đúng
-- On-slide: AI chỉ giữ được UX foundation của bạn khi nó đọc được lý do và giới hạn. Sau đó bạn audit lại bản build.
-- Ví dụ: Không cần. Slide kết.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-
-  > Khi AI build nhanh, thứ cần bàn giao không còn là màn hình mà là điều không được phá. Gói handoff cho AI và developer biết UX foundation đang giữ điều gì, nên họ không chồng tính năng lên một nền chưa ai hiểu.
-
-  - Gói handoff gồm rules file, decision log, kết quả audit và test, danh sách điều chưa làm, và một câu “điều không được phá” cho mỗi flow
-  - Người implement cho AI đọc chính gói này trước khi build, rồi bạn audit lại bản build để biết UX foundation còn đứng vững
-  - Ba điều để mang về: audit để biết chỗ nghi ngờ, test với người thật để biết chỗ có thật, sửa ở layer rộng nhất mà lỗi còn đúng
-
-  > Điều nào trong project của bạn mà AI hoặc developer dễ phá nhất?
-- 🎨 Visual hint: TYPOGRAPHIC. Statement layout; accent ở "handoff rules".
-
----
+### END
+- Title: Audit trước,\n*rồi hỏi người thật*
+- On-slide: Next session: Test, Report & Wrap-up
 
 ## Appendix. Slides moved out of the teaching flow
 
@@ -1429,7 +1135,7 @@ last_synced: 2026-11-27
 
   - State: màn hình có đủ trạng thái rỗng, đang tải và lỗi không. Màn tĩnh chỉ cho thấy một trạng thái; điều không thấy thì ghi unknown
   - Content: nhãn, thông báo có nhất quán với content voice không
-  - Flow: từng bước có khớp requirement và flow bạn đã chọn ở buổi 4 không
+  - Flow: từng bước có khớp requirement và flow bạn đã chọn ở Lesson 7 không
 
   > Layer nào trong sáu layer bạn nghĩ prototype của mình yếu nhất?
 - 🎨 Visual hint: SCHEMATIC. Ba layer còn lại (State, Content, Flow), mỗi layer có một mô tả và một câu hỏi kiểm.
@@ -1463,7 +1169,7 @@ last_synced: 2026-11-27
   - Layer accessibility xét độ tương phản, focus nhìn thấy được và vùng chạm, theo checklist ở phần 02. Phần đó có ba lượt kiểm riêng
   - Layer design system tìm giá trị thô và component nằm ngoài inventory
   - Layer state và nội dung là hai chỗ AI hay bỏ sót nhất khi dựng
-  - Layer flow đối chiếu với flow và requirement bạn đã chọn ở buổi 4
+  - Layer flow đối chiếu với flow và requirement bạn đã chọn ở Lesson 7
   - Khoảng 3 phút cho slide này
 
   > **Qua layer này, màn hình vẫn có thể hỏng ở layer khác.**
@@ -1542,32 +1248,6 @@ last_synced: 2026-11-27
 
   > Bạn sẽ ghi gì vào báo cáo để người đọc không nhầm số này với kết quả từ người thật?
 - 🎨 Visual hint: TYPOGRAPHIC. Ba card số lớn, card cuối tối.
-
----
-
-### PROCESS · The handoff loop
-- Kicker: Quy trình
-- Title: Vòng lặp sau handoff
-- On-slide:
-  - 01 · Bàn giao gói UX foundation
-  - 02 · Người implement cho AI đọc gói đó
-  - 03 · Bản build được tạo ra
-  - 04 · Bạn audit lại bản build
-- Ví dụ: có (trong Delivery App, developer cho AI đọc rules file, bản build thiếu trạng thái hết khung giờ, rồi audit lại phát hiện ra và gửi về cho developer)
-- Câu hỏi hay gặp:
-  - Mình có phải audit bản developer build không? Không bắt buộc trong khoá này. Đây là phần mở rộng cho ai đã có bản build.
-- Speaker notes:
-
-  > Handoff chưa phải điểm kết thúc. Audit lại bản build là cách bạn biết UX foundation có còn đứng vững hay không.
-
-  - Cách audit bản build giống cách audit prototype ở phần 02
-  - Phần này chỉ nhắc qua, chưa dạy sâu
-  - Khoảng 2 phút cho slide này
-
-  > **Handoff xong vẫn phải kiểm lại.**
-
-  > Trong project của bạn, ai sẽ audit lại bản build sau khi handoff?
-- 🎨 Visual hint: SCHEMATIC. Process bốn bước ngang, vòng mũi tên từ bước cuối về bước đầu.
 
 ---
 
@@ -1685,7 +1365,7 @@ last_synced: 2026-11-27
 
   > Mình sẽ đối chiếu từng vấn đề. Bạn đếm xem AI bỏ sót mấy vấn đề và sai mấy finding.
 
-  - Vấn đề 1 chỉ thấy được khi so với requirement của flow ở buổi 4.
+  - Vấn đề 1 chỉ thấy được khi so với requirement của flow ở Lesson 7.
   - Vấn đề 5 và 6 cùng nằm ở một nút. Khi AI tự dựng một thứ, nó thường kéo theo thứ khác. Nút này còn có chữ trắng trên nền cam với tương phản khoảng 3,6:1, chưa nằm trong bảy điểm cài sẵn.
   - Trong lần chạy thử của chương trình, AI tìm lại được cả bảy vấn đề, nhưng chấm lệch severity ở vấn đề 1, 2 và 6.
   - Severity chỉ là gợi ý, và lệch một bậc là bình thường.
@@ -1713,35 +1393,6 @@ last_synced: 2026-11-27
 
   > Nếu ghim finding lên màn hình của bạn, màn nào sẽ có nhiều ghim nhất?
 - 🎨 Visual hint: SCHEMATIC. Ba ảnh điện thoại cạnh nhau, chú giải bên dưới.
-
----
-
-### DIAGRAM · Severity to developer action
-- Kicker: Làm việc với dev
-- Title: Severity quyết định việc dev làm
-- On-slide:
-  - 4: chặn release, phải sửa trước khi phát hành
-  - 3: sửa trước khi flow đó ra mắt
-  - 2: đưa vào backlog, sửa khi chạm đến màn đó
-  - 1: tuỳ chọn
-  - 0: bỏ khỏi báo cáo
-  - [to confirm] Với sản phẩm bị quy định, lỗi accessibility mức A hoặc AA ở flow chính tối thiểu là 3.
-- Ví dụ: có (bản nháp, Delivery App: F1 không hiện cut-off là mức 4 nên dev sửa trước release; P34 vùng chạm nhỏ là mức 2 nên vào backlog)
-- Câu hỏi hay gặp:
-  - Ai quyết định mức hành động? Bạn đề xuất cùng PO, còn dev nêu chi phí sửa. Bảng này là mặc định của chương trình, nhóm bạn có thể đã có quy tắc riêng.
-  - Vì sao lỗi accessibility có mức tối thiểu? Ở sản phẩm bị quy định như healthcare hay finance, lỗi A hoặc AA ở flow chính có thể thành rủi ro pháp lý, nên không thể xếp vào mức "thẩm mỹ".
-- Speaker notes:
-
-  > Severity chỉ có ích khi nó dẫn đến một việc cụ thể. Ở bảng này, mỗi mức là một cam kết với developer.
-
-  - [to confirm] Đây là bản mặc định của chương trình; Winnie xác nhận hoặc đổi quy tắc trước khi dạy.
-  - Mức 4 và 3 là việc vào sprint, mức 2 vào backlog, mức 1 làm khi còn thời gian.
-  - Quy tắc "accessibility tối thiểu mức 3" chỉ là đề xuất cho sản phẩm bị quy định, nhóm bạn tự quyết.
-  - AI giúp được ở đâu: xếp finding theo severity và layer, rồi soạn ticket. AI không quyết định mức hành động.
-  - Khoảng 2 phút cho slide này
-
-  > Nhóm của bạn đang dùng quy tắc nào để quyết định lỗi nào phải sửa trước release?
-- 🎨 Visual hint: SCHEMATIC. Thang năm nấc ngang kèm cột "hành động", nấc 4 và 3 tô purple.
 
 ---
 

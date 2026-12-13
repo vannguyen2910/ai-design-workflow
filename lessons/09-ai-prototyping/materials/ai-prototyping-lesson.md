@@ -1,7 +1,7 @@
 ---
-title: "AI Prototyping"
-summary: "Dựng prototype từ design system riêng bằng rules file, thay vì để AI tự vẽ lại từng màn hình."
-subtitle: "Dựng prototype từ design system riêng bằng rules file, thay vì để AI tự vẽ lại từng màn hình"
+title: "Design System in Code"
+summary: "Đưa design system vào code, viết rules cho AI, rồi dựng One View từ concept page."
+subtitle: "Put your design system into code, set rules for AI, and build One View"
 type: lesson
 program: ai-design-workflow
 tags: [prototyping, design-systems, ai-in-ux, ux-class, intermediate]
@@ -11,10 +11,10 @@ date: 2026-10-28
 draft: true
 slides: "https://claude.ai/artifact/XeNWGZiasHHRgF1Sai5bak"
 practice_slides: "https://claude.ai/artifact/WXz6yTMvjSHV3pT8jx3WLW"
-previous-session: "Explore Ideas (Lesson 7 và 8)"
+previous-session: "Visual Direction"
 next-session: "Build the Prototype"
 ---
-Chúng ta dựng prototype từ design system riêng bằng rules file, thay vì để AI tự vẽ lại từng màn hình. Bạn học ba layer của design system, phân biệt One View với The Second View, và viết rules file mà công cụ AI phải làm theo trước mỗi lần dựng.
+Chúng ta đưa design system riêng vào code và viết rules file, để AI không tự vẽ lại từng màn hình. Bạn học ba layer của design system, viết những quy tắc công cụ AI phải làm theo, rồi dựng One View. [Lesson 10](../../10-build-prototype/materials/build-prototype-lesson.md) đi tiếp sang The Second View và cách share.
 
 > **AI soạn nháp. Bạn kiểm tra. Bạn quyết định.** Chất lượng prototype phụ thuộc vào bộ context đưa cho AI trước khi dựng, và một prompt cụ thể vẫn cần. Bạn giữ các quyết định; AI lắp ráp.
 
@@ -24,8 +24,7 @@ Chúng ta dựng prototype từ design system riêng bằng rules file, thay vì
 2. One View: nền chuẩn và ba layer
 3. Đưa design system vào code: từ Figma hoặc open kit
 4. Rules cho AI: scope, rules và skill
-5. Build and check: dựng One View, rồi The Second View
-6. Share prototype: đưa prototype đến tay team
+5. Build One View: dựng nền chuẩn từ concept page
 
 ## Sau buổi học, bạn có thể
 
@@ -33,8 +32,6 @@ Chúng ta dựng prototype từ design system riêng bằng rules file, thay vì
 2. Tách thiết kế thành những mảnh dùng lại được, và thấy mình đang thiếu mảnh nào
 3. Dặn AI trước khi nó dựng: được dùng gì, phải theo gì
 4. Chuẩn bị nền trước, rồi mới dựng màn hình
-5. Thấy một màn sai ở đâu và nên sửa ở chỗ nào
-6. Gửi prototype cho team theo cách hợp với tình huống
 
 ---
 
@@ -300,7 +297,7 @@ Khi làm với công cụ AI: mỗi lần sửa một layer và nêu tên layer,
 
 ### 4.4 Rules và skill: xem ví dụ thật
 
-Rules và skill đã học ở Lesson 1, ở đây chúng ta chỉ xem ví dụ thật và chọn cái cần set up. Hook thì xem ở mục 5.8.
+Rules và skill đã học ở Lesson 1, ở đây chúng ta chỉ xem ví dụ thật và chọn cái cần set up. Hook thì xem ở Lesson 10.
 
 Câu để thảo luận trước khi vào phần rules: AI dựng một màn đẹp hơn design system của team bạn, bạn giữ bản đó hay bắt nó làm lại? Nếu giữ, ai là người thêm nó vào hệ thống?
 
@@ -376,11 +373,11 @@ Bộ này là cách khoá xếp lại các thực hành có thật, không phả
 
 ---
 
-## 5. Build and check: One View, rồi The Second View
+## 5. Build One View
 
-### 5.1 Dựng One View từ concept page
+### 5.1 Dựng từ concept page
 
-Dựng prototype là dựng hai lượt. Lượt một dựng One View từ các **concept page**: những trang bạn đã thiết kế trong Figma hoặc có ảnh chụp. Lượt hai dựng The Second View (mục 5.2) từ One View và flow. Phần 3 mới đưa token và component vào code, còn shell, template và page thì dựng ở đây.
+Dựng prototype là dựng hai lượt. Lượt một dựng One View từ các **concept page**: những trang bạn đã thiết kế trong Figma hoặc có ảnh chụp. Lượt hai dựng The Second View (Lesson 10) từ One View và flow. Phần 3 mới đưa token và component vào code, còn shell, template và page thì dựng ở đây.
 
 Ví dụ là 11 màn concept của Urban Farm (`assets/urban-farm/concept-pages.webp`). Bạn thường chỉ cần năm đến mười màn để thấy chỗ lặp lại.
 
@@ -421,167 +418,3 @@ Page lệch concept thì sửa ở bộ phận bên dưới, đừng vá riêng 
 **Bước 4: One View xong khi** (1) trang nào cũng ráp từ cùng bộ phận, trang trông giống ảnh mà dùng nút riêng thì chưa đạt; (2) thử nội dung thật: tên dài, giá thật, thiếu ảnh; (3) có đủ trạng thái trống, đang tải, lỗi, vì concept thường chỉ vẽ đường thuận; (4) có một trang xem được hết token, component và template (trong khoá là `design-system.html`).
 
 Thứ tự "tách từ trên xuống, dựng từ dưới lên" là phương pháp của khoá. Atomic Design của Brad Frost nói chương trình thiết kế không đi thẳng một chiều, và các hướng dẫn của Figma và Claude Code khuyên đưa từng frame nhỏ, xin kế hoạch trước khi viết code, rồi so ảnh chụp với concept. Không nguồn nào quy định thứ tự này, và chưa có nghiên cứu đo hiệu quả.
-
-### 5.2 Dựng The Second View
-
-Có One View rồi, lượt hai là: rules, flow, dựng từng màn, review.
-
-1. **Rules:** viết hoặc nhận rules file trước, vì nó quyết định mọi thứ được dựng.
-2. **Flow:** đưa user flow hoặc process map từ Lesson 7 vào, không để AI tự nghĩ ra flow. Nếu bạn đã viết flow narrative thì đưa kèm. Thêm một màn tham chiếu (ảnh hoặc frame) và dữ liệu mẫu giống thật: [NN/g](https://www.nngroup.com/articles/ai-prototyping/) thấy prompt chi tiết kèm tài liệu thiết kế cho kết quả sát hơn, dù bài không nêu số lần thử.
-3. **Dựng:** AI dựng từng màn của journey, dùng shell và template đã có trong One View.
-4. **Review:** bạn mở các file đã đổi và mở trang ra dùng, đối chiếu với rules file. Xem thêm phân cấp, độ tương phản và khoảng cách, ba chỗ NN/g thấy AI còn yếu.
-
-```mermaid
-flowchart LR
-  OV["One View"] --> F["Flow<br/>(từ Lesson 7)"] --> B["Dựng từng màn"] --> RV["Review"]
-  RV -. "sửa ở layer rộng nhất<br/>mà lỗi còn đúng" .-> OV
-```
-
-Skill `prototype` của toolkit có thêm các điểm kiểm tra Check A đến E (đối chiếu kế hoạch, bàn phím, hai độ rộng, giá trị thô), dùng ở bài tập là tuỳ chọn.
-
-**Hai prompt để bắt đầu** khi One View đã sẵn. Prompt đầu chỉ xin Screen plan, để bạn sửa kế hoạch trước khi có màn nào:
-
-```text
-Tôi muốn dựng prototype cho một journey: [mô tả journey].
-Người dùng: [ai]. Câu hỏi tôi muốn kiểm: [câu hỏi].
-Chưa viết code. Hãy đưa tôi Screen plan: mỗi màn gồm mục đích,
-template, component, state. Dùng shell và template đã có.
-```
-
-Sửa Screen plan xong thì dựng từng màn, và dừng để kiểm:
-
-```text
-Dựng màn 1 theo Screen plan. Chỉ dùng shell, template, component và token đã có.
-Dừng lại để tôi xem trước khi làm màn 2.
-```
-
-**Đưa gì cho AI: flow hoặc PRD.** Có flow hay process map từ Lesson 7 thì đưa vào kèm các nhánh, và dặn AI hỏi lại ở bước chưa có nguồn. Có PRD thì chuyển nó sang file markdown trong project, viết acceptance criteria theo Given, when, then để kiểm tra từng dòng:
-
-```markdown
-# Delivery type
-## User story
-As a buyer, I choose how I get my order.
-## Requirements
-- FR-001: Offer pick up and delivery
-- FR-002: Delivery adds its fee to the total
-## Acceptance criteria
-1. Given pick up, when I choose Delivery, then an address field shows
-2. Given no address, when I tap Complete, then I see "Enter a delivery address"
-3. Given a past date, when I tap Complete, then I see an error under the date
-## Out of scope
-- Subscription schedule changes
-## Open
-- Time slots [to confirm]
-```
-
-Slide trên lớp dùng PRD cho tab Plan của Travel Buddy làm ví dụ: mỗi yêu cầu Must have đi kèm tiêu chí nghiệm thu. Đoạn markdown trên là bản ngắn viết cho khoá, dựa trên file pattern của Urban Farm. Cấu trúc tham khảo [spec template của GitHub Spec Kit](https://github.com/github/spec-kit/blob/main/templates/spec-template.md).
-
-### 5.3 Gắn requirement vào element (mẫu Link, tuỳ chọn)
-
-Một cách một số designer dùng để kiểm prototype: mỗi requirement có một ID (R1, R2, R3), và mỗi element mang ID của requirement nó thể hiện. Ví dụ màn thanh toán của Delivery App có R1 áp dụng mã giảm giá, R2 thanh toán một chạm, R3 hiển thị phí vận chuyển; AI dựng ô nhập mã mang R1 và nút Thanh toán mang R2, nhưng không element nào mang R3.
-
-**Requirement chưa có element nào gắn là chỗ hở:** màn trông đủ nhưng thiếu một thứ nó phải có. Element không mang ID nào là chỗ để hỏi: nó thể hiện requirement nào? Bạn, không phải AI, quyết định bổ sung chỗ hở hay bỏ requirement. Mục này là tuỳ chọn.
-
-Xem sơ đồ ở [ai-pattern-link.html](../assets/ai-pattern-link.html).
-
-### 5.4 Ví dụ: thiết kế Figma và bản dựng
-
-Màn "Delivery type" của Urban Farm có hai bản: thiết kế trong Figma và prototype chạy được. Bản dựng có thêm tiêu đề lớn, thẻ bọc từng khối, phí giao €3,90, ba quầy khác nhau, và danh sách quầy dùng radio thay cho checkbox. Với mỗi chỗ khác, bạn hỏi: đây là quyết định đã ghi trong pattern hay rules file, hay AI tự thêm?
-
-### 5.5 Sửa ở đúng layer
-
-Báo cáo của AI chỉ là bản tóm tắt; bằng chứng là trang bạn mở ra và so với quy tắc. Một lượt dựng cả journey cho ra nhiều chỗ cần sửa, nên review là phần dài nhất.
-
-Quy tắc: sửa ở **layer rộng nhất mà lỗi còn đúng**. Hỏi: lỗi này có sai ở nhiều hơn một màn không? Có hai cách sai:
-
-- **Fix too low:** sửa lại ở từng màn hình, và các bản lệch nhau thêm sau mỗi lần sửa.
-- **Push too high:** hệ thống mang một thứ mà chỉ một màn hình cần.
-
-**Layer ladder**, từ rộng đến hẹp:
-
-| Layer | Áp dụng cho |
-|---|---|
-| Token | Mọi màn |
-| Component | Mọi chỗ dùng |
-| Template | Shell: mọi màn. Template theo loại màn: các màn cùng loại |
-| Màn hình | Chỉ màn đó |
-
-Màn hình không dẫn đi đâu thì sửa ở flow.
-
-### 5.6 The Second View là gì
-
-**The Second View** là prototype thật: chạy được trong trình duyệt, dựng từ One View, là thứ bạn sửa, test và đưa cho người khác. One View cho biết "đúng" trông thế nào; The Second View áp nó vào flow của bạn.
-
-### 5.7 Sửa ở One View, rồi cập nhật The Second View theo quy tắc
-
-Một thay đổi ở One View có thể cập nhật sang The Second View, nhưng **chỉ layer token tự động cập nhật**: cả `design-system.html` và các màn hình đều dùng `tokens.css`. Với component và template (gồm cả shell), thay đổi được đưa sang qua một prompt có kiểm soát, theo quy tắc đã viết. Quy tắc của chương trình: sửa ở nguồn trước, dựng lại phần bị ảnh hưởng, rồi review.
-
-```mermaid
-flowchart LR
-  OV["Đổi ở One View"] --> TK["Token"]
-  OV --> OT["Component, template"]
-  TK -- "tự động qua tokens.css" --> SV["The Second View"]
-  OT -- "qua prompt có kiểm soát,<br/>theo quy tắc đã viết" --> SV
-```
-
-### 5.8 Hook: bước kiểm tra tự chạy (nâng cao)
-
-Rules file là lời nhắc, và AI có thể bỏ sót khi dựng nhiều màn liên tiếp. Hook là bước kiểm tra tự chạy mỗi khi AI làm xong một việc, không cần ai nhớ. Ví dụ ở Delivery App: AI vừa dựng xong màn Chọn thời gian giao, hook tự kiểm tra màn đó có đủ state loading, empty, error và không có mã màu viết tay ngoài token; thiếu thì báo ngay.
-
-Mỗi hook có hai phần: sự kiện kích hoạt (AI sửa xong một file, xong một lượt việc) và việc tự chạy theo (một lệnh kiểm tra, một thông báo). Thường developer cài; phần của bạn là quyết định kiểm tra cái gì, tức các quy tắc ở mục 4.3. Hook chỉ bắt được lỗi có đúng sai rõ, như thiếu state, token sai, nhãn lệch.
-
-Hook chia theo thời điểm chạy: trước khi AI làm (chặn, ví dụ chặn sửa file token), sau mỗi lần AI sửa (kiểm: màu và cỡ chữ ngoài token, component ngoài inventory, tương phản, vùng chạm 44 px, một h1), và khi AI xong lượt việc (nhắc ghi điều chưa làm, thông báo cho team). Bạn chỉ cần nói được mình muốn kiểm gì ở thời điểm nào; tên gọi và cách cài khác nhau theo công cụ. Mức cơ sở: một số công cụ AI dạng agent có hook; cách ghép với design system là đề xuất của khoá, chưa đo. Hook tự chạy lệnh trên máy bạn nên security thường xem kỹ: nhờ developer cài, và cho security xem lệnh trước khi dùng.
-
-### 5.9 Bản đồ cả hệ thống
-
-Cả buổi gói trong một hình. Đây là cách khoá xếp lại, chưa phải chuẩn ngành.
-
-```mermaid
-flowchart TD
-  Q["Câu hỏi cần trả lời"] --> OV["One View<br/>token, component, template + shell"]
-  Q --> FR["Flow + requirement"]
-  Q --> RS["Rules + skill"]
-  OV --> AI["AI dựng"]
-  FR --> AI
-  RS --> AI
-  H["Hook (nâng cao)"] --> AI
-  AI --> SV["The Second View"]
-  SV --> RV["Review, chia sẻ, test"]
-  RV -. "sửa ở layer rộng nhất mà lỗi còn đúng" .-> OV
-```
-
-AI nằm ở giữa và chỉ lắp ráp. Phần bạn quyết định là đầu vào và chỗ mỗi lỗi quay về; lỗi chỉ của một màn thì sửa ở màn đó.
-
----
-
-## 6. Share prototype
-
-Prototype chạy được rồi thì bước tiếp theo là đưa nó đến người cần xem.
-
-### 6.1 Vì sao prototype code cần cách chia sẻ riêng
-
-Với Figma, bạn gửi link file và người xem comment ngay. Prototype code không có sẵn bước đó, nên bạn phải chọn cách chia sẻ; stakeholder cần xem prototype chạy được.
-
-### 6.2 Ba cách chia sẻ
-
-| Cách | Là gì | Dùng khi |
-|---|---|---|
-| 1. File HTML | Gửi một file qua Slack, email hoặc Drive | Bản nháp nhanh, một người xem |
-| 2. Live site | Host trên GitHub, một link duy nhất | Mặc định nên dùng |
-| 3. Prototype hub (tuỳ chọn) | Một trang chung liệt kê mọi prototype của product | Product có nhiều prototype và khó tìm |
-
-### 6.3 Cách 1: gửi file HTML
-
-File HTML mở được ngay trên trình duyệt nên nhanh nhất. Vấn đề là theo dõi: sau vài vòng sửa, bạn có `prototype.html`, `prototype_v2.html` và `prototype_final.html` rải rác ở Slack, email và Drive, và không biết người xem đang mở bản nào. Không dùng cho bản stakeholder cần xem nhiều lần; file quá lớn thì chuyển sang live site.
-
-### 6.4 Cách 2: live site trên GitHub
-
-Ba bước: push prototype lên repo GitHub, bật GitHub Pages để repo thành website có một link, rồi gửi link. Bạn push bản mới thì mọi người cùng thấy bản mới, nên đây là mặc định. Cần cẩn thận: với repo public, GitHub Pages khiến cả prototype và mọi dữ liệu trong đó đều public. Bạn chỉ đưa dữ liệu giả hoặc đã ẩn danh lên, và kiểm tra ai mở được site trước khi đưa bất kỳ thứ gì thật. Repo public hay private tuỳ chính sách công ty `[to confirm]`; Pages với repo private có thể cần gói trả phí `[to confirm]`. Vercel hay Netlify cũng được, nguyên tắc giống nhau. Các bước làm nằm ở Step 9 của practice. Không đưa secret key vào repo, và kiểm tra cả mặc định public hay private của công cụ bạn host.
-
-Hai số liệu cho thấy đây không phải lo xa, nhưng cả hai đều không đo prototype HTML tĩnh: hãng bảo mật RedAccess nói trong khoảng 380.000 app public do AI dựng, khoảng 5.000 app lộ dữ liệu nhạy cảm của công ty ([Security Boulevard](https://securityboulevard.com/2026/05/thousands-of-vibe-coded-apps-exposing-corporate-personal-data-redaccess/), số của hãng, không tả cách đo, các nền tảng phản đối); một [preprint](https://arxiv.org/html/2606.23130v4) kiểm 200 web app vibe-code đã deploy thấy 182 app có ít nhất một lỗ hổng.
-
-Câu để thảo luận: prototype đang có dữ liệu khách thật mà stakeholder cần xem ngay, bạn có gửi link không? Cách nên theo là thay bằng dữ liệu giả hoặc đã ẩn danh rồi mới gửi.
-
-### 6.5 Cách 3: prototype hub
-
-Hub là một trang chung liệt kê mọi prototype của product, mỗi prototype có link, ngày cập nhật và người phụ trách. Là tuỳ chọn: product chỉ có vài prototype thì live site là đủ; cần hub khi bạn mất thời gian tìm link hoặc phải trả lời "đây có phải bản mới nhất không?". Hub có thể là một trang mở rộng của One shared brain hoặc một hub riêng `[to confirm]`.
