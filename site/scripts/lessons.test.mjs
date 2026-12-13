@@ -46,14 +46,15 @@ test('parseWeekTasks: no practice text, CRLF line endings', () => {
 test('weekGroups: theory, homework, in class; empty groups are left out', () => {
 	const tasks = [{ title: 'A', kind: 'homework' }, { title: 'B', kind: 'inclass' }, { title: 'C', kind: null }];
 	assert.deepEqual(weekGroups('design-process-with-ai', tasks), [
-		{ kind: 'theory', title: 'Buổi 1', when: '', tasks: ['Học lý thuyết'] },
+		{ kind: 'theory', title: 'Lesson 1', when: '', tasks: ['Học lý thuyết'] },
 		{ kind: 'homework', title: 'Homework', when: 'Deadline: 20:00 Thứ 7 hằng tuần', tasks: ['A'] },
-		{ kind: 'inclass', title: 'Buổi 2', when: '', tasks: ['Học lý thuyết', 'B'] },
+		{ kind: 'inclass', title: 'Lesson 2', when: '', tasks: ['Học lý thuyết', 'B'] },
 		{ kind: 'other', title: 'Practice', when: '', tasks: ['C'] },
 	]);
-	assert.deepEqual(weekGroups('discover-the-problem', []), [
-		{ kind: 'theory', title: 'Buổi 1', when: '', tasks: ['Học lý thuyết'] },
+	assert.deepEqual(weekGroups('discover-the-problem', [], 2), [
+		{ kind: 'theory', title: 'Lesson 3', when: '', tasks: ['Học lý thuyết'] },
 	]);
+	assert.equal(weekGroups('x', [{ title: 'B', kind: 'inclass' }], 6)[1].title, 'Lesson 12');
 });
 
 test('lessonPages: slides sit next to theory; pages without a source are hidden', () => {
@@ -82,7 +83,7 @@ test('after-session homework tasks get their own group after the in-class one', 
 	const tasks = parseWeekTasks('## Việc cần làm\n### 8. A (Homework, sau buổi)\n');
 	assert.deepEqual(tasks, [{ title: 'A', kind: 'after' }]);
 	assert.deepEqual(weekGroups('design-process-with-ai', tasks).slice(-2), [
-		{ kind: 'inclass', title: 'Buổi 2', when: '', tasks: ['Học lý thuyết'] },
-		{ kind: 'after', title: 'Homework sau buổi 2', when: '', tasks: ['A'] },
+		{ kind: 'inclass', title: 'Lesson 2', when: '', tasks: ['Học lý thuyết'] },
+		{ kind: 'after', title: 'Homework sau Lesson 2', when: '', tasks: ['A'] },
 	]);
 });

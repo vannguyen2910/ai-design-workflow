@@ -74,14 +74,20 @@ export function parseWeekTasks(text) {
 // When homework is due, every week: shown on the week card, the Practice tab and the sidebar
 export const HOMEWORK_DUE = '20:00 Thứ 7 hằng tuần';
 
-// The groups of the week card. Session 1 is theory and session 2 is practice; in Lesson 1 session 2 also covers agent theory.
-export function weekGroups(slug, tasks) {
+// Week N is taught as two numbered lessons: Lesson 2N-1 (session 1, theory) and Lesson 2N (session 2, practice).
+// The lesson folders stay one per week; only the labels count sessions.
+export const sessionLesson = (week, session) => 2 * week - 2 + session;
+// what the pages of a week folder are called; folder 0 is the program intro, not a week
+export const weekLabel = (num) => (num ? `Week ${num}` : 'Lesson 0');
+
+// The groups of the week card. Session 1 is theory and session 2 is practice; in Week 1 session 2 also covers agent theory.
+export function weekGroups(slug, tasks, week = 1) {
 	const of = (kind) => tasks.filter((t) => t.kind === kind).map((t) => t.title);
 	return [
-		{ kind: 'theory', title: 'Buổi 1', when: '', tasks: ['Học lý thuyết'] },
+		{ kind: 'theory', title: `Lesson ${sessionLesson(week, 1)}`, when: '', tasks: ['Học lý thuyết'] },
 		{ kind: 'homework', title: 'Homework', when: `Deadline: ${HOMEWORK_DUE}`, tasks: of('homework') },
-		{ kind: 'inclass', title: 'Buổi 2', when: '', tasks: [...(slug === 'design-process-with-ai' ? ['Học lý thuyết'] : []), ...of('inclass')] },
-		{ kind: 'after', title: 'Homework sau buổi 2', when: '', tasks: of('after') },
+		{ kind: 'inclass', title: `Lesson ${sessionLesson(week, 2)}`, when: '', tasks: [...(slug === 'design-process-with-ai' ? ['Học lý thuyết'] : []), ...of('inclass')] },
+		{ kind: 'after', title: `Homework sau Lesson ${sessionLesson(week, 2)}`, when: '', tasks: of('after') },
 		{ kind: 'other', title: 'Practice', when: '', tasks: of(null) },
 	].filter((g) => g.tasks.length);
 }
@@ -115,16 +121,26 @@ export function youtubeEmbed(url = '') {
 	return id ? `https://www.youtube-nocookie.com/embed/${id}` : null;
 }
 
-// One entry per batch whose playback of this lesson has a video, newest batch first.
-// href is the playback page, from the site root (no base, no leading slash).
+// The recordings of one week's playback file: `video` is session 1, `video-session-2` session 2.
+// Each carries its lesson number (Lesson 2N-1 or 2N) and the YouTube embed and thumbnail when there is one.
+export function playbackVideos(p) {
+	return [
+		[1, p.meta.video],
+		[2, p.meta['video-session-2']],
+	]
+		.filter(([, url]) => /^https?:\/\//.test(url || ''))
+		.map(([session, url]) => {
+			const id = youtubeId(url);
+			return { session, lesson: sessionLesson(p.num, session), url, embed: youtubeEmbed(url), thumb: id ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : null };
+		});
+}
+
+// Every recording of a week, newest batch first, then by session. href is the playback page, from the site root.
 export function lessonVideos(slug, batches = listBatches()) {
 	return batches.flatMap((b) =>
 		b.playbacks
-			.filter((p) => p.slug === slug && /^https?:\/\//.test(p.meta.video || ''))
-			.map((p) => {
-				const id = youtubeId(p.meta.video);
-				return { batch: b.slug, label: b.label, url: p.meta.video, embed: youtubeEmbed(p.meta.video), thumb: id ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : null, href: `classes/${b.slug}/playback/${slug}/` };
-			}),
+			.filter((p) => p.slug === slug)
+			.flatMap((p) => playbackVideos(p).map((v) => ({ ...v, batch: b.slug, label: b.label, href: `classes/${b.slug}/playback/${slug}/` }))),
 	);
 }
 
