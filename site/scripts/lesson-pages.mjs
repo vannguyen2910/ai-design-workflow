@@ -1,5 +1,5 @@
 // The generated pages, as text: a lesson's overview (week checklist) and Slides tab, and a class playback's tabs.
-import { parseWeekTasks, youtubeEmbed } from './lessons.mjs';
+import { parseWeekTasks, playbackVideos } from './lessons.mjs';
 
 export const esc = (s = '') => s.replace(/[&<>{}]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '{': '&#123;', '}': '&#125;' })[c]);
 const attr = (s) => esc(s).replace(/"/g, '&quot;');
@@ -23,17 +23,23 @@ tableOfContents: false
 const describe = (l) => l.lesson.summary || l.lesson.subtitle || l.lesson.title;
 const deckButton = (url, label) => `<p class="hub-deck not-content"><a href="${attr(url)}" target="_blank" rel="noopener">${label} ↗</a></p>`;
 
-// the class recordings of a lesson, one per batch; the batch name shows only when there is more than one
-const videoFrames = (l) =>
-	(l.videos || [])
+// one recording: its iframe, or a plain link when it is not on YouTube
+const videoFrame = (v, title) =>
+	v.embed
+		? `<iframe class="hub-video" src="${attr(v.embed)}" title="${attr(title)}" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>`
+		: `<p><a href="${attr(v.url)}" target="_blank" rel="noopener">Xem video buổi học ↗</a></p>`;
+
+// the recordings of a lesson, each headed by the lesson; the batch is named only when more than one batch has recordings
+const videoFrames = (l) => {
+	const videos = l.videos || [];
+	const batches = new Set(videos.map((v) => v.batch)).size;
+	return videos
 		.map((v) => {
-			const head = l.videos?.length > 1 ? `<p class="week-video__batch">${esc(v.label)}</p>\n` : '';
-			const body = v.embed
-				? `<iframe class="hub-video" src="${attr(v.embed)}" title="Video buổi học, ${attr(v.label)}" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>`
-				: `<p><a href="${attr(v.url)}" target="_blank" rel="noopener">Xem video buổi học ↗</a></p>`;
-			return head + body;
+			const name = batches > 1 ? `Lesson ${v.lesson} · ${v.label}` : `Lesson ${v.lesson}`;
+			return `<p class="week-video__batch">${esc(name)}</p>\n${videoFrame(v, `Video ${name}`)}`;
 		})
 		.join('\n\n');
+};
 
 // Lessons tab "Video": the recordings of this lesson
 export function renderLessonVideo(l) {
@@ -78,13 +84,11 @@ ${copy}${deckButton(deck, 'Mở slide deck của buổi này')}
 
 // one class of one batch, from course/classes/<batch>/playback/NN-<lesson>.md. Its body is the notes tab.
 export function renderPlayback(p) {
-	const url = p.meta.video || '';
-	const embed = youtubeEmbed(url);
-	const video = embed
-		? `<iframe class="hub-video" src="${attr(embed)}" title="Video buổi học" allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>`
-		: isWeb(url)
-			? `<p><a href="${attr(url)}" target="_blank" rel="noopener">Xem video buổi học ↗</a></p>`
-			: '<p>Chưa có video.</p>';
+	// one playback file can have two recordings, one per lesson; each is headed by its lesson when there are two
+	const videos = playbackVideos(p);
+	const video = videos.length
+		? videos.map((v) => `${videos.length > 1 ? `<p class="week-video__batch">Lesson ${v.lesson}</p>\n` : ''}${videoFrame(v, `Video Lesson ${v.lesson}`)}`).join('\n\n')
+		: '<p>Chưa có video.</p>';
 	const slides = isWeb(p.meta.slides || '') ? deckButton(p.meta.slides, 'Slides của buổi này') : '<p>Chưa có slides.</p>';
 	// five levels up from classes/<batch>/playback/<lesson>/slides/
 	const frame = p.deckCopy ? `<iframe class="hub-slides" src="../../../../../decks/${p.slug}/index.html" title="Slide deck của buổi này" allow="fullscreen" allowfullscreen></iframe>\n\n` : '';

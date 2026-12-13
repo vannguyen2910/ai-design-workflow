@@ -52,7 +52,7 @@ export function listLessons() {
 				// a copy of the deck made with import-deck.mjs, shown inside the Slides tab
 				deckCopy: existsSync(join(ROOT, 'site/public/decks', slug, 'index.html')),
 				// class recordings of this lesson, from every batch's playback file
-				videos: lessonVideos(slug),
+				videos: lessonVideos(num),
 			};
 		})
 		.filter(Boolean);
@@ -120,16 +120,29 @@ export function youtubeEmbed(url = '') {
 	return id ? `https://www.youtube-nocookie.com/embed/${id}` : null;
 }
 
-// One entry per batch whose playback of this lesson has a video, newest batch first.
+// The recordings of one playback file: `video` is its own lesson, `video-session-2` the next one (a week recorded in one file).
+// Each carries its lesson number and the YouTube embed and thumbnail when there is one.
+export function playbackVideos(p) {
+	return [
+		[1, p.meta.video],
+		[2, p.meta['video-session-2']],
+	]
+		.filter(([, url]) => /^https?:\/\//.test(url || ''))
+		.map(([session, url]) => {
+			const id = youtubeId(url);
+			return { session, lesson: p.num + session - 1, url, embed: youtubeEmbed(url), thumb: id ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : null };
+		});
+}
+
+// Every recording of one lesson, newest batch first, whichever playback file holds it.
 // href is the playback page, from the site root (no base, no leading slash).
-export function lessonVideos(slug, batches = listBatches()) {
+export function lessonVideos(num, batches = listBatches()) {
 	return batches.flatMap((b) =>
-		b.playbacks
-			.filter((p) => p.slug === slug && /^https?:\/\//.test(p.meta.video || ''))
-			.map((p) => {
-				const id = youtubeId(p.meta.video);
-				return { batch: b.slug, label: b.label, url: p.meta.video, embed: youtubeEmbed(p.meta.video), thumb: id ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : null, href: `classes/${b.slug}/playback/${slug}/` };
-			}),
+		b.playbacks.flatMap((p) =>
+			playbackVideos(p)
+				.filter((v) => v.lesson === num)
+				.map((v) => ({ ...v, batch: b.slug, label: b.label, href: `classes/${b.slug}/playback/${p.slug}/` })),
+		),
 	);
 }
 

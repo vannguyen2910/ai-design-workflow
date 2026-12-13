@@ -95,6 +95,8 @@ test('a lesson with a recording has a Video tab and shows the video on its overv
 test('every page links to the batch recordings, which list each playback', { skip }, () => {
 	const videos = readFileSync(join(DIST, 'classes/batch-1/videos/index.html'), 'utf8');
 	assert.match(videos, /href="\.\.\/playback\/design-process-with-ai\/video\/"/);
+	// Week 1's playback file has two recordings, one card each
+	assert.match(videos, /Week 1 · Lesson 1[\s\S]*Week 1 · Lesson 2/);
 	for (const page of ['index.html', 'preparation/index.html', 'lessons/discover-the-problem/overview/index.html'])
 		assert.match(readFileSync(join(DIST, page), 'utf8'), /href="\/ai-design-workflow\/classes\/batch-1\/videos\/"/, page);
 });

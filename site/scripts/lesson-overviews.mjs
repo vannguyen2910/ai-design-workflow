@@ -3,7 +3,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { esc, GENERATED, isGenerated, renderLessonVideo, renderOverview, renderPlayback, renderSlidesPage } from './lesson-pages.mjs';
-import { lessonPages, listBatches, listLessons, ROOT, youtubeId } from './lessons.mjs';
+import { lessonPages, listBatches, listLessons, playbackVideos, ROOT, weekOf } from './lessons.mjs';
 
 const lessons = listLessons();
 const batches = listBatches();
@@ -61,18 +61,17 @@ for (const b of batches) {
 	}
 
 	// a YouTube recording shows its thumbnail on the card
-	const thumb = (p) => {
-		const id = youtubeId(p.meta.video || '');
-		return id ? `\n    <img class="lesson-card__thumb" src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy" />` : '';
-	};
+	const img = (src) => (src ? `\n    <img class="lesson-card__thumb" src="${src}" alt="" loading="lazy" />` : '');
+	const thumb = (p) => img(playbackVideos(p)[0]?.thumb);
+	const titleOf = (p) => esc(lessons.find((l) => l.slug === p.slug)?.lesson.title || p.meta.title || p.slug);
 	const playback = b.playbacks.length
 		? `<div class="lesson-cards">
 ${b.playbacks
 	.map(
 		(p) => `  <a class="lesson-card" href="playback/${p.slug}/">${thumb(p)}
     <span class="lesson-card__kicker">Lesson ${p.num}</span>
-    <strong class="lesson-card__title">${esc(lessons.find((l) => l.slug === p.slug)?.lesson.title || p.meta.title || p.slug)}</strong>
-    <span class="lesson-card__text">${p.meta.video ? 'Video, slides và ghi chú' : 'Chưa có video'}</span>
+    <strong class="lesson-card__title">${titleOf(p)}</strong>
+    <span class="lesson-card__text">${playbackVideos(p).length ? 'Video, slides và ghi chú' : 'Chưa có video'}</span>
   </a>`,
 	)
 	.join('\n')}
@@ -123,13 +122,23 @@ ${mentees}`,
 			b.playbacks.length
 				? `<div class="lesson-cards">
 ${b.playbacks
-	.map(
-		(p) => `  <a class="lesson-card" href="../playback/${p.slug}/${p.meta.video ? 'video/' : ''}">${thumb(p)}
+	// one card per recording; a playback without one still gets a card that says so
+	.flatMap((p) => {
+		const videos = playbackVideos(p);
+		if (!videos.length)
+			return [`  <a class="lesson-card" href="../playback/${p.slug}/">
     <span class="lesson-card__kicker">Lesson ${p.num}</span>
-    <strong class="lesson-card__title">${esc(lessons.find((l) => l.slug === p.slug)?.lesson.title || p.meta.title || p.slug)}</strong>
-    <span class="lesson-card__text">${p.meta.video ? 'Xem video' : 'Chưa có video'}</span>
+    <strong class="lesson-card__title">${titleOf(p)}</strong>
+    <span class="lesson-card__text">Chưa có video</span>
+  </a>`];
+		return videos.map(
+			(v) => `  <a class="lesson-card" href="../playback/${p.slug}/video/">${img(v.thumb)}
+    <span class="lesson-card__kicker">Week ${weekOf(v.lesson)} · Lesson ${v.lesson}</span>
+    <strong class="lesson-card__title">${esc(lessons.find((l) => l.num === v.lesson)?.lesson.title || p.meta.title || p.slug)}</strong>
+    <span class="lesson-card__text">Xem video</span>
   </a>`,
-	)
+		);
+	})
 	.join('\n')}
 </div>`
 				: 'Chưa có video nào.',

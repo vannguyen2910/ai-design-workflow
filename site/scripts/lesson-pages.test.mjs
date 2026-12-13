@@ -22,14 +22,21 @@ test('a lesson without a recording has no video on its overview and no Video tab
 	assert.equal(renderLessonVideo(lesson({ videos: [] })), null);
 });
 
-test('a lesson with recordings shows them above the week card; the batch is named only when there are two', () => {
-	const v = (label, id) => ({ label, url: `https://youtu.be/${id}`, embed: `https://www.youtube-nocookie.com/embed/${id}` });
-	const one = renderOverview(lesson({ videos: [v('Batch 1', 'aaaaaaaaaaa')] }));
+test('a week shows its recordings above the week card, each named by its lesson; the batch is named only when there are two', () => {
+	const v = (batch, lesson, id) => ({ batch, label: batch.replace('batch-', 'Batch '), lesson, url: `https://youtu.be/${id}`, embed: `https://www.youtube-nocookie.com/embed/${id}` });
+	const one = renderOverview(lesson({ videos: [v('batch-1', 5, 'aaaaaaaaaaa'), v('batch-1', 6, 'ccccccccccc')] }));
 	assert.ok(one.indexOf('embed/aaaaaaaaaaa') < one.indexOf('<WeekCard '));
-	assert.doesNotMatch(one, /week-video__batch/);
-	const two = renderLessonVideo(lesson({ videos: [v('Batch 2', 'bbbbbbbbbbb'), v('Batch 1', 'aaaaaaaaaaa')] }));
-	assert.ok(two.indexOf('Batch 2') < two.indexOf('Batch 1'));
+	assert.match(one, />Lesson 5<\/p>[\s\S]*embed\/aaaaaaaaaaa[\s\S]*>Lesson 6<\/p>[\s\S]*embed\/ccccccccccc/);
+	assert.doesNotMatch(one, /Batch 1/);
+	const two = renderLessonVideo(lesson({ videos: [v('batch-2', 5, 'bbbbbbbbbbb'), v('batch-1', 5, 'aaaaaaaaaaa')] }));
+	assert.ok(two.indexOf('Lesson 5 · Batch 2') < two.indexOf('Lesson 5 · Batch 1'));
 	assert.equal((two.match(/<iframe /g) || []).length, 2);
+});
+
+test('the overview is titled by its lesson number and passes it to the card', () => {
+	const out = renderOverview(lesson({ num: 3 }));
+	assert.match(out, /^title: "Lesson 3: Title"$/m);
+	assert.match(out, /<WeekCard lesson=\{"a"\} num=\{3\}/);
 });
 
 test('page lead keeps &, < and quotes literal (it is shown as text under the title)', () => {
@@ -44,6 +51,12 @@ test('playback pages: video, slides and a link to the notes', () => {
 	for (const page of [pages.overview, pages.video]) assert.match(page, /youtube-nocookie\.com\/embed\/dQw4w9WgXcQ/);
 	for (const page of [pages.overview, pages.slides]) assert.match(page, /href="https:\/\/s\.dev\/\?a=&quot;b&quot;"/);
 	assert.match(pages.overview, /<a href="notes\/">Ghi chú sau buổi học<\/a>/);
+	assert.doesNotMatch(pages.video, /week-video__batch/, 'one recording needs no lesson heading');
+});
+
+test('a playback with two recordings shows both, headed by its lesson and the next', () => {
+	const pages = renderPlayback(playback({ video: 'https://youtu.be/aaaaaaaaaaa', 'video-session-2': 'https://youtu.be/bbbbbbbbbbb' }));
+	assert.match(pages.video, />Lesson 3<\/p>[\s\S]*embed\/aaaaaaaaaaa[\s\S]*>Lesson 4<\/p>[\s\S]*embed\/bbbbbbbbbbb/);
 });
 
 test('playback pages without a video or slides say so, and never use unsafe links', () => {
