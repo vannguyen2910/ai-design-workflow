@@ -42,12 +42,12 @@ test('no broken internal page links', { skip }, () => {
 // every page of a lesson shows the lesson's name as its heading, so search needs the page's own name
 test('search results name the lesson page, not only the lesson', { skip }, () => {
 	const html = readFileSync(join(DIST, 'lessons/research-you-can-trust/practice/index.html'), 'utf8');
-	assert.match(html, /data-pagefind-meta="title:Thực hành · Lesson 3"/);
+	assert.match(html, /data-pagefind-meta="title:Thực hành · Lesson 5"/);
 });
 
 test('the week card starts with learning the theory in class', { skip }, () => {
 	const html = readFileSync(join(DIST, 'lessons/research-you-can-trust/overview/index.html'), 'utf8');
-	assert.match(html, /<h3 class="theory[ "][\s\S]*?Buổi 1[\s\S]*?Học lý thuyết[\s\S]*?<h3 class="homework[ "][\s\S]*?<h3 class="inclass[ "]/);
+	assert.match(html, /<h3 class="theory[ "][\s\S]*?Trên lớp[\s\S]*?Học lý thuyết[\s\S]*?<h3 class="homework[ "]/);
 	assert.doesNotMatch(html, /Trước buổi học/);
 });
 
@@ -68,9 +68,9 @@ test('lesson 1 theory shows the lesson; the program intro is lesson 0 with theor
 	const lessonPage = readFileSync(join(DIST, 'lessons/design-process-with-ai/lesson/index.html'), 'utf8');
 	assert.match(lessonPage, /<h2 id="1-working-with-ai-core-concepts"/);
 	assert.doesNotMatch(lessonPage, /<h2 id="2-career-directions"/);
-	// the sidebar starts at Week 1: the program intro is reached from the home link
+	// the sidebar starts at Tuần 1: the program intro is reached from the home link
 	assert.doesNotMatch(lessonPage, /href="\/ai-design-workflow\/lessons\/program-intro\/lesson\/"/);
-	assert.match(lessonPage, />\s*Week 1\s*</);
+	assert.match(lessonPage, />\s*Tuần 1: AI Foundation\s*</);
 	const theory = readFileSync(join(DIST, 'lessons/program-intro/lesson/index.html'), 'utf8');
 	assert.match(theory, /<h2 id="appendix-b-career-directions"/);
 	assert.equal((theory.match(/<nav class="tabs[^"]*"[\s\S]*?<\/nav>/)[0].match(/<a /g) || []).length, 2);
@@ -95,6 +95,8 @@ test('a lesson with a recording has a Video tab and shows the video on its overv
 test('every page links to the batch recordings, which list each playback', { skip }, () => {
 	const videos = readFileSync(join(DIST, 'classes/batch-1/videos/index.html'), 'utf8');
 	assert.match(videos, /href="\.\.\/playback\/design-process-with-ai\/video\/"/);
+	// Week 1's playback file has two recordings, one card each
+	assert.match(videos, /Week 1 · Lesson 1[\s\S]*Week 1 · Lesson 2/);
 	for (const page of ['index.html', 'preparation/index.html', 'lessons/discover-the-problem/overview/index.html'])
 		assert.match(readFileSync(join(DIST, page), 'utf8'), /href="\/ai-design-workflow\/classes\/batch-1\/videos\/"/, page);
 });
@@ -111,7 +113,7 @@ test('every lesson Slides tab shows its deck in the page, and the deck files car
 		assert.match(page, new RegExp(`<iframe class="hub-slides" src="../../../decks/${l.slug}/index.html"`), l.slug);
 		const deck = readFileSync(join(DIST, `decks/${l.slug}/index.html`), 'utf8');
 		assert.doesNotMatch(deck, /<aside|\/_blob\/|src="project\//, l.slug);
-		for (const [, file] of deck.matchAll(/<img [^>]*?src="([^"]+)"/g)) assert.ok(exists(`decks/${l.slug}/${file}`), `${l.slug}: ${file}`);
+		for (const [, file] of deck.matchAll(/<img [^>]*?src="([^"]+)"/g)) assert.ok(file.startsWith('data:') || exists(`decks/${l.slug}/${file}`), `${l.slug}: ${file}`);
 	}
 });
 

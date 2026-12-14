@@ -4,19 +4,20 @@ import { weekGroups } from '../../scripts/lessons.mjs';
 
 interface Props {
 	lesson: string;
-	tasks: { title: string; kind: 'homework' | 'inclass' | null }[];
+	num: number;
+	tasks: { title: string; kind: 'homework' | 'inclass' | 'after' | null }[];
 }
-const { lesson, tasks } = Astro.props;
+const { lesson, num, tasks } = Astro.props;
 ---
 
 <section class="week" data-lesson={lesson} aria-labelledby="week-title">
-	<h2 id="week-title">Tuần này bạn cần</h2>
+	<h2 id="week-title">Lesson này bạn cần</h2>
 	{
-		weekGroups(lesson, tasks).map((group) => (
+		weekGroups(num, tasks).map((group) => (
 			<>
 				<h3 class={group.kind}>
 					<span>{group.title}</span>
-					{group.when && <span class="when">{group.when}</span>}
+					{group.when && <span class:list={['when', { deadline: group.kind === 'homework' || group.kind === 'after' }]}>{group.when}</span>}
 				</h3>
 				<ul>
 					{group.tasks.map((title) => (
@@ -119,6 +120,7 @@ const { lesson, tasks } = Astro.props;
 	h3.inclass::before {
 		background: var(--status-inclass);
 	}
+	h3.after::before,
 	h3.homework::before {
 		background: var(--status-homework);
 	}
@@ -127,5 +129,12 @@ const { lesson, tasks } = Astro.props;
 		font-size: var(--sl-text-xs);
 		font-weight: var(--w-medium);
 		color: var(--text-muted);
+	}
+	.when.deadline {
+		padding: 4px 10px;
+		border-radius: var(--radius-round);
+		background: var(--deadline-bg);
+		color: var(--deadline-text);
+		font-weight: var(--w-strong);
 	}
 </style>

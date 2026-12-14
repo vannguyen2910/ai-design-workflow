@@ -1,6 +1,6 @@
 ---
 // Week-based sidebar: every lesson, with the open one expanded to its pages.
-import { lessonPages, listBatches, listLessons } from '../../scripts/lessons.mjs';
+import { lessonDeadlines, lessonPages, listBatches, listLessons, parseWeekTasks, WEEK_TITLES, weekOf } from '../../scripts/lessons.mjs';
 
 const { id, sidebar } = Astro.locals.starlightRoute;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -32,8 +32,20 @@ const links = [
 ].filter((l) => l.href);
 
 const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
-	return { num: l.num, open: l.slug === openSlug, href: `${base}/lessons/${l.slug}/`, pages: lessonPages(l) };
+	// lessons with homework tag their Thực hành page with the deadline: "20:00 Thứ 7", or the date alone ("20:00 24/12"); two deadlines: "20:00 T7 · T4"
+	const deadlines = lessonDeadlines(l.num, parseWeekTasks(l.practiceText));
+	const day = (due) => due.match(/Thứ (\d)/)[1];
+	const due = deadlines.length > 0 && {
+		tag:
+			deadlines.length > 1
+				? `20:00 ${deadlines.map((d) => `T${day(d.due)}`).join(' · ')}`
+				: deadlines[0].due.replace(/Thứ \d, /, ''),
+		title: deadlines.map((d) => `Deadline ${d.label}: ${d.due}`).join('\n'),
+	};
+	return { num: l.num, week: weekOf(l.num), open: l.slug === openSlug, href: `${base}/lessons/${l.slug}/`, pages: lessonPages(l), due };
 });
+// a week shows up once it has a lesson
+const weeks = WEEK_TITLES.map((title, i) => ({ n: i + 1, title, lessons: lessons.filter((l) => l.week === i + 1) })).filter((w) => w.lessons.length);
 ---
 
 <div class="sb">
@@ -47,6 +59,7 @@ const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
 		</svg>
 		<span><strong>UX Level Up</strong><small>AI Design Workflow</small></span>
 	</a>
+
 
 	<ul>
 		{
@@ -68,32 +81,39 @@ const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
 		</li>
 	</ul>
 
-	<p class="group" id="sb-lessons">Weeks</p>
-	<ul aria-labelledby="sb-lessons">
-		{
-			lessons.map((l) => (
-				<li>
-					<a class:list={['item', { open: l.open }]} href={`${l.href}${l.pages[0][0]}/`}>
-						<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-							<path d={ICON.lesson} />
-						</svg>
-						Week {l.num}
-					</a>
-					{l.open && (
-						<ul class="sub">
-							{l.pages.map(([page, label]) => (
-								<li>
-									<a href={`${l.href}${page}/`} aria-current={page === openPage ? 'page' : undefined}>
-										{label}
-									</a>
-								</li>
-							))}
-						</ul>
-					)}
-				</li>
-			))
-		}
-	</ul>
+	{
+		weeks.map((w) => (
+			<>
+				<p class="group" id={`sb-week-${w.n}`}>Tuần {w.n}: {w.title}</p>
+				<ul aria-labelledby={`sb-week-${w.n}`}>
+					{
+					w.lessons.map((l) => (
+						<li>
+							<a class:list={['item', { open: l.open }]} href={`${l.href}${l.pages[0][0]}/`}>
+								<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+									<path d={ICON.lesson} />
+								</svg>
+								Lesson {l.num}
+							</a>
+							{l.open && (
+								<ul class="sub">
+									{l.pages.map(([page, label]) => (
+										<li>
+											<a href={`${l.href}${page}/`} aria-current={page === openPage ? 'page' : undefined}>
+												{label}
+												{page === 'practice' && l.due && <span class="due-tag" title={l.due.title}>{l.due.tag}</span>}
+											</a>
+										</li>
+									))}
+								</ul>
+							)}
+						</li>
+					))
+				}
+				</ul>
+			</>
+		))
+	}
 
 	{
 		project?.type === 'group' && (
@@ -267,6 +287,20 @@ const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
 		min-height: 32px;
 		color: var(--text-muted);
 		font-weight: var(--w-body);
+	}
+	.sub a {
+		gap: 6px;
+		white-space: nowrap;
+	}
+	.due-tag {
+		margin-inline-start: auto;
+		padding: 1px 6px;
+		border-radius: var(--radius-round);
+		background: var(--deadline-bg);
+		color: var(--deadline-text);
+		font-size: var(--sl-text-2xs);
+		font-weight: var(--w-strong);
+		white-space: nowrap;
 	}
 	.sub a[aria-current] {
 		background: var(--surface-hover);

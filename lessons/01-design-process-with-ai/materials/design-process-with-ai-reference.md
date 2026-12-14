@@ -6,10 +6,6 @@ program: ai-design-workflow
 lesson: design-process-with-ai
 ---
 
-## Data safety
-
-- [Data safety khi công ty siết bảo mật](../references/data-safety-in-restricted-companies.md): đọc thêm nếu công ty bạn hạn chế công cụ AI hoặc không cho công cụ tự cập nhật.
-
 ## Setup GitHub
 
 - [Creating an account on GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github)
@@ -76,9 +72,9 @@ lesson: design-process-with-ai
 - [Install and manage plugins](https://code.claude.com/docs/en/plugins/install)
 - [Create a marketplace](https://code.claude.com/docs/en/plugins/create-marketplace)
 
-## Agents
+## Học thêm về AI
 
-- [Create custom subagents](https://code.claude.com/docs/en/sub-agents)
+- [Kênh TikTok @code.web.khng.kh](https://www.tiktok.com/@code.web.khng.kh?lang=vi-VN): các video về kiến thức cơ bản về AI, do giảng viên giới thiệu để xem thêm.
 
 ## Examples
 

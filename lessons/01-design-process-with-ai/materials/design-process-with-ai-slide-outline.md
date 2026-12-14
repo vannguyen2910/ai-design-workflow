@@ -14,10 +14,10 @@ last_synced: 2026-12-03
 | Field | Value |
 |---|---|
 | Program | AI Design Workflow |
-| Track / session | Buổi 1 (tuần 1) của series: Lesson 1.1, một buổi 90 phút, online, 7 đến 8 người (designer, PO, PM). Trước Lesson 1.2 (Chủ nhật), học viên dựng project folder ở nhà |
+| Track / session | Buổi 1 (tuần 1) của series: Lesson 1, một buổi 90 phút, online, 7 đến 8 người (designer, PO, PM). Trước Lesson 2 (Chủ nhật), học viên dựng project folder ở nhà |
 | Stage | Foundation |
 | Prior session | Không có (mở đầu series) |
-| Next session | Buổi 2 của Lesson 1: Build Your First Agent (`design-process-with-ai-session-2-slide-outline.md`) |
+| Next session | Lesson 2: AI Agent (`ai-agent-slide-outline.md`) |
 | Timing note | Outline sắp xếp lại 2026-11-21 theo thứ tự phụ thuộc: file/folder/rules, skills/connector, agent, hub, GitHub. Data Safety tách thành bài riêng (2026-12-07). Luồng chính có 60 slide; deck thật trên Slides đã sắp xếp lại theo thứ tự này, phần ảnh GitHub Pages dùng ảnh từ thư mục assets của Lesson 5. Ngày 2026-11-25, mục UI/UX (số liệu, hướng nghề, hướng tiếp cận brief, “trông đã xong”) chuyển sang intro (`program-intro-slide-outline.md`), còn Context and grounding và Hallucination đứng đầu mục 1 (File, folder và rules). Ngày 2026-12-02, slide Hallucination chuyển sang Lesson 0 (sau slide `context-2`); bản ở Lesson 1 ẩn trong Appendix; thời lượng giảm tương ứng, chưa ước lại |
 | Running example | App giao đồ ăn (project mẫu hư cấu cho phần demo); học viên áp dụng các bước vào một project cụ thể |
 
@@ -79,6 +79,9 @@ last_synced: 2026-12-03
 - Speaker notes:
   - Phần Files, folders and rules đi từ file đến folder rồi đến rules. Skill, agent và hub ở các phần sau đều là file nằm trong một folder và làm việc theo rules, nên đây là the foundation AI works from.
   - Thứ tự: markdown và HTML là hai loại file, project folder là nơi chứa chúng, rules là luật AI đọc khi mở folder.
+  - Câu hỏi cho lớp: Mọi người đã nghe tới context window hay file rules cho AI chưa?
+  - Câu hỏi cho lớp: Theo bạn, AI cần đọc gì để hiểu project của bạn?
+  - Câu hỏi cho lớp: Hiện giờ tài liệu project của bạn đang nằm ở đâu?
 - 🎨 Visual hint: Nền vàng, số phần rất lớn ở góc trên trái, title ở giữa, dòng mono nhỏ bên dưới.
 
 ---
@@ -150,7 +153,7 @@ last_synced: 2026-12-03
 - On-slide:
   - Ảnh: nửa đầu `scope.md` (front matter, đề mục, liên kết)
   - Ảnh: nửa sau `scope.md` (quote, đề mục, danh sách)
-- Ví dụ: có (`scope.md` của một project mẫu, dùng lại ở Lesson 2)
+- Ví dụ: có (`scope.md` của một project mẫu, dùng lại ở Lesson 3)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Slide trước nói vì sao dùng markdown. Đây là a real markdown file, scope.md của một project mẫu, mở bằng công cụ đọc markdown.
@@ -426,7 +429,10 @@ last_synced: 2026-12-03
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Rules là luật chung của project. Phần này thêm hai thứ: skill là cách làm một loại việc, connector là đường để AI tới dữ liệu thật trong công cụ của chúng ta. Đó là the methods and tools you give AI.
-  - Bạn sẽ dùng lại hai thứ này ở Lesson 1.2, khi dựng agent.
+  - Bạn sẽ dùng lại hai thứ này ở Lesson 2, khi dựng agent.
+  - Câu hỏi cho lớp: Mọi người đã nghe tới skill và connector chưa?
+  - Câu hỏi cho lớp: Theo bạn, skill khác một câu prompt ở đâu?
+  - Câu hỏi cho lớp: Bạn muốn AI đọc dữ liệu từ công cụ nào, để làm việc gì?
 - 🎨 Visual hint: Nền vàng, số phần rất lớn ở góc trên trái, title ở giữa, dòng mono nhỏ bên dưới.
 
 ---
@@ -745,7 +751,7 @@ last_synced: 2026-12-03
 - Ví dụ: Delivery App: nối Figma để AI đọc thẳng file thay vì chụp từng màn rồi dán; ghi chú research ở Notion thì nối Notion để đối chiếu.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Skill dạy AI cách làm. Connector là thứ còn lại của phần này: đường để AI tới dữ liệu thật trong công cụ của chúng ta. Ở Lesson 1.2, skill và connector là hai thứ trang bị cho một agent.
+  - Skill dạy AI cách làm. Connector là thứ còn lại của phần này: đường để AI tới dữ liệu thật trong công cụ của chúng ta. Ở Lesson 2, skill và connector là hai thứ trang bị cho một agent.
   - Connector là one specific link giữa AI và công cụ hay nguồn dữ liệu bên ngoài, như Figma, Drive, Notion, Slack. Hiểu đơn giản: connector là cái cửa để AI đi vào công cụ của chúng ta.
   - Nếu không có connector, AI chỉ thấy những gì chúng ta dán vào chat. Chúng ta phải mở Figma, chụp màn hình hoặc copy chữ, rồi dán sang.
   - Có connector, AI tự mở đúng file, đọc đúng chỗ, và works on real data.
@@ -788,7 +794,7 @@ last_synced: 2026-12-03
 - Ví dụ: Cùng một bộ skill dùng cho app giao đồ ăn, web quản trị và side project.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Chúng ta đã có skill và connector; agent học ở Lesson 1.2. Giả sử chúng ta làm ba repo và repo nào cũng cần cùng bộ đó. Copy tay thì sửa một chỗ phải nhớ sửa hai chỗ kia.
+  - Chúng ta đã có skill và connector; agent học ở Lesson 2. Giả sử chúng ta làm ba repo và repo nào cũng cần cùng bộ đó. Copy tay thì sửa một chỗ phải nhớ sửa hai chỗ kia.
   - Hàng trên là đồ nghề: skill, agent, connector (MCP) và hook, tức việc tự chạy khi công cụ tới một mốc.
   - Plugin là a toolbox for many repos, gom chúng thành một gói.
   - Cài vào là dùng được ở nhiều repo. Luật riêng của từng project vẫn nằm trong AGENTS.md của repo đó.
@@ -914,6 +920,9 @@ last_synced: 2026-12-03
 - Speaker notes:
   - Ý này có nhiều tên gọi: knowledge base, memory bank, LLM wiki, Knowledge Hub.
   - Context engineering là tên của cách chọn những gì AI được đọc. One shared brain là the outcome of this course.
+  - Câu hỏi cho lớp: Mọi người đã từng nghe khái niệm shared brain hay second brain chưa?
+  - Câu hỏi cho lớp: Theo bạn, nó khác một folder tài liệu chung ở đâu?
+  - Câu hỏi cho lớp: Nếu team bạn có một cái, bạn sẽ hỏi nó điều gì đầu tiên?
 - 🎨 Visual hint: Nền vàng, số phần rất lớn ở góc trên trái, title ở giữa, dòng mono nhỏ bên dưới.
 
 ---
@@ -996,7 +1005,7 @@ last_synced: 2026-12-03
 - Speaker notes:
   - Andrej Karpathy mô tả ý này vào tháng 4 năm 2026: để AI duy trì một wiki bền vững thay vì tìm lại tài liệu gốc ở mỗi câu hỏi; lý do ông nêu là người ta bỏ wiki vì công bảo trì, còn AI không ngại cập nhật liên kết. Ông gọi đây là một ý tưởng để thử, và trong mô tả của ông thì AI viết cả wiki. Khoá thêm bước bạn kiểm tra trước khi dùng.
   - Raw sources gồm transcript đã ẩn danh, review và tài liệu của team. Đây là original material, được lưu nguyên trạng (kept untouched) để có thể đối chiếu khi cần.
-  - Wiki gồm evidence notes, insight, opportunity và decision. Mỗi mục có một ID, được viết bằng Markdown và liên kết với nhau. Riêng evidence notes thì từ Lesson 2 chúng ta gom theo buổi phỏng vấn, mỗi buổi một file. AI có thể hỗ trợ soạn nháp, nhưng chúng ta cần kiểm tra trước khi sử dụng.
+  - Wiki gồm evidence notes, insight, opportunity và decision. Mỗi mục có một ID, được viết bằng Markdown và liên kết với nhau. Riêng evidence notes thì từ Lesson 4 chúng ta gom theo buổi phỏng vấn, mỗi buổi một file. AI có thể hỗ trợ soạn nháp, nhưng chúng ta cần kiểm tra trước khi sử dụng.
   - Schema là một file ngắn hướng dẫn AI cần đọc gì trước và những quy tắc nào phải tuân theo. Trong khoá học, file này là `AGENTS.md`.
   - Two files help you find your way: index (`README.md`) cho biết hub có gì, log (`case-log.md`) ghi mỗi lần đưa nguồn vào hoặc đổi quyết định
   - Chỉ vào ba file của project mẫu, một phút
@@ -1050,6 +1059,8 @@ last_synced: 2026-12-03
     - Chỉ phần cảnh báo: decision không có user need, hypothesis chưa test, link hỏng
     - Mở một item để thấy mỗi item là một file
   - Hub của chúng ta sẽ có cấu trúc này. Hôm nay chưa cần dựng hub, bài về nhà bắt đầu từ project folder, README và `AGENTS.md`.
+  - Câu hỏi cho lớp: Trong project gần nhất, bạn tìm lý do của một quyết định ở đâu?
+  - Câu hỏi cho lớp: Theo bạn, một hub cần cho thấy những gì thì đáng mở mỗi ngày?
 - 🎨 Visual hint: Nền vàng, biểu tượng phát ở góc trên trái, title Live demo ở giữa, dòng mono nhỏ bên dưới.
 
 ---
@@ -1469,7 +1480,7 @@ last_synced: 2026-12-03
   - Bốn scenarios này lấy từ project brief.
   - Bạn không cần giải cả bốn. Chọn một tình huống làm bạn tò mò, và nhớ là phải có người để hỏi.
   - Trong tài liệu nền còn có những tình huống khó hơn, như có người đến muộn hoặc nợ chéo nhiều vòng.
-  - Chọn rồi vẫn đổi được. Phỏng vấn người thật ở Lesson 2 xong, bạn xem lại.
+  - Chọn rồi vẫn đổi được. Phỏng vấn người thật ở Lesson 3 xong, bạn xem lại.
   - Câu hỏi cho lớp: Trong bốn tình huống, bạn đã từng gặp tình huống nào?
 - 🎨 Visual hint: Bốn card trắng ngang hàng, mỗi card một line-art (taxi dưới trăng, hai đĩa ăn, hai người chuyển tiền, ổ khoá). Mỗi click hiện một card.
 
@@ -1629,10 +1640,10 @@ last_synced: 2026-12-03
 - Speaker notes:
   - The hub grows across four stages, không dựng một lần ở cuối. Mỗi giai đoạn thêm các trang của nó:
     - Buổi 1: Overview
-    - Discover (Lesson 2, buổi 3 và 4): Scope, Evidence
-    - Define (Lesson 3, buổi 5 và 6): Problem brief
-    - Develop (Lesson 4 và 5, buổi 7 đến 10): Options, flows và prototype; Alignment check
-    - Deliver (Lesson 6, buổi 11 và 12): Findings. Project log thì ghi suốt khoá, mỗi decision một dòng
+    - Discover (Lesson 3 và 4): Scope, Evidence
+    - Define (Lesson 5 và 6): Problem brief
+    - Develop (Lesson 7 đến 10): Options, flows và prototype; Alignment check
+    - Deliver (Lesson 11 và 12): Findings. Project log thì ghi suốt khoá, mỗi decision một dòng
   - Đến buổi 12, hub hoàn thiện và đó là output cuối của khoá.
 - 🎨 Visual hint: Hai hình thoi Double Diamond (hình đầu tô tím nhạt) và bốn cột giai đoạn, mỗi cột xếp các ô trang của hub.
 
@@ -1656,7 +1667,7 @@ last_synced: 2026-12-03
   - Before choosing, ask: who can see it. Site GitHub Pages có thể công khai dù repository là private. Bản publish chỉ nên chứa dữ liệu đã ẩn danh và được phép chia sẻ.
   - Nguồn là tìm kiếm web, chưa có số liệu mức độ phổ biến của từng cách trong các công ty, nên đây là các lựa chọn hay gặp, chưa phải xếp hạng.
   - Câu hỏi cho lớp: Ở chỗ chúng ta làm, người khác thường xem tài liệu ở đâu?
-- 🎨 Visual hint: Bảng dạng hàng như slide Nguồn của Lesson 2, hàng đầu nền tối (cách chương trình dùng); một thanh nền vàng bên dưới cho câu chốt. Nằm trong Appendix, sau slide Hub lớn dần.
+- 🎨 Visual hint: Bảng dạng hàng như slide Nguồn của Lesson 3, hàng đầu nền tối (cách chương trình dùng); một thanh nền vàng bên dưới cho câu chốt. Nằm trong Appendix, sau slide Hub lớn dần.
 
 ---
 
@@ -1844,7 +1855,7 @@ last_synced: 2026-12-03
   - Quy tắc 1: nếu bản tóm tắt sai thì vẫn còn nguồn để đối chiếu. Karpathy cũng đặt nguyên tắc này: AI chỉ đọc raw sources chứ không sửa
   - Một nghiên cứu phỏng vấn 21 UX researcher, product manager và designer cho thấy phần lớn ít tin AI khi để nó rút insight. Không truy được về dữ liệu gốc là một trong các lý do, bên cạnh kết quả không ổn định, thiếu ý, và quote bịa hoặc gán sai người
   - Quy tắc 2: mỗi note có một ID, ví dụ `RET-02` là note số 2 của outcome RET. Nhờ vậy một insight chỉ ra được nó dựa vào note nào
-  - Quy tắc 3: người thật nói câu dở dang, còn quote AI viết lại nghe tự nhiên hơn nên khó bắt; buổi 3 dạy cách kiểm điều này bằng chương trình. Trong note, mỗi quote ghi kèm mã transcript và số lượt, ví dụ `(I01, turn 04)`
+  - Quy tắc 3: người thật nói câu dở dang, còn quote AI viết lại nghe tự nhiên hơn nên khó bắt; Lesson 5 dạy cách kiểm điều này bằng chương trình. Trong note, mỗi quote ghi kèm mã transcript và số lượt, ví dụ `(I01, turn 04)`
   - Ba quy tắc nằm trong `AGENTS.md`; bạn viết lại bằng lời của mình khi dựng project folder
   - Câu hỏi cho lớp: Quy tắc nào chúng ta dễ vi phạm nhất khi làm việc gấp?
 - 🎨 Visual hint: Ba card đánh số 01 đến 03, cả ba card nền trắng; card giữa có dòng mono ví dụ ID RET-02; dòng ghi chú nhỏ ở đáy.
@@ -2327,12 +2338,12 @@ last_synced: 2026-12-03
   - 01 · Làm gì: cùng Product và Business xác định vấn đề cần giải quyết
   - 02 · Kỹ năng: research, framing, stakeholder management, judgment
   - 03 · Bằng chứng: NN/g 2026, senior và generalist phục hồi nhanh hơn
-  - 04 · Trong khoá: buổi 2 đến 5, và hub làm bằng chứng cho lập luận
+  - 04 · Trong khoá: Lesson 3 đến 10, và hub làm bằng chứng cho lập luận
 - Speaker notes:
   - Khoảng hai phút rưỡi cho mỗi hướng (bảy phút cho cả ba); mỗi hướng nêu làm gì, kỹ năng, bằng chứng và khoá giúp được gì
   - NN/g mô tả đây là những "adaptable generalists" coi UX là việc giải quyết vấn đề mang tính chiến lược, không phải sản xuất deliverable
   - Mức bằng chứng: vừa; một bài có thẩm quyền cộng một nghiên cứu gián tiếp
-  - UX research là một hướng liên quan: NN/g nhắc research là điểm tạo khác biệt; buổi 2 và 3 sẽ làm việc với user research, gồm phỏng vấn user
+  - UX research là một hướng liên quan: NN/g nhắc research là điểm tạo khác biệt; Lesson 3 đến 6 sẽ làm việc với user research, gồm phỏng vấn user
 - 🎨 Visual hint: TYPOGRAPHIC. Numbered, bốn mục, số purple.
 
 ---

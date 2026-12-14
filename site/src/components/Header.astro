@@ -1,5 +1,5 @@
 ---
-// Top bar of the content panel: back, breadcrumb, search, and the slide deck of the lesson or class.
+// Top bar of the content panel: back, breadcrumb and search.
 import Search from 'virtual:starlight/components/Search';
 import { LESSON_ROUTE, PLAYBACK_ROUTE, lessonPages, listBatches, listLessons } from '../../scripts/lessons.mjs';
 
@@ -26,8 +26,6 @@ if (lesson) {
 	crumbs = [['Project'], [entry.data.title]];
 }
 const parent = crumbs.findLast(([, href]) => href)?.[1] || `${base}/`;
-const deck = lesson?.lesson.slides || playback?.meta.slides || '';
-const slides = /^https?:\/\//.test(deck) ? deck : '';
 ---
 
 <div class="topbar">
@@ -50,13 +48,6 @@ const slides = /^https?:\/\//.test(deck) ? deck : '';
 		</ol>
 	</nav>
 	<div class="search print:hidden"><Search /></div>
-	{
-		slides && (
-			<a class="primary print:hidden" href={slides} target="_blank" rel="noopener">
-				Mở slide
-			</a>
-		)
-	}
 </div>
 
 <script is:inline>
@@ -137,28 +128,11 @@ const slides = /^https?:\/\//.test(deck) ? deck : '';
 	.crumbs a:hover {
 		text-decoration: underline;
 	}
-	.primary {
-		flex: none;
-		padding: 7px 14px;
-		border-radius: var(--radius-control);
-		background: var(--primary-bg);
-		color: var(--primary-text);
-		font-weight: var(--w-strong);
-		text-decoration: none;
-		white-space: nowrap;
-	}
 	@media (max-width: 49.999rem) {
-		.back,
-		.primary {
-			min-height: 44px;
-		}
 		.back {
+			min-height: 44px;
 			width: 44px;
 			margin-inline-start: -8px;
-		}
-		.primary {
-			display: grid;
-			align-items: center;
 		}
 		.topbar {
 			gap: 8px;

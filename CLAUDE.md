@@ -16,9 +16,12 @@ Mọi chữ tiếng Việt trong repo này (lesson, slide outline, practice, và
 
 ## Đồng bộ
 
-Deck, slide outline và lesson của cùng một buổi phải khớp nhau. Sửa một bên thì sửa hai bên còn lại trong cùng lượt.
+**Chỉ đồng bộ khi Winnie yêu cầu** (ví dụ "đồng bộ outline"). Không tự đồng bộ. Được nhờ sửa file nào (deck, slide outline, lesson hay practice) thì chỉ sửa file đó, rồi nhắc một dòng là file nào đang lệch. Rule này đứng trên bước đồng bộ ghi trong các skill (`vi-edit`, `vi-voice`, `teaching-slide-deck`).
 
-Deck practice và file practice `.md` của cùng một buổi cũng phải khớp nhau, nhất là phần nào làm ở nhà và phần nào làm trên lớp. Mỗi mục trong "Việc cần làm" ghi "(Homework)" hoặc "(In class)" đúng như deck. Đổi cách chia trên deck thì đổi nhãn trong file practice trong cùng lượt.
+Khi được yêu cầu đồng bộ:
+
+- Deck, slide outline và lesson của cùng một buổi phải khớp nhau. Winnie hay sửa thẳng trên deck, nên đối chiếu deck đang chạy trước.
+- Deck practice và file practice `.md` phải khớp nhau, nhất là phần nào làm ở nhà và phần nào làm trên lớp. Mỗi mục trong "Việc cần làm" ghi "(Homework)", "(In class)" hoặc "(Homework, sau buổi)" đúng như deck.
 
 ## File mới để ở đâu
 
