@@ -1,6 +1,6 @@
 ---
 // Week-based sidebar: every lesson, with the open one expanded to its pages.
-import { lessonPages, listBatches, listLessons, parseWeekTasks, weekOf, WEEK_TITLES } from '../../scripts/lessons.mjs';
+import { lessonDeadlines, lessonPages, listBatches, listLessons, parseWeekTasks, WEEK_TITLES, weekOf } from '../../scripts/lessons.mjs';
 
 const { id, sidebar } = Astro.locals.starlightRoute;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -32,9 +32,17 @@ const links = [
 ].filter((l) => l.href);
 
 const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
-	// weeks with homework tag their Thực hành page with the deadline
-	const homework = parseWeekTasks(l.practiceText).some((t) => t.kind === 'homework');
-	return { num: l.num, week: weekOf(l.num), open: l.slug === openSlug, href: `${base}/lessons/${l.slug}/`, pages: lessonPages(l), homework };
+	// lessons with homework tag their Thực hành page with the deadline: "20:00 Thứ 7", or the date alone ("20:00 24/12"); two deadlines: "20:00 T7 · T4"
+	const deadlines = lessonDeadlines(l.num, parseWeekTasks(l.practiceText));
+	const day = (due) => due.match(/Thứ (\d)/)[1];
+	const due = deadlines.length > 0 && {
+		tag:
+			deadlines.length > 1
+				? `20:00 ${deadlines.map((d) => `T${day(d.due)}`).join(' · ')}`
+				: deadlines[0].due.replace(/Thứ \d, /, ''),
+		title: deadlines.map((d) => `Deadline ${d.label}: ${d.due}`).join('\n'),
+	};
+	return { num: l.num, week: weekOf(l.num), open: l.slug === openSlug, href: `${base}/lessons/${l.slug}/`, pages: lessonPages(l), due };
 });
 // a week shows up once it has a lesson
 const weeks = WEEK_TITLES.map((title, i) => ({ n: i + 1, title, lessons: lessons.filter((l) => l.week === i + 1) })).filter((w) => w.lessons.length);
@@ -93,7 +101,7 @@ const weeks = WEEK_TITLES.map((title, i) => ({ n: i + 1, title, lessons: lessons
 										<li>
 											<a href={`${l.href}${page}/`} aria-current={page === openPage ? 'page' : undefined}>
 												{label}
-												{page === 'practice' && l.homework && <span class="due-tag" title="Deadline homework: 20:00 Thứ 7 hằng tuần">20:00 Thứ 7</span>}
+												{page === 'practice' && l.due && <span class="due-tag" title={l.due.title}>{l.due.tag}</span>}
 											</a>
 										</li>
 									))}

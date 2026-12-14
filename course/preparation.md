@@ -30,9 +30,10 @@ Bạn hãy dành khoảng 30 phút để đọc và làm theo checklist để đ
 - Lesson 5 và Lesson 7 (24/12 và 31/12) dời sang **thứ 4 (23/12 và 30/12)** để các bạn nghỉ lễ, vẫn giữ giờ 19h30.
 - Team sẽ gửi **🗓️ calendar invite** (2 cái cho 2 buổi học), bạn hãy bấm **“YES”** trên invite để được nhắc đi học nhé.
 - Mỗi tuần, bài về nhà được giao vào thứ 5. Bạn nộp bản nháp trước 20:00 thứ 7. Đầu buổi Chủ nhật cả lớp chữa bài, rồi học thêm một đoạn lý thuyết ngắn và practice.
+- Buổi Chủ nhật cũng giao bài về nhà. Bạn nộp trước 20:00 thứ 4 tuần sau. Hai tuần có buổi dời sang thứ 4 thì hạn khác, ghi ở hai dòng dưới.
 - Chủ nhật 13/12 là Lesson 2: nửa đầu học về agent, nửa sau practice tạo skill và agent. Trước buổi này, bạn dựng project folder, push lên Git và bật trang live.
 - Chủ nhật 20/12 là Lesson 4: cả lớp xem lại buổi phỏng vấn đã làm ở nhà, học ingest data và principles, rồi làm sạch transcript trên lớp. Transcript sạch và principles nộp trước 20:00 thứ 5 24/12.
-- Chủ nhật 27/12 là Lesson 6: cả lớp chữa bài của Lesson 5 (nộp trước 20:00 thứ 7 26/12), học về insight hub, rồi dựng hub trên lớp.
+- Chủ nhật 27/12 là Lesson 6: cả lớp chữa bài của Lesson 5 (nộp trước 20:00 thứ 7 26/12), học về insight hub, rồi dựng hub trên lớp. Bài về nhà của Lesson 6 nộp trước 20:00 thứ 3 29/12.
 - Toàn bộ nội dung các buổi đều có ghi hình. Bạn có thể xem lại video trên [trang Batch 1](/ai-design-workflow/classes/batch-1/).
 
 ## 2. Giao tiếp qua Discord

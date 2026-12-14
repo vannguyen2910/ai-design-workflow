@@ -1,7 +1,7 @@
 // node --test site/scripts
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { listLessons, PLAYBACK_PAGES, PLAYBACK_ROUTE, lessonPages, parseMentees, parseWeekTasks, weekGroups, weekOf, WEEK_TITLES, youtubeEmbed } from './lessons.mjs';
+import { afterDue, lessonDeadlines, listLessons, PLAYBACK_PAGES, PLAYBACK_ROUTE, lessonPages, parseMentees, parseWeekTasks, weekGroups, weekOf, WEEK_TITLES, youtubeEmbed } from './lessons.mjs';
 
 test('youtubeEmbed', () => {
 	const want = 'https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ';
@@ -57,7 +57,26 @@ test('weekGroups: a split odd lesson is theory then homework', () => {
 test('weekGroups: an even lesson opens with the homework review', () => {
 	const g = weekGroups(4, [{ title: 'B', kind: 'inclass' }, { title: 'C', kind: 'after' }]);
 	assert.deepEqual(titles(g), [['Trên lớp', ['Review homework', 'Học lý thuyết', 'B']], ['Homework', ['C']]]);
-	assert.equal(g[1].when, '');
+	assert.equal(g[1].when, 'Deadline: 20:00 Thứ 5, 24/12');
+});
+
+test('afterDue: Sunday homework is due Wednesday, except Batch 1 weeks 2 and 3; week 6 has none yet', () => {
+	assert.equal(afterDue(2), '20:00 Thứ 4');
+	assert.equal(afterDue(4), '20:00 Thứ 5, 24/12');
+	assert.equal(afterDue(6), '20:00 Thứ 3, 29/12');
+	assert.equal(afterDue(8), '20:00 Thứ 4');
+	assert.equal(afterDue(12), '');
+	assert.equal(weekGroups(12, [{ title: 'C', kind: 'after' }])[0].when, '');
+});
+
+test('lessonDeadlines: one line per kind of homework', () => {
+	assert.deepEqual(lessonDeadlines(1, [{ title: 'A', kind: 'homework' }]), [{ label: 'homework', due: '20:00 Thứ 7' }]);
+	assert.deepEqual(lessonDeadlines(2, [{ title: 'B', kind: 'inclass' }, { title: 'C', kind: 'after' }]), [{ label: 'homework', due: '20:00 Thứ 4' }]);
+	assert.deepEqual(lessonDeadlines(9, [{ title: 'A', kind: 'homework' }, { title: 'C', kind: 'after' }]), [
+		{ label: 'homework', due: '20:00 Thứ 7' },
+		{ label: 'homework sau buổi 2', due: '20:00 Thứ 4' },
+	]);
+	assert.deepEqual(lessonDeadlines(12, [{ title: 'C', kind: 'after' }]), []);
 });
 
 test('weekGroups: an odd lesson not yet split still shows both sessions', () => {

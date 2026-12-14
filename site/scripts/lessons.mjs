@@ -69,8 +69,23 @@ export function parseWeekTasks(text) {
 	});
 }
 
-// When homework is due, every week: shown on the week card, the Practice tab and the sidebar
-export const HOMEWORK_DUE = '20:00 Thứ 7 hằng tuần';
+// When homework is due: shown on the week card, the Practice tab and the sidebar.
+// Homework given on Thursday (odd lesson) is due Saturday; homework given on Sunday (even lesson, tag "Homework, sau buổi") the Wednesday after.
+export const HOMEWORK_DUE = '20:00 Thứ 7';
+export const AFTER_DUE = '20:00 Thứ 4';
+// Batch 1, by week: Lessons 5 and 7 move to Wednesday 19:30, so the Sunday homework before them is due another day.
+// Week 6 has no deadline yet ('' shows none).
+const AFTER_DUE_BY_WEEK = { 2: '20:00 Thứ 5, 24/12', 3: '20:00 Thứ 3, 29/12', 6: '' };
+export const afterDue = (num) => AFTER_DUE_BY_WEEK[weekOf(num)] ?? AFTER_DUE;
+
+// The deadlines of one lesson, one per kind of homework it has: { label, due }
+export function lessonDeadlines(num, tasks) {
+	const has = (kind) => tasks.some((t) => t.kind === kind);
+	return [
+		has('homework') && { label: 'homework', due: HOMEWORK_DUE },
+		has('after') && afterDue(num) && { label: num % 2 ? 'homework sau buổi 2' : 'homework', due: afterDue(num) },
+	].filter(Boolean);
+}
 
 // Six weeks of two lessons each: 1-2 are week 1, 11-12 are week 6. Lesson 0 belongs to no week.
 export const WEEK_TITLES = ['AI Foundation', 'Discover the Problem', 'Turn Research into Insights You Can Trust', 'Explore Ideas', 'AI Prototyping', 'Test with Real Users'];
@@ -86,7 +101,7 @@ export function weekGroups(num, tasks) {
 		{ kind: 'theory', title: inclass.length ? 'Buổi 1' : 'Trên lớp', when: '', tasks: even ? [] : ['Học lý thuyết'] },
 		{ kind: 'homework', title: 'Homework', when: `Deadline: ${HOMEWORK_DUE}`, tasks: of('homework') },
 		{ kind: 'inclass', title: even ? 'Trên lớp' : 'Buổi 2', when: '', tasks: even ? ['Review homework', 'Học lý thuyết', ...inclass] : inclass },
-		{ kind: 'after', title: even ? 'Homework' : 'Homework sau buổi 2', when: '', tasks: of('after') },
+		{ kind: 'after', title: even ? 'Homework' : 'Homework sau buổi 2', when: afterDue(num) && `Deadline: ${afterDue(num)}`, tasks: of('after') },
 		{ kind: 'other', title: 'Practice', when: '', tasks: of(null) },
 	].filter((g) => g.tasks.length);
 }

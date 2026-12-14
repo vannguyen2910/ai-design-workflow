@@ -23,6 +23,7 @@ Muốn hiểu thêm về đề tài? Đọc [Project context](context.md): bối
 - **Thứ Năm đến Thứ 7:** làm bài ở nhà. Mỗi bước có một file, lưu trong folder project của bạn.
 - **Trước 20:00 Thứ 7:** nộp file.
 - **Chủ nhật (lesson chẵn):** chữa bài, một đoạn lý thuyết ngắn, rồi practice trên lớp. Sau buổi có thêm bài về nhà.
+- **Trước 20:00 Thứ 4:** nộp bài về nhà của buổi Chủ nhật.
 
 ## Sáu tuần
 
