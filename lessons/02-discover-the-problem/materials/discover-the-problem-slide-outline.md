@@ -582,6 +582,56 @@ last_synced: 2026-12-10
 
 ---
 
+### IMAGE · Assumption test methods
+- Kicker: Example: every assumption gets a “Test with” method
+- On-slide:
+  - Ảnh bảng assumption của một project nền tảng mentoring (`../assets/example-assumption-test-methods.png`): assumption, group, importance, evidence, source of score, test with
+- Ví dụ: có (project mentoring)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước cho thấy cách AI tìm assumption trong tài liệu. Tìm ra rồi thì kiểm bằng cách nào? Đây là ví dụ từ một project nền tảng mentoring: từng assumption đã được gán method để kiểm.
+  - 1. Đọc hai cột điểm trước
+    - Importance cao mà Evidence thấp thì kiểm trước. Ví dụ A1, A3, A8 và A10 đều có Importance 5 và Evidence 1.
+  - 2. Cột Source of score
+    - Ghi vì sao chấm điểm đó, kèm nguồn. Không có nguồn thì ghi “None”. Ô nào còn gắn nhãn chờ kiểm tra thì chúng ta mở nguồn đó ra đọc.
+  - 3. Cột Test with
+    - Assumption về trải nghiệm và lý do, như A5 mentee cần gì, thì phỏng vấn.
+    - Assumption cần biết nhiều người nghĩ gì, như A4 về chi phí hay A12 về việc trả tiền, thì thêm survey. Survey chỉ cho biết người ta nói gì, chưa phải họ sẽ trả thật.
+    - Assumption về giải pháp, như A9 về AI, thì concept test và usability test.
+  - Một assumption có thể cần hai method. Chúng ta chọn method nào trả lời được điều còn chưa biết, rồi mới ước lượng công sức.
+
+  > trong project của bạn, assumption nào Importance cao mà Evidence còn thấp, và bạn kiểm bằng cách nào?
+- 🎨 Visual hint: Ảnh chụp bảng, chiếm gần hết slide, chú thích ở góc dưới.
+
+---
+
+### TABLE · Assumption test methods, zoomed in
+- Kicker: Example, zoomed in
+- Title: Four assumptions, *four ways to test*
+- On-slide:
+  - A four-column table: #, Assumption, Importance / Evidence, Test with
+  - A1 · Mentors do not know where to start when packaging their knowledge into an offer · 5 / 1 · Mentor interviews
+  - A4 · Cost is a barrier to finding a mentor · 4 / 2 · Mentee interviews, survey
+  - A9 · AI reduces the effort of packaging, matching and onboarding without losing trust · 4 / 2 · Concept test, usability test
+  - A12 · Mentees will pay for matched mentoring · 5 / 2 · Survey, mentee interviews
+- Ví dụ: có (project mentoring)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Bảng ở slide trước có mười ba dòng. Chúng ta phóng to bốn dòng để thấy cách chọn method.
+  - 1. A1: mentor không biết bắt đầu từ đâu
+    - Importance 5, Evidence 1, chưa có nguồn nào. Đây là chuyện trải nghiệm, nên phỏng vấn mentor.
+  - 2. A4: chi phí là rào cản
+    - Phỏng vấn mentee để biết vì sao, survey để biết bao nhiêu người thấy vậy.
+  - 3. A9: AI giảm công sức mà không mất lòng tin
+    - Đây là assumption về giải pháp, nên cần đưa cho người dùng thử: concept test rồi usability test.
+  - 4. A12: mentee chịu trả tiền
+    - Survey và phỏng vấn chỉ cho biết người ta nói gì. Muốn chắc hơn thì cần thấy họ trả tiền thật.
+
+  > nếu chỉ kiểm được một trong bốn dòng tuần này, bạn chọn dòng nào?
+- 🎨 Visual hint: TABLE. Bốn hàng, hiện từng hàng theo click.
+
+---
+
 ### TABLE · Kiểm tra assumption
 - Kicker: Example
 - Title: Check the\n*assumptions*
@@ -1818,7 +1868,7 @@ last_synced: 2026-12-10
 - Title: Understand your users
 - On-slide:
   - Bốn card, mỗi card có nhãn Homework hoặc In class:
-  - Break the brief (Homework): add documents to the context library; set up principles; decide the business question and scope; list assumptions and research questions
+  - Break the brief (Homework): add documents to the context library; set up principles; decide the research question and scope; assumption map; turn the top 3 into research questions
   - Prepare for interviews (Homework): use AI to prepare the research plan and interview script; interview users
   - User interview (In class): keep interviewing users; capture raw transcripts
   - Ingest data (In class): clean up transcripts with AI; package potential skills into a skill
@@ -1828,7 +1878,7 @@ last_synced: 2026-12-10
   - Practice 2 có bốn việc. Hai việc đầu bạn làm ở nhà, hai việc sau bạn làm trên lớp.
   - 1. Break the brief (Homework)
     - Bạn bổ sung tài liệu vào context library, rồi đặt nguyên tắc.
-    - Sau đó bạn chốt câu hỏi cần trả lời và scope, rồi liệt kê assumption và research question.
+    - Sau đó bạn chốt research question và scope, lập assumption map, rồi viết research question.
   - 2. Prepare for interviews (Homework)
     - Bạn dùng AI soạn research plan và interview script, rồi sửa lại.
     - Sau đó bạn bắt đầu phỏng vấn user. Phỏng vấn cần hẹn lịch và xin consent, nên bạn hẹn người ngay hôm nay.
