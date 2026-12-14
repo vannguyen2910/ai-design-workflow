@@ -1,6 +1,6 @@
 ---
 // Title block: title, one-line lead, then the tabs of a lesson or of a class playback.
-import { HOMEWORK_DUE, LESSON_ROUTE, PLAYBACK_PAGES, PLAYBACK_ROUTE, lessonPages, listBatches, listLessons, parseWeekTasks } from '../../scripts/lessons.mjs';
+import { LESSON_ROUTE, PLAYBACK_PAGES, PLAYBACK_ROUTE, lessonPages, listBatches, listLessons, parseWeekTasks, lessonDeadlines } from '../../scripts/lessons.mjs';
 import Tabs from './Tabs.astro';
 
 const { id, entry } = Astro.locals.starlightRoute;
@@ -25,8 +25,8 @@ const tabs = !lesson
 	: m
 		? lessonPages(lesson).map(([page, label]) => ({ href: `${base}/lessons/${lesson.slug}/${page}/`, label, current: page === m[2] }))
 		: PLAYBACK_PAGES.filter(([page]) => page !== 'qa' || hasQa).map(([page, label]) => ({ href: `${base}/classes/${p![1]}/playback/${p![2]}/${page ? `${page}/` : ''}`, label, current: page === (p![3] || '') }));
-// the Practice tab of a week with homework repeats the deadline under the tabs
-const deadline = m?.[2] === 'practice' && lesson && parseWeekTasks(lesson.practiceText).some((t) => t.kind === 'homework');
+// the Practice tab of a lesson with homework repeats its deadlines under the tabs, one line each
+const deadlines = m?.[2] === 'practice' && lesson ? lessonDeadlines(lesson.num, parseWeekTasks(lesson.practiceText)) : [];
 ---
 
 {/* search shows the page's own name ("Thực hành · Lesson 3"), because the heading is the same on every tab */}
@@ -40,10 +40,14 @@ const deadline = m?.[2] === 'practice' && lesson && parseWeekTasks(lesson.practi
 )}
 {tabs && <Tabs tabs={tabs} label={m ? 'Lesson' : 'Playback'} />}
 {
-	deadline && (
+	deadlines.length > 0 && (
 		<p class="deadline-band">
 			<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM12 7v5l3 2" /></svg>
-			<span><strong>Deadline homework:</strong> {HOMEWORK_DUE}</span>
+			<span>
+				{deadlines.map((d) => (
+					<span class="deadline-line"><strong>Deadline {d.label}:</strong> {d.due}</span>
+				))}
+			</span>
 		</p>
 	)
 }
@@ -90,6 +94,9 @@ const deadline = m?.[2] === 'practice' && lesson && parseWeekTasks(lesson.practi
 		background: var(--deadline-bg);
 		color: var(--deadline-text);
 		font-size: var(--sl-text-base);
+	}
+	.deadline-line {
+		display: block;
 	}
 	.deadline-band svg {
 		flex: none;
