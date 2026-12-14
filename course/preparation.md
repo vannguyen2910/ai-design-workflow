@@ -31,6 +31,7 @@ Bạn hãy dành khoảng 30 phút để đọc và làm theo checklist để đ
 - Team sẽ gửi **🗓️ calendar invite** (2 cái cho 2 buổi học), bạn hãy bấm **“YES”** trên invite để được nhắc đi học nhé.
 - Mỗi tuần, đề practice sẽ được giao vào thứ 5. Bạn cần làm bài ở nhà và nộp bản nháp trước 20:00 thứ 7. Buổi chủ nhật cả lớp sẽ sửa bài, thảo luận và feedback chéo.
 - Riêng tuần 1, Chủ nhật 13/12 là buổi thứ hai của Lesson 1: nửa đầu học về agent, nửa sau practice tạo skill và agent. Trước buổi này, bạn dựng project folder, push lên Git và bật trang live.
+- Riêng tuần 2, Chủ nhật 20/12 gồm lý thuyết và xem lại buổi phỏng vấn đã làm ở nhà, cách chia thời gian [to confirm]. Bài transcript sạch và principles sau buổi này nộp trước 20:00 thứ 5 24/12.
 - Toàn bộ nội dung các buổi đều có ghi hình. Bạn có thể xem lại video trên [trang Batch 1](/ai-design-workflow/classes/batch-1/).
 
 ## 2. Giao tiếp qua Discord
