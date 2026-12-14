@@ -52,7 +52,7 @@ Repo suy từ link: `https://<owner>.github.io/<repo>/` là `<owner>/<repo>`. M�
 
 Report của từng bạn nằm ở `course/classes/<batch>/private/homework/<NN>-<tên>.md`. Chạy `git check-ignore` trên file trước khi ghi xong, vì repo public và bài của học viên không được commit.
 
-Mỗi report gồm: bảng kết quả theo dòng đề, hai điểm làm tốt, tối đa ba việc nên sửa tiếp, và một tin nhắn nháp gửi học viên. Tin nhắn viết bằng tiếng Việt, xưng "bạn", chạy qua `vietnamese-writing:vi-edit`.
+Mỗi report gồm: bảng kết quả theo dòng đề, mục “What went well” (hai điểm), mục “What needs to improve” (tối đa ba việc), và một tin nhắn nháp gửi học viên theo đúng hai mục đó. Tin nhắn viết bằng tiếng Việt, xưng "bạn", chạy qua `vietnamese-writing:vi-edit`.
 
 ## Báo lại
 
