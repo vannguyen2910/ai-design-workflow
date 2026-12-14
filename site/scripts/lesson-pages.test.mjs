@@ -96,3 +96,11 @@ test('playback Slides tab shows the deck copy in the page when the site has one'
 	assert.match(withCopy.slides, /Slides của buổi này/);
 	assert.doesNotMatch(renderPlayback(playback(meta)).slides, /<iframe/);
 });
+
+test('playback Slides tab shows the deck copy in the page when the site has one', () => {
+	const meta = { slides: 'https://claude.ai/artifact/x' };
+	const withCopy = renderPlayback({ ...playback(meta), deckCopy: true });
+	assert.match(withCopy.slides, /<iframe class="hub-slides" src="\.\.\/\.\.\/\.\.\/\.\.\/\.\.\/decks\/a\/index\.html"/);
+	assert.match(withCopy.slides, /Slides của buổi này/);
+	assert.doesNotMatch(renderPlayback(playback(meta)).slides, /<iframe/);
+});
