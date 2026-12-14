@@ -11,11 +11,10 @@ const lesson = listLessons().find((l) => l.slug === (m?.[1] || p?.[2]));
 // a class without a Q&A file gets no Q&A tab
 const playback = p && listBatches().find((b) => b.slug === p[1])?.playbacks.find((c) => c.slug === p[2]);
 const hasQa = playback?.qa;
-// the page's one outbound action, on the title row: the lesson or class deck, or a mentee's project
+// a mentee's page links out to their project on the title row; lesson and class decks open from their Slides tab
 const [, batchSlug, menteeSlug] = id.match(/^classes\/([^/]+)\/mentees\/([^/]+)$/) || [];
 const mentee = menteeSlug && listBatches().find((b) => b.slug === batchSlug)?.mentees.find((x) => x.slug === menteeSlug);
-const deck = (m ? lesson?.lesson.slides : playback?.meta.slides) || '';
-const action = /^https?:\/\//.test(deck) ? { href: deck, label: 'Mở slide' } : mentee?.url ? { href: mentee.url, label: 'Mở project' } : null;
+const action = mentee?.url ? { href: mentee.url, label: 'Mở project' } : null;
 // every tab carries the lesson's name; the tabs say which page it is
 const title = lesson ? lesson.lesson.title : entry.data.title;
 // one lead for all tabs of a lesson: a tab with and without a lead would move the tab row up and down
