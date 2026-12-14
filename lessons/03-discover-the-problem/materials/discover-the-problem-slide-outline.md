@@ -33,15 +33,16 @@ last_synced: 2026-12-13
 - Author: AI Design Workflow
 - Right panel photo: Hai người ngồi đối diện nhau bên bàn tròn, một người đang kể chuyện
 - Speaker notes:
-  - Chào lớp. Buổi này mở stage Discover: bạn học cách kiểm tra một brief trước khi thiết kế. AI soạn nháp, bạn kiểm tra, bạn quyết định.
+  - Chào lớp. Buổi này mở stage Discover: chúng ta kiểm tra một brief trước khi thiết kế, lập research plan và chuẩn bị phỏng vấn người dùng.
+  - AI soạn nháp, bạn kiểm tra rồi quyết định.
   - Sau buổi học, bạn có thể:
-    - Chỉ ra Discover nằm ở đâu trong Double Diamond, AI giúp được gì và chưa giúp được gì ở stage này.
-    - Mô tả ba việc của Break the brief (scope, assumption, research question), file mỗi việc tạo ra và phần bạn kiểm tra.
+    - Làm ba việc của Break the brief: scope, assumption và research question.
+    - Lập research plan, mỗi research question một cách trả lời.
+    - Chuẩn bị câu hỏi phỏng vấn và xử lý dữ liệu phỏng vấn an toàn.
     - Giải thích vì sao AI không được đóng vai PO hay user.
-  - Ví dụ xuyên suốt cả buổi: team app giao đồ ăn nhận brief “cải thiện onboarding”. Mỗi bước mình sẽ quay lại ví dụ này.
-  - Sau buổi học có chuỗi practice ở nhà, làm trên project của bạn. Buổi này chỉ để biết cần làm gì.
+  - Ví dụ xuyên suốt là app giao đồ ăn, kèm một PRD của Uber.
 
-  > Bạn mong mang gì ra khỏi buổi này để dùng ngay trong project của mình?
+  > Bạn muốn mang gì ra khỏi buổi này để dùng ngay trong project của mình?
 - 🎨 Visual hint: Cover layout, cố định. Panel trái trắng với dòng năm, nhãn stage, title (accent ở dòng 2) và subtitle. Panel phải là ảnh thật trên nền purple.
 
 ---
@@ -62,7 +63,7 @@ last_synced: 2026-12-13
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là lộ trình của buổi thứ 5. Bốn phần, mỗi phần trả lời một câu hỏi.
+  - Đây là lộ trình của Lesson 3. Bốn phần, mỗi phần trả lời một câu hỏi.
   - 1. Context library
     - Vì sao bắt đầu từ đây, team đang có tài liệu nào, cách làm khi project chưa có gì.
   - 2. Break the brief
@@ -72,6 +73,17 @@ last_synced: 2026-12-13
   - 4. Understand our users
     - Từ research question đến câu hỏi phỏng vấn, script và quy tắc dữ liệu.
   - Ingest data và principles cho AI để đến Chủ nhật. Cuối buổi có Q&A và slide homework.
+  - Buổi này dài, nên chỉ dừng hỏi cả lớp ở các slide sau, các câu hỏi khác đọc lướt:
+    - What does AI know about your product?
+    - What’s next?
+    - What is an assumption?
+    - Demo time
+    - Quick check về assumption
+    - Three assumptions, three questions
+    - Match the question to a source
+    - Planning with AI
+    - Rules for user data
+    - Quick check và Q&A
 
   > Trong bốn phần này, bạn đang làm phần nào nhiều nhất?
 
@@ -139,8 +151,8 @@ last_synced: 2026-12-13
     - Giống ví dụ hallucination ở Lesson 1.
   - 2. The least effort
     - Chưa cần phỏng vấn hay hẹn ai, dùng luôn tài liệu team đang có.
-  - 3. Reused in every later step
-    - Principles, Break the brief và Ingest đều dùng lại context library.
+  - 3. Reused later
+    - Làm một lần, các bước sau dùng lại.
 
 - 🎨 Visual hint: TYPOGRAPHIC. Trái: tiêu đề; phải: ba hàng đánh số, mỗi hàng một hình line-art, đường kẻ mảnh giữa các hàng.
 
@@ -175,6 +187,14 @@ last_synced: 2026-12-13
   > Với project của bạn, nguồn nào đang có sẵn?
 
 - 🎨 Visual hint: Lưới 3 cột, 2 hàng; mỗi ô có đường kẻ đậm phía trên, icon Material Symbols tím, tiêu đề đậm và một dòng mô tả; một dòng chốt bên dưới.
+
+---
+
+### MILESTONE · Discussion: Nguồn đang có sẵn
+- Title: Discussion
+- On-slide: In your product or project, which sources do you usually already have? What formats do they come in?
+- Speaker notes:
+  > Bình thường thì product hay project của bạn, nguồn nào đang có sẵn?
 
 ---
 
@@ -317,7 +337,7 @@ last_synced: 2026-12-13
     - Chỗ chưa có nguồn thì ghi “chưa có nguồn”. Library còn trống cũng hợp lệ, việc tiếp theo là đi phỏng vấn.
     - Chưa có tài liệu thật để thử thì dùng case Delivery App trong practice.
 
-  > Project của bạn đã có gì trong library, phần nào còn “chưa có nguồn”?
+  > Nếu mở một project mới, giả định đầu tiên bạn ghi xuống là gì?
 
 - 🎨 Visual hint: PROCESS. Ba bước nối nhau bằng mũi tên, mỗi bước một hình line-art; khung viền ink chứa câu chốt ở dưới.
 
@@ -365,6 +385,27 @@ last_synced: 2026-12-13
 
   > trong file này, bạn sẽ kiểm lại điều gì trước khi đưa lên slide?
 - 🎨 Visual hint: Hai khung ảnh phóng to, hiện lần lượt theo click.
+
+---
+
+### MILESTONE · Demo: a new project
+- Title: Demo: a new project
+- On-slide:
+  - Duong takes one request with no research and builds the assumption list live.
+- Ví dụ: demo trực tiếp
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chuyển lời: mời Dương demo trên một project mới, chưa có research.
+  - Dương đi đúng bốn bước:
+    - Đọc yêu cầu, viết điều phải đúng.
+    - Xếp theo mức quan trọng.
+    - Tìm tín hiệu bên ngoài, ghi rõ nguồn.
+    - Chọn ba assumption đầu để đi hỏi người thật.
+  - Trong lúc xem, để ý dòng nào AI đoán mà chưa có nguồn.
+
+  > Trong danh sách vừa demo, bạn sẽ hỏi user điều nào trước?
+
+- 🎨 Visual hint: DISCUSSION. Nền tím, line-art người đứng trình bày, tiêu đề và một câu.
 
 ---
 
@@ -427,6 +468,7 @@ last_synced: 2026-12-13
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Trước khi nhận brief, kiểm tra nó, việc nào cũng có AI hỗ trợ. Đi từ điều quan sát được đến điều cần học.
+  - Hiện brief trước (đầu vào), rồi research plan (đầu ra). Sau đó hiện từng bước ở giữa.
   - 1. Brief to problem
     - AI tách brief thành mục tiêu, vấn đề, giải pháp, assumption, ràng buộc.
     - Rồi viết lại phần giải pháp thành câu vấn đề.
@@ -438,7 +480,7 @@ last_synced: 2026-12-13
   - 4. Research question
     - Kết quả cuối: assumption ưu tiên thành câu hỏi để hỏi user.
 
-- 🎨 Visual hint: DIAGRAM. Ba box line-art nối bằng mũi tên ngang, ba box cùng một kiểu, hiện từng box theo click; brief đi vào từ trên, research question đi ra ở dưới.
+- 🎨 Visual hint: DIAGRAM. Ba box line-art nối bằng mũi tên ngang, ba box cùng một kiểu; click 1 hiện brief (đi vào từ trên), click 2 hiện research plan (đi ra ở dưới), rồi hiện từng box theo click.
 
 ---
 
@@ -447,8 +489,8 @@ last_synced: 2026-12-13
 - Title: Scope\n*in a brief*
 - On-slide:
   - What: what we clarify from any brief: question, decision, outcome, metric, beliefs, agreement
-  - Why: agree on success before designing
-  - When: first, before challenging assumptions
+  - Why: agree on success before designing. A brief often arrives as a solution. Scoping shows what is missing or not yet confirmed.
+  - When: as the first step of Break the brief, before you challenge assumptions and write research questions.
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -459,7 +501,7 @@ last_synced: 2026-12-13
     - Scope là phần chúng ta làm rõ từ brief: câu hỏi cần trả lời, quyết định, outcome, metric, điều đang tin, agreement status.
   - 2. WHY
     - Thống nhất thế nào là thành công trước khi thiết kế.
-    - Brief thường đưa sẵn giải pháp. Làm scope mới thấy chỗ nào còn thiếu hoặc chưa ai xác nhận.
+    - Như PRD vừa xem, brief hay đến dưới dạng giải pháp. Làm scope mới thấy chỗ nào còn thiếu hoặc chưa ai xác nhận.
   - 3. WHEN
     - Đây là việc đầu tiên trong Break the brief, trước khi challenge assumption và viết research question.
 
@@ -562,11 +604,32 @@ last_synced: 2026-12-13
 
 ---
 
+### STATEMENT · AI prepares, people answer
+- Kicker: A note on analysing scope
+- Title: Don’t let AI\n*answer for stakeholders.*
+- On-slide:
+  - Scope states what success looks like and who confirms it. Ask AI to draft questions and challenge the scope, but the answers must come from stakeholders, such as the PO, BA or business.
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Một lưu ý trước khi viết scope: đừng để AI trả lời thay stakeholder (PO, BA, business).
+    - AI soạn câu hỏi, nháp ghi chú, gợi ý cần hỏi thêm gì.
+    - Mục tiêu, metric, ràng buộc phải đến từ stakeholder thật.
+    - Nghiên cứu cho thấy AI trả lời thay hay chọn câu dễ nghe (nguồn 6), còn bịa dữ kiện nghe rất hợp lý.
+  - Ví dụ:
+    - AI đóng vai stakeholder, nói mục tiêu đặt đơn thứ hai là 60%. Con số không có trong tài liệu nào của team, có thể lấy từ product khác.
+    - Ghi vào scope là mọi bước sau dựa trên số bịa.
+    - Câu trả lời mô phỏng không phải evidence.
+
+- 🎨 Visual hint: TYPOGRAPHIC. Tiêu đề lớn, một dòng ngắn bên dưới, không thêm gì khác. Nền đen, chữ trắng.
+
+---
+
 ### NUMBERED · Five questions for business
 - Kicker: Scope
-- Title: Key *questions*
+- Title: What’s *missing* in the brief?
 - On-slide:
-  - To write the scope, we ask the business five questions.
+  - Whatever the brief doesn’t say, we clarify with stakeholders.
   - 01 · Outcome: What result does the business want?
   - 02 · Success metric: How will we measure success?
   - 03 · Baseline: What’s the current figure?
@@ -575,7 +638,7 @@ last_synced: 2026-12-13
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Muốn viết scope thì cần business trả lời. Mọi việc sau đều dựa vào scope.
+  - Lúc đối chiếu PRD, câu nào bỏ trống thì thành câu gửi business. Giờ xem kỹ từng câu, vì mọi việc sau đều dựa vào scope.
     - Ví dụ business question: “vì sao new customer không đặt lại sau đơn đầu tiên, và những gì có thể giữ họ lại?”.
     - Tầng cao là vision, mission: sản phẩm giải quyết việc gì cho người dùng.
     - Tầng thấp là năm câu gửi business.
@@ -620,56 +683,6 @@ last_synced: 2026-12-13
 
 ---
 
-### STATEMENT · AI prepares, people answer
-- Kicker: A note on analysing scope
-- Title: Don’t let AI\n*answer for stakeholders.*
-- On-slide:
-  - Scope states what success looks like and who confirms it. Ask AI to draft questions and challenge the scope, but the answers must come from stakeholders, such as the PO, BA or business.
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Một lưu ý trước khi nhờ AI phản biện scope: đừng để AI trả lời thay stakeholder (PO, BA, business).
-    - AI soạn câu hỏi, nháp ghi chú, gợi ý cần hỏi thêm gì.
-    - Mục tiêu, metric, ràng buộc phải đến từ stakeholder thật.
-    - Nghiên cứu cho thấy AI trả lời thay hay chọn câu dễ nghe (nguồn 6), còn bịa dữ kiện nghe rất hợp lý.
-  - Ví dụ:
-    - AI đóng vai stakeholder, nói mục tiêu đặt đơn thứ hai là 60%. Con số không có trong tài liệu nào của team, có thể lấy từ product khác.
-    - Ghi vào scope là mọi bước sau dựa trên số bịa.
-    - Câu trả lời mô phỏng không phải evidence.
-
-- 🎨 Visual hint: TYPOGRAPHIC. Tiêu đề lớn, một dòng ngắn bên dưới, không thêm gì khác. Nền đen, chữ trắng.
-
----
-
-### NUMBERED · Cách dùng AI 2: challenge the scope
-- Trạng thái deck: slide này đang bị ẩn trong deck (ghi nhận 2026-11-30). Giữ trong outline cho tới khi xác nhận ẩn tạm hay bỏ hẳn `[to confirm]`
-- Kicker: AI use 2
-- Title: Challenge\n*the scope*
-- On-slide:
-  - AI challenges | Ask real people
-  - “New customer” is undefined | Who counts as new?
-  - No one confirmed the scope | Who else must agree?
-  - The cancel guardrail can be gamed | Happy, or can’t find cancel?
-  - AI plays the critic. Real people answer.
-- Ví dụ: có (scope mẫu của Delivery App)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - AI đóng vai người phản biện, không đóng vai PO. Mỗi chỗ scope có thể sai, AI nêu: ai phản đối, dấu hiệu sớm, một câu để hỏi người thật. Trên scope mẫu có ba chỗ.
-  - 1. “New customer” chưa có định nghĩa
-    - Hỏi: khi nói new customer, anh chị tính những ai?
-  - 2. Chưa ai xác nhận scope mà đã có timeline
-    - Status còn pending mà đã lên kế hoạch sáu tuần.
-  - 3. Guardrail huỷ đơn
-    - Guardrail là chỉ số không được xấu đi: tỷ lệ huỷ đơn không được tăng.
-    - Ẩn nút huỷ thì tỷ lệ giảm, nhưng khách bị kẹt.
-    - Đây là giả thuyết để đem đi hỏi. Chọn hai câu đáng hỏi nhất, ghi vào scope.
-
-  > Với scope của bạn, người phản đối sẽ hỏi câu nào trước?
-
-- 🎨 Visual hint: NUMBERED. Ba hàng ngang nền trắng viền ink: số tím, chỗ scope dễ sai, câu hỏi cho người thật; ngăn cách bằng đường kẻ. Hình line-art nhỏ ở góc phải tiêu đề.
-
----
-
 ### MILESTONE · Discussion: What’s next?
 - Kicker: (không có)
 - Title: You have the brief and the scope. What’s next?
@@ -702,7 +715,7 @@ last_synced: 2026-12-13
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Có brief và scope rồi, chúng ta xem trong đó mình đang tin những gì. Assumption là điều chúng ta đang tin là đúng nhưng chưa có bằng chứng.
+  - Có brief và scope rồi, chúng ta xem trong đó có những assumption nào. Assumption là điều chúng ta đang tin là đúng nhưng chưa có bằng chứng.
   - Tảng băng
     - Brief chỉ nói “nhắc khách đặt lại”.
     - Muốn có tác dụng thì khách phải bật thông báo, đang quên đặt, và được nhắc thì quay lại. Cả ba chưa ai kiểm.
@@ -742,22 +755,50 @@ last_synced: 2026-12-13
 - Ví dụ: có (trên slide)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Assumption đi sau một trigger.
+  - Assumption hiếm khi được nói thẳng ra. Nó thường nằm sau một thứ khiến team bắt đầu làm việc, ở đây gọi là trigger. Muốn tìm thì chúng ta hỏi: yêu cầu này chỉ đúng nếu điều gì đúng?
   - 1. Brief
-    - “Gửi push để nhắc đặt lại” ngầm tin khách quên đặt.
+    - Lại là push nhắc đặt lại: nó chỉ có tác dụng nếu khách thật sự quên.
+    - Nếu khách không đặt lại vì giá hay vì giao trễ, nhắc bao nhiêu lần cũng không giúp.
   - 2. Product outcome
-    - “Tăng tỉ lệ đặt lại” ngầm tin lý do tỉ lệ thấp là thứ chúng ta đổi được.
+    - Outcome nói kết quả mong muốn, ví dụ “Tăng tỉ lệ đặt lại”.
+    - Phía sau là niềm tin rằng lý do tỉ lệ thấp là thứ team đổi được.
+    - Nếu khách bỏ đi vì chuyển chỗ ở, ngoài vùng giao, thì thiết kế không kéo họ lại được.
   - 3. Yêu cầu từ CEO hay PO
-    - “Làm chương trình khách hàng thân thiết” ngầm tin khách đi vì chỗ khác ưu đãi hơn.
+    - Ví dụ “Làm chương trình khách hàng thân thiết”.
+    - Yêu cầu này ngầm tin khách đi vì chỗ khác ưu đãi hơn.
+    - Đừng cãi ngay, cũng đừng làm ngay. Bạn hỏi: anh chị thấy điều gì mà nghĩ tới hướng này? Câu trả lời cho biết đã có evidence hay mới là cảm giác.
   - 4. Phàn nàn hoặc quan sát
-    - Một khách không đổi được khung giờ, chúng ta ngầm tin nhiều người cũng gặp.
+    - Ví dụ một khách nói “Tôi không đổi được khung giờ”.
+    - Chuyện này có thật với người đó. Niềm tin ngầm là nhiều người khác cũng gặp.
+    - Trước khi sửa, chúng ta xem thêm: có bao nhiêu ticket, review hay transcript nhắc đến nó.
   - Lưu ý
-    - Ghi assumption thì ghi luôn trigger. Trigger chưa phải evidence.
+    - Ghi assumption thì ghi luôn trigger, để người khác biết nó dựa vào đâu.
+    - Trigger chưa phải evidence.
+    - Cách viết: “Chúng ta tin rằng … vì … (trigger)”.
     - Ví dụ trên slide thuộc app giao đồ ăn, chưa phải dữ liệu case.
 
   > Assumption gần nhất của bạn bắt đầu từ trigger nào?
 
 - 🎨 Visual hint: CARDS. Bốn card line-art cùng cấp, mỗi card một trigger, hiện theo click.
+
+---
+
+### STATEMENT · Too many assumptions
+- Kicker: Too many assumptions
+- Title: 30 to 40 assumptions. *Now what?*
+- On-slide:
+  - How do you decide what to do with each one?
+  - Photo: Ragesoss, Wikimedia Commons, CC BY 3.0
+- Ví dụ: Ảnh bức tường dán nhiều sticky note.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Sau khi đào assumption, con số thường không dừng ở năm hay mười. Giả sử chúng ta có 30 đến 40 cái.
+  - Không đủ thời gian để kiểm hết.
+  - Cũng không nên chọn theo cảm tính, hay theo người nói to nhất.
+  - Cần một cách để cả team biết cái nào làm trước, cái nào để sau.
+  - Câu hỏi cho lớp: Nếu trước mặt bạn là bức tường này, bạn bắt đầu từ đâu?
+
+- 🎨 Visual hint: IMAGE. Chữ bên trái, ảnh sticky note lớn bên phải; câu hỏi hiện theo click.
 
 ---
 
@@ -850,27 +891,6 @@ last_synced: 2026-12-13
   > Nếu project của bạn chưa có gì, điều đầu tiên phải đúng là gì?
 
 - 🎨 Visual hint: CARDS. Bốn card line-art theo thứ tự, hiện theo click.
-
----
-
-### MILESTONE · Demo: a new project
-- Title: Demo: a new project
-- On-slide:
-  - Duong takes one request with no research and builds the assumption list live.
-- Ví dụ: demo trực tiếp
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Chuyển lời: mời Dương demo trên một project mới, chưa có research.
-  - Dương đi đúng bốn bước:
-    - Đọc yêu cầu, viết điều phải đúng.
-    - Xếp theo mức quan trọng.
-    - Tìm tín hiệu bên ngoài, ghi rõ nguồn.
-    - Chọn ba assumption đầu để đi hỏi người thật.
-  - Trong lúc xem, để ý dòng nào AI đoán mà chưa có nguồn.
-
-  > Trong danh sách vừa demo, bạn sẽ hỏi user điều nào trước?
-
-- 🎨 Visual hint: DISCUSSION. Nền tím, line-art người đứng trình bày, tiêu đề và một câu.
 
 ---
 
@@ -970,7 +990,6 @@ last_synced: 2026-12-13
     - Ngầm trong B01, 41% lên 50%, chưa nguồn nào nói làm được.
     - Hỏi stakeholder.
     - Evidence của project có thể đến từ user interview, testing report, ticket hỗ trợ, mã ID cho biết nguồn.
-    - Không kiểm hết được, nên xếp lên bản đồ và kiểm ô Test first trước.
 
   > Assumption nào trong project của bạn đang chưa kiểm chứng?
 
@@ -979,27 +998,52 @@ last_synced: 2026-12-13
 
 ---
 
-### MILESTONE · Discussion: Cho AI đóng vai người dùng
-- Title: Can AI answer for the user?
+### NUMBERED · Quick check Assumption
+- Kicker: Quick check
+- Title: AI lists your assumptions. *Which statements are right?*
 - On-slide:
-  - Sub: AI, playing the user, says “Yes, I forget to reorder.” What do we still need to learn from real people?
-- Kiểu thảo luận: Phản biện
-- Ví dụ: có (xem speaker notes)
+  - A · An assumption is something we believe but cannot yet back with evidence
+  - B · If AI quotes the brief word for word, the assumption is proven
+  - C · AI playing the user can confirm that an assumption is true
+  - D · Test first where importance is high and evidence is weak
+  - E · Open each source AI cites and check the quote is there
+  - Hiện sau một click: Answer: A, D, E. A quote shows what the brief says, not that it is true. Evidence comes from real people.
+- Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đã có assumption quan trọng mà evidence ít. Nghe thử một ý kiến trước khi bàn cách kiểm.
-    - Cho AI đóng vai người dùng, nó trả lời “Có, tôi hay quên đặt lại”.
-    - Câu đó đủ để tin assumption chưa? Đủ gõ A, chưa đủ gõ B, mỗi bên mời một bạn nói lý do.
-    - Hỏi tiếp: còn cần biết gì từ người thật? Lớp gõ vào chat.
-  - Gợi ý nếu lớp im:
-    - Lần gần nhất bạn định đặt lại mà không đặt, chuyện gì xảy ra?
-  - Chốt:
-    - AI chuẩn bị và chạy thử câu hỏi được, evidence đến từ người thật.
-    - Những điều còn cần biết mà lớp vừa nêu, viết thành câu hỏi thì đó là research question. Slide sau nói kỹ.
+  - Câu hỏi cho lớp: AI vừa đưa bạn một danh sách assumption. Câu nào dưới đây đúng? Có hơn một đáp án, gõ các chữ cái vào chat.
+  - Đáp án hiện ở lần click kế tiếp: A, D và E.
+    - A đúng: đó là định nghĩa assumption.
+    - B sai: quote đúng chỉ cho thấy brief có viết câu đó, chưa cho thấy điều đó đúng.
+    - C sai: AI đóng vai user trả lời thì không phải evidence.
+    - D đúng: quan trọng cao, evidence yếu thì kiểm trước.
+    - E đúng: mở đúng chỗ AI ghi và đối chiếu bằng mắt.
 
-  > Với assumption này, bạn còn cần biết điều gì?
+- 🎨 Visual hint: TYPOGRAPHIC. Cùng khuôn với Quick check cuối buổi; khung đáp án hiện sau một click.
 
-- 🎨 Visual hint: Nền tím như slide Activity; line-art trắng hai người đang trò chuyện, hai bong bóng có ký hiệu theo nội dung; tiêu đề lớn và một câu căn giữa.
+---
+
+### DIAGRAM · From assumption to research question
+- Kicker: Assumption to question
+- Title: Each assumption hides *something we don’t know*
+- On-slide:
+  - We believe “Customers forget to reorder” → We don’t know yet: What happens between one order and the next
+  - We believe “They skip orders because of the time slot” → We don’t know yet: What they do when no slot fits
+  - We believe “Price is the main reason” → We don’t know yet: What makes them choose somewhere else
+  - What we don’t know yet becomes the research question.
+- Ví dụ: có (trên slide)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đã biết assumption nào rủi ro nhất thì việc tiếp theo là xác định chỗ chúng ta chưa biết.
+  - 1. “Khách quên đặt lại”
+    - Chúng ta chưa biết từ đơn này đến đơn sau chuyện gì xảy ra.
+  - 2. “Khách bỏ đơn vì khung giờ”
+    - Chưa biết khi không có khung giờ hợp thì khách làm gì.
+  - 3. “Giá là lý do chính”
+    - Chưa biết điều gì khiến khách chọn chỗ khác.
+  - Ví dụ trên slide thuộc app giao đồ ăn, chưa phải dữ liệu case.
+
+- 🎨 Visual hint: Ba hàng hai cột, mỗi hàng hiện theo click.
 
 ---
 
@@ -1015,7 +1059,8 @@ last_synced: 2026-12-13
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Các bạn vừa nêu những điều còn cần biết từ người thật. Viết điều cần biết thành câu hỏi, đó là research question.
+  - Research question là câu hỏi nêu điều chúng ta cần tìm hiểu để biết một assumption có đúng hay không. Nó hỏi về hành vi và bối cảnh, không hỏi ý kiến đồng ý hay không.
+  - Điều chưa biết ở slide trước, viết thành câu hỏi, chính là research question.
   - Đi từ trái sang:
     - Assumption là câu chúng ta đang tin: khách quên đặt lại.
     - Research question hỏi điều cần học: từ đơn này đến đơn sau, chuyện gì xảy ra. Câu hỏi không nhắc chữ “quên”, nên câu trả lời có thể là quên, mà cũng có thể là giá, giờ giao hay đã đặt chỗ khác.
@@ -1044,8 +1089,7 @@ last_synced: 2026-12-13
   - 2. Research question
     - Thành câu hỏi: từ đơn này đến đơn sau, chuyện gì xảy ra.
     - Không chứa sẵn đáp án, không trả lời được bằng có hoặc không.
-  - Hai điều cần giữ:
-    - Hỏi hành vi và bối cảnh, không hỏi ý kiến.
+  - Điều cần giữ:
     - Mỗi câu gắn một assumption và một quyết định.
 
   > Viết assumption hàng đầu của bạn theo công thức này thì câu đó ra sao?
@@ -1075,13 +1119,34 @@ last_synced: 2026-12-13
     - “Có” với tính năng chưa tồn tại không đo được hành vi. Hỏi lần gần nhất họ gặp.
   - 4. Fishing for feedback
     - “Nghĩ gì về app” quá rộng. Hỏi một bước cụ thể.
-    - AI soạn câu cho từng assumption bằng prompt trung tính. Bạn cắt câu dẫn dắt, câu hỏi sở thích, sửa câu quá rộng hay quá hẹp, rồi quyết.
-    - Mỗi câu gắn một assumption, một quyết định và chỗ tìm câu trả lời: file, desk research, phỏng vấn, data.
 
   > Câu nháp nào của bạn thuộc một trong bốn kiểu này?
 
 - 🎨 Visual hint: TABLE. Bốn hàng, ba cột, hiện từng hàng theo click; cột Chưa tốt chữ xám, cột Viết lại chữ đậm hơn.
 
+
+---
+
+### TYPOGRAPHIC · AI writes the questions, you check them
+
+- Kicker: Takeaway
+- Title: AI writes the questions, *you check them*
+- On-slide:
+  - Know the format, know good from weak, and trace every interview question back to a research question and an assumption.
+  - Interview question → Research question → Assumption
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta vừa xem research question weak và strong. Điều cần mang về cho cả phần này là: dù AI viết câu hỏi, chúng ta vẫn phải biết câu hỏi đúng trông như thế nào thì mới biết AI làm đúng hay sai.
+  - 1. Biết cách viết
+    - Công thức và bốn kiểu yếu vừa xem là thước đo. AI vẫn hay viết ra những kiểu này, nên đây là chỗ chúng ta cắt và sửa.
+  - 2. Biết đi ngược lại
+    - Mỗi interview question phải đi ngược về được một research question, và mỗi research question phải đi ngược về được một assumption. Ví dụ, câu “Lần gần nhất bạn cần đổi khung giờ giao, bạn đã làm gì?” thuộc câu hỏi về việc khách làm gì khi đổi khung giờ, và câu đó bắt nguồn từ giả định khách bỏ đơn vì không đổi được khung giờ.
+    - Câu nào đi ngược không được thì AI đang tự thêm câu, hoặc chúng ta đã bỏ sót một bước. Ngược lại, assumption quan trọng mà chưa có câu hỏi nào thì AI đã bỏ sót.
+  - Chỗ nào đứt thì sửa trước khi đi tiếp sang phỏng vấn.
+  - Chỗ này dành cho câu hỏi của bạn về phần Break the brief. Câu nào còn lại, chúng ta để đến phần Q&A cuối buổi.
+
+  > Lấy một interview question trong danh sách nháp của bạn, nó đi ngược về research question và assumption nào?
 
 ---
 
@@ -1125,48 +1190,29 @@ last_synced: 2026-12-13
 
 ---
 
-### IMAGE · Research questions from a real plan
-- Kicker: Example research questions
-- Title: From a *real* research plan
-- On-slide: ảnh bảng research question, tiêu đề và dòng T1.1
-- Speaker notes:
-  - Đây là bảng research question của một project nền tảng mentoring.
-  - Đọc dòng T1.1 theo cột:
-    - Question: điều team cần học, viết thành câu hỏi mở.
-    - Planned method: cách đi tìm câu trả lời.
-    - Evidence so far: chưa có thì ghi “None yet”.
-    - Assumptions: câu hỏi này kiểm những assumption nào.
-    - Status: còn mở hay đã trả lời.
-  - Câu T1.1 đang gộp hai điều: expert cần gì, và service design đáp ứng được phần nào.
-
-  > Bạn sẽ tách câu T1.1 thành hai câu thế nào?
-
-- 🎨 Visual hint: REAL. Ảnh chụp bảng research question (`assets/example-research-questions-table.png`), phóng gần hết bề ngang.
-
----
-
 ### PROCESS · Let AI draft the research questions
-- Kicker: Prompt
-- Title: Let AI *draft the questions*
+- Kicker: How to use
+- Title: Research questions *with AI*
 - On-slide:
-  - Prompt: Here are our top 3 assumptions, scope and decisions: [paste]
-  - Write one research question per assumption.
-  - No yes/no, preference or hypothetical questions.
-  - Return: Assumption · Question · Decision.
-  - Check: one to one · No weak forms · No built-in answer
-- Ví dụ: có (Delivery App)
+  - Give the context: Top 3 assumptions, scope, decisions
+  - Let AI draft: One question each, no weak forms
+  - You check: One to one, no built-in answer
+  - Ví dụ bên phải: “What do customers do when the slot doesn’t fit, and what makes them give up?” Keep · “Do customers drop orders because they can’t change the slot?” Cut: yes/no · “Would they use a change-slot button?” Cut: hypothetical
+- Ví dụ: có (khung bên phải)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đưa cho AI ba thứ:
-    - Ba assumption hàng đầu.
-    - Scope.
-    - Quyết định mà mỗi assumption ảnh hưởng tới.
-  - Prompt giữ trung tính, dặn AI không tự trả lời.
-  - Kiểm bảng AI trả về:
-    - Mỗi câu gắn đúng một assumption và một quyết định.
-    - Không rơi vào bốn kiểu yếu.
-    - Không chứa sẵn đáp án.
-  - AI viết nháp, team quyết danh sách cuối.
+  - Đến đây chúng ta đã biết research question tốt trông thế nào. Phần soạn nháp có thể nhờ AI.
+  - 1. Give the context
+    - Đưa ba assumption hàng đầu, scope và quyết định mà mỗi assumption ảnh hưởng tới.
+  - 2. Let AI draft
+    - Mỗi assumption một câu. Dặn AI không viết kiểu yes/no, sở thích, giả định, và không tự trả lời.
+  - 3. You check
+    - Mỗi câu gắn với một assumption và một quyết định.
+    - Cách hỏi không giả định sẵn điều chúng ta muốn tìm.
+    - AI viết nháp, team quyết danh sách cuối.
+  - Ví dụ bên phải:
+    - Câu đầu giữ lại vì hỏi về việc khách làm.
+    - Câu hai chỉ cho có hoặc không. Câu ba hỏi chuyện chưa xảy ra.
   - Prompt đầy đủ để copy
     - Here are our top 3 assumptions, the scope and the decision each one affects: [paste]
     - For each, write one research question: what we need to learn about behaviour, problem or context to make that decision.
@@ -1175,7 +1221,7 @@ last_synced: 2026-12-13
 
   > Trong prompt của bạn, ô “decision” sẽ ghi gì?
 
-- 🎨 Visual hint: SPLIT. Khung chat UI chứa prompt bên trái, ba việc kiểm bên phải (cùng khuôn slide “One question at a time”).
+- 🎨 Visual hint: Cùng khuôn slide “Planning with AI”: ba card bước bên trái hiện theo click, khung ví dụ bên phải.
 
 ---
 
@@ -1283,7 +1329,6 @@ last_synced: 2026-12-13
     - Bao nhiêu người: survey, khi đã biết cần hỏi gì.
     - Giới hạn, ai quyết: stakeholder.
   - Chốt:
-    - Điều người ta làm là evidence mạnh hơn điều người ta nói.
     - Sơ đồ là tổng hợp của khoá, dựa trên hai trục của NN/g: nói và làm, vì sao và bao nhiêu.
 
   > Câu nào đang đem đi phỏng vấn mà analytics đã trả lời được?
@@ -1343,15 +1388,16 @@ last_synced: 2026-12-13
 ---
 
 ### SPLIT · Prompt to pick a method
-- Kicker: Research plan
-- Title: How to use AI to *plan research*
+- Kicker: How to use AI
+- Title: Plan research *with your timeline*
 - On-slide:
-  - Ô chat, nhãn Prompt example
+  - Bên trái, bốn bước hiện theo click: Give context (Brief, scope and what you know) · Add your timeline (Phases, decision date, who has time) · Ask one question (Not “write a research plan”) · Choose the method (Watch the interview default)
+  - Bên phải, khung prompt:
   - Our research question: [paste]
   - Our project timeline: [phases, decision date, release date, who has time]
   - Propose two different methods that fit this timeline: what each answers, what it can’t, data or people needed, effort.
   - At least one is not an interview. Say what won’t be done before the decision date.
-  - Bên phải, hiện mỗi click một dòng: 1 · Give context first (Brief, scope and what the team already knows) · 2 · Add your timeline (Phases, decision date, who has time) · 3 · Ask one question at a time (Not “write a research plan”) · 4 · Choose the method yourself (Watch the interview default)
+  - Nhãn dưới khung: Example: research plan prompt
 - Ví dụ: có (prompt trên slide)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -1366,27 +1412,6 @@ last_synced: 2026-12-13
   > Trong project của bạn, mốc nào làm một method trở nên không kịp?
 
 - 🎨 Visual hint: Ô chat (khung trắng bo góc, hàng icon bên dưới) ở bên trái, bốn dòng cách làm ngăn bằng đường kẻ ở bên phải.
-
----
-
-### TABLE · Delivery App research plan
-- Kicker: Example
-- Title: Delivery App *research plan*
-- On-slide:
-  - A four-column table: Research question, Already have, Method, Changes the decision if
-  - What do customers do when they need to move a slot? | R01, F02; I01 turn 04; I02 turn 04 | Support tickets and change or cancel events, then interviews | Most cancellations are not about the slot
-  - Where does price sit in why they don’t order again? | I01 turn 16; I02 turns 10 and 14, in conflict | Interview customers who stopped; survey once reasons are listed | Price ranks below waiting time
-  - When do customers order again? | No source yet | Analytics on when the second order happens | Day 7 is not when they come back
-  - Also in the plan: Assumption · Decision · Who or data · Effort and date · Status
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Khung giờ giao đã có review, diễn đàn và hai transcript. Chúng ta xem ticket và event trước, rồi mới phỏng vấn.
-  - Về giá, các nguồn đang nói ngược nhau, nên chúng ta phỏng vấn những khách đã dừng.
-  - Thời điểm đặt lại chưa có nguồn. Dòng này không cần phỏng vấn ai, chỉ cần analytics. Analytics cho biết thời điểm, nhưng chưa cho biết gửi nhắc có tác dụng không; muốn biết phải thử có nhóm đối chứng.
-
-  > trong plan của chúng ta, câu nào trả lời được mà không cần phỏng vấn ai?
-- 🎨 Visual hint: TABLE. Ba hàng, hiện từng hàng theo click.
 
 ---
 
@@ -1440,29 +1465,39 @@ last_synced: 2026-12-13
 
 ---
 
-### RECAP · Research plan
-- Kicker: Recap · Research plan
-- Title: One question,\n*one way to answer it*
+### IMAGE · Example: A smaller plan evaluate only
+
+- Kicker: Example · Research plan
+- Title: A smaller plan *evaluate only*
+- On-slide: Hình: A submission timeline with phases, start, end and status
+- Speaker notes:
+  - Ví dụ nhỏ hơn: project chỉ đánh giá trải nghiệm đang có.
+    - Chỉ cần phase, ngày bắt đầu, ngày kết thúc, status.
+
+  > Project của bạn gần với ví dụ nào hơn?
+
+- 🎨 Visual hint: REAL. Một ảnh lớn dưới tiêu đề. Ảnh: `assets/project-timeline-evaluate-example.png`.
+
+---
+
+### TABLE · Delivery App research plan
+- Kicker: Example
+- Title: Delivery App *research plan*
 - On-slide:
-  - Interview is only one option. Dòng phụ: Also: analytics and logs · support tickets · survey · desk research
-  - AI drafts, you choose.
-  - Roll the plan into a timeline.
-  - Khung dưới (tím nhạt): Your turn · type it in chat · Which question needs no interview?
-- Ví dụ: None.
+  - A four-column table: Research question, Already have, Method, Changes the decision if
+  - What do customers do when they need to move a slot? | R01, F02; I01 turn 04; I02 turn 04 | Support tickets and change or cancel events, then interviews | Most cancellations are not about the slot
+  - Where does price sit in why they don’t order again? | I01 turn 16; I02 turns 10 and 14, in conflict | Interview customers who stopped; survey once reasons are listed | Price ranks below waiting time
+  - When do customers order again? | No source yet | Analytics on when the second order happens | Day 7 is not when they come back
+  - Also in the plan: Assumption · Decision · Who or data · Effort and date · Status
+- Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Dừng lại trước khi sang Understand our users. Ba ý của Research plan.
-  - 1. Mỗi câu một cách trả lời
-    - Phỏng vấn chỉ là một lựa chọn, không phải mặc định.
-    - Còn analytics và log, ticket support, survey, desk research. Chọn method theo câu hỏi.
-  - 2. AI soạn, chúng ta quyết
-    - AI đưa phương án và phản biện, chúng ta chọn method, cắt dòng.
-  - 3. Timeline
-    - Gom plan thành timeline để cả nhóm thấy thứ tự và trạng thái.
+  - Khung giờ giao đã có review, diễn đàn và hai transcript. Chúng ta xem ticket và event trước, rồi mới phỏng vấn.
+  - Về giá, các nguồn đang nói ngược nhau, nên chúng ta phỏng vấn những khách đã dừng.
+  - Thời điểm đặt lại chưa có nguồn. Dòng này không cần phỏng vấn ai, chỉ cần analytics. Analytics cho biết thời điểm, nhưng chưa cho biết gửi nhắc có tác dụng không; muốn biết phải thử có nhóm đối chứng.
 
-  > Câu nào trong plan của bạn trả lời được mà không cần phỏng vấn?
-
-- 🎨 Visual hint: LIST. Nền trắng. Ba hàng khung viền ink, mỗi hàng một icon line-art bên trái, hiện mỗi click một hàng; khung Your turn tô tím nhạt ở dưới hiện cuối.
+  > trong plan của chúng ta, câu nào trả lời được mà không cần phỏng vấn ai?
+- 🎨 Visual hint: TABLE. Ba hàng, hiện từng hàng theo click.
 
 ---
 
@@ -1494,6 +1529,32 @@ last_synced: 2026-12-13
   > Vấn đề trong brief của bạn đang dựa trên assumption nào?
 
 - 🎨 Visual hint: DIAGRAM. Bốn ô ngang, mũi tên nối, hiện từng ô theo click; mũi tên quay lại hiện cuối.
+
+---
+
+### RECAP · Research plan
+- Kicker: Recap · Research plan
+- Title: One question,\n*one way to answer it*
+- On-slide:
+  - Interview is only one option. Dòng phụ: Also: analytics and logs · support tickets · survey · desk research
+  - AI drafts, you choose.
+  - Roll the plan into a timeline.
+  - Khung dưới (tím nhạt): Your turn · type it in chat · Which question needs no interview?
+- Ví dụ: None.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Dừng lại trước khi sang Understand our users. Ba ý của Research plan.
+  - 1. Mỗi câu một cách trả lời
+    - Phỏng vấn chỉ là một lựa chọn, không phải mặc định.
+    - Còn analytics và log, ticket support, survey, desk research. Chọn method theo câu hỏi.
+  - 2. AI soạn, chúng ta quyết
+    - AI đưa phương án và phản biện, chúng ta chọn method, cắt dòng.
+  - 3. Timeline
+    - Gom plan thành timeline để cả nhóm thấy thứ tự và trạng thái.
+
+  > Câu nào trong plan của bạn trả lời được mà không cần phỏng vấn?
+
+- 🎨 Visual hint: LIST. Nền trắng. Ba hàng khung viền ink, mỗi hàng một icon line-art bên trái, hiện mỗi click một hàng; khung Your turn tô tím nhạt ở dưới hiện cuối.
 
 ---
 
@@ -1533,7 +1594,7 @@ last_synced: 2026-12-13
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Một research question tách thành năm đến tám câu phỏng vấn. Ví dụ: khách làm gì, nghĩ gì khi cần dời khung giờ giao.
+  - Đây là ví dụ cho bước tách vừa nói, với research question: khách làm gì, nghĩ gì khi cần dời khung giờ giao.
   - 1. “Tell me about the last time you wanted to change a delivery time”
     - Câu mở, mời kể chuyện cụ thể.
   - 2. “What did you do then?”
@@ -1541,11 +1602,10 @@ last_synced: 2026-12-13
   - 3. “What happened next?”
     - Đào vào kết quả và cảm giác, ghi cả chỗ họ im lặng.
     - Hỏi về quá khứ thật. “Bạn có muốn đổi giờ giao dễ hơn không?” chỉ nhận câu trả lời lịch sự.
-    - Phép thử: câu này từ research question nào? Không có thì bỏ.
   - Research question đầy đủ
     - “What do customers do and think when they need to move a delivery slot?”
 
-  > Trong guide gần nhất, câu nào không xuất phát từ research question nào?
+  > Câu phỏng vấn gần nhất của bạn hỏi về chuyện đã xảy ra hay chuyện sẽ làm?
 
 - 🎨 Visual hint: SCHEMATIC. Hàng card nối nhau bằng mũi tên; card cuối tô purple.
 
@@ -1556,11 +1616,11 @@ last_synced: 2026-12-13
 - Title: A *traditional* research plan
 - On-slide:
   - Bốn card ảnh: 1 · Timeline and tasks; 2 · Participant list (thông tin cá nhân làm mờ); 3 · Assumptions and how to test; 4 · User test flow
-  - Nhãn: Credit: Winnie Nguyen @ Go1
+  - Nhãn: Credit: Winnie Nguyen
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Trước khi dùng AI, research plan là một board gom mọi thứ. Đây là plan thật ở Go1.
+  - Trước khi dùng AI, research plan là một board gom mọi thứ. Đây là plan thật từ một project đã làm.
   - 1. Timeline and tasks
     - Mốc release và việc cần làm, từ tuyển người tới tổng hợp.
   - 2. Participant list
@@ -1598,11 +1658,10 @@ last_synced: 2026-12-13
     - Bạn chạy thử một lượt.
     - (Tùy chọn) AI dựng trang nhỏ từ script: câu hỏi, ô ghi chú, timer.
   - Ví dụ bên phải:
-    - Câu một và ba giữ. Câu hai gợi sẵn đáp án nên cắt.
+    - Thuộc research question “why do users move their delivery slot after ordering?”. Câu hai gợi sẵn đáp án nên cắt.
+    - “Tell me about the last time you changed a slot.” giữ lại. “Aren’t slots too rigid?” cắt vì gợi sẵn đáp án.
+    - Khi cắt, sửa luôn câu dẫn dắt, ví dụ thành “What happened just before you changed it?”.
     - AI chỉ ra bản nháp, chúng ta vẫn là moderator.
-  - Trên slide còn hai câu mẫu
-    - Ví dụ thuộc research question “why do users move their delivery slot after ordering?”.
-    - Câu thứ ba giữ được: “What happened just before you changed it?”. Khi cắt, sửa luôn câu dẫn dắt.
 
   > Bước nào bạn đang làm tay lâu nhất?
 
@@ -1910,7 +1969,6 @@ last_synced: 2026-12-13
 - Title: Finished work, *on the hub*
 - On-slide: Hình: The hub Work page with five Discover documents and their status
 - Speaker notes:
-  - Nháp để file .md cũng được, bản đã xong đưa lên hub.
     - Đây là trang Work của Travel Buddy, lọc theo Discover.
     - Stakeholder thấy từng tài liệu, tóm tắt, trạng thái nháp hay đã kiểm chứng.
 
@@ -1935,16 +1993,18 @@ last_synced: 2026-12-13
 
 ---
 
-### IMAGE · Example: An assumption map with evidence
+### IMAGE · Example: Thirteen assumptions each with a test
 
 - Kicker: Example · Break the brief
-- Title: An assumption map *with evidence*
-- On-slide: Hình: A table of assumptions with type, importance, evidence score and source of evidence
+- Title: Thirteen assumptions *each with a test*
+- On-slide: Hình: An assumption list with group, importance, evidence, source of score and test method
 - Speaker notes:
-  - Ví dụ cho card Break the brief, lấy từ project mẫu Travel Buddy.
-  - Mỗi dòng là một điều team đang tin, kèm mức quan trọng, mức evidence và nguồn.
-  - Câu hỏi cho lớp: trong bảng này, bạn sẽ chọn dòng nào để hỏi trước?
-- 🎨 Visual hint: REAL. Một ảnh lớn dưới tiêu đề. Ảnh: `assets/example-assumptions.png`.
+  - Ví dụ dài hơn, từ project nền tảng mentoring.
+    - Cột cuối ghi cách test từng assumption, nên đi thẳng sang research plan.
+
+  > Dòng nào quan trọng cao mà evidence thấp nhất?
+
+- 🎨 Visual hint: REAL. Một ảnh lớn dưới tiêu đề. Ảnh: `assets/example-assumption-test-methods.png`.
 
 ---
 
@@ -1962,21 +2022,6 @@ last_synced: 2026-12-13
   > Nếu stakeholder chỉ đọc bảng này, họ sẽ hỏi bạn điều gì?
 
 - 🎨 Visual hint: REAL. Một ảnh lớn dưới tiêu đề. Ảnh: `assets/example-hub-assumptions.webp`.
-
----
-
-### IMAGE · Example: Thirteen assumptions each with a test
-
-- Kicker: Example · Break the brief
-- Title: Thirteen assumptions *each with a test*
-- On-slide: Hình: An assumption list with group, importance, evidence, source of score and test method
-- Speaker notes:
-  - Ví dụ dài hơn, từ project nền tảng mentoring.
-    - Cột cuối ghi cách test từng assumption, nên đi thẳng sang research plan.
-
-  > Dòng nào quan trọng cao mà evidence thấp nhất?
-
-- 🎨 Visual hint: REAL. Một ảnh lớn dưới tiêu đề. Ảnh: `assets/example-assumption-test-methods.png`.
 
 ---
 
@@ -2012,21 +2057,6 @@ last_synced: 2026-12-13
 
 ---
 
-### IMAGE · Example: A smaller plan evaluate only
-
-- Kicker: Example · Research plan
-- Title: A smaller plan *evaluate only*
-- On-slide: Hình: A submission timeline with phases, start, end and status
-- Speaker notes:
-  - Ví dụ nhỏ hơn: project chỉ đánh giá trải nghiệm đang có.
-    - Chỉ cần phase, ngày bắt đầu, ngày kết thúc, status.
-
-  > Project của bạn gần với ví dụ nào hơn?
-
-- 🎨 Visual hint: REAL. Một ảnh lớn dưới tiêu đề. Ảnh: `assets/project-timeline-evaluate-example.png`.
-
----
-
 ### IMAGE · Example: A script before the call
 
 - Kicker: Example · Interview prep
@@ -2034,13 +2064,10 @@ last_synced: 2026-12-13
 - On-slide: Hình: An interview script with opening, consent and grouped questions
 - Speaker notes:
   - Script mở đầu bằng consent, rồi đến các nhóm câu hỏi.
-    - Ở nhà bạn viết nháp rồi phỏng vấn thử một người.
 
   > Câu nào trong nháp của bạn đang gợi sẵn câu trả lời?
 
 - 🎨 Visual hint: REAL. Một ảnh lớn dưới tiêu đề. Ảnh: `assets/interview-script-example.png`.
-
----
 
 ### END · Takeaway
 - Kicker: Takeaway
@@ -2085,6 +2112,35 @@ last_synced: 2026-12-13
 
 ---
 
+### NUMBERED · Cách dùng AI 2: challenge the scope
+- Trạng thái deck: nằm trong Appendix và để ẩn (Winnie comment 2026-12-14: skip và chuyển vào appendix).
+- Kicker: AI use 2
+- Title: Challenge\n*the scope*
+- On-slide:
+  - AI challenges | Ask real people
+  - “New customer” is undefined | Who counts as new?
+  - No one confirmed the scope | Who else must agree?
+  - The cancel guardrail can be gamed | Happy, or can’t find cancel?
+  - AI plays the critic. Real people answer.
+- Ví dụ: có (scope mẫu của Delivery App)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - AI đóng vai người phản biện, không đóng vai PO. Mỗi chỗ scope có thể sai, AI nêu: ai phản đối, dấu hiệu sớm, một câu để hỏi người thật. Trên scope mẫu có ba chỗ.
+  - 1. “New customer” chưa có định nghĩa
+    - Hỏi: khi nói new customer, anh chị tính những ai?
+  - 2. Chưa ai xác nhận scope mà đã có timeline
+    - Status còn pending mà đã lên kế hoạch sáu tuần.
+  - 3. Guardrail huỷ đơn
+    - Guardrail là chỉ số không được xấu đi: tỷ lệ huỷ đơn không được tăng.
+    - Ẩn nút huỷ thì tỷ lệ giảm, nhưng khách bị kẹt.
+    - Đây là giả thuyết để đem đi hỏi. Chọn hai câu đáng hỏi nhất, ghi vào scope.
+
+  > Với scope của bạn, người phản đối sẽ hỏi câu nào trước?
+
+- 🎨 Visual hint: NUMBERED. Ba hàng ngang nền trắng viền ink: số tím, chỗ scope dễ sai, câu hỏi cho người thật; ngăn cách bằng đường kẻ. Hình line-art nhỏ ở góc phải tiêu đề.
+
+---
+
 ### NUMBERED · What AI does in Discover (moved from part one)
 - Kicker: What AI can do in Discover
 - Title: Discover
@@ -2124,6 +2180,58 @@ last_synced: 2026-12-13
     - Phần lớn danh sách là ước tính từ catalogue task, chưa đo trên designer Việt Nam.
 
   > Việc nào trong project của bạn đang tốn tay nhiều giờ nhất?
+
+- 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
+
+---
+
+### IMAGE · A scope example as a file
+- Kicker: Example scope · Markdown file
+- Title: Travel Buddy
+- On-slide:
+  - Hình: File scope.md của Travel Buddy: bảng thuộc tính, câu hỏi cần trả lời, outcome và success metric, trạng thái assumed
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Bản scope trong hub, dạng file scope.md. Có hub thì nhập vào, không có thì file markdown làm được đúng việc đó và AI đọc được. Quan trọng là có người xác nhận và trạng thái.
+  - 1. Bảng thuộc tính
+    - Type, Title, Stage, Status, Summary, Supports.
+    - Status: bản nháp vì chưa ai xác nhận.
+  - 2. Hướng dẫn và business question
+    - Business question kèm nguồn trích, ở đây là câu hỏi đề tài thesis, ghi rõ file nào.
+  - 3. Mục tiêu
+    - Viết trong một dòng.
+  - 4. Outcome và success metric
+    - Metric, baseline ghi “unknown”, người xác nhận “chưa có”, status “assumed”. Không bịa số.
+    - Không gặp được PO và business thì viết thành assumptions và ghi rõ.
+
+  > Project chỉ có một file thế này thì ai sẽ xác nhận?
+
+- 🎨 Visual hint: IMAGE. Một ảnh gần full bleed, nhãn nhỏ ở góc dưới.
+
+---
+
+### NUMBERED · Three access levels
+- Kicker: Business access
+- Title: Three levels of *access*
+- On-slide:
+  - 1 · Full: you can meet the PO and business (agreed)
+  - 2 · Limited: indirect access (pending)
+  - 3 · No access: build the scope from PRDs and public information (not available)
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Ở cả ba mức access đều viết được scope, khác ở ai trả lời và trạng thái. Câu hỏi bằng văn bản là đường chính, họp là phần thêm.
+  - 1. Full access
+    - Gặp được PO và business: gửi câu hỏi, họp nếu được mời, chia sẻ bản nháp. Status agreed.
+  - 2. Limited access
+    - Qua lead, PM, account manager: gửi câu hỏi, danh sách điều đang tin, ngày cần trả lời, xin chỉnh sửa thay vì xin họp.
+    - Status pending đến khi có trả lời. Không có thì đi tiếp với assumption đã gắn nhãn.
+  - 3. No access
+    - Dựng scope từ PRD, thông tin công khai, dữ liệu thấy được. Outcome, metric ghi assumed. Status not available.
+    - Không có access là vị thế yếu hơn, quy trình này chỉ giảm nhẹ.
+
+  > Project của bạn đang ở access level nào?
 
 - 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
 
@@ -2182,187 +2290,6 @@ last_synced: 2026-12-13
 
 ---
 
-### IMAGE · From product to assumption
-- Kicker: Example
-- Title: From product to *assumption*
-- On-slide:
-  - Ảnh màn hình sản phẩm Travel Buddy và giả định rút ra từ màn hình đó
-  - Hai ô kèm theo: bằng chứng (chưa có dữ liệu) và mức quan trọng (cao)
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đây là một giả định đi từ màn hình sản phẩm đến công thức, trên case app du lịch Travel Buddy.
-  - Chúng ta đọc từ màn hình bên trái sang giả định bên phải. Đầu tiên là một màn hình có thật, từ đó chúng ta nhìn ra điều team đang tin về nó, rồi viết theo công thức. Đây là kiểu giả định về hành vi tin tưởng: khách tin ai hơn.
-  - Hai ô nhỏ bên dưới là hai thứ cần ghi kèm mỗi giả định:
-    - Bằng chứng cho biết hiện đang có gì. Ở đây chưa có dữ liệu nào cho thấy khách tin tip hơn mô tả.
-    - Mức quan trọng cho biết nếu giả định sai thì thiết kế đổ vỡ đến đâu. Ở đây là cao.
-  - Chính hai thứ này quyết định giả định nằm ở đâu trên bản đồ giả định. Dấu hiệu trong ví dụ chỉ là gợi ý của khoá, chúng ta thay bằng dấu hiệu mà team thật sự theo dõi được.
-
-  > Trong sản phẩm của chúng ta, màn hình nào đang chứa một niềm tin chưa ai kiểm chứng?
-- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
-
----
-
-### DIAGRAM · Three tasks before accepting a brief
-- Trạng thái deck: slide này không còn trong deck từ 2026-11-28 (deck đi thẳng từ divider Break the brief sang Three ways to use AI in a chain). Giữ trong outline cho tới khi xác nhận bỏ có chủ ý hay không `[to confirm]`
-- Kicker: Overview
-- Title: What to do *before accepting a brief*
-- On-slide:
-  - Scope, ra file Scope
-  - Challenge assumptions, ra file Assumption map
-  - Research questions, ra file Research questions
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đây là ba việc để kiểm tra brief trước khi thiết kế. Ví dụ xuyên suốt của chúng ta là team app giao đồ ăn nhận brief “cải thiện onboarding”.
-  - Thứ tự đi từ điều quan sát được đến điều cần học:
-    - Scope quyết câu hỏi cần trả lời và thế nào là thành công.
-    - Challenge assumptions liệt kê những điều team đang tin và xếp theo mức cần kiểm chứng.
-    - Research questions biến các giả định hàng đầu thành câu hỏi để hỏi user.
-  - Việc nào cũng đi theo cùng một nhịp ba pha: chúng ta nhắc lại method, AI soạn nháp theo method đó, rồi chúng ta kiểm tra từng dòng và quyết định. Mỗi việc ra một file trong hub, như hàng chip tím ở phía dưới slide.
-  - Cả ba việc đều bắt đầu từ các file context chúng ta đã chuẩn bị ở bài về nhà của Lesson 1. Hôm nay chúng ta demo challenge assumptions và research questions. Vì ba việc nối nhau, chúng ta nên làm đúng thứ tự.
-
-  > Chúng ta đang làm bước nào rồi, dù chưa gọi tên?
-- 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
-
----
-
-### NUMBERED · Three access levels
-- Kicker: Business access
-- Title: Three levels of *access*
-- On-slide:
-  - 1 · Full: you can meet the PO and business (agreed)
-  - 2 · Limited: indirect access (pending)
-  - 3 · No access: build the scope from PRDs and public information (not available)
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Ở cả ba mức access đều viết được scope, khác ở ai trả lời và trạng thái. Câu hỏi bằng văn bản là đường chính, họp là phần thêm.
-  - 1. Full access
-    - Gặp được PO và business: gửi câu hỏi, họp nếu được mời, chia sẻ bản nháp. Status agreed.
-  - 2. Limited access
-    - Qua lead, PM, account manager: gửi câu hỏi, danh sách điều đang tin, ngày cần trả lời, xin chỉnh sửa thay vì xin họp.
-    - Status pending đến khi có trả lời. Không có thì đi tiếp với assumption đã gắn nhãn.
-  - 3. No access
-    - Dựng scope từ PRD, thông tin công khai, dữ liệu thấy được. Outcome, metric ghi assumed. Status not available.
-    - Không có access là vị thế yếu hơn, quy trình này chỉ giảm nhẹ.
-
-  > Project của bạn đang ở access level nào?
-
-- 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
-
----
-
-### IMAGE · A scope example as a file
-- Kicker: Example scope · Markdown file
-- Title: Travel Buddy
-- On-slide:
-  - Hình: File scope.md của Travel Buddy: bảng thuộc tính, câu hỏi cần trả lời, outcome và success metric, trạng thái assumed
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Bản scope trong hub, dạng file scope.md. Có hub thì nhập vào, không có thì file markdown làm được đúng việc đó và AI đọc được. Quan trọng là có người xác nhận và trạng thái.
-  - 1. Bảng thuộc tính
-    - Type, Title, Stage, Status, Summary, Supports.
-    - Status: bản nháp vì chưa ai xác nhận.
-  - 2. Hướng dẫn và business question
-    - Business question kèm nguồn trích, ở đây là câu hỏi đề tài thesis, ghi rõ file nào.
-  - 3. Mục tiêu
-    - Viết trong một dòng.
-  - 4. Outcome và success metric
-    - Metric, baseline ghi “unknown”, người xác nhận “chưa có”, status “assumed”. Không bịa số.
-    - Không gặp được PO và business thì viết thành assumptions và ghi rõ.
-
-  > Project chỉ có một file thế này thì ai sẽ xác nhận?
-
-- 🎨 Visual hint: IMAGE. Một ảnh gần full bleed, nhãn nhỏ ở góc dưới.
-
----
-
-### NUMBERED · Interview is one of four ways
-- Kicker: Research methods
-- Title: Interview is one of four ways
-- On-slide:
-  - Interview: what people say, and why. Use when you need reasons
-  - Observation: what people do, in their own context. Use when workarounds matter
-  - Analytics and tickets: what people do, and how often. Use when data already exists
-  - Survey: how many people think so. Use when you know the options
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Nhìn nhanh bốn cách hiểu user, hôm nay chỉ học sâu interview.
-  - 1. Interview
-    - Người ta kể gì và vì sao. Ví dụ: lần gần nhất phải dời giờ giao.
-  - 2. Observation
-    - Làm gì trong bối cảnh thật, thấy cả cách họ xoay xở.
-  - 3. Analytics và tickets
-    - Làm gì, bao nhiêu lần. Ví dụ số đơn huỷ sau khi trễ giờ.
-  - 4. Survey
-    - Bao nhiêu người nghĩ vậy, khi đã biết lựa chọn để hỏi.
-    - Điều người ta làm là evidence mạnh hơn điều người ta nói.
-    - Nguồn: NN/g, “When to Use Which User-Experience Research Methods”.
-
-  > Research question của bạn cần cách nào?
-
-- 🎨 Visual hint: FOUR CARDS. Bốn card ngang hàng, mỗi card một icon và một dòng “Use when…” màu purple.
-
----
-
-### NUMBERED · User interview
-- Kicker: Definition
-- Title: User\n*interview*
-- On-slide:
-  - What: a one-on-one conversation about users’ behaviour and beliefs; ask about real experiences, not opinions
-  - Why: explains what analytics can’t; turns assumptions into evidence; shows the reasons behind behaviour, not just numbers
-  - When: after you have research questions, before designing solutions; repeat after every round to update the assumption map
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Phỏng vấn user là trò chuyện 1:1 về hành vi và niềm tin.
-  - 1. WHAT
-    - Hỏi trải nghiệm thật, không hỏi ý kiến. Có guide nhưng đi theo câu chuyện của họ.
-    - Để hiểu thực tế, không phải xin xác nhận ý tưởng. Bắt đầu trình bày giải pháp là hết user research.
-  - 2. WHY
-    - Analytics cho biết khách bỏ ở bước nào, phỏng vấn cho biết họ nghĩ gì ở đó. Biến assumption thành evidence.
-    - Survey dùng khi đã biết cần hỏi gì, không thay được phỏng vấn để tìm điều chưa biết.
-  - 3. WHEN
-    - Sau research question, trước khi thiết kế. Lặp mỗi vòng để cập nhật assumption map.
-
-  > Lần gần nhất bạn nói chuyện với người dùng thật, bạn đã hỏi gì?
-
-- 🎨 Visual hint: TYPOGRAPHIC. Ba cột What, Why, When, mỗi cột hai dòng; kicker Định nghĩa, tiêu đề có accent ở dòng 2.
-
----
-
-### NUMBERED · Research plan
-- Kicker: Preparation
-- Title: Research *plan*
-- On-slide:
-  - 01 · Who are the users? Described by behaviour and context, not just demographics
-  - 02 · What is the goal? What you need to learn to make a design decision, in one sentence
-  - 03 · What is the measure? An observable or measurable sign that you have your answer
-  - 04 · Which question does it answer? The research question guiding the interview, and the riskiest assumption
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Trước khi viết câu hỏi, cần research plan một trang trả lời bốn câu.
-  - 1. Who are the users?
-    - Theo hành vi và bối cảnh, ví dụ đã đặt một đơn và chưa đặt lại, không chỉ tuổi giới tính.
-  - 2. What is the goal?
-    - Một câu: cần học gì để ra quyết định thiết kế.
-  - 3. What is the measure?
-    - Dấu hiệu đã có câu trả lời.
-  - 4. Which question does it answer?
-    - Research question và giả định rủi ro nhất.
-    - AI giúp diễn đạt mục tiêu, hỏi ngược “biết câu trả lời thì điều gì đổi”, gợi ý profile và câu lọc.
-    - Chúng ta quyết mục tiêu, tuyển người thật, xin phép.
-
-  > Phỏng vấn xong mà không đổi được quyết định nào thì plan thiếu phần nào?
-
-- 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
-
----
-
 ### IMAGE · A one-page research plan
 - Kicker: Example
 - Title: One page *research plan*
@@ -2389,6 +2316,32 @@ last_synced: 2026-12-13
   > Trước khi phỏng vấn, bạn sẽ hỏi lại product mục nào?
 
 - 🎨 Visual hint: REAL. Một ảnh, gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
+
+---
+
+### NUMBERED · User interview
+- Kicker: Definition
+- Title: User\n*interview*
+- On-slide:
+  - What: a one-on-one conversation about users’ behaviour and beliefs; ask about real experiences, not opinions
+  - Why: explains what analytics can’t; turns assumptions into evidence; shows the reasons behind behaviour, not just numbers
+  - When: after you have research questions, before designing solutions; repeat after every round to update the assumption map
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Phỏng vấn user là trò chuyện 1:1 về hành vi và niềm tin.
+  - 1. WHAT
+    - Hỏi trải nghiệm thật, không hỏi ý kiến. Có guide nhưng đi theo câu chuyện của họ.
+    - Để hiểu thực tế, không phải xin xác nhận ý tưởng. Bắt đầu trình bày giải pháp là hết user research.
+  - 2. WHY
+    - Analytics cho biết khách bỏ ở bước nào, phỏng vấn cho biết họ nghĩ gì ở đó. Biến assumption thành evidence.
+    - Survey dùng khi đã biết cần hỏi gì, không thay được phỏng vấn để tìm điều chưa biết.
+  - 3. WHEN
+    - Sau research question, trước khi thiết kế. Lặp mỗi vòng để cập nhật assumption map.
+
+  > Lần gần nhất bạn nói chuyện với người dùng thật, bạn đã hỏi gì?
+
+- 🎨 Visual hint: TYPOGRAPHIC. Ba cột What, Why, When, mỗi cột hai dòng; kicker Định nghĩa, tiêu đề có accent ở dòng 2.
 
 ---
 
@@ -2475,6 +2428,109 @@ last_synced: 2026-12-13
 
 ---
 
+### IMAGE · From product to assumption
+- Kicker: Example
+- Title: From product to *assumption*
+- On-slide:
+  - Ảnh màn hình sản phẩm Travel Buddy và giả định rút ra từ màn hình đó
+  - Hai ô kèm theo: bằng chứng (chưa có dữ liệu) và mức quan trọng (cao)
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là một giả định đi từ màn hình sản phẩm đến công thức, trên case app du lịch Travel Buddy.
+  - Chúng ta đọc từ màn hình bên trái sang giả định bên phải. Đầu tiên là một màn hình có thật, từ đó chúng ta nhìn ra điều team đang tin về nó, rồi viết theo công thức. Đây là kiểu giả định về hành vi tin tưởng: khách tin ai hơn.
+  - Hai ô nhỏ bên dưới là hai thứ cần ghi kèm mỗi giả định:
+    - Bằng chứng cho biết hiện đang có gì. Ở đây chưa có dữ liệu nào cho thấy khách tin tip hơn mô tả.
+    - Mức quan trọng cho biết nếu giả định sai thì thiết kế đổ vỡ đến đâu. Ở đây là cao.
+  - Chính hai thứ này quyết định giả định nằm ở đâu trên bản đồ giả định. Dấu hiệu trong ví dụ chỉ là gợi ý của khoá, chúng ta thay bằng dấu hiệu mà team thật sự theo dõi được.
+
+  > Trong sản phẩm của chúng ta, màn hình nào đang chứa một niềm tin chưa ai kiểm chứng?
+- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
+
+---
+
+### DIAGRAM · Three tasks before accepting a brief
+- Trạng thái deck: slide này không còn trong deck từ 2026-11-28 (deck đi thẳng từ divider Break the brief sang Three ways to use AI in a chain). Giữ trong outline cho tới khi xác nhận bỏ có chủ ý hay không `[to confirm]`
+- Kicker: Overview
+- Title: What to do *before accepting a brief*
+- On-slide:
+  - Scope, ra file Scope
+  - Challenge assumptions, ra file Assumption map
+  - Research questions, ra file Research questions
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là ba việc để kiểm tra brief trước khi thiết kế. Ví dụ xuyên suốt của chúng ta là team app giao đồ ăn nhận brief “cải thiện onboarding”.
+  - Thứ tự đi từ điều quan sát được đến điều cần học:
+    - Scope quyết câu hỏi cần trả lời và thế nào là thành công.
+    - Challenge assumptions liệt kê những điều team đang tin và xếp theo mức cần kiểm chứng.
+    - Research questions biến các giả định hàng đầu thành câu hỏi để hỏi user.
+  - Việc nào cũng đi theo cùng một nhịp ba pha: chúng ta nhắc lại method, AI soạn nháp theo method đó, rồi chúng ta kiểm tra từng dòng và quyết định. Mỗi việc ra một file trong hub, như hàng chip tím ở phía dưới slide.
+  - Cả ba việc đều bắt đầu từ các file context chúng ta đã chuẩn bị ở bài về nhà của Lesson 1. Hôm nay chúng ta demo challenge assumptions và research questions. Vì ba việc nối nhau, chúng ta nên làm đúng thứ tự.
+
+  > Chúng ta đang làm bước nào rồi, dù chưa gọi tên?
+- 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
+
+---
+
+### NUMBERED · Interview is one of four ways
+- Kicker: Research methods
+- Title: Interview is one of four ways
+- On-slide:
+  - Interview: what people say, and why. Use when you need reasons
+  - Observation: what people do, in their own context. Use when workarounds matter
+  - Analytics and tickets: what people do, and how often. Use when data already exists
+  - Survey: how many people think so. Use when you know the options
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Nhìn nhanh bốn cách hiểu user, hôm nay chỉ học sâu interview.
+  - 1. Interview
+    - Người ta kể gì và vì sao. Ví dụ: lần gần nhất phải dời giờ giao.
+  - 2. Observation
+    - Làm gì trong bối cảnh thật, thấy cả cách họ xoay xở.
+  - 3. Analytics và tickets
+    - Làm gì, bao nhiêu lần. Ví dụ số đơn huỷ sau khi trễ giờ.
+  - 4. Survey
+    - Bao nhiêu người nghĩ vậy, khi đã biết lựa chọn để hỏi.
+    - Điều người ta làm là evidence mạnh hơn điều người ta nói.
+    - Nguồn: NN/g, “When to Use Which User-Experience Research Methods”.
+
+  > Research question của bạn cần cách nào?
+
+- 🎨 Visual hint: FOUR CARDS. Bốn card ngang hàng, mỗi card một icon và một dòng “Use when…” màu purple.
+
+---
+
+### NUMBERED · Research plan
+- Kicker: Preparation
+- Title: Research *plan*
+- On-slide:
+  - 01 · Who are the users? Described by behaviour and context, not just demographics
+  - 02 · What is the goal? What you need to learn to make a design decision, in one sentence
+  - 03 · What is the measure? An observable or measurable sign that you have your answer
+  - 04 · Which question does it answer? The research question guiding the interview, and the riskiest assumption
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Trước khi viết câu hỏi, cần research plan một trang trả lời bốn câu.
+  - 1. Who are the users?
+    - Theo hành vi và bối cảnh, ví dụ đã đặt một đơn và chưa đặt lại, không chỉ tuổi giới tính.
+  - 2. What is the goal?
+    - Một câu: cần học gì để ra quyết định thiết kế.
+  - 3. What is the measure?
+    - Dấu hiệu đã có câu trả lời.
+  - 4. Which question does it answer?
+    - Research question và giả định rủi ro nhất.
+    - AI giúp diễn đạt mục tiêu, hỏi ngược “biết câu trả lời thì điều gì đổi”, gợi ý profile và câu lọc.
+    - Chúng ta quyết mục tiêu, tuyển người thật, xin phép.
+
+  > Phỏng vấn xong mà không đổi được quyết định nào thì plan thiếu phần nào?
+
+- 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
+
+---
+
 ### IMAGE · Assumptions on a 2x2
 - Kicker: Traditional example
 - Title: Assumptions on a *traditional 2x2 matrix*
@@ -2490,7 +2546,7 @@ last_synced: 2026-12-13
     - Bằng chứng: strong bên trái, weak bên phải.
   - 3. Sticky note
     - Mỗi sticky một giả định, màu là mức risk.
-    - Góc trên bên phải cần kiểm trước, chọn ba cái đưa vào research question. Có bản đảo trục nên đọc nhãn trước.
+    - Góc trên bên phải cần kiểm trước, chọn ba cái đưa vào research question.
     - AI đề xuất vị trí, chúng ta quyết.
     - Đổi trục là dùng cho việc khác, ví dụ impact và effort. Làm tay vài lần rồi có thể gói thành skill.
 
@@ -2509,3 +2565,38 @@ last_synced: 2026-12-13
   - Chúng ta dừng lại một chút để xem còn nhớ gì từ phần Principles. Quiz này không chấm điểm, nên chọn sai cũng không sao.
   - Mỗi người gõ đáp án vào chat. Slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
 - 🎨 Visual hint: Nền tím; line-art trắng hai người đang trò chuyện (một bong bóng có tia sáng, một bong bóng có đường rối) phía trên tiêu đề.
+
+---
+
+### IMAGE · Research questions from a real plan
+- Kicker: Example research questions
+- Title: From a *real* research plan
+- On-slide: ảnh bảng research question, tiêu đề và dòng T1.1
+- Speaker notes:
+  - Đây là bảng research question của một project nền tảng mentoring.
+  - Đọc dòng T1.1 theo cột:
+    - Question: điều team cần học, viết thành câu hỏi mở.
+    - Planned method: cách đi tìm câu trả lời.
+    - Evidence so far: chưa có thì ghi “None yet”.
+    - Assumptions: câu hỏi này kiểm những assumption nào.
+    - Status: còn mở hay đã trả lời.
+  - Câu T1.1 đang gộp hai điều: expert cần gì, và service design đáp ứng được phần nào.
+
+  > Bạn sẽ tách câu T1.1 thành hai câu thế nào?
+
+- 🎨 Visual hint: REAL. Ảnh chụp bảng research question (`assets/example-research-questions-table.png`), phóng gần hết bề ngang.
+
+---
+
+### IMAGE · Example: An assumption map with evidence
+
+- Kicker: Example · Break the brief
+- Title: An assumption map *with evidence*
+- On-slide: Hình: A table of assumptions with type, importance, evidence score and source of evidence
+- Speaker notes:
+  - Ví dụ cho card Break the brief, lấy từ project mẫu Travel Buddy.
+  - Mỗi dòng là một điều team đang tin, kèm mức quan trọng, mức evidence và nguồn.
+  - Câu hỏi cho lớp: trong bảng này, bạn sẽ chọn dòng nào để hỏi trước?
+- 🎨 Visual hint: REAL. Một ảnh lớn dưới tiêu đề. Ảnh: `assets/example-assumptions.png`.
+
+---
