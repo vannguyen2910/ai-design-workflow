@@ -166,7 +166,7 @@ Giới hạn: quote có thật chưa chắc ủng hộ đúng assumption (AI x�
 
 ### 2.4 Research questions
 
-**Chuỗi.** Ba assumption hàng đầu thành **research question**, rồi mỗi research question tách ra **5 đến 8 interview question**. Ví dụ trong Delivery App:
+**Chuỗi.** Ba assumption hàng đầu thành **research question**, rồi mỗi research question tách ra vài **interview question**, thường khoảng 5. Ví dụ trong Delivery App:
 
 1. **Assumption** là điều bạn tin: "khách bỏ đơn vì không đổi được khung giờ giao".
 2. **Research question** là điều nhóm cần học để xác nhận hoặc bác giả định đó: "Khách làm gì và nghĩ gì khi cần dời khung giờ giao?".
@@ -297,7 +297,7 @@ Ví dụ này dùng Uber Ride descriptor PRD. Problem (từ PRD): khách bỏ qu
 
 ## 4. Understand our users (theory)
 
-Input là research question đã quyết ở 2.4. Sau buổi thứ 5, bạn phỏng vấn một người ở nhà, hạn 20:00 thứ 7 19/12; chưa hẹn được user thật thì phỏng vấn một bạn cùng lớp và ghi rõ đó là buổi tập. Quy tắc dữ liệu (4.3) áp dụng ngay khi có transcript đầu tiên.
+Input là research question đã quyết ở 2.4. Sau buổi học này, bạn phỏng vấn một người ở nhà, hạn 20:00 thứ 7 19/12; chưa hẹn được user thật thì phỏng vấn một bạn cùng lớp và ghi rõ đó là buổi tập. Quy tắc dữ liệu (4.3) áp dụng ngay khi có transcript đầu tiên.
 
 ### 4.1 Methods: interview và survey
 
