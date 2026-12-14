@@ -1178,24 +1178,23 @@ last_synced: 2026-12-12
 
 ---
 
-### QUIZ · An assistant reads your inbox and replies. What stops a planted instruction?
+### QUIZ · AI helps answer customer email. Which step needs a person to approve?
 - Kicker: Quick check
-- Title: An assistant reads your inbox and replies. What stops a planted instruction?
+- Title: AI helps answer customer email. Which step needs a person to approve?
 - On-slide:
-  - A. Turn off training on your data
-  - B. Tell the assistant to be careful
-  - C. It only drafts, a person sends
-  - D. Switch to a newer model
-  - E. Check the log every month
+  - A. Reading a new email
+  - B. Finding the order details
+  - C. Sending the reply
+  - D. Preparing a suggested reply
+  - E. Sorting emails by topic
   - Answer: C
-  - Without sending on its own, one of the three dangerous things is gone. Still read who it goes to.
+  - A sent email cannot be taken back. Check who it goes to and what it says.
 - Speaker notes:
-  - Câu hỏi cho lớp: một trợ lý đọc hộp thư của bạn và tự trả lời khách, thay đổi nào chặn được dữ liệu bị gửi đi do email gài lệnh? Mỗi người gõ một chữ cái vào chat.
+  - Câu hỏi cho lớp: AI đang giúp trả lời email khách hàng, bước nào phải có người duyệt? Mỗi người gõ một chữ cái vào chat.
   - Đáp án hiện ở lần click kế tiếp: C.
-    - Trợ lý không tự gửi thì đã bỏ được một trong ba điều nguy hiểm. Người duyệt vẫn phải đọc người nhận và nội dung.
-    - Tắt chế độ học từ dữ liệu không liên quan đến việc gửi ra ngoài.
-    - Dặn cẩn thận hay đổi model không bảo đảm chặn được câu lệnh gài.
-    - Xem log hằng tháng chỉ giúp phát hiện sau khi đã gửi.
+    - Email đã gửi thì không lấy lại được, nên người duyệt đọc người nhận và nội dung trước khi gửi.
+    - Đọc, tìm thông tin, phân loại và viết nháp chưa đưa gì ra ngoài, sai thì vẫn sửa được.
+    - Khi email của khách có câu lệnh gài, bước duyệt này là chỗ chúng ta chặn lại.
 
 ---
 
