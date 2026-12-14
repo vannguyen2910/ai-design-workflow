@@ -101,6 +101,20 @@ test('every page links to the batch recordings, which list each playback', { ski
 		assert.match(readFileSync(join(DIST, page), 'utf8'), /href="\/ai-design-workflow\/classes\/batch-1\/videos\/"/, page);
 });
 
+test('every page links to the batch Q&A, which holds each session\'s questions under its lesson; the batch page links to it too', { skip }, () => {
+	const qa = readFileSync(join(DIST, 'classes/batch-1/qa/index.html'), 'utf8');
+	assert.match(qa, /<h2[^>]*>Lesson 1 · /);
+	assert.match(qa, /<h3[^>]*>Công cụ<\/h3>/);
+	assert.match(qa, /<details>\s*<summary>/);
+	for (const page of ['index.html', 'preparation/index.html', 'lessons/discover-the-problem/overview/index.html'])
+		assert.match(readFileSync(join(DIST, page), 'utf8'), /href="\/ai-design-workflow\/classes\/batch-1\/qa\/"/, page);
+	assert.match(readFileSync(join(DIST, 'classes/batch-1/index.html'), 'utf8'), /href="qa\/"/);
+	// the sidebar marks Q&A as the current page only on the batch Q&A, not on a playback's Q&A tab
+	assert.match(qa, /href="\/ai-design-workflow\/classes\/batch-1\/qa\/"\s+aria-current="page"/);
+	const tab = readFileSync(join(DIST, 'classes/batch-1/playback/design-process-with-ai/qa/index.html'), 'utf8');
+	assert.doesNotMatch(tab, /href="\/ai-design-workflow\/classes\/batch-1\/qa\/"\s+aria-current="page"/);
+});
+
 test('the batch page shows the class facts', { skip }, () => {
 	const html = readFileSync(join(DIST, 'classes/batch-1/index.html'), 'utf8').replace(/<[^>]+>/g, '');
 	for (const fact of ['10/12/2026', 'Thứ Năm, 19:30 đến 21:00', 'Chủ nhật, 14:00 đến 15:30', 'Winnie Nguyễn và Daphne', 'Số học viên: 5']) assert.ok(html.includes(fact), fact);

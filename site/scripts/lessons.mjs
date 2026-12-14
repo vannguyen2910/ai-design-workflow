@@ -174,7 +174,8 @@ export function parseMentees(text) {
 	});
 }
 
-// course/classes/<batch>/ holds mentees.md and playback/NN-<lesson-slug>.md (one per taught lesson)
+// course/classes/<batch>/ holds mentees.md, playback/NN-<lesson-slug>.md (one per taught lesson) and qa/ with the same file names
+// a playback's qa is the path of its Q&A file, or null
 export function listBatches() {
 	const CLASSES = join(ROOT, 'course/classes');
 	if (!existsSync(CLASSES)) return [];
@@ -192,7 +193,7 @@ export function listBatches() {
 				playbacks: (existsSync(playbackDir) ? readdirSync(playbackDir) : [])
 					.filter((f) => /^\d+-.+\.md$/.test(f))
 					.sort()
-					.map((f) => ({ num: Number(f.match(/^\d+/)[0]), slug: f.replace(/^\d+-|\.md$/g, ''), meta: frontmatter(join(playbackDir, f)), qa: existsSync(join(dir, 'qa', f)), deckCopy: existsSync(join(ROOT, 'site/public/decks', f.replace(/^\d+-|\.md$/g, ''), 'index.html')) })),
+					.map((f) => ({ num: Number(f.match(/^\d+/)[0]), slug: f.replace(/^\d+-|\.md$/g, ''), meta: frontmatter(join(playbackDir, f)), qa: existsSync(join(dir, 'qa', f)) ? join(dir, 'qa', f) : null, deckCopy: existsSync(join(ROOT, 'site/public/decks', f.replace(/^\d+-|\.md$/g, ''), 'index.html')) })),
 			};
 		})
 		.sort((a, b) => b.slug.localeCompare(a.slug, undefined, { numeric: true })); // newest batch first
