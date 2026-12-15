@@ -1,7 +1,7 @@
 ---
 // Top bar of the content panel: back, breadcrumb and search.
 import Search from 'virtual:starlight/components/Search';
-import { LESSON_ROUTE, PLAYBACK_ROUTE, lessonPages, listBatches, listLessons } from '../../scripts/lessons.mjs';
+import { LESSON_ROUTE, PLAYBACK_PAGES, PLAYBACK_ROUTE, WEEK_TITLES, lessonPages, listBatches, listLessons, weekOf } from '../../scripts/lessons.mjs';
 
 const { id, entry } = Astro.locals.starlightRoute;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -13,17 +13,29 @@ const batch = c && listBatches().find((b) => b.slug === c[1]);
 const p = id.match(PLAYBACK_ROUTE);
 const playback = p && batch?.playbacks.find((x) => x.slug === p[2]);
 
-// each crumb is [label, href]; no href means the current page
+// each crumb is [label, href]; no href means plain text, and the last crumb is the current page.
+// Lesson and playback trails end on the open tab: Tuần 1: AI Foundation › Lesson 2 › Thực hành
 let crumbs: [string, string?][] = home ? [['Giới thiệu chương trình']] : [[entry.data.title]];
 if (lesson) {
-	const first = lessonPages(lesson)[0][0];
-	crumbs = [['Lessons'], [`Lesson ${lesson.num}`, m![2] === first ? undefined : `${base}/lessons/${lesson.slug}/${first}/`]];
+	const pages = lessonPages(lesson);
+	const [first] = pages[0];
+	const week = weekOf(lesson.num);
+	crumbs = [
+		[week ? `Tuần ${week}: ${WEEK_TITLES[week - 1]}` : 'Lessons'],
+		[`Lesson ${lesson.num}`, m![2] === first ? undefined : `${base}/lessons/${lesson.slug}/${first}/`],
+		[pages.find(([page]) => page === m![2])?.[1] ?? entry.data.title],
+	];
 } else if (batch) {
 	crumbs = [['Classes'], [batch.label, c![2] ? `${base}/classes/${batch.slug}/` : undefined]];
-	if (playback) crumbs.push([`Lesson ${playback.num}`, p![3] ? `${base}/classes/${batch.slug}/playback/${playback.slug}/` : undefined]);
-	else if (c![2]) crumbs.push([entry.data.title]);
+	if (playback) {
+		const tab = p![3] ?? '';
+		crumbs.push([`Lesson ${playback.num}`, tab ? `${base}/classes/${batch.slug}/playback/${playback.slug}/` : undefined]);
+		crumbs.push([PLAYBACK_PAGES.find(([page]) => page === tab)![1]]);
+	} else if (c![2]) crumbs.push([entry.data.title]);
 } else if (id.startsWith('project/')) {
-	crumbs = [['Project'], [entry.data.title]];
+	// "Project brief: Chia tiền…" -> Project › Brief; the page title already gives the rest
+	const name = entry.data.title.split(':')[0].replace(/^Project\s+/i, '');
+	crumbs = [['Project'], [name.charAt(0).toUpperCase() + name.slice(1)]];
 }
 const parent = crumbs.findLast(([, href]) => href)?.[1] || `${base}/`;
 ---
@@ -137,16 +149,20 @@ const parent = crumbs.findLast(([, href]) => href)?.[1] || `${base}/`;
 		.topbar {
 			gap: 8px;
 		}
-		li:not(:last-child) {
+		/* phones keep the last two crumbs, so the open tab still says which lesson it belongs to */
+		li:not(:nth-last-child(-n + 2)) {
 			display: none;
 		}
-		li:last-child::before {
+		li:nth-last-child(2)::before {
 			content: none;
+		}
+		/* every crumb on one 44px line, so a link (a tap target) and plain text sit level */
+		li {
+			line-height: 44px;
 		}
 		.crumbs a {
 			display: block;
 			padding-inline: 6px;
-			line-height: 44px;
 		}
 	}
 </style>
