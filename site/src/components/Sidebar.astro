@@ -27,7 +27,7 @@ const ICON = {
 // Video and Q&A open the newest batch's page; Q&A shows once that batch has a Q&A file.
 const links = [
 	{ label: 'Video', href: batches.length ? `${base}/classes/${batches[0].slug}/videos/` : '', icon: 'play', internal: 'videos' },
-	{ label: 'Q&A', href: batches[0]?.playbacks.some((p) => p.qa) ? `${base}/classes/${batches[0].slug}/qa/` : '', icon: 'help', internal: 'qa' },
+	{ label: 'Q&A', href: batches[0]?.qa.length ? `${base}/classes/${batches[0].slug}/qa/` : '', icon: 'help', internal: 'qa' },
 	{ label: 'Zoom', href: 'https://us06web.zoom.us/j/86858277138', icon: 'video' },
 	{ label: 'Discord', href: 'https://discord.gg/4WnDES9wD', icon: 'chat' },
 	{ label: 'Practice', href: 'https://www.figma.com/board/Mm9vghSGlC2a7a8OJmoeOV/Batch-1---AI-Design-Workflow?node-id=0-1&t=OaD3LjXdOpFteEvA-1', icon: 'board' },

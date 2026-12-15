@@ -1,7 +1,10 @@
 // node --test "site/scripts/*.test.mjs"
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { isGenerated, renderLessonVideo, renderOverview, renderPlayback, renderSlidesPage } from './lesson-pages.mjs';
+import { mkdtempSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { isGenerated, qaBody, renderLessonQa, renderLessonVideo, renderOverview, renderPlayback, renderSlidesPage } from './lesson-pages.mjs';
 
 const lesson = (extra = {}) => ({ num: 3, slug: 'a', lesson: { title: 'Title', summary: 'Tóm tắt' }, practiceText: null, ...extra });
 const playback = (meta = {}) => ({ num: 3, slug: 'a', meta: { description: 'Mô tả', ...meta } });
@@ -103,4 +106,40 @@ test('playback Slides tab shows the deck copy in the page when the site has one'
 	assert.match(withCopy.slides, /<iframe class="hub-slides" src="\.\.\/\.\.\/\.\.\/\.\.\/\.\.\/decks\/a\/index\.html"/);
 	assert.match(withCopy.slides, /Slides của buổi này/);
 	assert.doesNotMatch(renderPlayback(playback(meta)).slides, /<iframe/);
+});
+
+// a Q&A file as the mentor writes it: frontmatter, a title, topics as ##, each question folded
+const qaFile = (name, topic) => {
+	const file = join(mkdtempSync(join(tmpdir(), 'qa-')), name);
+	writeFileSync(file, `---\ntitle: "Q&A"\n---\n\n# Q&A\n\n## ${topic}\n\n<details>\n<summary>Câu hỏi {x}?</summary>\n\nTrả lời.\n\n</details>\n`);
+	return file;
+};
+
+test('Q&A bodies drop the frontmatter and title; under a heading of their own, their topics go one level down', () => {
+	const file = qaFile('01-a.md', 'Công cụ');
+	assert.equal(qaBody(file).split('\n')[0], '## Công cụ');
+	assert.equal(qaBody(file, 1).split('\n')[0], '### Công cụ');
+	assert.doesNotMatch(qaBody(file), /title:|^# /m);
+});
+
+test('a lesson Q&A tab is plain markdown and names the batch only when two batches have Q&A', () => {
+	assert.equal(renderLessonQa(lesson({ qa: [] })), null);
+	const one = renderLessonQa(lesson({ qa: [{ path: qaFile('03-a.md', 'Công cụ'), label: 'Batch 1' }] }));
+	assert.match(one, /^title: "Q&A"$/m);
+	assert.match(one, /<!-- Generated/);
+	assert.doesNotMatch(one, /\{\/\*/, 'an MDX comment would show as text in a .md page');
+	assert.match(one, /^## Công cụ$/m);
+	assert.doesNotMatch(one, /Batch 1/);
+	const two = renderLessonQa(lesson({ qa: [{ path: qaFile('03-a.md', 'Công cụ'), label: 'Batch 2' }, { path: qaFile('03-a.md', 'Skill'), label: 'Batch 1' }] }));
+	assert.match(two, /^## Batch 2\n\n### Công cụ[\s\S]*^## Batch 1\n\n### Skill/m);
+	assert.ok(isGenerated('a-qa.md'));
+});
+
+test('a playback Q&A tab holds the Q&A of its week, each lesson under its own heading when there are two', () => {
+	assert.ok(!('qa' in renderPlayback(playback())));
+	const one = renderPlayback({ ...playback(), qa: [{ num: 3, path: qaFile('03-a.md', 'Công cụ') }] }, () => 'Title');
+	assert.match(one.qa, /^## Công cụ$/m);
+	assert.doesNotMatch(one.qa, /Lesson 3/);
+	const both = renderPlayback({ ...playback(), qa: [{ num: 3, path: qaFile('03-a.md', 'Công cụ') }, { num: 4, path: qaFile('04-b.md', 'Skill') }] }, (n) => `Bài ${n}`);
+	assert.match(both.qa, /^## Lesson 3 · Bài 3\n\n### Công cụ[\s\S]*^## Lesson 4 · Bài 4\n\n### Skill/m);
 });

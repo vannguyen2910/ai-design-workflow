@@ -19,9 +19,11 @@ Số batch, lesson, ngày học, file `.vtt`, file chat, link video (có thể c
 |---|---|---|
 | `course/classes/<batch>/private/session-<n>-transcript.md` và `-raw.txt` | Transcript biên tập và bản gộp nguyên văn | Không (đã gitignore) |
 | `course/classes/<batch>/playback/<NN>-<slug>.md` | Frontmatter `video`, `slides`, và recap | Có |
-| `course/classes/<batch>/qa/<NN>-<slug>.md` | Q&A, tự thành tab thứ năm | Có |
+| `course/classes/<batch>/qa/<NN>-<slug>.md` | Q&A của một lesson, hiện ở tab Q&A của lesson đó, của playback tuần đó và trên trang Q&A của batch | Có |
 
 Chép khung từ playback và Q&A của `batch-1`, Lesson 1.
+
+Một file playback chứa cả tuần: buổi thứ Năm là lesson của tên file, buổi Chủ nhật là lesson kế tiếp (`video-session-2`). File Q&A thì tách theo buổi: Q&A buổi Chủ nhật của tuần 1 nằm ở `qa/02-ai-agent.md`, không gộp vào `qa/01-design-process-with-ai.md`.
 
 ## Quy trình
 

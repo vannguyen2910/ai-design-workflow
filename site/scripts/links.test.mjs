@@ -101,6 +101,15 @@ test('every page links to the batch recordings, which list each playback', { ski
 		assert.match(readFileSync(join(DIST, page), 'utf8'), /href="\/ai-design-workflow\/classes\/batch-1\/videos\/"/, page);
 });
 
+test('a lesson with Q&A has a Q&A tab after Video; a lesson without has none', { skip }, () => {
+	const html = readFileSync(join(DIST, 'lessons/design-process-with-ai/qa/index.html'), 'utf8');
+	const tabs = html.match(/<nav class="tabs[^"]*"[\s\S]*?<\/nav>/)[0];
+	assert.match(tabs, /video\/"[^>]*>Video<\/a>[\s\S]*qa\/" aria-current="page"[^>]*>Q&amp;A<\/a>/);
+	assert.match(html, /<h2[^>]*>Công cụ<\/h2>/);
+	assert.match(html, /<details>\s*<summary>/);
+	assert.ok(!exists('lessons/ai-agent/qa/'), 'Lesson 2 has no Q&A file yet');
+});
+
 test('every page links to the batch Q&A, which holds each session\'s questions under its lesson; the batch page links to it too', { skip }, () => {
 	const qa = readFileSync(join(DIST, 'classes/batch-1/qa/index.html'), 'utf8');
 	assert.match(qa, /<h2[^>]*>Lesson 1 · /);

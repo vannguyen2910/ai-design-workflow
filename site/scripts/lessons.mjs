@@ -53,6 +53,8 @@ export function listLessons() {
 				deckCopy: existsSync(join(ROOT, 'site/public/decks', slug, 'index.html')),
 				// class recordings of this lesson, from every batch's playback file
 				videos: lessonVideos(num),
+				// the Q&A of this lesson, one per batch that has a qa/ file for it
+				qa: lessonQa(num),
 			};
 		})
 		.filter(Boolean);
@@ -107,7 +109,7 @@ export function weekGroups(num, tasks) {
 }
 
 // route ids of the pages of one lesson
-export const LESSON_ROUTE = /^lessons\/([^/]+)\/(overview|lesson|slides|video|practice|reference)$/;
+export const LESSON_ROUTE = /^lessons\/([^/]+)\/(overview|lesson|slides|video|qa|practice|reference)$/;
 
 // one class of a batch: classes/<batch>/playback/<lesson>, plus its tabs as [page, label]
 export const PLAYBACK_ROUTE = /^classes\/([^/]+)\/playback\/([^/]+?)(?:\/(video|slides|notes|qa))?$/;
@@ -121,6 +123,7 @@ export function lessonPages(l) {
 		['lesson', 'Lý thuyết'],
 		l.lesson.slides && ['slides', 'Slides'],
 		l.videos?.length && ['video', 'Video'],
+		l.qa?.length && ['qa', 'Q&A'],
 		l.practice && ['practice', 'Thực hành'],
 		l.reference && ['reference', 'Tài liệu'],
 	].filter(Boolean);
@@ -161,6 +164,11 @@ export function lessonVideos(num, batches = listBatches()) {
 	);
 }
 
+// The Q&A of one lesson, newest batch first: { num, slug, path, batch, label }
+export function lessonQa(num, batches = listBatches()) {
+	return batches.flatMap((b) => b.qa.filter((q) => q.num === num).map((q) => ({ ...q, batch: b.slug, label: b.label })));
+}
+
 // mentees.md: one `- [Name](https://link)` line per mentee. Only http(s) links count, because they end up in an iframe.
 export function parseMentees(text) {
 	const seen = {};
@@ -174,8 +182,15 @@ export function parseMentees(text) {
 	});
 }
 
-// course/classes/<batch>/ holds mentees.md, playback/NN-<lesson-slug>.md (one per taught lesson) and qa/ with the same file names
-// a playback's qa is the path of its Q&A file, or null
+// course/classes/<batch>/ holds mentees.md, playback/NN-<lesson-slug>.md and qa/NN-<lesson-slug>.md.
+// A playback file holds a week: its own lesson and the next one, unless the next lesson has a playback file of its own.
+// A Q&A file holds one lesson, named like its folder in lessons/. A playback's qa lists the Q&A of its lessons.
+const lessonFiles = (dir) =>
+	(existsSync(dir) ? readdirSync(dir) : [])
+		.filter((f) => /^\d+-.+\.md$/.test(f))
+		.sort()
+		.map((f) => ({ num: Number(f.match(/^\d+/)[0]), slug: f.replace(/^\d+-|\.md$/g, ''), path: join(dir, f) }));
+
 export function listBatches() {
 	const CLASSES = join(ROOT, 'course/classes');
 	if (!existsSync(CLASSES)) return [];
@@ -184,16 +199,26 @@ export function listBatches() {
 		.map((d) => {
 			const dir = join(CLASSES, d.name);
 			const menteesFile = join(dir, 'mentees.md');
-			const playbackDir = join(dir, 'playback');
+			const qa = lessonFiles(join(dir, 'qa'));
+			const files = lessonFiles(join(dir, 'playback'));
+			const playbacks = files.map((f) => {
+				const lessons = [f.num, f.num + 1].filter((n) => n === f.num || !files.some((o) => o.num === n));
+				return {
+					num: f.num,
+					slug: f.slug,
+					meta: frontmatter(f.path),
+					lessons,
+					qa: qa.filter((q) => lessons.includes(q.num)),
+					deckCopy: existsSync(join(ROOT, 'site/public/decks', f.slug, 'index.html')),
+				};
+			});
 			return {
 				slug: d.name,
 				label: d.name.replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase()), // batch-1 -> Batch 1
 				dir,
 				mentees: existsSync(menteesFile) ? parseMentees(readFileSync(menteesFile, 'utf8').replace(/<!--[\s\S]*?-->/g, '')) : [],
-				playbacks: (existsSync(playbackDir) ? readdirSync(playbackDir) : [])
-					.filter((f) => /^\d+-.+\.md$/.test(f))
-					.sort()
-					.map((f) => ({ num: Number(f.match(/^\d+/)[0]), slug: f.replace(/^\d+-|\.md$/g, ''), meta: frontmatter(join(playbackDir, f)), qa: existsSync(join(dir, 'qa', f)) ? join(dir, 'qa', f) : null, deckCopy: existsSync(join(ROOT, 'site/public/decks', f.replace(/^\d+-|\.md$/g, ''), 'index.html')) })),
+				playbacks,
+				qa,
 			};
 		})
 		.sort((a, b) => b.slug.localeCompare(a.slug, undefined, { numeric: true })); // newest batch first

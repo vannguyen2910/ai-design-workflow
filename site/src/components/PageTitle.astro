@@ -10,7 +10,7 @@ const p = id.match(PLAYBACK_ROUTE);
 const lesson = listLessons().find((l) => l.slug === (m?.[1] || p?.[2]));
 // a class without a Q&A file gets no Q&A tab
 const playback = p && listBatches().find((b) => b.slug === p[1])?.playbacks.find((c) => c.slug === p[2]);
-const hasQa = playback?.qa;
+const hasQa = playback?.qa.length;
 // a mentee's page links out to their project on the title row; lesson and class decks open from their Slides tab
 const [, batchSlug, menteeSlug] = id.match(/^classes\/([^/]+)\/mentees\/([^/]+)$/) || [];
 const mentee = menteeSlug && listBatches().find((b) => b.slug === batchSlug)?.mentees.find((x) => x.slug === menteeSlug);
