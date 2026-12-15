@@ -1,7 +1,7 @@
 // node --test site/scripts
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { afterDue, lessonDeadlines, listLessons, PLAYBACK_PAGES, PLAYBACK_ROUTE, lessonPages, parseMentees, parseWeekTasks, weekGroups, weekOf, WEEK_TITLES, youtubeEmbed } from './lessons.mjs';
+import { afterDue, LESSON_ROUTE, lessonDeadlines, listLessons, PLAYBACK_PAGES, PLAYBACK_ROUTE, lessonPages, parseMentees, parseWeekTasks, weekGroups, weekOf, WEEK_TITLES, youtubeEmbed } from './lessons.mjs';
 
 test('youtubeEmbed', () => {
 	const want = 'https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ';
@@ -86,9 +86,10 @@ test('weekGroups: an odd lesson not yet split still shows both sessions', () => 
 
 test('lessonPages: slides sit next to theory; pages without a source are hidden', () => {
 	assert.deepEqual(
-		lessonPages({ lesson: { slides: 'https://s.dev' }, practice: {}, reference: true, videos: [{}] }).map(([page]) => page),
-		['overview', 'lesson', 'slides', 'video', 'practice', 'reference'],
+		lessonPages({ lesson: { slides: 'https://s.dev' }, practice: {}, reference: true, videos: [{}], qa: [{}] }).map(([page]) => page),
+		['overview', 'lesson', 'slides', 'video', 'qa', 'practice', 'reference'],
 	);
+	assert.deepEqual('lessons/a-b/qa'.match(LESSON_ROUTE).slice(1), ['a-b', 'qa']);
 	assert.deepEqual(lessonPages({ lesson: {}, practice: null, reference: false, videos: [] }).map(([page]) => page), ['overview', 'lesson']);
 });
 

@@ -2,7 +2,7 @@
 // Generated files are gitignored. Edit the lesson, practice and playback files instead.
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { esc, GENERATED, isGenerated, renderLessonVideo, renderOverview, renderPlayback, renderSlidesPage } from './lesson-pages.mjs';
+import { esc, GENERATED, isGenerated, qaBody, qaPage, renderLessonQa, renderLessonVideo, renderOverview, renderPlayback, renderSlidesPage } from './lesson-pages.mjs';
 import { lessonPages, listBatches, listLessons, playbackVideos, ROOT, weekOf } from './lessons.mjs';
 
 const lessons = listLessons();
@@ -29,6 +29,9 @@ for (const l of lessons) {
 	const video = renderLessonVideo(l);
 	if (video) writeFileSync(join(l.materials, `${l.slug}-video.mdx`), video);
 	else rmSync(join(l.materials, `${l.slug}-video.mdx`), { force: true });
+	const qa = renderLessonQa(l);
+	if (qa) writeFileSync(join(l.materials, `${l.slug}-qa.md`), qa);
+	else rmSync(join(l.materials, `${l.slug}-qa.md`), { force: true });
 }
 
 console.log(`lesson pages: ${lessons.length} lessons`);
@@ -53,11 +56,12 @@ for (const b of batches) {
 	mkdirSync(join(out, 'mentees'), { recursive: true });
 
 	for (const p of b.playbacks) {
-		const pages = renderPlayback(p);
+		const pages = renderPlayback(p, (num) => lessons.find((l) => l.num === num)?.lesson.title || '');
 		mkdirSync(join(out, 'playback', p.slug), { recursive: true });
 		writeFileSync(join(out, 'playback', `${p.slug}.mdx`), pages.overview);
 		writeFileSync(join(out, 'playback', p.slug, 'video.mdx'), pages.video);
 		writeFileSync(join(out, 'playback', p.slug, 'slides.mdx'), pages.slides);
+		if (pages.qa) writeFileSync(join(out, 'playback', p.slug, 'qa.md'), pages.qa);
 	}
 
 	// a YouTube recording shows its thumbnail on the card
@@ -94,6 +98,7 @@ ${b.mentees
 	// shortcut: about.md is pasted into an MDX page, so a bare `{` or `<` in it breaks the build. Render it as markdown if that bites.
 	const aboutFile = join(b.dir, 'about.md');
 	const about = existsSync(aboutFile) ? readFileSync(aboutFile, 'utf8').replace(/^---\n[\s\S]*?\n---\n/, '').replace(/^# .*\n/, '').trim() : '';
+	const qaSection = b.qa.length ? `\n\n## Q&A\n\n[Xem Q&A của các buổi học](qa/)` : '';
 	writeFileSync(
 		join(out, 'index.mdx'),
 		page(
@@ -101,7 +106,7 @@ ${b.mentees
 			`Tổng quan, playback và workspace của mentee, ${b.label}`,
 			`## Playback
 
-${playback}
+${playback}${qaSection}
 
 ## Overview
 
@@ -144,6 +149,19 @@ ${b.playbacks
 				: 'Chưa có video nào.',
 		),
 	);
+
+	// every Q&A of the batch on one page, one section per lesson, linked from the sidebar and the batch overview.
+	// Each lesson's Q&A tab and each playback's Q&A tab show the same files.
+	if (b.qa.length)
+		writeFileSync(
+			join(out, 'qa.md'),
+			qaPage(
+				'Q&A',
+				`Câu hỏi và câu trả lời trong các buổi học, ${b.label}`,
+				b.qa.map((q) => `## Lesson ${q.num} · ${lessons.find((l) => l.slug === q.slug)?.lesson.title || q.slug}\n\n${qaBody(q.path, 1)}`).join('\n\n'),
+				'qa/',
+			),
+		);
 
 	// only mentees with a workspace link get a page; its "Mở project" button is on the title row (PageTitle.astro)
 	for (const m of b.mentees.filter((x) => x.url)) {
