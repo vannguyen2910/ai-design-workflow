@@ -107,7 +107,11 @@ test('a lesson with Q&A has a Q&A tab after Video; a lesson without has none', {
 	assert.match(tabs, /video\/"[^>]*>Video<\/a>[\s\S]*qa\/" aria-current="page"[^>]*>Q&amp;A<\/a>/);
 	assert.match(html, /<h2[^>]*>Công cụ<\/h2>/);
 	assert.match(html, /<details>\s*<summary>/);
-	assert.ok(!exists('lessons/ai-agent/qa/'), 'Lesson 2 has no Q&A file yet');
+	assert.ok(exists('lessons/ai-agent/qa/'), 'Lesson 2 has its own Q&A file');
+	assert.ok(!exists('lessons/discover-the-problem/qa/'), 'a lesson without a Q&A file has no Q&A tab');
+	// the week's playback holds both lessons' Q&A, each under its lesson
+	const week = readFileSync(join(DIST, 'classes/batch-1/playback/design-process-with-ai/qa/index.html'), 'utf8');
+	assert.match(week, /<h2[^>]*>Lesson 1 · [\s\S]*<h2[^>]*>Lesson 2 · /);
 });
 
 test('every page links to the batch Q&A, which holds each session\'s questions under its lesson; the batch page links to it too', { skip }, () => {
