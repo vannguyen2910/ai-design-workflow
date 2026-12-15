@@ -49,6 +49,11 @@ const lessons = listLessons().filter((l) => l.num !== 0).map((l) => {
 });
 // a week shows up once it has a lesson
 const weeks = WEEK_TITLES.map((title, i) => ({ n: i + 1, title, lessons: lessons.filter((l) => l.week === i + 1) })).filter((w) => w.lessons.length);
+// weeks and lessons fold: on a lesson page its week and lesson start open; elsewhere the week of the
+// newest batch's latest session (its newest playback or Q&A file), or Tuần 1 before the first session
+const lastSession = Math.max(0, ...(batches[0] ? [...batches[0].playbacks, ...batches[0].qa].map((f) => f.num) : []));
+const openWeek = lessons.find((l) => l.open)?.week ?? (lastSession ? weekOf(lastSession) : weeks[0]?.n);
+const CHEVRON = 'M9 6l6 6-6 6';
 ---
 
 <div class="sb">
@@ -86,19 +91,23 @@ const weeks = WEEK_TITLES.map((title, i) => ({ n: i + 1, title, lessons: lessons
 
 	{
 		weeks.map((w) => (
-			<>
-				<p class="group" id={`sb-week-${w.n}`}>Tuần {w.n}: {w.title}</p>
-				<ul aria-labelledby={`sb-week-${w.n}`}>
+			<details class="week" open={w.n === openWeek}>
+				<summary class="group" title={`Tuần ${w.n}: ${w.title}`}>
+					<span class="week-name"><b>Tuần {w.n}</b><span>{w.title}</span></span>
+					<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d={CHEVRON} /></svg>
+				</summary>
+				<ul>
 					{
 					w.lessons.map((l) => (
 						<li>
-							<a class:list={['item', { open: l.open }]} href={`${l.href}${l.pages[0][0]}/`}>
-								<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-									<path d={ICON.lesson} />
-								</svg>
-								Lesson {l.num}
-							</a>
-							{l.open && (
+							<details class="lesson" open={l.open}>
+								<summary class:list={['item', { open: l.open }]}>
+									<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+										<path d={ICON.lesson} />
+									</svg>
+									Lesson {l.num}
+									<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d={CHEVRON} /></svg>
+								</summary>
 								<ul class="sub">
 									{l.pages.map(([page, label]) => (
 										<li>
@@ -109,12 +118,12 @@ const weeks = WEEK_TITLES.map((title, i) => ({ n: i + 1, title, lessons: lessons
 										</li>
 									))}
 								</ul>
-							)}
+							</details>
 						</li>
 					))
 				}
 				</ul>
-			</>
+			</details>
 		))
 	}
 
@@ -197,7 +206,8 @@ const weeks = WEEK_TITLES.map((title, i) => ({ n: i + 1, title, lessons: lessons
 		padding: 0;
 		list-style: none;
 	}
-	a {
+	a,
+	summary.item {
 		display: flex;
 		align-items: center;
 		gap: 10px;
@@ -207,9 +217,73 @@ const weeks = WEEK_TITLES.map((title, i) => ({ n: i + 1, title, lessons: lessons
 		color: var(--text);
 		text-decoration: none;
 	}
-	a:hover {
+	a:hover,
+	summary.item:hover {
 		background: var(--surface-hover);
 	}
+	/* folding weeks and lessons: the whole row toggles, a chevron turns when open */
+	summary {
+		cursor: pointer;
+		list-style: none;
+		user-select: none;
+	}
+	summary::-webkit-details-marker {
+		display: none;
+	}
+	summary:focus-visible {
+		outline: 2px solid var(--accent);
+		outline-offset: -2px;
+	}
+	.chev {
+		flex: none;
+		width: 14px;
+		height: 14px;
+		margin-inline-start: auto;
+		fill: none;
+		stroke: var(--text-faint);
+		stroke-width: 2;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+		transition: transform 0.15s ease;
+	}
+	details[open] > summary > .chev {
+		transform: rotate(90deg);
+	}
+	/* a week row is one line: "Tuần N" in bold, its title muted and cut with "…" (the full name is the row's tooltip) */
+	summary.group {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		min-height: 32px;
+		margin: 6px 0 0;
+		padding: 7px 10px;
+		border-radius: var(--radius-control);
+		font-size: var(--sl-text-xs);
+		color: var(--text-muted);
+	}
+	summary.group:hover {
+		background: var(--surface-hover);
+	}
+	summary.group:hover .week-name span {
+		color: var(--text);
+	}
+	.week-name {
+		display: flex;
+		gap: 6px;
+		min-width: 0;
+	}
+	.week-name b {
+		flex: none;
+		color: var(--text);
+		font-weight: var(--w-strong);
+	}
+	.week-name span {
+		font-weight: var(--w-body);
+		overflow: hidden;
+		text-overflow: ellipsis;
+		white-space: nowrap;
+	}
+
 	.brand {
 		margin-bottom: 14px;
 	}
@@ -313,7 +387,8 @@ const weeks = WEEK_TITLES.map((title, i) => ({ n: i + 1, title, lessons: lessons
 	@media (max-width: 49.999rem) {
 		a,
 		.sub a,
-		.links a {
+		.links a,
+		summary.group {
 			min-height: 44px;
 		}
 		.item[aria-current],
