@@ -97,6 +97,9 @@ test('every page links to the batch recordings, which list each playback', { ski
 	assert.match(videos, /href="\.\.\/playback\/design-process-with-ai\/video\/"/);
 	// Week 1's playback file has two recordings, one card each
 	assert.match(videos, /Week 1 · Lesson 1[\s\S]*Week 1 · Lesson 2/);
+	// the batch page's Playback shows the same two cards, so Lesson 2 is not hidden inside Lesson 1's
+	const batch = readFileSync(join(DIST, 'classes/batch-1/index.html'), 'utf8');
+	assert.match(batch, /Week 1 · Lesson 1[\s\S]*Week 1 · Lesson 2[\s\S]*Overview/);
 	for (const page of ['index.html', 'preparation/index.html', 'lessons/discover-the-problem/overview/index.html'])
 		assert.match(readFileSync(join(DIST, page), 'utf8'), /href="\/ai-design-workflow\/classes\/batch-1\/videos\/"/, page);
 });

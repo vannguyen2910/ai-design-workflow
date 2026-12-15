@@ -66,19 +66,31 @@ for (const b of batches) {
 
 	// a YouTube recording shows its thumbnail on the card
 	const img = (src) => (src ? `\n    <img class="lesson-card__thumb" src="${src}" alt="" loading="lazy" />` : '');
-	const thumb = (p) => img(playbackVideos(p)[0]?.thumb);
 	const titleOf = (p) => esc(lessons.find((l) => l.slug === p.slug)?.lesson.title || p.meta.title || p.slug);
-	const playback = b.playbacks.length
-		? `<div class="lesson-cards">
-${b.playbacks
-	.map(
-		(p) => `  <a class="lesson-card" href="playback/${p.slug}/">${thumb(p)}
+	// One card per recording: a week's playback holds both lessons, so Lesson 2 gets its own card.
+	// A playback without a recording still gets a card that says so. `to` is the playback's folder, `page` the subpage.
+	const recordingCards = (to, page, text) =>
+		b.playbacks
+			.flatMap((p) => {
+				const videos = playbackVideos(p);
+				if (!videos.length)
+					return [`  <a class="lesson-card" href="${to}${p.slug}/">
     <span class="lesson-card__kicker">Lesson ${p.num}</span>
     <strong class="lesson-card__title">${titleOf(p)}</strong>
-    <span class="lesson-card__text">${playbackVideos(p).length ? 'Video, slides và ghi chú' : 'Chưa có video'}</span>
+    <span class="lesson-card__text">Chưa có video</span>
+  </a>`];
+				return videos.map(
+					(v) => `  <a class="lesson-card" href="${to}${p.slug}/${page}">${img(v.thumb)}
+    <span class="lesson-card__kicker">Week ${weekOf(v.lesson)} · Lesson ${v.lesson}</span>
+    <strong class="lesson-card__title">${esc(lessons.find((l) => l.num === v.lesson)?.lesson.title || p.meta.title || p.slug)}</strong>
+    <span class="lesson-card__text">${text}</span>
   </a>`,
-	)
-	.join('\n')}
+				);
+			})
+			.join('\n');
+	const playback = b.playbacks.length
+		? `<div class="lesson-cards">
+${recordingCards('playback/', '', 'Video, slides và ghi chú')}
 </div>`
 		: 'Chưa có playback nào.';
 	const mentees = b.mentees.length
@@ -126,25 +138,7 @@ ${mentees}`,
 			`Video ghi hình các buổi học, ${b.label}`,
 			b.playbacks.length
 				? `<div class="lesson-cards">
-${b.playbacks
-	// one card per recording; a playback without one still gets a card that says so
-	.flatMap((p) => {
-		const videos = playbackVideos(p);
-		if (!videos.length)
-			return [`  <a class="lesson-card" href="../playback/${p.slug}/">
-    <span class="lesson-card__kicker">Lesson ${p.num}</span>
-    <strong class="lesson-card__title">${titleOf(p)}</strong>
-    <span class="lesson-card__text">Chưa có video</span>
-  </a>`];
-		return videos.map(
-			(v) => `  <a class="lesson-card" href="../playback/${p.slug}/video/">${img(v.thumb)}
-    <span class="lesson-card__kicker">Week ${weekOf(v.lesson)} · Lesson ${v.lesson}</span>
-    <strong class="lesson-card__title">${esc(lessons.find((l) => l.num === v.lesson)?.lesson.title || p.meta.title || p.slug)}</strong>
-    <span class="lesson-card__text">Xem video</span>
-  </a>`,
-		);
-	})
-	.join('\n')}
+${recordingCards('../playback/', 'video/', 'Xem video')}
 </div>`
 				: 'Chưa có video nào.',
 		),
