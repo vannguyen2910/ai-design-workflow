@@ -2270,12 +2270,18 @@ last_synced: 2026-12-13
 - Title: Competitor *analysis*
 - On-slide:
   - Ảnh bảng đối thủ trong hub Travel Buddy: bảng đối thủ theo vai trò và bảng bằng chứng theo tiêu chí
+  - Ảnh so sánh theo màn hình: Explore, Search bar, Filters, Sort và Search results giữa các nền tảng. File ảnh: assets/example-competitor-screen-map.webp
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Bảng đối thủ trong hub Travel Buddy, AI điền rồi chúng ta đối chiếu.
     - Hai bảng: đối thủ theo vai trò (trực tiếp, gián tiếp) và bằng chứng theo tiêu chí.
     - Mỗi ô ghi tên file ảnh nguồn.
+  - Ảnh thứ hai là cách làm truyền thống của cùng việc này:
+    - Chúng ta chụp màn hình từng nền tảng, xếp thành hàng, mỗi cột là một màn như Home, Search, Filters và Sort, rồi dán sticky note nhận xét lên từng ảnh.
+    - Bên trái, sticky note được gom theo chức năng: Explore, Search bar, Filters, Sort và Search results. Nhìn một nhóm là thấy các nền tảng xử lý chức năng đó khác nhau chỗ nào.
+    - Làm tay thế này cho cái nhìn rất rõ, nhưng tốn nhiều thời gian chụp, xếp và ghi, và ô nào cũng dễ ghi theo trí nhớ thay vì theo ảnh.
+    - Bảng ở ảnh đầu làm cùng việc đó. Khác ở chỗ AI điền bản nháp, còn chúng ta đối chiếu với ảnh gốc.
   - Lỗi hay gặp:
     - AI điền bảng so sánh luồng chọn khung giờ của ba app, rất gọn, nhưng một ô ghi tính năng ảnh không có.
     - Mở ảnh gốc cho hai ba tiêu chí quan trọng nhất, ghi tỷ lệ ô sai.
@@ -2284,7 +2290,7 @@ last_synced: 2026-12-13
 
   > Bạn sẽ mở ảnh gốc kiểm tra ô nào đầu tiên?
 
-- 🎨 Visual hint: REAL. Một ảnh, gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
+- 🎨 Visual hint: REAL. Hai ảnh, hiện lần lượt theo click, mỗi ảnh gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
 
 ---
 

@@ -200,6 +200,27 @@ last_synced: 2026-12-13
 
 ---
 
+### IMAGE · A traditional UX audit
+
+- Kicker: Ví dụ
+- Title: UX Audit *làm tay*
+- On-slide:
+  - Ảnh bảng UX audit làm tay trên spreadsheet: mỗi dòng là một vấn đề, kèm trang, heuristic, mức severity và số chuyên gia nhắc tới. File ảnh: assets/trad-ux-audit-table.webp
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là cách làm UX Audit truyền thống: một bảng tính, mỗi dòng ghi một vấn đề của sản phẩm.
+  - Các cột gồm trang, vấn đề, heuristic bị vi phạm, mức severity, số chuyên gia nhắc tới và cột Recommendations. Màu đỏ càng đậm thì vấn đề càng nặng, và dòng đậm nhất ghi "Requires IMMEDIATE FIX".
+  - Ở ví dụ này, vấn đề nặng nhất là link văn bản không khác gì chữ thường, và có năm chuyên gia cùng nhắc tới.
+  - Cột Recommendations vẫn để trống. Điền bảng kiểu này mất nhiều thời gian vì từng dòng phải có người xem màn hình, chọn heuristic và chấm mức độ.
+  - Với AI, chúng ta vẫn giữ cấu trúc này. Khác ở chỗ AI soạn bản nháp từng dòng kèm evidence, còn chúng ta kiểm tra và chấm severity cuối.
+
+  > Nhìn bảng này, bạn thấy cột nào AI soạn nháp được và cột nào bạn vẫn phải tự quyết?
+
+- 🎨 Visual hint: REAL. Một ảnh bảng, gần full bleed; chữ trong ảnh giữ nguyên tiếng Anh.
+
+---
+
 ### DIAGRAM · Criteria stack
 - Kicker: Đầu vào
 - Title: Bộ tiêu chí để audit UX
