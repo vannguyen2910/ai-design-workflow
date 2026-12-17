@@ -1,6 +1,6 @@
 ---
 title: "From Transcript to Opportunity"
-summary: "Đi từ transcript sạch đến insight, persona, journey map và design challenge."
+summary: "Đi từ transcript đã được clean up đến insight, persona, journey map và design challenge."
 type: practice
 program: ai-design-workflow
 lesson: research-you-can-trust
@@ -10,8 +10,9 @@ draft: true
 
 ## Bạn sẽ có gì
 
-- Một file synthesis với insight đã kiểm tra
-- Persona, journey map, opportunity và design challenge
+- Mỗi insight là một file markdown, gom thành một research report
+- Persona, journey map, opportunity map và design challenge
+- Bản đầu problem brief một trang cho lead, có design challenge
 
 Cả hai phần đều làm ở nhà. Đầu buổi Lesson 6 chúng ta chữa bài.
 
@@ -22,7 +23,7 @@ Cả hai phần đều làm ở nhà. Đầu buổi Lesson 6 chúng ta chữa b�
 
 ## Trước khi bắt đầu
 
-- Mang theo transcript sạch, scope và research question từ Lesson 3 và 4.
+- Mang theo transcript đã được clean up, scope và research question từ Lesson 3 và 4.
 - **AI chỉ thấy dữ liệu đã ẩn danh.**
 - Mỗi dòng bạn giữ lại cần dẫn về insight ID. Chưa có thì ghi "assumption".
 
@@ -32,14 +33,16 @@ Cách làm và cách sắp xếp file là do bạn chọn.
 
 ### 1. Synthesis từ transcript (Homework)
 
-- Làm blind synthesis trên transcript của bạn: một lần không nêu hypothesis, một lần có nêu, rồi so.
-- Chạy hai bước **Theme** rồi **Insight** (kèm phản biện Challenge) thẳng trên transcript sạch và ghi kết quả vào một file `synthesis.md` theo cấu trúc một research report cho team Product và Design: summary of key insights, objectives và methodology, insight list, detailed findings and evidence, recommendations (chỗ đau nhất, opportunity nên cân nhắc, việc cần research thêm), limitations. Mỗi quote kèm mã quote, ví dụ `I-02`. Viết mỗi insight thành một insight statement: người dùng cần … để …. AI soạn, bạn validate ở hai điểm: duyệt theme và duyệt insight. Theme nào chỉ một người nói thì để riêng, không ép. Giữ ý kiến trái chiều cùng trang với insight, và ghi điều dữ liệu không cho biết.
+- Mỗi insight là một file markdown, viết thành insight statement (người dùng cần … để …) và kèm mã quote, ví dụ `I-02`.
+- AI soạn, bạn validate. Theme nào chỉ một người nói thì để riêng, không ép. Giữ ý kiến trái chiều cùng trang với insight, và ghi điều dữ liệu không cho biết.
+- Gom các file insight thành một research report cho team Product và Design: summary of key insights, objectives và methodology, insight list, detailed findings and evidence, recommendations (chỗ đau nhất, opportunity nên cân nhắc, việc cần research thêm), limitations. Đây là đầu vào cho phần 2.
 
 ### 2. Persona, journey map, opportunity map (Homework)
 
-- Cùng AI dựng persona, journey map và opportunity từ insight đã kiểm tra.
+- Cùng AI dựng persona, journey map và opportunity map từ insight đã kiểm tra. Mỗi dòng dẫn về insight ID; ô nào chưa có insight thì ghi "assumption".
 - Opportunity là khó khăn hoặc nhu cầu của người dùng, chưa phải tính năng.
-- Viết design challenge và ghi trạng thái đồng ý: "agreed" hoặc "pending".
+- Viết design challenge và ghi trạng thái đồng ý: "agreed" hoặc "pending". Ghi design challenge vào problem brief.
+- Bấm giờ từng bước. Đó là cách bạn tự trả lời câu hỏi AI tiết kiệm bao nhiêu thời gian.
 
 ## Ví dụ tham khảo
 
