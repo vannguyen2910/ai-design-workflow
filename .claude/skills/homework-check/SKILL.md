@@ -31,6 +31,8 @@ Bạn nào chưa có link thì ghi "chưa nộp link", không đi tìm repo củ
 
 Không tạo mục riêng cho phần đối chiếu và không liệt kê nguồn đã tìm. Chỉ đưa điều rút ra vào "What went well" và "What needs to improve", kèm một link nguồn ngắn khi cần. Không đổi Đạt hay Chưa đạt.
 
+Mục nào mentor nói chưa dạy thì bỏ khỏi bảng và khỏi nhận xét, kể cả khi đề hay lesson có ghi. Ghi một dòng "Mục X chưa dạy nên không chấm" ở đầu bảng. Ví dụ Practice 2: mục 7 (data safety) chưa dạy nên bỏ.
+
 Chỉ lấy các mục "(Homework)" và "(Homework, sau buổi)" trong "Việc cần làm". Trong "Tự kiểm trước khi nộp", chỉ giữ các dòng thuộc phần Homework. Phần "(In class)" chưa học thì không tính là thiếu.
 
 Mỗi dòng có một trong ba kết quả:
