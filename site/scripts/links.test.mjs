@@ -80,7 +80,7 @@ test('lesson 1 theory shows the lesson; the program intro is lesson 0 with theor
 
 test('a lesson with a recording has a Video tab and shows the video on its overview; a playback has overview, video, slides, notes and Q&A tabs', { skip }, () => {
 	assert.ok(exists('lessons/design-process-with-ai/video/'));
-	assert.ok(!exists('lessons/discover-the-problem/video/'), 'a lesson without a recording has no Video tab');
+	assert.ok(!exists('lessons/report-handoff/video/'), 'a lesson without a recording has no Video tab');
 	const overview = readFileSync(join(DIST, 'lessons/design-process-with-ai/overview/index.html'), 'utf8');
 	assert.match(overview, /<iframe class="hub-video" src="https:\/\/www\.youtube-nocookie\.com\/embed\//);
 	const playback = 'classes/batch-1/playback/design-process-with-ai';
@@ -111,7 +111,7 @@ test('a lesson with Q&A has a Q&A tab after Video; a lesson without has none', {
 	assert.match(html, /<h2[^>]*>Công cụ<\/h2>/);
 	assert.match(html, /<details>\s*<summary>/);
 	assert.ok(exists('lessons/ai-agent/qa/'), 'Lesson 2 has its own Q&A file');
-	assert.ok(!exists('lessons/discover-the-problem/qa/'), 'a lesson without a Q&A file has no Q&A tab');
+	assert.ok(!exists('lessons/report-handoff/qa/'), 'a lesson without a Q&A file has no Q&A tab');
 	// the week's playback holds both lessons' Q&A, each under its lesson
 	const week = readFileSync(join(DIST, 'classes/batch-1/playback/design-process-with-ai/qa/index.html'), 'utf8');
 	assert.match(week, /<h2[^>]*>Lesson 1 · [\s\S]*<h2[^>]*>Lesson 2 · /);
