@@ -21,12 +21,12 @@ Buổi này mở stage Discover. Bạn gom tài liệu team đã có thành cont
 
 1. Cho AI những gì team đã biết: vì sao là bước đầu, tài liệu có sẵn, context library, và project mới chưa có gì
 2. Break the brief: scope, assumption và research question
-3. Research plan: mỗi câu hỏi một cách trả lời, và ba cách dùng AI
+3. Research plan: mỗi câu hỏi một cách trả lời, gom thành timeline, và dùng AI để chọn method
 4. Understand our users: bốn cách hiểu user, interview plan, script, buổi phỏng vấn và quy tắc dữ liệu
-5. Những gì vào hub sau buổi này
+5. Năm thứ vào hub sau buổi này
 6. Ví dụ xuyên suốt với Delivery App
 
-Phụ lục, ngoài 90 phút: AI làm được gì ở Discover, và competitor analysis.
+Phụ lục, ngoài 90 phút: AI làm được gì ở Discover, challenge the scope, ba mức access, challenge assumptions, competitor analysis, mẫu research plan một trang, interview fundamentals, chạy thử với đồng nghiệp, và đóng gói principles thành rules và skill.
 
 ## Sau buổi học, bạn có thể
 
@@ -82,6 +82,8 @@ Dựng library gồm bốn bước, theo thứ tự:
 4. **Đặt vào folder context, kèm một file mục lục** để AI đọc mục lục trước. Quy tắc dùng tài liệu nằm trong `AGENTS.md`, ví dụ: thiếu nguồn thì ghi "chưa có nguồn".
 
 **Context library** là cả folder này. Product context bạn viết ở Lesson 1 là file đầu tiên của library.
+
+Không phải file nào trong library cũng lên hub. Phần lớn file chỉ là markdown để AI đọc, và bạn giữ hết ở đó vì AI cần đủ nguồn. Hub dành cho phần để người khác xem: bạn chọn những tài liệu có ích để trình bày hoặc trao đổi với stakeholder, ví dụ bản tóm tắt đã kiểm chứng. Ticket đã ẩn danh thì ở lại library.
 
 Ở Lesson 1, bạn đã gặp grounding, tức là gắn câu trả lời của AI với tài liệu được cung cấp. Context library là nơi chứa các tài liệu đó.
 
@@ -244,9 +246,11 @@ Project chỉ đánh giá trải nghiệm của một sản phẩm đang có th�
 
 ![Ví dụ plan 13 phase của một project chỉ đánh giá trải nghiệm](../assets/project-timeline-evaluate-example.png)
 
-### 3.3 Ba cách dùng AI
+### 3.3 Dùng AI để chọn method
 
-Đưa từng research question vào, đừng nhờ "viết research plan". Prompt chung chung thường cho ra bản theo khuôn, và AI hay gợi ý interview cả khi câu hỏi cần dữ liệu hành vi ([NN/g](https://www.nngroup.com/articles/plan-research-ai/), 2024, kinh nghiệm của tác giả). Prompt và kết quả đã lưu nằm ở `research-plan-moves.md` trong course case.
+Trên slide, chúng ta đi cách thứ hai: chọn method cho từng research question. Đưa từng research question vào, đừng nhờ "viết research plan". Prompt chung chung thường cho ra bản theo khuôn, và AI hay gợi ý interview cả khi câu hỏi cần dữ liệu hành vi ([NN/g](https://www.nngroup.com/articles/plan-research-ai/), 2024, kinh nghiệm của tác giả). Prompt và kết quả đã lưu nằm ở `research-plan-moves.md` trong course case.
+
+Hai cách còn lại không có trên slide nhưng đáng dùng.
 
 **1. Đã có gì rồi**
 
@@ -256,7 +260,9 @@ kèm ID nguồn và quote nguyên văn. Phần chưa có nguồn thì ghi "chưa
 Không bổ sung bằng kiến thức chung.
 ```
 
-**2. Chọn method cho từng câu hỏi**
+**2. Chọn method cho từng câu hỏi** (cách trên slide)
+
+Bốn bước: đưa context trước (brief, scope, những gì library đã có), thêm timeline, hỏi từng câu một, rồi chính bạn chọn method. Prompt dưới đây là bản đầy đủ.
 
 ```text
 Research question của chúng ta: [dán một câu]
@@ -267,7 +273,7 @@ không trả lời được phần nào, cần ai hoặc dữ liệu gì, và c�
 Nói rõ việc nào không làm kịp trước ngày chốt quyết định.
 ```
 
-Cho AI biết timeline của product và project thì plan sát hơn: có ngày chốt quyết định, AI mới đề xuất method vừa thời gian.
+Cho AI biết timeline của product và project thì plan sát hơn: có ngày chốt quyết định, AI mới đề xuất method vừa thời gian. Câu hỏi để cả lớp nghĩ: trong project của bạn, mốc nào làm một method trở nên không kịp?
 
 **3. Phản biện plan**
 
@@ -297,7 +303,7 @@ Ví dụ này dùng Uber Ride descriptor PRD. Problem (từ PRD): khách bỏ qu
 
 ## 4. Understand our users (theory)
 
-Input là research question đã quyết ở 2.4. Sau buổi học này, bạn phỏng vấn một người ở nhà, hạn 20:00 thứ 7 19/12; chưa hẹn được user thật thì phỏng vấn một bạn cùng lớp và ghi rõ đó là buổi tập. Quy tắc dữ liệu (4.3) áp dụng ngay khi có transcript đầu tiên.
+Input là research question đã quyết ở 2.4. Mỗi research question tách ra khoảng 5 interview question. Chúng ta không hỏi thẳng research question, vì user không tự phân tích đúng hành vi của chính họ và dễ bịa lý do nghe hợp lý, research question mang khung phân tích của team nên câu trả lời thành chung chung, và cần gộp nhiều câu chuyện cụ thể mới trả lời được một research question (việc tổng hợp là của chúng ta, không phải của họ). Sau buổi học này, bạn phỏng vấn một người ở nhà, hạn 20:00 thứ 7 19/12; chưa hẹn được user thật thì phỏng vấn một bạn cùng lớp và ghi rõ đó là buổi tập. Quy tắc dữ liệu (4.3) áp dụng ngay khi có transcript đầu tiên.
 
 ### 4.1 Methods: interview và survey
 
@@ -321,6 +327,8 @@ Bốn thói quen của một buổi phỏng vấn tốt:
 3. **Tò mò, không dẫn dắt.** Không xác nhận assumption của bạn; để câu trả lời làm bạn bất ngờ.
 4. **Nghe và quan sát.** Người phỏng vấn nói quá khoảng 20% thời gian thì có điều gì đó sai. Điều họ làm khác điều họ nói thì ghi cả hai.
 
+Ví dụ tách research question "người dùng làm gì và nghĩ gì khi cần đổi một booking?" thành ba câu: “Tell me about the last time you changed a booking” (một câu chuyện), “What did you do then?” (hành động), “What happened next?” (kết quả). Cả ba hỏi về chuyện đã xảy ra, không hỏi chuyện sẽ làm.
+
 Để hỏi sâu: xin một lần cụ thể gần nhất, hỏi chuyện gì xảy ra sau đó, hỏi vì sao điều đó quan trọng, rồi xin họ chỉ cho xem. Tránh câu hành vi giả định, câu đặt sẵn đáp án và câu đóng cho con số mà không có lý do.
 
 ### 4.2 Interview với AI: plan và script
@@ -338,9 +346,11 @@ Hai điều bắt buộc. **Chạy thử với một đồng nghiệp hoặc ng�
 
 **AI viết nháp, bạn validate.** Plan, câu hỏi và script AI soạn đều cần hai câu hỏi trước khi dùng: nó có đúng format chúng ta đã học không, và từng câu có link về một research question hoặc một assumption không. Câu nào không link được thì cắt, hoặc quay lại sửa research question. Bạn chỉ validate được khi nắm method, nên chúng ta học method trước rồi mới nhờ AI.
 
+AI không đóng vai người dùng thay bạn được: câu AI trả lời khi đóng vai user không phải evidence.
+
 AI dễ trả lời theo cách bạn hỏi, nên hãy nhờ nó phản biện thay vì hỏi "đúng không?", và chỉ cho nó dùng tài liệu bạn đã đưa, thiếu thì ghi unknown. Bằng chứng riêng về AI ở ba bước assumption, research question và interview question còn mỏng.
 
-Hai ví dụ dưới đây từ một project khác (phỏng vấn mentor), để học cấu trúc chứ không để chép nội dung. **Research plan** có cột Why gắn với research question, nên nhóm người nào không gắn với câu nào thì không cần tuyển.
+Cách làm truyền thống là một board gom timeline và việc cần làm, danh sách người tham gia (đã làm mờ thông tin cá nhân), assumption kèm cách test, và user test flow. Plan của bạn không cần to vậy. Hai ví dụ dưới đây từ một project khác (phỏng vấn mentor), để học cấu trúc chứ không để chép nội dung. **Research plan** có cột Why gắn với research question, nên nhóm người nào không gắn với câu nào thì không cần tuyển.
 
 ![Ví dụ research plan](../assets/research-plan-example.png)
 
@@ -372,16 +382,17 @@ Luật Việt Nam về bảo vệ dữ liệu cá nhân (Luật 91/2025/QH15, hi
 
 ## 5. What goes into the hub
 
-Bốn thứ bạn đưa vào hub sau buổi này:
+Năm thứ bạn mang từ các buổi đầu vào hub, và chúng là đầu vào của chuỗi việc ở nhà:
 
 | Thứ | Nội dung |
 |---|---|
+| Principles | Bộ nguyên tắc design và business, viết trước khi AI chạy |
 | Scope | Câu hỏi cần trả lời, outcome, metric và trạng thái confirmed hoặc assumed |
 | Assumption map | Ba assumption hàng đầu và mức evidence của chúng |
 | Research questions | Câu hỏi điều tra được, mỗi câu gắn với một assumption và một quyết định |
-| Research plan | Mỗi research question một dòng: method, quyết định và kết quả nào làm đổi quyết định |
+| Clean transcripts | Mỗi buổi phỏng vấn một file đã ẩn danh, có mã I01 và số lượt |
 
-Mỗi thứ có nguồn hoặc nhãn "chưa có nguồn", để người sau không coi assumption là sự thật. ID theo cùng quy ước mã, để mỗi insight tìm lại được transcript và lượt nói nó dựa vào. Hub mặc định riêng tư; đưa lên GitHub là tuỳ chọn.
+Research plan bạn lập ở buổi này cũng đưa lên hub, mỗi research question một dòng: method, quyết định và kết quả nào làm đổi quyết định. Mỗi thứ có nguồn hoặc nhãn "chưa có nguồn", để người sau không coi assumption là sự thật. ID theo cùng quy ước mã, để mỗi insight tìm lại được transcript và lượt nói nó dựa vào. Hub mặc định riêng tư; đưa lên GitHub là tuỳ chọn. Lesson 5 bắt đầu từ các file này.
 
 ---
 
@@ -428,6 +439,32 @@ Không có access là vị thế yếu hơn, nhưng một scope bằng văn bả
 
 ---
 
+## Appendix. Mẫu research plan một trang
+
+Ngoài 90 phút của buổi học. Mẫu UX Research Plan một trang, không cần chép lại, gồm sáu mục:
+
+1. **Project overview:** dự án về gì, đang ở giai đoạn nào.
+2. **Research goals:** cần đạt gì trong đợt này.
+3. **Methods:** phương pháp nào, vì sao.
+4. **Research questions:** lấy từ assumption ở phần trước.
+5. **Tools:** công cụ cần chuẩn bị.
+6. **Recruiting:** ai phụ trách, ngân sách, tìm người ở đâu, họ nhận gì.
+
+Tools và Recruiting hay bị quên, hỏi sớm thì lịch đỡ trễ.
+
+---
+
+## Appendix. Từ principles.md đến rules và skill
+
+Ngoài 90 phút của buổi học. Để AI dùng lại bộ principles mà bạn không phải dán lại mỗi lần, đóng gói `principles.md` theo hai cách và dùng cả hai:
+
+- **Rules file:** file ngắn, được load ở đầu mỗi bước, chứa điều luôn đúng như principle và ràng buộc business. Giữ dưới khoảng 200 dòng, viết đủ cụ thể để kiểm chứng được ("đổi ý phải dễ hơn cam kết" kiểm tra được, "dễ dùng" thì không).
+- **Skill:** một thư mục gói quy trình lặp lại, ví dụ "đối chiếu một flow với principles.md". Tên và mô tả luôn có sẵn, nội dung đầy đủ chỉ load khi cần.
+
+Điều luôn đúng đặt vào rules file, việc lặp lại nhiều bước làm thành skill. Không để hai quy tắc mâu thuẫn nhau, và rà lại định kỳ để bỏ quy tắc đã cũ. Rules file chỉ là ngữ cảnh cho AI chứ không phải ràng buộc cứng, nên bạn vẫn kiểm tra output ở các bước sau.
+
+---
+
 ## Appendix. What AI can do in Discover
 
 Ngoài 90 phút của buổi học. AI soạn nháp được các việc sau, và bạn kiểm tra từng việc.
@@ -451,6 +488,10 @@ Năm điều cần nắm:
 3. **Ghi pattern, không ghi ảnh chụp.** Pattern có giá trị khi thấy ở nhiều nguồn.
 4. **AI mô tả trước, đánh giá sau, bạn đối chiếu.** Quyết scope trước (một journey, tối đa sáu tiêu chí). AI mô tả từng ảnh chụp rồi điền bảng evidence, mỗi ô ghi tên file nguồn. Bạn mở ảnh gốc cho các ô quan trọng.
 5. **Giới hạn: chỉ cho biết competitor làm gì, không cho biết user vì sao chọn họ.** Kết luận là hypothesis để hỏi trong phỏng vấn.
+
+Cách làm truyền thống là chụp màn hình từng nền tảng, xếp theo từng màn rồi dán sticky note nhận xét lên từng ảnh. Làm tay cho cái nhìn rất rõ, nhưng tốn nhiều thời gian và ô nào cũng dễ ghi theo trí nhớ thay vì theo ảnh.
+
+![Ví dụ competitor analysis làm tay: màn hình của nhiều nền tảng xếp cạnh nhau, sticky note gom theo Explore, Search bar, Filters, Sort và Search results](../assets/example-competitor-screen-map.webp)
 
 ---
 
