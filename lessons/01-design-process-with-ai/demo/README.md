@@ -19,3 +19,20 @@ Example repo and live page: `[to confirm]`
 ## Files
 
 Everything for the video is in `practice-1.1/`: `video.json` (segments, captions, zoom, labels, blurs), `cut-list.md`, and the rendered video in `out/` (not committed). It is built with the `teaching-video` skill.
+
+## Practice 1: share your transcript
+
+One 2:36 video in the same style as the walkthrough above, with faster background music.
+
+| Part | What you do |
+|---|---|
+| 1. Clone the class repo | Ask your AI tool to clone [ai-design-workflow-batch-1](https://github.com/vannguyen2910/ai-design-workflow-batch-1) next to your project folder, not inside it |
+| 2. Open the cloned folder | Open it in your AI tool |
+| 3. Add your transcript | Put it in `raw/transcripts/`, with your handle in the file name |
+| 4. Share it | Ask your AI tool to commit, pull, then push |
+| 5. Check it | Find your file on GitHub |
+| 6. When everyone has uploaded | Ask your AI tool to pull, then copy only the transcript files you need into your project folder. Tell it which folder |
+
+The repo is public. Upload only anonymised transcripts: no real names, emails, phone numbers or company data. See `raw/README.md` in the class repo.
+
+Files for this video are in `practice-1-shared-repo/`: `video.json` and `cut-list.md`. The rendered video in `out/` is not committed.

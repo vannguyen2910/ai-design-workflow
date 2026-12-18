@@ -1,0 +1,359 @@
+{
+ "type": "walkthrough",
+ "kicker": "Practice 1",
+ "title": "Use someone else's repo and share your transcript",
+ "highlight": [
+  "share"
+ ],
+ "subtitle": "Watch one part, then do it on your computer",
+ "outro": {
+  "title": "Is your transcript on GitHub?",
+  "highlight": [
+   "GitHub?"
+  ],
+  "lines": [
+   "Your handle is in the file name",
+   "Only copy the files you need, not the whole repo"
+  ]
+ },
+ "sources": {
+  "screen": "raw/practice-1-shared-repo-full.mp4"
+ },
+ "blurRegions": {
+  "menubar": [
+   0,
+   0,
+   1920,
+   30
+  ],
+  "envlist": [
+   650,
+   455,
+   1002,
+   575
+  ],
+  "recents": [
+   576,
+   418,
+   864,
+   868
+  ],
+  "picker": [
+   368,
+   338,
+   614,
+   790
+  ],
+  "finder": [
+   268,
+   415,
+   512,
+   860
+  ],
+  "cost": [
+   425,
+   615,
+   665,
+   800
+  ],
+  "model": [
+   690,
+   870,
+   840,
+   905
+  ],
+  "model2": [
+   1050,
+   870,
+   1200,
+   905
+  ],
+  "costfull": [
+   40,
+   930,
+   320,
+   975
+  ],
+  "modelfull": [
+   570,
+   1040,
+   700,
+   1075
+  ],
+  "projects": [
+   60,
+   640,
+   740,
+   712
+  ],
+  "buttons": [
+   75,
+   775,
+   470,
+   815
+  ],
+  "dialog": [
+   368,
+   338,
+   1290,
+   790
+  ]
+ },
+ "blurs": [
+  [
+   "menubar",
+   118,
+   490
+  ],
+  [
+   "envlist",
+   136,
+   166
+  ],
+  [
+   "finder",
+   185,
+   243
+  ],
+  [
+   "model2",
+   136,
+   170
+  ],
+  [
+   "costfull",
+   325,
+   490
+  ],
+  [
+   "modelfull",
+   325,
+   490
+  ],
+  [
+   "projects",
+   474,
+   490
+  ],
+  [
+   "buttons",
+   474,
+   490
+  ],
+  [
+   "recents",
+   139,
+   147.6
+  ],
+  [
+   "dialog",
+   147.2,
+   149
+  ],
+  [
+   "picker",
+   148.8,
+   151.8
+  ],
+  [
+   "dialog",
+   275.3,
+   278.2
+  ],
+  [
+   "picker",
+   278,
+   281.6
+  ],
+  [
+   "cost",
+   140,
+   185
+  ],
+  [
+   "cost",
+   243,
+   325
+  ],
+  [
+   "model",
+   140,
+   185
+  ],
+  [
+   "model",
+   243,
+   325
+  ]
+ ],
+ "banned": [
+  [
+   0,
+   118
+  ],
+  [
+   305,
+   320
+  ]
+ ],
+ "privacyNote": "Che: thanh menu, sidebar Finder và hộp chọn folder, danh sách folder gần đây, tên model và chi phí, tên folder project. Cấm: webcam và lần thử đầu (0-118s), popup Google Drive (305-320s).",
+ "items": [
+  {
+   "part": "Share your transcript"
+  },
+  {
+   "id": "s01",
+   "caption": "Ask AI to clone the repo next to your project folder",
+   "ranges": [
+    [
+     120,
+     125
+    ],
+    [
+     139,
+     143
+    ],
+    [
+     149,
+     163
+    ],
+    [
+     170,
+     176
+    ],
+    [
+     190,
+     196
+    ]
+   ],
+   "out": 32,
+   "zoom": [
+    [
+     11,
+     20,
+     1.5,
+     826,
+     780
+    ]
+   ],
+   "marks": []
+  },
+  {
+   "id": "s02",
+   "caption": "Open the cloned folder in your AI tool",
+   "ranges": [
+    [
+     278,
+     281.8
+    ],
+    [
+     282.8,
+     284.8
+    ]
+   ],
+   "out": 6,
+   "zoom": [],
+   "marks": []
+  },
+  {
+   "id": "s03",
+   "caption": "Put your transcript in raw/transcripts/, with your handle in the file name",
+   "ranges": [
+    [
+     243,
+     265
+    ],
+    [
+     298,
+     304
+    ],
+    [
+     321,
+     333
+    ],
+    [
+     335,
+     338
+    ]
+   ],
+   "out": 32,
+   "zoom": [],
+   "marks": []
+  },
+  {
+   "id": "s04",
+   "caption": "Ask AI to commit, pull, then push",
+   "ranges": [
+    [
+     346,
+     372
+    ]
+   ],
+   "out": 26,
+   "zoom": [
+    [
+     2,
+     18,
+     1.6,
+     400,
+     900
+    ]
+   ],
+   "marks": []
+  },
+  {
+   "id": "s05",
+   "caption": "Check your file on GitHub",
+   "ranges": [
+    [
+     375,
+     376.5
+    ],
+    [
+     381,
+     384
+    ],
+    [
+     394,
+     398
+    ]
+   ],
+   "out": 9,
+   "zoom": [],
+   "marks": []
+  },
+  {
+   "part": "When everyone has uploaded"
+  },
+  {
+   "id": "s06",
+   "caption": "Pull and copy only the files. Tell your AI tool which folder",
+   "ranges": [
+    [
+     420,
+     489.8
+    ]
+   ],
+   "out": 36,
+   "zoom": [
+    [
+     2,
+     22,
+     1.6,
+     400,
+     900
+    ],
+    [
+     29,
+     36,
+     1.5,
+     400,
+     620
+    ]
+   ],
+   "marks": []
+  }
+ ],
+ "themeVersion": 1,
+ "music": "upbeat"
+}

@@ -143,6 +143,18 @@ Ví dụ trong Delivery App: *"Đổi ý phải dễ hơn cam kết. Điều nà
 
 Principle riêng cũng là rubric cho AI chấm. Nghiên cứu UXBench cho thấy AI chấm UX trên một màn hình dễ cho nhận xét trơn tru nhưng thiếu căn cứ, nên tiêu chí cần viết quan sát được.
 
+**Công ty chưa có principles thì bắt đầu từ đâu.** Nhiều team không có principle nào để lấy. Việc đầu tiên là hỏi công ty đã có gì: brand value, mission, hay principles của một team khác. Có thì dùng làm đầu vào, và nếu chỗ nào lệch với những gì bạn thấy ở user interview thì ghi lại chỗ lệch, đừng tự thay. Chưa có gì thì viết bản nháp từ những gì team đã biết. Các hướng dẫn đã đọc đều bắt đầu như vậy: từ research và quyết định có sẵn, gom thành theme, viết 3 đến 5 principle, mỗi cái kèm một đến hai câu bằng chứng ([digital.gov](https://digital.gov/guides/research-collaboration/design-goals/hypotheses-principles), [Trussworks](https://trussworks.github.io/project-toolkit/docs/experience-principles.html)).
+
+| Lấy từ | Rút được gì | Rủi ro |
+|---|---|---|
+| Research và pain point đã có | Gom theme, viết một principle cho mỗi theme, kèm bằng chứng. Ví dụ Trussworks: theme "cùng một thông tin bị hỏi nhiều lần" thành principle "hỏi một lần và nhớ lại" | Ít phỏng vấn thì theme mỏng; ghi mức chắc chắn |
+| Business: mission, brand value, PRD | Hướng đi và ràng buộc. Principle là phần mở rộng của mission, dùng để chọn khi mọi phương án đều hấp dẫn ([NN/g](https://www.nngroup.com/articles/ux-brand-terms-defined/)) | Đây là ngữ cảnh, chưa phải bằng chứng về hành vi người dùng; ghi **assumed** |
+| Quyết định team đã đưa ra | Thử principle nháp với các tranh luận gần đây: nó có giúp chốt phương án không, có mâu thuẫn với principle khác không ([HeyMarvin](https://heymarvin.com/resources/product-principles)) | Chỉ một nguồn đã đọc dùng cách này |
+
+Với Delivery App, team mới có scope và hai transcript. Bản nháp "đổi ý phải dễ hơn cam kết" rút từ lượt 06 của I01 (khách không tìm được nút huỷ), nên ghi là `assumed`: mới có một người nói. Sau Lesson 5, principle nào có insight đỡ thì đổi thành `supported`, principle nào không có thì giữ `assumed` hoặc bỏ. Hai nhãn này là cách ghi của khoá, bạn có thể dùng tên khác miễn là phân biệt được đã có bằng chứng hay chưa.
+
+Bảng theme của các công ty lớn ở 2.1 vẫn dùng được trong lúc viết, để bạn thấy một principle trông thế nào, không để chép.
+
 ### 2.3 Principles first, then AI
 
 Bạn nắm principles trước để nhận ra khi AI gán sai principle hoặc nhận định chung chung. Hình dung bạn nhờ AI đánh giá cùng một màn hình thanh toán hai lần mà không nạp chuẩn nào: lần một ra mười finding, chín cái là "làm cho rõ ràng hơn"; lần hai ra một bộ khác hẳn. Nạp principles thì mọi finding so với cùng một chuẩn, và bạn chỉ cần hỏi nó vi phạm principle nào.
@@ -194,6 +206,7 @@ Tiếp tục project mẫu ở Lesson 3.
 ## Giới hạn của bài học
 
 - Hướng dẫn viết principle (2.2) tổng hợp từ 18F và một tài liệu practitioner, không phải nghiên cứu thực nghiệm. UXBench mới được đọc qua kết quả tìm kiếm.
+- Cách viết principle khi công ty chưa có (2.2) dựa trên hướng dẫn của tổ chức và bài practitioner; không tìm thấy nghiên cứu đo việc rút principle theo cách này có làm sản phẩm tốt hơn. Hai nhãn `assumed` và `supported` là đề xuất của khoá, chưa thử với lớp thật. Chi tiết nguồn ở `docs/research/reference/principles-from-scratch.md`.
 - Phép kiểm bản sạch (1.4) chỉ chứng minh AI không đổi chữ ngoài các chữ đệm đã khai báo. Script tham chiếu mới chạy trên một bản mẫu.
 - Thứ tự ẩn danh trước, AI làm sạch sau là quy tắc thực hành của khoá; chưa có số đo về mức AI đổi lời người nói khi làm sạch.
 - Delivery App là case hư cấu do chương trình soạn, không đại diện cho dữ liệu thật hay phỏng vấn bằng tiếng Việt.
