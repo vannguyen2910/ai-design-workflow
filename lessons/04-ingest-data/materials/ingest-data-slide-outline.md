@@ -2,7 +2,7 @@
 title: "Ingest Data & AI Principles"
 lesson_file: "ingest-data-lesson.md"
 level: ""
-slide_count: 31
+slide_count: 32
 duration: "90 min (chia thời gian [to confirm])"
 status: draft
 built_deck: "https://claude.ai/artifact/Av9UQW5vPqNd7BPg2ohNy4"
@@ -493,6 +493,35 @@ last_synced: 2026-12-13
 
 ---
 
+### CARDS · No principles yet? Start from what you know
+- Kicker: Principles · Starting point
+- Title: No principles yet? *Start from what you know*
+- On-slide:
+  - 01 · Research and pain points: Group them into themes, write one principle per theme, add one or two lines of evidence
+  - 02 · Business inputs: Mission, brand value, PRD: direction and constraints. Mark it assumed
+  - 03 · Decisions already made: Test each early principle against recent debates. Does it settle the choice?
+  - Company already has principles? Use them as input and note where they differ from what users said.
+- Ví dụ: Có (Delivery App: "đổi ý phải dễ hơn cam kết", rút từ lượt 06 của I01, ghi assumed vì mới có một người nói).
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Nhiều team không có principle nào để lấy. Việc đầu tiên là hỏi công ty đã có gì: brand value, mission, hay principles của team khác. Có thì dùng làm đầu vào, và ghi lại chỗ nào lệch với những gì chúng ta nghe ở user interview.
+  - Chưa có gì thì chúng ta tự viết principle từ những gì đã biết, bản đầu chưa cần chắc. Các hướng dẫn đã đọc (digital.gov, Trussworks) đều đi theo thứ tự này: từ research và quyết định có sẵn, gom theme, viết 3 đến 5 principle, mỗi cái kèm một đến hai câu bằng chứng.
+  - 1. Research và pain point
+    - Gom theme, mỗi theme thành một principle. Ví dụ Trussworks: theme “cùng một thông tin bị hỏi nhiều lần” thành principle “hỏi một lần và nhớ lại”.
+    - Rủi ro: ít phỏng vấn thì theme mỏng, nên ghi mức chắc chắn.
+  - 2. Business
+    - Mission và brand value cho hướng đi và ràng buộc. Theo NN/g, principle là phần mở rộng của mission, dùng để chọn khi mọi phương án đều hấp dẫn.
+    - Đây là ngữ cảnh, chưa phải bằng chứng về hành vi người dùng, nên ghi assumed.
+  - 3. Quyết định đã đưa ra
+    - Thử principle nháp với các tranh luận gần đây: nó có giúp chốt phương án không, có mâu thuẫn với principle khác không. Chỉ HeyMarvin trong các nguồn đã đọc dùng cách này.
+  - Delivery App: chúng ta mới có scope và hai transcript, nên bản nháp “đổi ý phải dễ hơn cam kết” ghi là assumed. Sau Lesson 5, principle nào có insight đỡ thì đổi thành supported.
+  - Hai nhãn assumed và supported là cách ghi của khoá, chưa thử với lớp thật. Không có nghiên cứu đo việc rút principle theo cách này làm sản phẩm tốt hơn.
+
+  > team của bạn đã có principle hay brand value nào để làm đầu vào chưa?
+- 🎨 Visual hint: SCHEMATIC. Ba card cùng cấp viền ink, mỗi card một hình line-art nét mỏng (tài liệu và kính lúp, toà nhà và lá cờ, cái cân), số tím 01 đến 03, tiêu đề đậm, mô tả xám; hiện lần lượt theo click, câu về công ty đã có principles ở đáy hiện sau cùng.
+
+---
+
 ### IMAGE · Product principles at Box
 - Kicker: Example
 - Title: Product principles *at Box*
@@ -637,27 +666,89 @@ last_synced: 2026-12-13
 
 ---
 
-### PRACTICE · Clean your transcript
-- Kicker: Practice · In class
-- Title: Clean your *transcript*
+### PRACTICE · Clean up data
+- Kicker: Practice · In class · 1
+- Title: Clean up *data*
 - On-slide:
-  - Where we work: your raw transcript and your project folder
-  - 01 · Anonymise on your machine
-  - 02 · Clean it with AI
-  - 03 · Check it against the original
+  - 10 mins
+  - Clean up transcript
+    - Clean up uh ah
+    - Anonymise the identity
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Bây giờ bạn làm sạch transcript của chính bạn ngay trên lớp.
-  - 1. Anonymise on your machine
+  - 1. Clean up uh ah
+    - Bạn nhờ AI bỏ chữ đệm theo đúng quy tắc vừa học, và giữ mã transcript cùng số lượt.
+  - 2. Anonymise the identity
     - Bạn thay tên và thông tin cá nhân trên máy trước, ví dụ thành P1 và P2. AI chỉ được thấy bản đã ẩn danh.
-  - 2. Clean it with AI
-    - Bạn nhờ AI làm sạch theo đúng quy tắc vừa học, và giữ mã transcript cùng số lượt.
-  - 3. Check it against the original
-    - Bạn chạy chương trình kiểm tra, hoặc so từng lượt với bản đã ẩn danh. Lượt nào không đạt thì sửa rồi kiểm lại.
-    - Chưa có transcript của bạn thì dùng transcript mẫu của khoá.
+  - Chưa có transcript của bạn thì dùng transcript mẫu của khoá và ghi rõ đó là dữ liệu mẫu.
   - Câu hỏi cho lớp: AI đã đổi chỗ nào mà đáng ra phải giữ nguyên?
-- 🎨 Visual hint: SPLIT. Trái là tiêu đề và khung “Where we work”, phải là ba dòng đánh số.
+- 🎨 Visual hint: Thẻ trắng có nhãn bước ở góc trên trái, nhãn thời lượng đỏ ở góc trên phải, tiêu đề đậm và hai gạch đầu dòng.
+
+---
+
+### PRACTICE · Clone repo and use
+- Kicker: Practice · In class · 2
+- Title: Clone repo *and use*
+- On-slide:
+  - 15 mins
+  - Hình: sơ đồ "How a repo works" và ảnh chụp trang GitHub của repo lớp
+  - How to do
+    - 1. Open https://github.com/vannguyen2910/ai-design-workflow-batch-1 and ask your AI tool to clone it (next to your project folder, not inside it)
+    - 2. Open the cloned folder in your AI tool
+    - 3. Put your transcript in `raw/transcripts/`; put your handle in the file name
+    - 4. Ask your AI tool to commit, pull, then push
+    - When everyone has uploaded: 5. Ask your AI tool to pull the latest version
+    - 6. Ask it to copy the transcripts you need into your project folder (only the files, not the whole repo)
+- Ví dụ: Có (xem on-slide).
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Transcript sạch của cả lớp nằm chung một repo, để lớp dùng dữ liệu của nhau ở các buổi sau.
+  - 1. Đưa transcript của bạn lên
+    - Bạn nhờ công cụ AI clone repo, đặt cạnh folder project của bạn, không đặt bên trong. Rồi bạn đặt transcript vào `raw/transcripts/`, tên file có handle của bạn, và nhờ AI commit, pull, push.
+  - 2. Lấy transcript của bạn khác
+    - Khi cả lớp đã đưa lên, bạn pull bản mới nhất rồi copy về project các transcript bạn cần. Chỉ copy file, không copy cả repo.
+  - Chỗ chưa chắc: chữ trên ảnh nhỏ, các bước 1 đến 6 chép theo ảnh deck, chưa đối chiếu với deck gốc.
+- 🎨 Visual hint: Thẻ trắng; bên trái sơ đồ và khối "How to do" sáu bước, bên phải ảnh chụp trang GitHub.
+
+---
+
+### PRACTICE · Review
+- Kicker: Practice · In class · 3
+- Title: Review
+- On-slide:
+  - 5 mins
+  - Review transcripts to make sure
+    - the same voice
+    - the same file name
+    - have metadata for the file
+  - Hình: cây folder `transcripts` và một file có metadata; ba ô "Name"
+- Ví dụ: Có (ảnh minh hoạ trên slide).
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta xem lại transcript trên repo trước khi dùng.
+  - 1. The same voice
+    - Các transcript cùng cách ghi người nói và cùng kiểu làm sạch.
+  - 2. The same file name
+    - Cùng cách đặt tên, có handle của người nộp.
+  - 3. Metadata
+    - Mỗi file có metadata đầu file, để người sau biết file này của ai, buổi nào.
+  - Ba ô "Name" ở dưới là chỗ ghi tên người review từng file [to confirm].
+- 🎨 Visual hint: Thẻ trắng; ba gạch đầu dòng, bên dưới ảnh cây folder và hai khung ảnh minh hoạ file.
+
+---
+
+### PRACTICE · Package potential skills
+- Kicker: Practice · In class · 4
+- Title: Package *potential skills*
+- On-slide:
+  - Package potential skills
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chọn một việc bạn vừa làm lặp lại, có thể thành skill sau này. [to confirm] Slide này mới có tiêu đề, chưa có nội dung.
+- 🎨 Visual hint: Thẻ trắng có nhãn số 4 ở góc trên trái; nội dung chưa có.
 
 ---
 
