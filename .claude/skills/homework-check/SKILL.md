@@ -29,7 +29,7 @@ Bạn nào chưa có link thì ghi "chưa nộp link", không đi tìm repo củ
 - Khi tìm ngoài repo, chỉ tìm khái niệm chung. Không đưa tên học viên, link repo hay nội dung bài nộp vào câu tìm.
 - Mâu thuẫn giữa lesson và best practice ngoài thì báo mentor, không tự chọn bên.
 
-Không tạo mục riêng cho phần đối chiếu và không liệt kê nguồn đã tìm. Chỉ đưa điều rút ra vào "What went well" và "What needs to improve", kèm một link nguồn ngắn khi cần. Không đổi Đạt hay Chưa đạt.
+Không tạo mục riêng cho phần đối chiếu và không liệt kê nguồn đã tìm. Chỉ đưa điều rút ra vào "Làm tốt" và "Cần sửa", kèm một link nguồn ngắn khi cần. Không đổi Đạt hay Chưa đạt.
 
 Mục nào mentor nói chưa dạy thì bỏ khỏi bảng và khỏi nhận xét, kể cả khi đề hay lesson có ghi. Ghi một dòng "Mục X chưa dạy nên không chấm" ở đầu bảng. Ví dụ Practice 2: mục 7 (data safety) chưa dạy nên bỏ. Mục 8 chấm Đạt khi repo có skill và agent, không đòi file đề xuất skill.
 
@@ -46,7 +46,7 @@ Mỗi dòng có một trong ba kết quả:
 Skill này tự chấm, không gọi skill khác (không dùng `teaching:review-submission`).
 
 - Đề yêu cầu deliverable thiết kế (wireframe, mockup, prototype, persona, journey map, research plan...): chấm thêm theo `references/rubric.md`. Làm theo mục "Cách chấm" và "Chọn bộ tiêu chí" trong đó, mỗi điểm kèm bằng chứng. Rubric đang là bản nháp v0.1.
-- Đề là bài setup (skill, agent, rules, repo, hub): không dùng rubric. Bảng Đạt, Chưa đạt, Không kiểm được là đủ.
+- Đề là bài setup (skill, agent, rules, repo, hub): không dùng rubric. Bảng Đạt, Chưa đạt, Không kiểm được quyết định kết quả. Phần nhận xét làm theo `references/setup-review.md`.
 
 Kết luận cuối report: nếu có rubric thì dùng ba mức "Đạt", "Đạt có điều kiện", "Cần sửa rồi nộp lại" ở cuối rubric. Nếu không thì ghi "x/y dòng đạt".
 
@@ -74,9 +74,54 @@ Repo suy từ link: `https://<owner>.github.io/<repo>/` là `<owner>/<repo>`. M�
 
 ## Lưu kết quả
 
+Phần học viên đọc không xưng hô (xem `references/setup-review.md`, mục “Giọng feedback”).
+
 Report của từng bạn nằm ở `course/classes/<batch>/private/homework/<NN>-<tên>.md`. Chạy `git check-ignore` trên file trước khi ghi xong, vì repo public và bài của học viên không được commit.
 
-Mỗi học viên một file duy nhất, không tạo file thứ hai cho cùng một lần chấm. Report gồm: thông tin repo và mốc commit, bảng kết quả theo dòng đề, bảng điểm rubric (chỉ khi dùng rubric), mục “What went well” (hai điểm), mục “What needs to improve” (tối đa ba việc), mục “Không kiểm tra được”. Chỉ soạn tin nhắn nháp gửi học viên khi mentor yêu cầu, theo đúng hai mục trên, tiếng Việt, xưng "bạn".
+Mỗi học viên một file duy nhất, không tạo file thứ hai cho cùng một lần chấm. Phần học viên đọc nằm trên, phần của mentor nằm dưới vạch ngang:
+
+```markdown
+# <Tên> · Practice <N> · x/y dòng đạt
+
+**Sửa trước:** <một việc quan trọng nhất>
+
+## Cần sửa
+### 1. <tiêu đề ngắn>
+<thấy gì, vì sao quan trọng, làm gì: tối đa 3 câu>
+
+![<mô tả>](screens/<file>.png)
+
+## Làm tốt
+### 1. <tiêu đề ngắn>
+<một, hai câu>
+
+## Hub
+### 1. Giữ: <tiêu đề> (hoặc "Sửa: <tiêu đề>")
+
+---
+## Ghi chú cho mentor
+<repo, link live, mốc commit>
+### Kết quả theo dòng đề
+<bảng, bảng điểm rubric nếu dùng, kết luận>
+### Không kiểm tra được
+```
+
+- “Cần sửa” tối đa ba việc, “Làm tốt” hai điểm, “Hub” tối đa bốn ý. Mentor muốn thêm thì thêm.
+- Bài không có hub thì bỏ mục “Hub”.
+- Câu nào mentor đã viết hoặc đã chốt thì giữ nguyên văn khi sửa report.
+
+### Ảnh minh hoạ
+
+Report nào cũng đính ảnh, không chờ mentor nhắc. Ưu tiên ảnh cho mọi ý “Cần sửa”.
+
+- Lưu ở `course/classes/<batch>/private/homework/screens/<số>-<tên>-<tot|sua>-<nội dung>.png`, kiểm `git check-ignore`.
+- Chụp bằng Chrome headless (`--headless --screenshot`), cắt bằng `sips -c <cao> <rộng> --cropOffset <y> <x>`. Trang GitHub dùng chế độ Preview để dòng dài không bị cắt.
+- Chụp trang công khai, không đăng nhập. Cắt bỏ tên tài khoản, avatar và thanh điều hướng của GitHub.
+- Mở từng ảnh ra xem trước khi chèn. Chữ phải đọc được và đúng với ý feedback.
+- Ảnh đặt ngay dưới ý đầu tiên dùng nó, ý sau ghi "Xem ảnh ở ý <số>". Ý không có ảnh phù hợp thì không chèn ảnh khác thế vào.
+- Gửi file `.md` thì ảnh không đi theo. Nhắc mentor đính kèm ảnh hoặc xuất PDF, và hỏi học viên trước khi chiếu hay dán lên board chung.
+
+Chỉ soạn tin nhắn nháp gửi học viên khi mentor yêu cầu, theo đúng các mục phía trên vạch ngang, tiếng Việt, không xưng hô.
 
 Chữ tiếng Việt trong report chạy qua `vietnamese-writing:vi-edit` và `scripts/lint_vi.py`.
 
