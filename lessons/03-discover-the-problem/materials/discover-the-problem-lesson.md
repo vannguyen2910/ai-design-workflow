@@ -54,6 +54,8 @@ Trước khi hỏi người thật, bạn xem team đã có gì và đưa cho AI
 
 Team bạn thường đã có sáu loại: PRD và spec, ticket và chat support, review và diễn đàn, research cũ, analytics, và ghi chú họp. AI đọc được tất cả, nhiều file cùng lúc. Ví dụ ở Delivery App, một review cho biết khách không đổi được khung giờ sau khi thanh toán. Những gì tài liệu chưa nói tới, bạn hỏi người ở phần 4.
 
+**Ví dụ từ lớp.** Khi mở một project mới, một học viên kể ba nhóm context mình cần có: (1) target, goal và brief cấp trên giao xuống; (2) product audit, gồm tính năng là mới hay cải tiến từ tính năng cũ, event log của sản phẩm, metrics hiện tại và xu hướng thay đổi; (3) competitor analysis, nhập tay hoặc brainstorm cùng team. Đây là danh sách của một người, không phải chuẩn. Bạn dùng nó để soát xem team mình còn thiếu nhóm nào.
+
 | Nguồn | Cho thấy | Cần lưu ý |
 |---|---|---|
 | Ticket và chat support | Vấn đề của người đang gặp trục trặc | Chỉ có người chủ động liên hệ |
@@ -82,6 +84,8 @@ Dựng library gồm bốn bước, theo thứ tự:
 4. **Đặt vào folder context, kèm một file mục lục** để AI đọc mục lục trước. Quy tắc dùng tài liệu nằm trong `AGENTS.md`, ví dụ: thiếu nguồn thì ghi "chưa có nguồn".
 
 **Context library** là cả folder này. Product context bạn viết ở Lesson 1 là file đầu tiên của library.
+
+**Ví dụ từ lớp.** Trong buổi học có một cách hình dung dễ nhớ: mở chat mới mỗi lần thì giống làm việc với một freelancer mới mỗi ngày, vì AI không nhớ gì về công ty bạn. Có context library thì AI giống một nhân viên có trí nhớ về doanh nghiệp, và dựng library giống chuẩn bị onboarding cho người mới. Các học viên kể nguồn context của mình là wiki mô tả tính năng, biên bản họp, số liệu thống kê và event log do PO ghi lại. Có người nhận xét thêm rằng library giúp bàn giao việc dễ hơn khi một người nghỉ.
 
 Không phải file nào trong library cũng lên hub. Phần lớn file chỉ là markdown để AI đọc, và bạn giữ hết ở đó vì AI cần đủ nguồn. Hub dành cho phần để người khác xem: bạn chọn những tài liệu có ích để trình bày hoặc trao đổi với stakeholder, ví dụ bản tóm tắt đã kiểm chứng. Ticket đã ẩn danh thì ở lại library.
 
@@ -145,6 +149,8 @@ Trên slide, ví dụ là Uber Ride descriptor PRD: giải pháp “thêm dòng 
 
 **Assumption đến từ đâu.** Mỗi assumption đi sau một trigger: design brief hay product brief, một product outcome, yêu cầu từ CEO hay PO, một lời phàn nàn hoặc một điều bạn quan sát được. Assumption là điều phải đúng thì yêu cầu đó mới có tác dụng. Khi ghi một assumption, ghi luôn trigger của nó để người khác biết nó dựa vào đâu. Trigger chưa phải evidence.
 
+**Ví dụ từ lớp.** Một công ty trong buổi học gọi điểm bắt đầu của một brief hoặc dự án là Trigger. Trigger có thể là một quan sát, một mẫu thông tin, một niềm tin, một mong muốn hay một vấn đề, và từ đó chúng ta làm rõ đâu là assumption. Trigger hay gặp nhất mà các bạn kể là một câu hỏi bất ngờ của cấp trên, hoặc câu "đang ở đâu trên roadmap rồi". Gặp trigger kiểu này, bạn hỏi ngược lại: câu nói đó đang ngầm tin điều gì?
+
 **Method cần nhắc:**
 
 - **Bốn loại dùng trong khoá:** User, Problem, Solution, Business (khả thi thị trường, giá, quy định).
@@ -173,6 +179,8 @@ Giới hạn: quote có thật chưa chắc ủng hộ đúng assumption (AI x�
 1. **Assumption** là điều bạn tin: "khách bỏ đơn vì không đổi được khung giờ giao".
 2. **Research question** là điều nhóm cần học để xác nhận hoặc bác giả định đó: "Khách làm gì và nghĩ gì khi cần dời khung giờ giao?".
 3. **Interview question** là câu mồi đặt cho người tham gia, viết ở bước interview plan: "Kể cho tôi nghe lần gần nhất bạn muốn đổi giờ giao của một đơn đã đặt."
+
+**Ví dụ từ lớp: đừng hỏi thẳng research question.** Người dẫn buổi nêu hai lý do. Về khách quan, câu hỏi đã đúc kết cao thì nhiều khi người dùng cũng không biết đáp án. Về chủ quan, câu nhạy cảm thì họ có thể giấu. Giống khi hỏi một nghi phạm, người ta không hỏi "bạn có phạm tội không" mà hỏi "ngày xảy ra vụ án bạn đã làm gì, với ai". Bạn thu thông tin về sự kiện và hành vi trong quá khứ trước, rồi tự đúc kết thay vì để người dùng đúc kết.
 
 Research question không bao giờ được hỏi thẳng người dùng: họ kể chuyện của họ, và câu trả lời nằm trong đó. Interview question không xuất phát từ research question nào là câu thừa.
 
@@ -347,6 +355,8 @@ Hai điều bắt buộc. **Chạy thử với một đồng nghiệp hoặc ng�
 **AI viết nháp, bạn validate.** Plan, câu hỏi và script AI soạn đều cần hai câu hỏi trước khi dùng: nó có đúng format chúng ta đã học không, và từng câu có link về một research question hoặc một assumption không. Câu nào không link được thì cắt, hoặc quay lại sửa research question. Bạn chỉ validate được khi nắm method, nên chúng ta học method trước rồi mới nhờ AI.
 
 AI không đóng vai người dùng thay bạn được: câu AI trả lời khi đóng vai user không phải evidence.
+
+**Ví dụ từ lớp.** Có học viên hỏi thay vì phỏng vấn người thật thì phỏng vấn AI được không. Ý kiến trong buổi học là vấn đề lớn nhất của cách này là cho ra insight và thông tin "trung bình", trong khi giá trị nhiều khi đến từ insight riêng. Một học viên đề xuất dùng AI để ước lượng thời gian phỏng vấn (chạy thử, pilot) thì hợp lý hơn.
 
 AI dễ trả lời theo cách bạn hỏi, nên hãy nhờ nó phản biện thay vì hỏi "đúng không?", và chỉ cho nó dùng tài liệu bạn đã đưa, thiếu thì ghi unknown. Bằng chứng riêng về AI ở ba bước assumption, research question và interview question còn mỏng.
 

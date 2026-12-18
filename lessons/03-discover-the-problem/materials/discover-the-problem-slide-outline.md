@@ -199,6 +199,7 @@ last_synced: 2026-12-17
     - Wikipedia-Affinity.jpg (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Wikipedia-Affinity.jpg
     - Matomo-v5-3-1-screenshot.png (GPL): https://commons.wikimedia.org/wiki/File:Matomo-v5-3-1-screenshot.png
     - Reading metrics dashboard in Superset.png (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Reading_metrics_dashboard_in_Superset.png
+  - Ví dụ từ lớp: khi mở một project mới, một học viên kể ba nhóm context bạn ấy cần. Một là target, goal và brief cấp trên giao xuống. Hai là product audit, gồm tính năng là mới hay cải tiến từ tính năng cũ, event log, metrics và xu hướng thay đổi. Ba là competitor analysis. Đây là danh sách của một người, không phải chuẩn; bạn dùng nó để soát xem team của bạn còn thiếu nhóm nào.
 
 - 🎨 Visual hint: REAL. Collage năm ảnh, hiện lần lượt theo click; ảnh PRD lớn bên trái, bốn ảnh còn lại xếp lưới 2×2. Ảnh: ../assets/context-formats/.
 
@@ -223,6 +224,7 @@ last_synced: 2026-12-17
     - Ví dụ: phàn nàn này đến từ user testing hay từ support ticket? Ticket thường có sẵn nên hay được xem trước.
   - 3. Reuse
     - Các bước sau đều dùng lại cùng một folder kiến thức.
+  - Ví dụ từ lớp: mở chat mới mỗi lần thì giống làm việc với một freelancer mới mỗi ngày, vì AI không nhớ gì về công ty. Có context library thì AI giống một nhân viên có trí nhớ về doanh nghiệp, và dựng library giống chuẩn bị onboarding cho người mới. Các học viên kể nguồn context của họ là wiki mô tả tính năng, biên bản họp, số liệu thống kê và event log do PO ghi lại. Có người nói thêm rằng library giúp bàn giao việc dễ hơn khi một người nghỉ.
 
 ---
 
@@ -565,6 +567,7 @@ last_synced: 2026-12-17
     - AI đóng vai stakeholder, nói mục tiêu tỉ lệ quay lại là 60%. Con số không có trong tài liệu nào của team, có thể lấy từ product khác.
     - Ghi vào scope là mọi bước sau dựa trên số bịa.
     - Câu trả lời mô phỏng không phải evidence.
+  - Ví dụ từ lớp: có học viên hỏi thay vì phỏng vấn người thật thì phỏng vấn AI được không. Ý kiến trong buổi học là vấn đề lớn nhất của cách này là cho ra insight và thông tin “trung bình”, trong khi giá trị nhiều khi đến từ insight riêng. Một học viên đề xuất dùng AI để ước lượng thời gian phỏng vấn (chạy thử, pilot) thì hợp lý hơn.
 
 - 🎨 Visual hint: TYPOGRAPHIC. Tiêu đề lớn, một dòng ngắn bên dưới, không thêm gì khác. Nền đen, chữ trắng.
 
@@ -739,6 +742,7 @@ last_synced: 2026-12-17
     - Trigger chưa phải evidence.
     - Cách viết: “Chúng ta tin rằng … vì … (trigger)”.
     - Ví dụ chỉ để minh hoạ, chưa phải dữ liệu case.
+  - Ví dụ từ lớp: một công ty trong buổi học gọi điểm bắt đầu của một brief hay dự án là Trigger. Trigger có thể là một quan sát, một mẫu thông tin, một niềm tin, một mong muốn hay một vấn đề, và từ đó chúng ta làm rõ đâu là assumption. Trigger hay gặp nhất mà các bạn kể là một câu hỏi bất ngờ của cấp trên, hoặc câu “đang ở đâu trên roadmap rồi”. Gặp trigger kiểu này, bạn hỏi ngược lại: câu nói đó đang ngầm tin điều gì?
 
   > Assumption gần nhất của bạn bắt đầu từ trigger nào?
 
@@ -999,6 +1003,7 @@ last_synced: 2026-12-17
 - Speaker notes:
   - Research question là câu hỏi nêu điều chúng ta cần tìm hiểu để biết một assumption có đúng hay không. Nó hỏi về hành vi và bối cảnh, không hỏi ý kiến đồng ý hay không.
   - Điều chưa biết ở slide trước, viết thành câu hỏi, chính là research question.
+  - Ví dụ từ lớp: đừng hỏi thẳng research question với người dùng, vì hai lý do. Về khách quan, câu hỏi đã đúc kết cao thì nhiều khi người dùng cũng không biết đáp án. Về chủ quan, câu nhạy cảm thì họ có thể giấu. Giống khi hỏi một nghi phạm, người ta không hỏi “bạn có phạm tội không” mà hỏi “ngày xảy ra vụ án bạn đã làm gì, với ai”. Chúng ta thu thông tin về sự kiện và hành vi trong quá khứ trước, rồi tự đúc kết thay vì để người dùng đúc kết.
   - Lưu ý: notes trên deck đang bị lỗi ở câu cuối (dính chữ “…hay không.ều chưa biết…”). Bản trên là bản đã sửa, deck chưa sửa.
 
 - 🎨 Visual hint: TYPOGRAPHIC. Ba cột What, Why, When theo mẫu Definition; icon line-art kính lúp trên dấu hỏi trong khung viền ở góc phải tiêu đề.
