@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Next box</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: system-ui, -apple-system, sans-serif; color: #1a1a1a; background: #fff; }
+  main { width: 375px; height: 812px; margin: 0 auto; padding: 48px 24px 24px; display: flex; flex-direction: column; gap: 20px; }
+  h1 { font-size: 17px; font-weight: 600; color: #555; }
+  .date { font-size: 32px; font-weight: 700; line-height: 1.2; }
+  .date span { display: block; font-size: 17px; font-weight: 400; color: #555; }
+  .photos { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .photos li { aspect-ratio: 1; border-radius: 12px; background: #eee; display: grid; place-items: center; font-size: 13px; color: #555; }
+  .cutoff { padding: 14px 16px; border-radius: 12px; background: #fff1d6; border: 2px solid #9a5b00; font-size: 17px; font-weight: 700; }
+  button { width: 100%; min-height: 52px; border-radius: 12px; font: inherit; font-size: 17px; cursor: pointer; }
+  .primary { background: #1a1a1a; color: #fff; border: 0; font-weight: 600; }
+  .quiet { background: none; border: 0; color: #555; text-decoration: underline; min-height: 44px; margin-top: -8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Next box</h1>
+  <p class="date">Tue 24 Dec <span>6 items</span></p>
+  <ul class="photos" aria-label="Items in this box">
+    <li>Item 1</li><li>Item 2</li><li>Item 3</li>
+    <li>Item 4</li><li>Item 5</li><li>Item 6</li>
+  </ul>
+  <p class="cutoff">Change by Sat 18:00</p>
+  <button class="primary" type="button">Change date</button>
+  <button class="quiet" type="button">Skip this week</button>
+</main>
+</body>
+</html>

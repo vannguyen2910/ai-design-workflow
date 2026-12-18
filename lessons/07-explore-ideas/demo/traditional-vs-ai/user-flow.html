@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>List my weekly harvest</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Noto+Serif:ital@0;1&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@400&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #f5f5f5;   /* white-smoke */
+      --color-ink:     #2d3142;   /* jet-black */
+      --color-muted:   #4f5d75;   /* blue-slate */
+      --color-accent:  #6b3fee;   /* burnt-tangerine */
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+
+    .frame { max-width: 1232px; width: 100%; }
+    /* The SVG holds its readable width (min-width == the viewBox width, so the
+       type ramp is never silently scaled down). This wrapper lets a narrow
+       screen scroll the diagram instead of the whole page. */
+    .diagram-container { width: 100%; overflow-x: auto; }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+
+    svg { width: 100%; min-width: 1232px; display: block; }
+    /* Paper has no scrollbar, so the local scroller would clip instead of
+       scroll. Let the diagram scale down to the sheet: smaller but whole
+       beats sharp but cut off. Must come after the svg rule above - a media
+       query adds no specificity, so a later plain rule would win. */
+    @media print {
+      .diagram-container { overflow-x: visible; }
+      svg { min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart · Urban Farming · AI-assisted draft</p>
+    <h1>List my weekly harvest</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1232 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="user-flow-title user-flow-desc">
+        <title id="user-flow-title">List my weekly harvest</title>
+        <desc id="user-flow-desc">A farmer updates the weekly listing, handles out of season products and publishes once nothing is missing.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#6b3fee"/></marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+
+      <path d="M208 64H280" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><path d="M456 64H528" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><path d="M704 64H776" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><path d="M952 64H1024" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><path d="M1112 92V164" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><path d="M1024 208H952" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><rect x="972" y="184" width="32" height="16" rx="2" fill="#f5f5f5"/><text x="988" y="196" text-anchor="middle" font-family="'Geist Mono', ui-monospace, monospace" font-size="10" font-weight="500" fill="#4f5d75" letter-spacing="0.06em">YES</text><path d="M864 180V92" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><path d="M1112 252V340" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><rect x="1124" y="264" width="32" height="16" rx="2" fill="#f5f5f5"/><text x="1140" y="276" text-anchor="middle" font-family="'Geist Mono', ui-monospace, monospace" font-size="10" font-weight="500" fill="#4f5d75" letter-spacing="0.06em">NO</text><path d="M1024 368H952" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><path d="M776 368H704" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><path d="M528 368H456" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><path d="M280 368H208" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><path d="M120 324V288H1064V340" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><rect x="132" y="296" width="32" height="16" rx="2" fill="#f5f5f5"/><text x="148" y="308" text-anchor="middle" font-family="'Geist Mono', ui-monospace, monospace" font-size="10" font-weight="500" fill="#4f5d75" letter-spacing="0.06em">NO</text><path d="M120 412V468" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><rect x="132" y="424" width="32" height="16" rx="2" fill="#f5f5f5"/><text x="148" y="436" text-anchor="middle" font-family="'Geist Mono', ui-monospace, monospace" font-size="10" font-weight="500" fill="#4f5d75" letter-spacing="0.06em">YES</text><path d="M208 512H280" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><rect x="228" y="488" width="32" height="16" rx="2" fill="#f5f5f5"/><text x="244" y="500" text-anchor="middle" font-family="'Geist Mono', ui-monospace, monospace" font-size="10" font-weight="500" fill="#4f5d75" letter-spacing="0.06em">NO</text><path d="M120 556V584H1112V396" fill="none" stroke="#4f5d75" marker-end="url(#arrow)"/><rect x="132" y="564" width="32" height="16" rx="2" fill="#f5f5f5"/><text x="148" y="576" text-anchor="middle" font-family="'Geist Mono', ui-monospace, monospace" font-size="10" font-weight="500" fill="#4f5d75" letter-spacing="0.06em">YES</text><rect x="32" y="36" width="176" height="56" rx="20" fill="#ffffff" stroke="#2d3142"/><text x="120" y="60" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Visits farmer</text><text x="120" y="78" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">dashboard</text><rect x="280" y="36" width="176" height="56" rx="6" fill="#f5f5f5"/><rect x="280" y="36" width="176" height="56" rx="6" fill="#ffffff" stroke="#2d3142"/><text x="368" y="60" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Opens weekly</text><text x="368" y="78" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">listing</text><rect x="528" y="36" width="176" height="56" rx="6" fill="#f5f5f5"/><rect x="528" y="36" width="176" height="56" rx="6" fill="#ffffff" stroke="#2d3142"/><text x="616" y="60" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Sees last week’s</text><text x="616" y="78" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">list as template</text><rect x="776" y="36" width="176" height="56" rx="6" fill="#f5f5f5"/><rect x="776" y="36" width="176" height="56" rx="6" fill="#ffffff" stroke="#2d3142"/><text x="864" y="69" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Adds products</text><rect x="1024" y="36" width="176" height="56" rx="6" fill="#f5f5f5"/><rect x="1024" y="36" width="176" height="56" rx="6" fill="#ffffff" stroke="#2d3142"/><text x="1112" y="60" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Adjusts quantities</text><text x="1112" y="78" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">and availability</text><polygon points="1112,164 1200,208 1112,252 1024,208" fill="#ffffff" stroke="#2d3142"/><text x="1112" y="204" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="12" font-weight="600" fill="#2d3142">Product out</text><text x="1112" y="222" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="12" font-weight="600" fill="#2d3142">of season?</text><rect x="776" y="180" width="176" height="56" rx="6" fill="#f5f5f5"/><rect x="776" y="180" width="176" height="56" rx="6" fill="#ffffff" stroke="#2d3142"/><text x="864" y="204" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Marks unavailable</text><text x="864" y="222" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">or removes it</text><rect x="1024" y="340" width="176" height="56" rx="6" fill="#f5f5f5"/><rect x="1024" y="340" width="176" height="56" rx="6" fill="#ffffff" stroke="#2d3142"/><text x="1112" y="364" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Adds product info</text><text x="1112" y="382" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">and metadata</text><rect x="776" y="340" width="176" height="56" rx="6" fill="#f5f5f5"/><rect x="776" y="340" width="176" height="56" rx="6" fill="#ffffff" stroke="#2d3142"/><text x="864" y="364" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Adds harvest date</text><text x="864" y="382" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">to each product</text><rect x="528" y="340" width="176" height="56" rx="6" fill="#f5f5f5"/><rect x="528" y="340" width="176" height="56" rx="6" fill="#ffffff" stroke="#2d3142"/><text x="616" y="364" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Adds “how it’s</text><text x="616" y="382" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">grown” context</text><rect x="280" y="340" width="176" height="56" rx="6" fill="#f5f5f5"/><rect x="280" y="340" width="176" height="56" rx="6" fill="#ffffff" stroke="#2d3142"/><text x="368" y="364" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Reviews full</text><text x="368" y="382" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">listing</text><polygon points="120,324 208,368 120,412 32,368" fill="#ffffff" stroke="#2d3142"/><text x="120" y="364" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="12" font-weight="600" fill="#2d3142">Publishes</text><text x="120" y="382" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="12" font-weight="600" fill="#2d3142">listing?</text><polygon points="120,468 208,512 120,556 32,512" fill="#ffffff" stroke="#2d3142"/><text x="120" y="508" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="12" font-weight="600" fill="#2d3142">Missing</text><text x="120" y="526" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="12" font-weight="600" fill="#2d3142">information?</text><rect x="280" y="484" width="176" height="56" rx="20" fill="rgba(107,63,238,0.08)" stroke="#6b3fee"/><text x="368" y="508" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">Products live</text><text x="368" y="526" text-anchor="middle" font-family="'Geist', system-ui, sans-serif" font-size="14" font-weight="600" fill="#2d3142">for consumers</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>
