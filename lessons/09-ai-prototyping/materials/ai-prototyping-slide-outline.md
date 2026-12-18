@@ -2,11 +2,11 @@
 title: "Design System in Code"
 lesson_file: "ai-prototyping-lesson.md"
 level: ""
-slide_count: 52
+slide_count: 53
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/XeNWGZiasHHRgF1Sai5bak"
-last_synced: 2026-12-13
+last_synced: 2026-12-18
 ---
 
 ## Session metadata
@@ -20,22 +20,27 @@ last_synced: 2026-12-13
 | Next session | Lesson 10: Build the Prototype |
 | Running example | Một delivery app hư cấu (màn hình "Chọn thời gian giao" ở activity); học viên làm trên project của mình |
 
-**Deck:** https://claude.ai/artifact/XeNWGZiasHHRgF1Sai5bak. File này được đồng bộ ngược từ deck; nội dung on-slide trích từ chính slide. Outline không liệt kê các slide recap giữa mục.
+**Deck:** https://claude.ai/artifact/XeNWGZiasHHRgF1Sai5bak. File này được đồng bộ ngược từ deck; nội dung on-slide trích từ chính slide.
 
 ---
 
 ## Slides
 
-### 1 · Cover · Systematic AI Prototyping
+### 1 · Cover · Design System in Code
 - Kicker: 2026 · UX Level Up
-- Title: Systematic\nAI *Prototyping*
+- Title: Design System\n*in Code*
 - On-slide:
-  - Develop
-  - Building AI prototypes with a design system and rules
+  - Lesson 9 · Develop
+  - Put your design system into code, set rules for AI, and build One View
 - Ví dụ: Không cần.
 - Speaker notes:
 
-- 🎨 Visual hint: Ảnh: `https://images.unsplash.com/photo-1600132806608-231446b2e7af?auto=format&amp;fit=crop&amp;w=1400&amp;q=80`
+  Chào cả nhóm, đây là Lesson 9.
+
+  - Hôm nay chúng ta đưa design system vào code, viết rules cho AI và dựng One View.
+
+  - Journey prototype dành cho Lesson 10.
+- 🎨 Visual hint: Ảnh bên phải: bốn robot AI làm việc trên laptop
 
 ---
 
@@ -182,7 +187,7 @@ last_synced: 2026-12-13
 
   - Ví dụ thật: KNOWN-GAPS.md của Urban Farm ghi chưa dựng sửa số lượng trong giỏ, chưa có trường hợp thanh toán lỗi.
 
-  - Mức hoàn thiện để đem đi test sẽ chốt ở phần thực hành. Plan ghi prototype “có thể là final design” [to confirm].
+  - Mức hoàn thiện để đem đi test sẽ chốt ở Lesson 10. Plan ghi prototype “có thể là final design” [to confirm].
 
   > Câu hỏi cho lớp: Stakeholder xem prototype chạy mượt rồi bảo “xong rồi, code thôi”, bạn trả lời sao?
 - 🎨 Visual hint: Typographic / layout chữ
@@ -370,12 +375,11 @@ last_synced: 2026-12-13
 
 ### 15 · DIAGRAM · Shell
 - Kicker: Definition
-- Title: The root template: *shell*
+- Title: *Shell*
 - On-slide:
   - The frame repeated on every screen, also called shared layout
   - Header, menu, content area
   - Five decisions: header, side nav, nav items, primary button, narrow screens
-  - Source: Carbon Design System
 - Ví dụ: Không cần.
 - Speaker notes:
 
@@ -514,9 +518,9 @@ last_synced: 2026-12-13
 
 ---
 
-### 21 · SECTION DIVIDER · Design system
+### 21 · SECTION DIVIDER · Build Design system
 - Kicker: 03
-- Title: Design *system*
+- Title: Build Design *system*
 - On-slide:
   - From Figma or an open kit into code
 - Ví dụ: Không cần.
@@ -584,13 +588,13 @@ last_synced: 2026-12-13
   - Đừng mong một lần là đúng ngay. Chỗ dừng là để bạn sửa trước khi phần sau làm theo chỗ sai.
 
   > Câu hỏi cho lớp: File Figma của bạn đã có frame nào gom design system chưa?
-- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+- 🎨 Visual hint: Trái là bốn card bước line-art, có mũi tên; phải là prompt dạng ô chat, hiện cùng bước 3; câu dự phòng dưới ô chat.
 
 ---
 
-### 24 · DIAGRAM · From Figma to code in four steps
+### 24 · DIAGRAM · From Figma to code, step by step
 - Kicker: Or step by step · no coding needed
-- Title: From Figma to code in *four steps*
+- Title: From Figma to code, *step by step*
 - On-slide:
   - 01 Export: Save your Figma colour and spacing settings as files (Export modes).
   - 02 Build tokens: Ask the AI tool to turn those files into colours and spacing.
@@ -782,6 +786,7 @@ last_synced: 2026-12-13
 ---
 
 ### 32 · DIAGRAM · From shell to journey
+- Status: Ẩn trên deck
 - Kicker: Scope
 - Title: From shell to journey
 - On-slide:
@@ -799,7 +804,7 @@ last_synced: 2026-12-13
 - Ví dụ: Không cần.
 - Speaker notes:
 
-  - Buổi practice chỉ làm một shell và một journey, chưa phải cả product.
+  - Bài thực hành chỉ làm một shell và một journey, chưa phải cả product.
 
   - Journey là đường chính khi mọi thứ suôn sẻ, từ Open app đến Order placed. Rẽ nhánh và trạng thái lỗi thêm sau.
 
@@ -1112,11 +1117,11 @@ last_synced: 2026-12-13
 - Ví dụ: Không cần.
 - Speaker notes:
 
-  - Rules và skill đã có, giờ dựng prototype thật, kiểm tra và sửa.
+  - Rules và skill đã có, giờ chúng ta dựng nền chuẩn.
 
-  - Dựng hai lượt: One View từ concept page, rồi Second View từ One View và flow. Mỗi lượt đều có bước kiểm.
-  - Câu hỏi cho lớp: Mọi người đã từng dựng prototype với AI chưa?
-  - Câu hỏi cho lớp: Theo bạn, kiểm một prototype AI dựng thì kiểm những gì?
+  - One View dựng từ concept page: AI tách ra trước, rồi dựng từ dưới lên, mỗi bước đều có bước kiểm.
+
+  > Câu hỏi cho lớp: Theo bạn, kiểm một trang AI dựng thì kiểm những gì?
 - 🎨 Visual hint: Typographic / layout chữ
 
 ---
@@ -1190,11 +1195,10 @@ last_synced: 2026-12-13
 
   4. Duyệt xong mới cho dựng. Sửa một dòng trong danh sách rẻ hơn sửa mười một màn.
 
-  - Câu cuối của prompt quan trọng: concept thường có chỗ không khớp nhau. AI nên hỏi, đừng tự chọn.
+  - Câu cuối của prompt quan trọng: concept thường có chỗ không khớp nhau, ví dụ cùng một nút mà hai kiểu. AI nên hỏi, đừng tự chọn.
 
   > Câu hỏi cho lớp: Concept của bạn có chỗ nào hai màn làm khác nhau không?
-
-- 🎨 Visual hint: Layout How to: bên trái bốn bước đánh số, bên phải khung Prompt.
+- 🎨 Visual hint: Trái là bốn card bước line-art, có mũi tên; phải là prompt dạng ô chat, hiện cùng bước 2.
 
 ---
 
@@ -1209,20 +1213,19 @@ last_synced: 2026-12-13
 
   - Đây là bản phân rã gợi ý cho Urban Farm. Của bạn sẽ khác, quan trọng là nhìn theo bố cục, đừng nhìn theo nội dung.
 
-  1. Browse: trang chủ, khám phá, hoạt động. Người dùng lướt xem.
+  1. Browse: trang chủ, khám phá, hoạt động. Người dùng lướt xem, nội dung xếp thành từng hàng.
 
   2. Summary: giỏ, thanh toán, đặt thành công. Đọc thông tin rồi làm một bước tiếp.
 
   3. Form: cách giao và cách trả tiền. Chọn hoặc nhập rồi gửi.
 
-  4. Chi tiết túi rau, tài khoản, gói đăng ký chưa rõ thuộc nhóm nào. AI nên hỏi và bạn quyết: gộp vào template có sẵn hay thêm template mới.
+  4. Chi tiết túi rau, tài khoản, gói đăng ký chưa rõ thuộc nhóm nào. Đây là chỗ AI nên hỏi và bạn quyết: gộp vào template có sẵn hay thêm template mới.
 
-  5. Shell chỉ có một: thanh đầu trang, cộng phần đáy tuỳ màn.
+  5. Shell chỉ có một: thanh đầu trang, cộng phần đáy tuỳ màn, là thanh tab hoặc nút hành động.
 
   - Prototype thật của Urban Farm có một shell và ba template tên Browse, Summary, Form. Browse hiện còn là bản nháp, chưa màn nào dùng. Cách xếp các màn vào nhóm ở đây là đề xuất để dạy.
 
   > Câu hỏi cho lớp: Bạn sẽ xếp màn chi tiết túi rau vào đâu?
-
 - 🎨 Visual hint: Bốn card nhóm chứa ảnh cắt từng màn (nhóm "You decide" viền đứt), một thanh Shell ở dưới.
 
 ---
@@ -1238,7 +1241,7 @@ last_synced: 2026-12-13
 
   - Nhìn trang để tách thì đi từ trên xuống. Còn dựng thì đi từ dưới lên.
 
-  1. Token và component trước. Phần này đã làm ở phần Design system, giờ bổ sung component concept cần mà chưa có.
+  1. Token và component trước. Phần này bạn đã làm ở phần Design system, giờ chỉ bổ sung component concept cần mà chưa có.
 
   2. Shell: một khung trống, xem ở cả độ rộng điện thoại và máy tính.
 
@@ -1246,10 +1249,9 @@ last_synced: 2026-12-13
 
   4. Page: đổ nội dung thật vào template rồi đặt cạnh concept. Lệch thì sửa ở bộ phận bên dưới, đừng vá riêng trang đó.
 
-  - Prompt cho cả bốn bước: “Build in this order: tokens, components, shell, templates, pages. Stop after each one. Show me the page next to my concept and wait.”
+  5. Prompt cho cả bốn bước: “Build in this order: tokens, components, shell, templates, pages. Stop after each one. Show me the page next to my concept and wait.”
 
   > Câu hỏi cho lớp: Nếu một page lệch concept, bạn sửa ở đâu trước?
-
 - 🎨 Visual hint: Bốn card line-art ngang hàng, một dòng nhắc ở dưới.
 
 ---
@@ -1280,7 +1282,32 @@ last_synced: 2026-12-13
 
 ---
 
-### 51 · STATEMENT · Q&A
+### 51 · DIAGRAM · One View, bottom up
+- Kicker: Recap · Build One View
+- Title: One View, *bottom up*
+- On-slide:
+  - AI breaks your concept pages down first, and you fix the list.
+  - Build tokens, components, shell, templates, then pages.
+  - One View is ready when every page uses the same parts.
+  - Your turn · type it in chat: Which of your screens would share a template?
+- Ví dụ: Không cần.
+- Speaker notes:
+
+  Chúng ta dừng ở đây trước khi sang Q&A. Phần Build One View có ba ý.
+
+  1. AI tách concept page ra trước, chúng ta duyệt danh sách rồi mới cho dựng.
+
+  2. Dựng từ dưới lên: token, component, shell, template, page. Dừng sau mỗi bước.
+
+  3. One View xong khi mọi trang ráp từ cùng bộ phận.
+
+  > Câu hỏi cho lớp: Những màn nào trong prototype của bạn dùng chung một template?
+
+- 🎨 Visual hint: Recap: ba card hàng ngang có line-art nhỏ, một ô tím nhạt cho câu hỏi gõ vào chat. Bốn click.
+
+---
+
+### 52 · STATEMENT · Q&A
 - Kicker: Your questions on
 - Title: Q&A
 - On-slide:
@@ -1294,7 +1321,7 @@ last_synced: 2026-12-13
 
   - Ưu tiên câu về design system và dữ liệu công ty.
 
-  - State và accessibility của prototype: nói ở Lesson 10 và Lesson 11.
+  - State và accessibility của prototype: chúng ta nói ở Lesson 10 và Lesson 11.
 
   - Số liệu hiệu quả: nói thẳng là chưa có số đo độc lập.
 
@@ -1303,9 +1330,9 @@ last_synced: 2026-12-13
 
 ---
 
-### 52 · PRACTICE · Build the prototype
+### 53 · PRACTICE · Set up, then build One View
 - Kicker: Practice
-- Title: Build the prototype
+- Title: Set up, then build One View
 - On-slide:
   - Prepare (Homework)
   - A design system in Figma (yours or an existing one)
@@ -1318,10 +1345,18 @@ last_synced: 2026-12-13
   - Write a rules file (optional)
 - Ví dụ: Không cần.
 - Speaker notes:
-  - Bài về nhà: bạn dùng ba layer và các rule trên flow của chính mình, trước Lesson 10
-  - 1. Prepare: design system, một flow và concept design tối đa 5 màn
-  - 2. Build one view: design system bằng code, shell và template
-  - Design system công ty có thể mật, không chắc thì dùng bản của giảng viên
+
+  Đây là bài về nhà, làm trước Lesson 10.
+
+  1. Prepare: design system, một flow và concept design tối đa 5 màn.
+
+  2. Build one view: design system bằng code, shell và template.
+
+  - Design system công ty có thể mật, không chắc thì dùng bản của giảng viên.
+
+  - Design system chưa đúng thì sửa trước, nếu không màn nào cũng sai theo.
+
+  > Câu hỏi cho lớp: Bạn sẽ dùng design system nào?
 - 🎨 Visual hint: Typographic / layout chữ
 
 ---
@@ -1329,3 +1364,11 @@ last_synced: 2026-12-13
 ### END
 - Title: Set the base first, then let AI build on it
 - On-slide: Next session: Build the Prototype
+- Speaker notes:
+
+  Cảm ơn cả lớp.
+
+  - Bạn chuẩn bị design system và dựng One View trước Lesson 10.
+
+  - Đầu Lesson 10 chúng ta chữa bài đó.
+
