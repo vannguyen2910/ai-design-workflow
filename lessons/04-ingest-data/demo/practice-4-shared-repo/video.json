@@ -1,6 +1,6 @@
 {
  "type": "walkthrough",
- "kicker": "Practice 1",
+ "kicker": "Practice 4",
  "title": "Use someone else's repo and share your transcript",
  "highlight": [
   "share"
@@ -17,7 +17,7 @@
   ]
  },
  "sources": {
-  "screen": "raw/practice-1-shared-repo-full.mp4"
+  "screen": "raw/practice-4-shared-repo-full.mp4"
  },
  "blurRegions": {
   "menubar": [
