@@ -60,9 +60,13 @@ Nielsen Norman Group chạy lại ba nghiên cứu cũ với người dùng AI: 
 
 Chạy hai lần trên cùng các insight, một lần chỉ có yêu cầu gom nhóm, một lần thêm câu "team tin khách mới nhạy cảm về giá", rồi so. Trên bộ mẫu, hai nhóm chính (khung giờ và hủy đơn; kỳ vọng giờ giao) giống nhau ở cả hai lần, nhưng lần thứ hai mở đầu bằng giá và còn đổi chỗ đặt IN-05 (thành một nhóm riêng thay vì bỏ ngoài). Giống blind synthesis ở mục 1.1: hypothesis đổi thứ AI nói trước, chưa đổi các nhóm chính. Bạn xem nhóm nào xuất hiện ở cả hai lần (đáng tin hơn) và nhóm nào chỉ có ở một lần (cần kiểm tra thêm), và ghi rõ nhóm nào chỉ có một insight đỡ.
 
+**Mức cơ sở: có nguyên lý đỡ.** Nghiên cứu của AISI (preprint) thấy mô hình càng nghiêng theo ý người dùng khi người đó nói chắc chắn, nhưng chỉ thử prompt một lượt trên chủ đề đời sống và sức khoẻ, không phải phân tích research. Cách so hai lần chạy là cách làm của khoá. Số nhóm giữa các lần chạy có thể khác nhau (bộ mẫu ra ba nhóm ở lần so, hai nhóm ở lần chạy đã lưu), vì AI không ra cùng một kết quả mỗi lần.
+
 ### Journey map (mục 3)
 
 **Phát hiện.** Không tìm thấy nghiên cứu đo độ chính xác của journey map do AI soạn. Nghiên cứu gần nhất là mind map do LLM tạo so với bản của designer: LLM nắm khái niệm trung tâm nhưng yếu ở phân cấp và bám ngữ cảnh. Hướng dẫn thực hành: pain point trên persona phải xuất hiện lại ở đúng bước gây ra nó, và chỗ suy đoán phải được đánh dấu.
+
+**Thành phần và phạm vi.** Theo NN/g, journey map thường có năm thành phần: actor, scenario và expectations, journey phases, actions, mindsets và emotions, opportunities. Mỗi map chỉ theo một persona trong một tình huống để các bước không bị trộn vào nhau. Hai journey map truyền thống trên slide (người mua rau từ nông trại đô thị, và một project Go1) là hình minh hoạ về hình thức, không phải dữ liệu của project mẫu; làm tay như vậy mất nhiều giờ và ô nào cũng dễ bị điền theo suy đoán. Trong lần chạy đã lưu của khoá, bước nhận hàng bị ghi cảm xúc rất tệ từ IN-01, trong khi IN-01 chỉ nói đơn có thể đến lúc khách vắng nhà, và 4 trên 15 ô là assumption.
 
 **Quy trình khi đã có insight** (gom từ các nguồn practitioner như NN/g và Smaply; khoá chỉ đọc phần tóm tắt, chưa có nghiên cứu đo journey map do AI dựng): chốt phạm vi, gom dữ liệu đã có, dựng bản nháp giả thuyết, điền từng giai đoạn, tìm ô trống, team review. Bản nháp giống một proto-journey: ghi lại giả định, cần kiểm lại với người dùng thật. Định dạng bản nháp là file md hoặc bảng, miễn mỗi ô có insight ID hoặc ghi assumption; khoá dùng md vì script kiểm ID đọc được.
 
@@ -74,7 +78,13 @@ Với mỗi ô cảm xúc có nội dung, nhờ AI tìm một đến hai evidenc
 
 **Mức cơ sở: có nguyên lý đỡ, ở phần cảnh báo.** Một nghiên cứu về gắn sentiment trên dữ liệu y tế thấy AI và người chỉ khớp ở mức vừa (khoảng 0,5) và AI hay gắn theo chữ chứ không theo ý nghĩa diễn giải ([JMIR 2026](https://www.jmir.org/2026/1/e98374/PDF)). Điều này ủng hộ việc kiểm lại, không ủng hộ riêng move này.
 
-### Opportunity và design challenge (mục 4)
+### Problem statement, opportunity và design challenge (mục 4)
+
+**Problem statement.** Theo NN/g, user need statement còn được gọi là problem statement hoặc point-of-view statement. Việc coi problem statement và insight statement là cùng format nhưng khác vai (insight statement viết từ một theme, problem statement do team chọn và có thể gộp nhiều insight) là cách phân biệt của khoá, chưa có nguồn đo. Bốn câu ví dụ trên slide (metric, câu không kiểm chứng được, giải pháp, và câu có người, nhu cầu, lý do) do khoá soạn từ Delivery App, chưa review. Ví dụ sticky note của project urban farming là hình minh hoạ cách làm truyền thống, không phải dữ liệu của project mẫu.
+
+**Opportunity map.** Teresa Torres định nghĩa opportunity là một nhu cầu, pain point hoặc mong muốn chưa được đáp ứng, và gợi ý thử: nếu chỉ có đúng một cách giải thì đó là giải pháp. Chương trình đọc nguồn thứ cấp (Product Talk), chưa đọc sách gốc. Khuyến nghị dựng bản đầu sau ba đến bốn phỏng vấn và sửa lại mỗi ba đến bốn phỏng vấn mới là của tác giả, chưa phải ngưỡng đã được đo. Cây của Torres còn có tầng solution và assumption test; khoá dừng ở opportunity. Năm bước dựng, bốn yếu tố chấm (sizing, importance, company fit, market position) và ba câu hỏi reframe (question the objective, positive exceptions, what's missing) là cách làm của khoá, chưa có nghiên cứu đo.
+
+**Dựng map với AI.** Torres khuyên tự nghĩ danh sách trước rồi mới hỏi AI, để AI không dẫn hướng cả cuộc nói chuyện (nguồn practitioner, chưa đo). Trong một lần chạy đã lưu của khoá, 3 trên 5 dòng AI đề xuất là giải pháp chứ chưa phải nhu cầu; đó là một mô hình, một lần chạy, trên bộ mẫu nhỏ. Chưa có số liệu cho thấy bao nhiêu team làm theo cách này, và cây AI vẽ trông gọn hơn mức nó đáng tin.
 
 Đưa AI danh sách opportunity nháp của team và các insight. Nhờ nó gắn nhãn từng dòng là nhu cầu hoặc tính năng, viết lại dòng tính năng thành user need theo mẫu "[Người dùng] gặp khó khi [tình huống] vì [lý do]" (không nhắc giải pháp), và nêu insight ID hoặc `assumption`. Trên bộ mẫu, AI gắn nhãn đúng cả năm dòng ("thêm nút hủy nổi bật", "gửi thông báo đẩy khi trễ" và "làm lại màn hình chọn giờ" là tính năng), ghi `assumption` cho dòng thông báo trễ vì không insight nào nói khách thiếu thông báo, và tự nhận ra một bản viết lại trùng với một need đã có. Bạn kiểm tra bản viết lại có đổi nghĩa không.
 

@@ -2,7 +2,7 @@
 title: "Visual Direction"
 lesson_file: "visual-direction-lesson.md"
 level: ""
-slide_count: 20
+slide_count: 27
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/3yLf33Fx85mnMJTitfndDd"
@@ -18,8 +18,8 @@ last_synced: 2026-12-13
 | Stage | Develop |
 | Prior session | Lesson 7: Explore Ideas |
 | Next session | Lesson 9: Design System in Code |
-| Running example | project Delivery App hư cấu, như Lesson 7 |
-| Chia giờ `[to confirm]` | chữa bài Lesson 7 20, moodboard, visual direction và key screens 30, practice moodboard và visual direction 35, hỏi đáp và close 5 |
+| Running example | Urban Farming, concept The Seasonal Pack (dự án demo `[to confirm]`) |
+| Chia giờ `[to confirm]` | chữa bài Lesson 7 15, lý thuyết 20, activity 35, key screens 10, hỏi đáp và giao bài 10 |
 
 ---
 
@@ -28,7 +28,7 @@ last_synced: 2026-12-13
 ### COVER
 - Stage: Develop
 - Title: Visual\n*Direction*
-- Subtitle: Chọn một hướng nhìn có lý do, rồi dựng key screens theo hướng đó
+- Subtitle: Thử vài style trên cùng một màn, chọn một hướng, rồi dựng key screens
 
 ---
 
@@ -46,7 +46,7 @@ last_synced: 2026-12-13
 
 ### AGENDA
 - Title: What's in today's session
-- On-slide: visual direction; key screens; practice
+- On-slide: moodboard and style; try it in class; key screens
 
 ---
 
@@ -58,8 +58,8 @@ last_synced: 2026-12-13
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Phần lý thuyết hôm nay: moodboard với AI, rồi key screens từ concept sketch
-  - Trên lớp làm moodboard và visual direction; dựng key screens là homework
+  - Hôm nay chúng ta đi từ moodboard đến vài bản style của một màn, chọn một bản, rồi nói về key screens
+  - Trên lớp bạn làm moodboard, thử style và bắt đầu visual direction; key screens làm ở nhà
   - Câu hỏi cho lớp: Mọi người đã làm moodboard bao giờ chưa?
   - Câu hỏi cho lớp: Theo bạn, visual concept quyết định những gì?
   - Câu hỏi cho lớp: Bạn lấy tham khảo hình ảnh ở đâu, ví dụ?
@@ -74,14 +74,14 @@ last_synced: 2026-12-13
 - Title: Each step feeds the next
 - On-slide:
   - 01 Sketch + flow in, moodboard out
-  - 02 Moodboard in, visual direction out
-  - 03 Sketch + flow + direction in (one pack)
-  - 04 5 to 7 key screens out
+  - 02 Moodboard in, 2 to 3 styles of one screen out
+  - 03 Pick one, visual direction out
+  - 04 Sketch + flow + direction in, 5 to 7 key screens out
 - Ví dụ: có (bản nháp, Urban Farming hoặc project của học viên, demo chưa chốt)
 - Câu hỏi hay gặp:
   - Key screens có phải prototype không? Không. Là 5 đến 7 màn hình tĩnh; prototype ở Lesson 9.
 - Speaker notes:
-  - Mỗi bước dùng output của bước trước làm input: sketch và flow vào moodboard, moodboard ra visual direction, sketch cộng visual direction ra key screens
+  - Mỗi bước dùng output của bước trước làm input: sketch và flow vào moodboard, moodboard ra vài bản style, bản được chọn thành visual direction, rồi visual direction cộng sketch ra key screens
   - Output của buổi này là input của Lesson 9
 
   > **Output của bước này là input của bước sau.**
@@ -108,30 +108,42 @@ last_synced: 2026-12-13
 
 ---
 
-### DIAGRAM · Build a moodboard
-- Kicker: How to
-- Title: Build a *moodboard*
+### CARDS · Moodboard, style tile, mockup
+- Kicker: Three things
+- Title: Feeling, parts,\n*screen*
 - On-slide:
-  - 01 Pick 4 to 5 mood words. From your sketch and your flow
-  - 02 Describe each in colour, shape, type. One line per word
-  - 03 Paste the prompt. AI checks if two words pull apart
-  - 04 Collect images, one line each. At least two sources, note why and where from
-  - Prompt: I am designing [product, one line] for [who]. My concept sketch shows [one line].
-  - Here are my mood words: [4 to 5 words].
-  - Do not suggest images yet. For each word, tell me what it looks like in colour, shape and type, and tell me if any two words pull in different directions. Ask me up to 3 questions before you continue.
-  - No AI? Write each word with one line for colour, shape and type yourself.
-- Ví dụ: có (bản nháp, Urban Farming: tươi, êm, địa phương, ấm; demo chưa chốt)
+  - Moodboard: images and words that set a feeling
+  - Style tile: fonts, colours and a few UI parts
+  - Mockup: one full screen with content and layout
+- Ví dụ: có (ảnh `brand-style-directions.png`: ba hướng style của brand khoá học, cùng câu chữ)
 - Câu hỏi hay gặp:
-  - Cần bao nhiêu hình? Khoảng 8 đến 12 là đủ để thấy một hướng `[to confirm]`.
-  - Làm một board hay nhiều? NN/g khuyên làm nhiều board để thử nhiều mood.
+  - Có bắt buộc làm style tile không? Không. Hôm nay chúng ta dựng thẳng một màn; style tile là đường dự phòng.
 - Speaker notes:
-  - Bốn đến năm từ mood và nhiều board lấy theo NN/g; tám đến mười hai hình là con số của chương trình, chưa phải của nguồn
-  - Prompt chỉ kiểm từ mood, chưa tìm hình: bạn chọn hình sau, từ ít nhất hai nguồn
-  - Bạn kiểm: mô tả AI đưa ra có khớp điều bạn hình dung không; từ nào bị hiểu khác thì đổi từ
-  - Mỗi hình có một dòng lý do và ghi nguồn
+  - Style tile chi tiết hơn mood board và ít chi tiết hơn mockup, theo Samantha Warren trên A List Apart, 2012; đây là bài của người làm nghề
+  - Ảnh là ba hướng Bậc thang, Xưởng và Sân chơi từ vòng khám phá brand của chính khoá này
+  - Ghi chú tiếng Anh trong ảnh là ghi chú nội bộ, bạn chỉ cần nhìn màu, chữ và hình khối
 
-  > **Board không có từ mood chỉ là một bộ sưu tập hình đẹp.**
-- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+  > **Cùng câu chữ, ba style cho ba cảm giác.**
+- 🎨 Visual hint: THREE CARDS phía trên, ảnh ba hướng phía dưới.
+
+---
+
+### CARDS · Read a board in four parts
+- Kicker: Read the board
+- Title: Four things\n*to read*
+- On-slide:
+  - Colour: what repeats, what is background, what stands out
+  - Type: serious, soft or solid
+  - Shape: corner radius, shadow, borders
+  - Density: packed or airy
+- Ví dụ: có (bản nháp, Urban Farming: màu đất, bo tròn, ít đổ bóng, thoáng)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Board cho chúng ta cảm giác, còn bốn thành phần này biến cảm giác thành chi tiết giao diện
+  - Câu hỏi cho lớp: Nhìn board vừa rồi, bạn đọc ra màu nào là màu chính?
+
+  > **Đọc được bốn thành phần thì mới mô tả được style.**
+- 🎨 Visual hint: Bốn card, icon line-art, không card nổi bật.
 
 ---
 
@@ -184,6 +196,61 @@ last_synced: 2026-12-13
 
 ---
 
+### ACTIVITY OPENER · One screen, three styles
+- Title: One screen,\n*three styles*
+- On-slide: Build your board, try the styles, then pick one.
+- Speaker notes:
+  - Phần này bạn làm trên project của mình, người bên cạnh sẽ là người xem
+  - Chưa có concept sketch thì viết mỗi thành phần của màn chọn gói theo mùa (Urban Farming) thành một dòng thay cho ảnh sketch
+- 🎨 Visual hint: Slide mở activity: nền tím, icon line-art, title và một câu.
+
+---
+
+### MILESTONE · From board to one direction
+- Kicker: Activity
+- Title: Five steps
+- On-slide:
+  - 01 Board: 4 to 5 words, a reason per image (10 min)
+  - 02 Describe 2 to 3 styles, then edit (6 min)
+  - 03 Build the same screen per style (10 min)
+  - 04 Partner looks 5 seconds per screen (4 min)
+  - 05 Pick one, write why, start the direction (5 min)
+- Speaker notes:
+  - Ở bước 1, nhờ AI mở rộng board (slide Extend your board) chỉ làm khi còn giờ
+  - Bước 3 dễ tràn giờ nhất, ai kẹt thì chuyển sang làm style tile trong Figma hoặc FigJam
+  - Ở bước 4, hỏi người xem: "What is the first word that comes to mind?" rồi so với từ mood của bạn
+  - 5 giây đủ để có ấn tượng về style, không đủ để đọc chữ (NN/g, Megan Chan, 2024)
+- 🎨 Visual hint: MILESTONE. Năm mốc, có thời gian.
+
+---
+
+### DIAGRAM · Build a moodboard
+- Kicker: How to
+- Title: Build a *moodboard*
+- On-slide:
+  - 01 Pick 4 to 5 mood words. From your sketch and your flow
+  - 02 Describe each in colour, shape, type. One line per word
+  - 03 Paste the prompt. AI checks if two words pull apart
+  - 04 Collect images, one line each. At least two sources, note why and where from
+  - Prompt: I am designing [product, one line] for [who]. My concept sketch shows [one line].
+  - Here are my mood words: [4 to 5 words].
+  - Do not suggest images yet. For each word, tell me what it looks like in colour, shape and type, and tell me if any two words pull in different directions. Ask me up to 3 questions before you continue.
+  - No AI? Write each word with one line for colour, shape and type yourself.
+- Ví dụ: có (bản nháp, Urban Farming: tươi, êm, địa phương, ấm; demo chưa chốt)
+- Câu hỏi hay gặp:
+  - Cần bao nhiêu hình? Khoảng 8 đến 12 là đủ để thấy một hướng `[to confirm]`.
+  - Làm một board hay nhiều? NN/g khuyên làm nhiều board để thử nhiều mood.
+- Speaker notes:
+  - Bốn đến năm từ mood và nhiều board lấy theo NN/g; tám đến mười hai hình là con số của chương trình, chưa phải của nguồn
+  - Prompt chỉ kiểm từ mood, chưa tìm hình: bạn chọn hình sau, từ ít nhất hai nguồn
+  - Bạn kiểm: mô tả AI đưa ra có khớp điều bạn hình dung không; từ nào bị hiểu khác thì đổi từ
+  - Mỗi hình có một dòng lý do và ghi nguồn
+
+  > **Board không có từ mood chỉ là một bộ sưu tập hình đẹp.**
+- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+
+---
+
 ### DIAGRAM · Extend your board
 - Kicker: How to
 - Title: Extend your *board*
@@ -211,13 +278,79 @@ last_synced: 2026-12-13
 
 ---
 
+### DIAGRAM · Describe the styles
+- Kicker: How to
+- Title: Describe the *styles*
+- On-slide:
+  - 01 Finish your board, with a reason for each image
+  - 02 Attach the board and your mood words
+  - 03 Paste the prompt, then send
+  - 04 Edit the descriptions before anything is built
+  - Prompt: Here is my moodboard [attach] and my mood words [paste].
+  - Group the words into 2 or 3 directions. Give each direction a name, and describe its colour with roles, type (heading, body), shape (corner radius, shadow) and density.
+  - Say which images on my board each direction comes from. The directions must look clearly different to a non-designer.
+  - Do not build any screen yet. I will edit the descriptions first.
+  - Can't attach images? Paste a short description of each image instead.
+- Ví dụ: có (bản nháp, Urban Farming: "Chợ sáng", "Bếp nhà", "Vườn thoáng")
+- Câu hỏi hay gặp:
+  - Hai hướng hay ba? Hai cũng được, miễn người không làm thiết kế thấy khác nhau.
+- Speaker notes:
+  - Bạn sửa mô tả trước khi có hình, nếu không style đầu tiên AI đưa ra sẽ thành lựa chọn của bạn
+  - Một preprint thấy việc cho model nêu vài phương án theme trước khi viết code làm kết quả đa dạng hơn (arXiv 2609.15078, chấm bằng LLM)
+
+  > **Sửa bằng chữ trước, rồi mới dựng.**
+- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+
+---
+
+### DIAGRAM · Build one screen, three ways
+- Kicker: How to
+- Title: Same screen,\n*new style*
+- On-slide:
+  - 01 Choose one key moment from your sketch
+  - 02 Attach the sketch and your edited descriptions
+  - 03 Paste the prompt, then send
+  - 04 Check the content and layout stayed the same
+  - Prompt: Here is my concept sketch with labels [attach] and my edited style descriptions [paste].
+  - Build the same one screen once per direction, as web pages I can open side by side.
+  - Keep the content and the layout identical. Change only colour, type, shape and density.
+  - Do not add features that are not on my sketch.
+  - No sketch image? Type your labels, one per line. Can't build? Make a style tile in Figma.
+  - Screens look alike? Edit the descriptions and build again.
+- Ví dụ: có (bản nháp, Urban Farming: màn chọn gói theo mùa; ba màn chưa dựng `[to confirm]`)
+- Câu hỏi hay gặp:
+  - AI đổi cả layout thì sao? Yêu cầu dựng lại và nhắc: chỉ đổi style.
+- Speaker notes:
+  - Công cụ AI không đọc được ảnh sketch thì viết mỗi nhãn một dòng rồi dán vào
+  - Ảnh `brand-style-layouts.png` là ví dụ khi layout cũng đổi: khó biết người xem thích style hay bố cục
+
+  > **Chỉ đổi style, giữ nguyên phần còn lại.**
+- 🎨 Visual hint: Khuôn How to của Lesson 1, như slide trước.
+
+---
+
+### IMAGE · Change only the style
+- Kicker: Real example
+- Title: Same layout,\n*new colours*
+- On-slide: Our own brand: one layout, three palettes
+- Ví dụ: có (ảnh `brand-style-colors.png`, vòng khám phá brand của khoá học)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Ở vòng này chúng ta giữ layout, chữ và ảnh, chỉ đổi màu, nên so được riêng màu
+  - Chữ và số trên các trang là chữ mẫu, không phải số liệu thật
+  - Muốn trộn yếu tố của hai bản thì ghi lý do; Warren cảnh báo đưa nhiều bản đầy đủ dễ dẫn đến một bản chắp vá
+  - Câu hỏi cho lớp: Bạn thấy bản nào "tươi" nhất, và vì sao?
+- 🎨 Visual hint: IMAGE. Một ảnh rộng, dòng chú thích nhỏ phía dưới.
+
+---
+
 ### NUMBERED · What is a visual direction
 - Kicker: Definition
 - Title: What is a\n*visual direction?*
 - On-slide:
-  - What: One page that records what the board settled
+  - What: One page that records the board and the style you picked
   - Why: Someone else can build screens from it without asking
-  - When: After the board, before key screens
+  - When: After you pick a style, before key screens
 - Ví dụ: có (bản nháp, Urban Farming: bốn từ mood, bảng màu đất, một kiểu chữ, bo góc, ít bóng đổ, mỗi lựa chọn kèm lý do)
 - Câu hỏi hay gặp:
   - Visual direction có phải design system không? Không. Nó là input của design system ở Lesson 9.
@@ -238,9 +371,9 @@ last_synced: 2026-12-13
   - 02 Attach the board, your mood words and your reasons
   - 03 Paste the prompt, then send
   - 04 Check each choice points back to an image on your board
-  - Prompt: Here is my moodboard [attach], my mood words [paste] and my reasons [paste].
+  - Prompt: Here is my moodboard [attach], my mood words [paste], my reasons [paste] and the style I picked [paste].
   - Write a one-page visual direction: mood words, colour palette with roles (primary, background, text, accent), two type styles (heading, body), shape (corner radius, shadow, density), and one line of why for each choice.
-  - Use only what you can see on my board. If something is missing, ask me.
+  - Use only what you can see on my board and in the style I picked. If something is missing, ask me.
   - End with the parts that repeat (buttons, cards, inputs) and the closest open design kit, so I can carry them to the next lesson.
   - No AI? Write the page yourself, then ask AI only to spot what is missing.
 - Ví dụ: có (bản nháp, Urban Farming: bốn từ mood, bảng màu đất, một kiểu chữ, bo góc, ít đổ bóng, mỗi lựa chọn kèm lý do)
@@ -304,9 +437,10 @@ last_synced: 2026-12-13
 ---
 ### RECAP · Visual direction
 - Kicker: Recap · Visual direction
-- Title: Visual direction,\n*in three lines*
+- Title: Visual direction,\n*in four lines*
 - On-slide:
   - You pick the words and images, AI extends
+  - Same screen, two or three styles, pick by your words
   - One page of direction, a reason for each choice
   - One input pack in, five to seven screens out
   - Your turn · type it in chat: Which of the three inputs is missing from your pack?
@@ -315,19 +449,20 @@ last_synced: 2026-12-13
 - Speaker notes:
   - - Chúng ta dừng ở đây một chút trước khi sang phần Q&A.
   - 1. Bạn chọn trước, AI mở rộng sau. Từ mood và hình trên board là của chúng ta, AI thêm biến thể, mood ngược lại và pattern.
-  - 2. Một trang visual direction. Màu, chữ, hình khối, mỗi lựa chọn có lý do, cuối trang có khối Carry to Lesson 9.
-  - 3. Một bộ input, ra 5 đến 7 màn. Sketch có nhãn, đoạn flow và visual direction đi vào cùng lúc.
+  - 2. Cùng một màn, 2 đến 3 style. Chúng ta chỉ đổi style và chọn theo từ mood.
+  - 3. Một trang visual direction. Màu, chữ, hình khối, mỗi lựa chọn có lý do, cuối trang có khối Carry to Lesson 9.
+  - 4. Một bộ input, ra 5 đến 7 màn. Sketch có nhãn, đoạn flow và visual direction đi vào cùng lúc.
   - - Bạn nào còn thắc mắc thì hỏi bây giờ. Câu nào còn lại, chúng ta để đến Q&A cuối buổi.
   - Câu hỏi cho lớp: Which of the three inputs is missing from your pack?
 
   > Bộ input của bạn thiếu thứ nào trong ba thứ?
-- 🎨 Visual hint: RECAP. Ba hàng viền đậm nền trắng, mỗi hàng một icon line-art và một câu; khung tím nhạt "Your turn · type it in chat" ở cuối; một click mỗi hàng.
+- 🎨 Visual hint: RECAP. Bốn hàng viền đậm nền trắng, mỗi hàng một icon line-art và một câu; khung tím nhạt "Your turn · type it in chat" ở cuối; một click mỗi hàng (bốn hàng).
 
 ---
 
 ### Q&A
 - Title: Q&A
-- On-slide: visual direction, key screens, khoá học
+- On-slide: style, visual direction, key screens, the course
 
 ---
 
@@ -337,13 +472,13 @@ last_synced: 2026-12-13
 - On-slide:
   - Card 1, Moodboard (In class):
     - Pick mood words, choose your references first
-    - Let AI extend the board after
+    - Try 2 to 3 styles on one screen
   - Card 2, Visual direction (In class):
-    - Write one visual direction page
-    - Colour, type, style, and why
+    - Start the page in class, finish at home
+    - Colour, type, shape, density, and why
   - Card 3, Key screens (Homework):
-    - 5 to 7 screens from your sketch + moodboard
-    - Figma, or feed moodboard + sketch to AI
+    - 5 to 7 screens from your sketch + visual direction
+    - Figma, or give AI your sketch + direction
 - Ví dụ: Không cần. Slide giao việc.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -351,9 +486,9 @@ last_synced: 2026-12-13
   > Phần cuối buổi là thực hành trên project của bạn, từ concept sketch của Lesson 7. Key screens làm ở nhà.
 
   - Chi tiết từng bước nằm trong practice sheet
-  - Moodboard: chọn từ mood và reference trước, rồi nhờ AI thêm biến thể
+  - Moodboard: chọn từ mood và reference trước, rồi thử 2 đến 3 style trên cùng một màn
   - Visual direction: một trang gồm màu, chữ, phong cách và lý do
-  - Key screens: 5 đến 7 màn hình từ concept sketch và moodboard. Designer có thể dựng trong Figma; ai muốn dựng nhanh thì đưa moodboard và concept sketch vào AI
+  - Key screens: 5 đến 7 màn hình từ concept sketch và visual direction. Designer có thể dựng trong Figma; ai muốn dựng nhanh thì đưa visual direction và concept sketch vào AI
   - Output là đầu vào của Lesson 9: key screens và visual direction
 
   > **Key screens và visual direction là đầu vào của buổi prototype.**

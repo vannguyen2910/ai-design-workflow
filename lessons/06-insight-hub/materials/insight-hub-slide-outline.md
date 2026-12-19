@@ -2,11 +2,11 @@
 title: "Insight Hub"
 lesson_file: "insight-hub-lesson.md"
 level: ""
-slide_count: 19
+slide_count: 17
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/1Wy4E1oBRUytK8DYL7b1h9"
-last_synced: 2026-12-13
+last_synced: 2026-12-18
 ---
 
 ## Session metadata
@@ -89,27 +89,6 @@ last_synced: 2026-12-13
 
 ---
 
-### NUMBERED · Agenda
-- Kicker: Roadmap
-- Title: What's in\n*today's session*
-- On-slide:
-  - 01 Insight hub: keep checked insights and search before asking again
-  - 02 Using AI in research: four questions people ask
-  - 03 Build your hub: in class, then finish it at home
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Sau phần chữa bài, buổi hôm nay có ba phần.
-  - 1. Insight hub
-    - Hub là gì, trông ra sao, và thói quen tìm trước khi hỏi lại.
-  - 2. Using AI in research
-    - Bốn câu mọi người hay hỏi, trong đó có khi nào không nên dùng AI.
-  - 3. Build your hub
-    - Bạn dựng hub từ insight của mình trên lớp, rồi hoàn thiện ở nhà.
-- 🎨 Visual hint: ROWS. Ba dòng đánh số.
-
----
-
 ## 2. Insight hub
 
 ---
@@ -131,27 +110,22 @@ last_synced: 2026-12-13
 ---
 
 ### MILESTONE · Activity: where insights live
-- Kicker: Activity · 3 min
-- Title: Quick check
+- Kicker: (không có)
+- Title: Where do insights live?
 - On-slide:
-  - Do you and your team have a place that stores checked insights, so others can look them up and refer to them?
-  - Nếu có
-  - Where is it, and how does everyone find things again?
-  - Nếu chưa
-  - When was the last time the team asked you again about insights you'd already done?
+  - Where does your team keep checked insights, and how does someone find one again?
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Hoạt động nhẹ, khoảng ba phút. Đặt ngay sau slide chuyển tiếp, trước khi giới thiệu insight hub, để lớp tự thấy khoảng trống trước khi nghe giải pháp.
-  - 1. Câu hỏi chính
-    - Phút đầu: đọc câu hỏi, mỗi người nghĩ cho bản thân và cho team. Có thể gõ có hoặc không vào chat.
-  - 2. Hai câu hỏi phụ
-    - Hai phút sau: mời vài người trả lời. Người có chỗ lưu thì kể nó nằm ở đâu và tìm lại bằng cách nào. Người chưa có thì kể lần gần nhất team hỏi lại một câu đã từng trả lời.
-    - Ghi lại hai điều: các nơi đang lưu (thư mục, tài liệu, công cụ ghi chú) và cách tìm lại. Giữ lại để dùng ở slide insight hub là gì và ở phần thói quen tìm trước khi hỏi lại.
-    - Nếu lớp trả lời có nhưng chỉ lưu ghi chú thô hoặc báo cáo dài, hỏi tiếp: insight đã qua kiểm tra có tách riêng ra không, và có ID, ngày để tìm không.
-
-  > nếu một người mới vào team hôm nay, họ tìm lại insight cũ bằng cách nào?
-- 🎨 Visual hint: TYPOGRAPHIC. Nền tím, một câu hỏi lớn và hai câu hỏi phụ.
+  - Trước khi nói về insight hub, chúng ta xem mỗi team đang lưu insight ở đâu.
+  - Câu hỏi: team bạn để insight đã kiểm tra ở đâu, và người khác tìm lại bằng cách nào? Gõ vào chat hoặc bật mic.
+  - Câu trả lời hay gặp:
+    - Trong báo cáo research, ai nhớ tên file thì tìm được.
+    - Trong tài liệu hoặc công cụ ghi chú của từng người.
+    - Chưa có chỗ nào, cần thì hỏi lại người làm research.
+  - Hỏi tiếp: Lần gần nhất team bạn hỏi lại một câu đã từng trả lời là khi nào?
+  - Ghi lại vài nơi lớp vừa kể. Slide sau cho thấy insight hub giải chỗ đó thế nào.
+- 🎨 Visual hint: TYPOGRAPHIC. Nền tím, icon line-art hai người nói chuyện, một câu hỏi lớn và một câu phụ.
 
 ---
 
@@ -159,14 +133,10 @@ last_synced: 2026-12-13
 - Kicker: From Synthesis to the Insight Hub
 - Title: The insight is done, *but we still have to save it*
 - On-slide:
-  - Hôm nay
-  - An insight that has passed Challenge, sitting in a file with a source ID.
-  - Sáu tháng sau
-  - A colleague asks: why were customers still charged after they cancelled?
-  - Nếu không lưu
-  - Nobody can find that file, and the team interviews everyone again from scratch.
-  - Insight hub
-  - Where we keep checked insights, so next time we search before asking again.
+  - Today: An insight passed Challenge, saved in a file.
+  - Six months later: “Why were customers charged after cancelling?”
+  - If we don't save it: The team interviews everyone again.
+  - Insight hub: Checked insights. Search before asking again.
 - Ví dụ: có (Delivery App)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -181,30 +151,24 @@ last_synced: 2026-12-13
     - Nơi lưu insight đã kiểm tra, mỗi insight có ID, evidence và ngày, để lần sau tìm trước khi hỏi lại.
 
   > insight của chúng ta sau buổi này sẽ nằm ở đâu để người khác tìm lại được?
-- 🎨 Visual hint: TYPOGRAPHIC. Bốn thẻ: hôm nay, sáu tháng sau, nếu không lưu, insight hub.
+- 🎨 Visual hint: TYPOGRAPHIC. Ba dòng (hôm nay, sáu tháng sau, nếu không lưu) và một khung tối cho insight hub.
 
 ---
 
 ### NUMBERED · Insight hub
-- Kicker: Định nghĩa
-- Title: Insight hub\n*là gì?*
+- Kicker: Definition
+- Title: What is an *insight hub?*
 - On-slide:
-  - WHAT
-  - A place that stores checked insights, each with an ID, evidence, date and tags.
-  - Là thư mục insights trong One shared brain của project, không phải công cụ riêng.
-  - WHY
-  - Avoid redoing research for the same question.
-  - Keep insights when people on the team change.
-  - WHEN
-  - Contribute once an insight has been checked.
-  - Search the hub before planning new research.
+  - WHAT: A place that stores checked insights, each with an ID, evidence, date and tags. It's the insights folder in the project's One shared brain, not a separate tool.
+  - WHY: Avoid redoing research for the same question. Keep insights when people on the team change.
+  - WHEN: Contribute once an insight has been checked. Search the hub before planning new research.
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Chúng ta có insight đã kiểm tra rồi. Giờ cần một chỗ để giữ chúng.
   - 1. WHAT
     - Insight hub là thư mục insights trong One shared brain của project, không phải công cụ riêng.
-    - Every insight has an ID, evidence, ngày và tag. Tag lấy từ một danh sách cố định, không thì tag chồng chéo làm hỏng bộ lọc.
+    - Mỗi insight có ID, evidence, ngày và tag. Tag lấy từ một danh sách cố định, không thì tag chồng chéo làm hỏng bộ lọc.
   - 2. WHY
     - Sáu tháng sau có người hỏi vì sao khách huỷ đơn vẫn bị tính tiền. Hub có entry kèm ID và ngày, nên trả lời mất hai phút, không phải hai tuần phỏng vấn lại.
   - 3. WHEN
@@ -212,13 +176,32 @@ last_synced: 2026-12-13
     - AI chỉ tìm entry và gợi ý tag, và chỉ được trích entry có ID. Chúng ta quyết có làm thêm research hay dùng lại insight có sẵn.
 
   > insight cũ của team chúng ta hiện nằm ở đâu, và ai tìm lại được?
-- 🎨 Visual hint: TYPOGRAPHIC. Ba cột What, Why, When, mỗi cột hai dòng; kicker Định nghĩa, tiêu đề có accent ở dòng 2.
+- 🎨 Visual hint: TYPOGRAPHIC. Ba cột What, Why, When, mỗi cột hai dòng; icon line-art trong khung viền bên phải tiêu đề.
+
+---
+
+### IMAGE · Feedback board example
+- Kicker: (không có)
+- Title: (không có, ảnh tràn slide)
+- On-slide:
+  - Ảnh bảng "Content curation - Customer feedback summary": bốn cột feedback của khách gom theo điều khách muốn làm (4, 6, 11 và 21 mục), mỗi card có người nói, câu nguyên văn và ngày. File ảnh: assets/feedback-board-example.webp
+- Ví dụ: Có.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Hub giữ insight đã kiểm tra, còn trước đó feedback phải được gom lại. Đây là một ví dụ thật về cách feedback được gom lại: bảng “Content curation, Customer feedback summary”.
+  - Mỗi card là một câu khách nói nguyên văn, kèm người nói và ngày. Nhờ vậy từ nhóm nào chúng ta cũng lần ngược về được câu gốc.
+  - Feedback được xếp theo điều khách muốn làm: bốn cột, từ “Understand what is the best content for my organisation/team” (4 mục) đến “Deliver to learner” (21 mục).
+  - Cột nhiều mục nhất cho biết chỗ khách vướng nhiều nhất, nhưng số mục chưa nói được vấn đề nặng đến đâu.
+  - Insight hub của khoá đi thêm một bước: mỗi nhóm thành một insight đã kiểm tra, có ID, evidence, ngày và tag.
+
+  > nếu mỗi cột này thành một insight trong hub, bạn sẽ đặt tên và gắn tag gì?
+- 🎨 Visual hint: Ảnh tràn slide.
 
 ---
 
 ### IMAGE · Insight hub: list of cards
-- Kicker: Ví dụ
-- Title: Insight *hub*
+- Kicker: (không có)
+- Title: (không có, ảnh tràn slide)
 - On-slide:
   - Ảnh trang Insights của hub Travel Buddy: 41 insight, ô tìm theo ID hoặc tên, ba chế độ xem Cards, Tree, Matrix, các tab lọc theo mức nghiêm trọng và các card insight kèm khu vực và trạng thái
 - Ví dụ: Có.
@@ -233,13 +216,13 @@ last_synced: 2026-12-13
   - Mỗi insight là một file có ID, nên chúng ta tìm lại bằng ID thay vì nhớ.
 
   > nếu hub của chúng ta có bốn mươi mốt insight, chúng ta sẽ tìm theo ID, theo khu vực hay theo mức nghiêm trọng trước?
-- 🎨 Visual hint: Chữ trái, ảnh dọc bên phải có viền.
+- 🎨 Visual hint: Ảnh tràn slide.
 
 ---
 
 ### IMAGE · Insight page
-- Kicker: Ví dụ
-- Title: Insight *page*
+- Kicker: (không có)
+- Title: (không có, ảnh tràn slide)
 - On-slide:
   - Ảnh trang một insight của hub Travel Buddy: bảng khu vực, mức nghiêm trọng, rank, impact, confidence, nguồn bằng chứng; phần Insight; bảng Sources gồm mã nguồn, loại nguồn, câu trích nguyên văn và điều nó chứng minh
 - Ví dụ: Có.
@@ -252,63 +235,43 @@ last_synced: 2026-12-13
   - Mỗi nguồn có một ID, nên từ insight chúng ta lần ngược về câu nói gốc.
 
   > nếu bỏ cột câu trích nguyên văn, người khác còn kiểm được insight này không?
-- 🎨 Visual hint: Chữ trái, ảnh dọc bên phải có viền.
+- 🎨 Visual hint: Ảnh tràn slide.
 
 ---
 
-### PROCESS · Build the insight hub by rules
-- Kicker: Cách dùng AI
-- Title: Build the insight hub *theo rule*
+### IMAGE · Insight hub: one finding
+- Kicker: (không có)
+- Title: (không có, ảnh tràn slide)
 - On-slide:
-  - Put it into a folder
-  - Every insight that has passed Challenge is a card file with an ID
-  - Only accepts checked insights
-  - Write the rule once, and AI reads it every run
-  - AI runs by the rule
-  - Same as an existing card: merge the new source into it
-  - New insight: add a new card
-  - Conflict or unsure: stop and tell you
-  - AI builds a page
-  - A script builds the page from the cards
-  - Everyone views and shares in one place
-  - Filter by type, tag, strength
-  - Merging means adding sources to the same card, never deleting contradicting views. You write the rule once.
-- Ví dụ: Không cần.
+  - Ảnh trang một finding của hub Travel Buddy: tiêu đề finding F2, dải cảnh báo mức nghiêm trọng 4 chưa xử lý, các đường từ Opportunity qua Hypothesis và Evidence tới Finding, và bảng Area, Severity, Found in, Affects decision, Resolution
+- Ví dụ: Có.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Hai slide ở phần chính cho thấy hub trông thế nào. Slide này trả lời: làm sao dựng hub từ các insight vừa làm xong, mà không phải ghi tay từng card. Chúng ta viết một bộ rule một lần, đưa AI cùng một folder các insight đã qua Challenge, rồi AI tự chạy theo rule mỗi khi có insight mới.
-  - 1. Put it into a folder
-    - Every insight that has passed Challenge is a card file with an ID. Chỉ insight đã qua kiểm tra mới vào folder. Rule viết sẵn một lần để AI đọc mỗi lần chạy.
-  - 2. AI runs by the rule
-    - Insight giống một card cũ thì gộp nguồn mới vào card đó, nên card mạnh lên chứ không có hai bản trùng. Insight mới thì thêm một card mới. Insight mâu thuẫn với card cũ, hoặc AI không chắc, thì dừng và báo chúng ta.
-  - 3. AI builds a page
-    - A script builds the page from the cards, để cả team xem và chia sẻ cùng một chỗ, và lọc theo loại, tag, mức mạnh.
-  - 4. Hai điểm giữ chặt
-    - Gộp nghĩa là gộp nguồn vào cùng một card, không gộp lời và không xoá ý kiến trái chiều. Insight mâu thuẫn thì không gộp, đúng như ở bước Challenge.
-    - AI chỉ tự chạy với hai trường hợp rõ (giống hoặc mới). Mâu thuẫn hay không chắc thì quay về chúng ta quyết, và AI không tự đặt decision thành accepted.
-  - 5. An toàn và công cụ
-    - Lưu một checkpoint trước mỗi lần chạy (commit hoặc copy folder) và cho AI ghi log: card nào được thêm, card nào được gộp.
-    - Workflow add-insights của workspace hiện duyệt từng dòng trước khi tạo card. Cách dùng rule ở đây là bản ít duyệt hơn, nên thử trên một folder nhỏ trước. Đây là cách làm của khoá, chưa có nguồn ngoài so sánh.
-    - Mỗi người có workflow riêng (Notion, Obsidian, Figma, thư mục md). Ba điều giữ nguyên bất kể công cụ: mỗi insight một card có ID, rule rõ cho gộp, thêm mới và dừng, và một trang cả team lọc được.
+  - Đây là bên trong một card: một finding trong hub Travel Buddy.
+  - Tiêu đề nói thẳng điều tìm thấy: màn hình chia sẻ nhật ký chỉ có danh sách cố định ba người, không tìm hay mời theo tên được.
+  - Dải cảnh báo: finding mức nghiêm trọng 4 chưa xử lý, chặn bước handoff.
+  - Phần “From the user need”: các đường đi từ opportunity qua hypothesis và evidence tới finding này, nên chúng ta biết finding sinh ra từ nhu cầu nào.
+  - Bảng thông tin: khu vực, mức nghiêm trọng, tìm thấy ở evidence nào, ảnh hưởng quyết định nào, trạng thái xử lý.
+  - Mỗi liên kết là một ID bấm được, đó là lý do insight có ID.
 
-  > nếu chúng ta cho AI tự gộp, trường hợp nào chúng ta muốn nó dừng lại hỏi?
-- 🎨 Visual hint: DIAGRAM. Ba bước có icon line-art: đưa vào folder, AI runs by the rule, AI builds a page.
+  > nếu không có đường truy về nhu cầu, finding này còn đáng ưu tiên không?
+- 🎨 Visual hint: Ảnh tràn slide.
 
 ---
 
 ### DIAGRAM · Search before asking
-- Kicker: Thói quen
-- Title: Tìm trước\n*khi hỏi lại*
+- Kicker: Habit
+- Title: Search first\n*before asking again*
 - On-slide:
   - A new question, then search the hub
   - If it's there, reuse it; if not, research the missing part
   - Check it, then contribute to the hub
   - Insight hub
-  - Câu hỏi mới
-  - Tìm trong hub
-  - Research thêm
-  - Kiểm tra
-  - Đóng góp
+  - New question
+  - Search the hub
+  - Research more
+  - Check
+  - Contribute
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -318,27 +281,11 @@ last_synced: 2026-12-13
   - Hub đã có thì dùng lại. Có evidence mới thì cập nhật entry, không thêm bản trùng.
   - Atomic research ghi nhận việc kiểm tra repository trước là cách ngăn làm lại; nguồn là blog của agency.
   - Tiếp theo chúng ta xem AI giúp được gì với hub.
-- 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
+- 🎨 Visual hint: SCHEMATIC. Bên trái tiêu đề và ba gạch đầu dòng, bên phải vòng line-art đen trắng, bước Search the hub màu vàng.
 
 ---
 
 ## 3. Using AI in research
-
----
-
-### SECTION DIVIDER · Using AI in research
-- Kicker: 02
-- Title: Using AI\n*in research*
-- On-slide:
-  - Four questions before you rely on it
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Phần 2: bốn câu hỏi về giới hạn của AI trong research.
-  - Câu nào chưa có nguồn đo thì chúng ta nói thẳng là chưa có.
-
-  > có việc research nào bạn đã quyết định không giao cho AI chưa?
-- 🎨 Visual hint: Nền vàng, số phần lớn góc trên trái.
 
 ---
 
@@ -381,14 +328,16 @@ last_synced: 2026-12-13
 - Kicker: Practice
 - Title: Build your *insight hub*
 - On-slide:
-  - Card 1, Build Insight Hub (In class): one hub for the whole team with insights and opportunities; searchable and filterable; team members can find things themselves
+  - Card 1, Build Insight Hub (In class): Step 1. Make insights ready to use: one card per checked insight; Step 2. Build Insight Hub: AI follows your rule and logs each insight; a page your team can search and filter by themselves
   - Card 2, Finish the hub (Homework): add the insights that are left; ask someone else to find one insight, without guiding them
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Phần cuối buổi là thực hành.
   - 1. Trên lớp
-    - Bạn đưa insight và opportunity từ Lesson 5 vào một hub cho cả team, mở lên là tìm và lọc được. Chưa có insight thật, bạn làm thử với bộ insight mẫu.
+    - Bạn làm một mình trong khoảng 30 phút, gồm hai bước. Cuối buổi vài bạn demo cho cả lớp.
+    - Bước 1, make insights ready to use: mỗi insight đã qua Challenge là một card có ID, nguồn kèm mã quote, mức mạnh và tag. Lưu một checkpoint trước khi AI chạy.
+    - Bước 2, build Insight Hub: cho AI chạy theo bộ rule và ghi log, dòng nào AI dừng lại thì bạn quyết. Sau đó dựng trang tìm và lọc được, gắn opportunity với insight, rồi tự kiểm.
   - 2. Ở nhà
     - Bạn thêm các insight còn lại, rồi nhờ một người khác tìm một insight mà không hướng dẫn họ. Họ tìm không ra thì sửa tên, tag hoặc bộ lọc.
 
@@ -447,30 +396,50 @@ last_synced: 2026-12-13
 - Speaker notes:
   - Phần này nằm ngoài 90 phút, mở ra khi lớp hỏi.
 - 🎨 Visual hint: Nền vàng.
-
----
-
-### IMAGE · Insight hub: one finding
-- Kicker: Ví dụ
-- Title: Một finding\ntruy về\nuser need
-- On-slide:
-  - Hình: A single finding page in the Travel Buddy hub: the title of finding F2, a warning of severity 4 still unresolved, paths from Opportunity through Hypothesis and Evidence to the Finding, and a table of Area, Severity, Found in, Affects decision, Resolution
-- Ví dụ: Có.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đây là bên trong một card: một finding trong hub Travel Buddy.
-  - Tiêu đề nói thẳng điều tìm thấy: màn hình chia sẻ nhật ký chỉ có danh sách cố định ba người, không tìm hay mời theo tên được.
-  - Dải cảnh báo: finding mức nghiêm trọng 4 chưa xử lý, chặn bước handoff.
-  - Phần “From the user need”: các đường đi từ opportunity qua hypothesis và evidence tới finding này, nên chúng ta biết finding sinh ra từ nhu cầu nào.
-  - Bảng thông tin: khu vực, mức nghiêm trọng, tìm thấy ở evidence nào, ảnh hưởng quyết định nào, trạng thái xử lý.
-  - Mỗi liên kết là một ID bấm được, đó là lý do insight có ID.
-
-  > nếu không có đường truy về nhu cầu, finding này còn đáng ưu tiên không?
-- 🎨 Visual hint: Chữ trái, ảnh phải có viền.
+- Lưu ý: hiện chưa có slide nào sau divider này, vì slide finding đã chuyển lên phần chính, sau slide Insight page.
 
 ---
 
 ## Không có trong deck hiện tại
+
+---
+
+### NUMBERED · Agenda
+- Status: Không có trong deck hiện tại, giữ ở đây để dùng lại.
+- Kicker: Roadmap
+- Title: What's in\n*today's session*
+- On-slide:
+  - 01 Insight hub: keep checked insights and search before asking again
+  - 02 Using AI in research: four questions people ask
+  - 03 Build your hub: in class, then finish it at home
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Sau phần chữa bài, buổi hôm nay có ba phần.
+  - 1. Insight hub
+    - Hub là gì, trông ra sao, và thói quen tìm trước khi hỏi lại.
+  - 2. Using AI in research
+    - Bốn câu mọi người hay hỏi, trong đó có khi nào không nên dùng AI.
+  - 3. Build your hub
+    - Bạn dựng hub từ insight của mình trên lớp, rồi hoàn thiện ở nhà.
+- 🎨 Visual hint: ROWS. Ba dòng đánh số.
+
+---
+
+### SECTION DIVIDER · Using AI in research
+- Status: Không có trong deck hiện tại, giữ ở đây để dùng lại.
+- Kicker: 02
+- Title: Using AI\n*in research*
+- On-slide:
+  - Four questions before you rely on it
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Phần 2: bốn câu hỏi về giới hạn của AI trong research.
+  - Câu nào chưa có nguồn đo thì chúng ta nói thẳng là chưa có.
+
+  > có việc research nào bạn đã quyết định không giao cho AI chưa?
+- 🎨 Visual hint: Nền vàng, số phần lớn góc trên trái.
 
 ---
 

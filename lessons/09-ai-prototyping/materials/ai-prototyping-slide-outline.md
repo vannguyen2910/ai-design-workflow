@@ -6,7 +6,7 @@ slide_count: 53
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/XeNWGZiasHHRgF1Sai5bak"
-last_synced: 2026-12-18
+last_synced: 2026-12-19
 ---
 
 ## Session metadata
@@ -70,8 +70,8 @@ last_synced: 2026-12-18
 
 ---
 
-### 3 · MILESTONE · Looked fine, was wrong
-- Title: Looked fine, was wrong
+### 3 · MILESTONE · Looks fine, is wrong
+- Title: Looks fine, is wrong
 - On-slide:
   - When did AI last build you a screen that looked fine but was wrong?
 - Ví dụ: Không cần.
@@ -109,10 +109,10 @@ last_synced: 2026-12-18
 
 ---
 
-### 5 · DIAGRAM · AI guesses, screen by screen
+### 5 · DIAGRAM · Common problems
 
 - Kicker: Without a design system
-- Title: AI guesses, screen by screen
+- Title: Common problems
 - On-slide:
   - Colours drift
   - New buttons
@@ -137,10 +137,10 @@ last_synced: 2026-12-18
 
 ---
 
-### 6 · NUMBERED · By the end, you can
+### 6 · NUMBERED · Goals
 
 - Kicker: The goal
-- Title: By the end, you can
+- Title: Goals
 - On-slide:
   - Know why AI screens stop matching each other
   - Break your design into reusable pieces
@@ -164,9 +164,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 7 · COMPARE · What a prototype is, and isn't
+### 7 · COMPARE · Prototype limits
 - Kicker: Limits
-- Title: What a prototype is, *and isn't*
+- Title: Prototype *limits*
 - On-slide:
   - A prototype is
   - A reference for developers
@@ -194,9 +194,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 8 · DIAGRAM · Screens drift without a base
+### 8 · DIAGRAM · Why a base
 - Kicker: Recap · The Aim
-- Title: Screens drift *without a base*
+- Title: Why a *base*
 - On-slide:
   - Without a design system, AI guesses screen by screen: colours, buttons and names drift apart.
   - Break the design into reusable pieces, and tell AI what to follow before it builds.
@@ -239,10 +239,10 @@ last_synced: 2026-12-18
 
 ---
 
-### 10 · DIAGRAM · What is One View?
+### 10 · DIAGRAM · One View
 
 - Kicker: Definition
-- Title: What is One View?
+- Title: One View
 - On-slide:
   - One shared base for every prototype
   - Same folders, components and content voice
@@ -264,9 +264,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 11 · DIAGRAM · Three layers of a design system
+### 11 · DIAGRAM · Three layers
 - Kicker: The map
-- Title: Three layers of a\n*design system*
+- Title: Three *layers*
 - On-slide:
   - A design system has three layers you reuse: tokens, components, templates
   - Each layer is defined once and reused on every screen; a screen only changes what differs
@@ -299,9 +299,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 12 · DIAGRAM · What is a token?
+### 12 · DIAGRAM · Token
 - Kicker: Definition
-- Title: What is a *token*?
+- Title: *Token*
 - On-slide:
   - Named design values: colour, type size, spacing
   - The lowest layer: change a token and every use of it changes
@@ -322,9 +322,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 13 · DIAGRAM · What is a component?
+### 13 · DIAGRAM · Component
 - Kicker: Definition
-- Title: What is a *component*?
+- Title: *Component*
 - On-slide:
   - Reusable interface parts: buttons, inputs, choice cards
   - Built from tokens, with the states it needs, such as disabled, loading or error
@@ -345,9 +345,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 14 · DIAGRAM · What is a template?
+### 14 · DIAGRAM · Template
 - Kicker: Definition
-- Title: What is a *template*?
+- Title: *Template*
 - On-slide:
   - The layout for one type of page (e.g. list, detail, settings)
   - A hundred screens usually have only about ten truly different layouts
@@ -396,9 +396,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 16 · DIAGRAM · What is a page?
+### 16 · DIAGRAM · Page
 - Kicker: Definition
-- Title: What is a *page*?
+- Title: *Page*
 - On-slide:
   - A template filled with real content
   - Here it is not a fourth layer: it is where the three layers are tested
@@ -430,10 +430,10 @@ last_synced: 2026-12-18
 
 ---
 
-### 17 · DIAGRAM · Urban Farm: three layers
+### 17 · DIAGRAM · Layers in practice
 
 - Kicker: Real project · Urban Farm
-- Title: Urban Farm: three layers
+- Title: Layers in practice
 - On-slide:
   - Token: bốn màu từ tokens.css
   - Component: một nút, nhiều cỡ và kiểu
@@ -452,9 +452,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 18 · DIAGRAM · One View, three layers
+### 18 · DIAGRAM · One View
 - Kicker: Recap · One View
-- Title: One View, *three layers*
+- Title: One *View*
 - On-slide:
   - Tokens, components and templates are each defined once and reused on every screen.
   - The shell is the root template. A page is a template filled with real content, not a fourth layer.
@@ -518,9 +518,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 21 · SECTION DIVIDER · Build Design system
+### 21 · SECTION DIVIDER · Design system
 - Kicker: 03
-- Title: Build Design *system*
+- Title: Design *system*
 - On-slide:
   - From Figma or an open kit into code
 - Ví dụ: Không cần.
@@ -535,9 +535,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 22 · DIAGRAM · You check, AI sets up
+### 22 · DIAGRAM · Who does what
 - Kicker: Setup · who does what
-- Title: You check, *AI sets up*
+- Title: Who does *what*
 - On-slide:
   - You: Name tokens and components in Figma. Export. Compare the preview with Figma. Say what is wrong.
   - AI tool: Does the technical setup, turns your colours and parts into web code, builds the preview page and checks it.
@@ -558,9 +558,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 23 · DIAGRAM · Build it in one go
+### 23 · DIAGRAM · One prompt
 - Kicker: How to
-- Title: Build it *in one go*
+- Title: One *prompt*
 - On-slide:
   - 01 Connect your AI tool to Figma. Once only. This is called Figma MCP
   - 02 Copy your design system link. In Figma, right-click the frame, copy link to selection
@@ -592,9 +592,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 24 · DIAGRAM · From Figma to code, step by step
+### 24 · DIAGRAM · Figma to code
 - Kicker: Or step by step · no coding needed
-- Title: From Figma to code, *step by step*
+- Title: Figma to *code*
 - On-slide:
   - 01 Export: Save your Figma colour and spacing settings as files (Export modes).
   - 02 Build tokens: Ask the AI tool to turn those files into colours and spacing.
@@ -619,9 +619,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 25 · DIAGRAM · The path to your design system
+### 25 · DIAGRAM · Open kit path
 - Kicker: No Figma file? Start from an open kit
-- Title: The path to *your design system*
+- Title: Open kit *path*
 - On-slide:
   - Open kit
   - Change tokens
@@ -648,9 +648,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 26 · DIAGRAM · Start from an open design system (skip)
+### 26 · DIAGRAM · Open kits (skip)
 - Kicker: No design system yet?
-- Title: Start from an *open one*
+- Title: Open *kits*
 - On-slide:
   - Pick one: shadcn/ui, Mantine, Material UI or Ant Design
   - Make it yours: change colour, type, spacing and radius tokens
@@ -674,9 +674,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 27 · DIAGRAM · Found a repo: check, then try
+### 27 · DIAGRAM · Check the repo
 - Kicker: Example · Ant Design
-- Title: Found a repo? *Check, then try*
+- Title: Check the *repo*
 - On-slide:
   - 1. Read the repo: license MIT, latest release, still active
   - 2. Try the components on ant.design
@@ -693,9 +693,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 28 · DIAGRAM · Install it, change the tokens
+### 28 · DIAGRAM · Change tokens
 - Kicker: Example · Ant Design
-- Title: Install it, *change the tokens*
+- Title: Change *tokens*
 - On-slide:
   - 1. Install, do not fork: update by raising the version
   - 2. Change tokens: one theme object, every component follows
@@ -715,9 +715,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 29 · DIAGRAM · One design system, many repos (skip)
+### 29 · DIAGRAM · Shared system (skip)
 - Kicker: Many teams
-- Title: One design system, *many repos*
+- Title: Shared *system*
 - On-slide:
   - design-system: tokens, components, rules, skills
   - Versioned release: Team A and B use v1.2.0, Team C uses v1.1.0
@@ -740,9 +740,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 30 · DIAGRAM · Figma to code, checked by you
+### 30 · DIAGRAM · Design system
 - Kicker: Recap · Design system into code
-- Title: Figma to code, *checked by you*
+- Title: Design *system*
 - On-slide:
   - You name tokens and components in Figma and compare the result by eye. AI does the technical setup.
   - Build in parts and stop after each one: tokens first, then components, each next to Figma.
@@ -785,10 +785,10 @@ last_synced: 2026-12-18
 
 ---
 
-### 32 · DIAGRAM · From shell to journey
+### 32 · DIAGRAM · Scope
 - Status: Ẩn trên deck
 - Kicker: Scope
-- Title: From shell to journey
+- Title: Scope
 - On-slide:
   - One shell, one journey
   - From the start to the goal
@@ -821,9 +821,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 33 · DIAGRAM · A real project folder
+### 33 · DIAGRAM · Project folder
 - Kicker: Real project · Urban Farm
-- Title: A real project folder
+- Title: Project folder
 - On-slide:
   - One folder per job: rules, design system, templates, patterns (4 ô)
 - Ví dụ: Urban Farm, dự án thật.
@@ -862,9 +862,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 35 · NUMBERED · Which rules to set up
+### 35 · NUMBERED · Core rules
 - Kicker: Rules file
-- Title: Which rules to set up
+- Title: Core rules
 - On-slide:
   - From the start: Scope, Tokens, Components, Done
   - Second screen: Layout, Data and content
@@ -892,9 +892,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 36 · DIAGRAM · A real rules file
+### 36 · DIAGRAM · Rules file
 - Kicker: Real project · Urban Farm
-- Title: A real rules file
+- Title: Rules file
 - On-slide:
   - AGENTS.md is a short index
   - Each rule file has Do, Don’t and a Check
@@ -912,9 +912,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 37 · STATEMENT · Rules you rewrite are yours
+### 37 · STATEMENT · Own your rules
 - Kicker: Principle
-- Title: Rules you\n*rewrite* are yours
+- Title: Own your *rules*
 - On-slide:
   - Rules borrowed from others aren't yours yet
   - rules.md
@@ -938,9 +938,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 38 · DIAGRAM · Template or pattern?
+### 38 · DIAGRAM · Template vs pattern
 - Kicker: Pattern
-- Title: Template or *pattern*?
+- Title: Template vs *pattern*
 - On-slide:
   - Same screen, two different questions
   - Template: Where does each thing go?
@@ -964,9 +964,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 39 · DIAGRAM · Turn patterns into design laws
+### 39 · DIAGRAM · Design laws
 - Kicker: Use case
-- Title: Turn patterns into *design laws*
+- Title: Design *laws*
 - On-slide:
   - An example shows AI what a pattern looks like. A decision tells it when to use it.
   - Delivery App · Choosing a delivery time
@@ -1008,9 +1008,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 40 · DIAGRAM · A real pattern file
+### 40 · DIAGRAM · Pattern file
 - Kicker: Real project · Urban Farm
-- Title: A real pattern file
+- Title: Pattern file
 - On-slide:
   - The same four parts, written for one real screen
 - Ví dụ: Urban Farm, dự án thật.
@@ -1029,9 +1029,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 41 · NUMBERED · Which skills to build
+### 41 · NUMBERED · Core skills
 - Kicker: Skills
-- Title: Which skills to build
+- Title: Core skills
 - On-slide:
   - Set up design system: Token and component files from Figma
   - Build a screen: Pick a template, read the pattern, build, check
@@ -1066,9 +1066,10 @@ last_synced: 2026-12-18
 
 ---
 
-### 42 · DIAGRAM · Which skills to build
+### 42 · DIAGRAM · Skill examples
+- Status: Ẩn trên deck
 - Kicker: Example
-- Title: Which skills to build
+- Title: Skill examples
 - On-slide:
   - Design system: ds-audit, ds-extract-tokens, ds-wrap-component, ds-docs-page
   - Prototype: prototype-setup, prototype-screen, prototype-verify, prototype-test-prep
@@ -1088,9 +1089,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 43 · DIAGRAM · Tell AI what to follow
+### 43 · DIAGRAM · Rules for AI
 - Kicker: Recap · Rules for AI
-- Title: Tell AI *what to follow*
+- Title: Rules for *AI*
 - On-slide:
   - Rules hold the limits that are always true. Keep the ones you would still defend.
   - A pattern is a decision: when, use, because, not for. An example alone does not tell AI when.
@@ -1132,9 +1133,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 45 · PROCESS · Build twice: One View, then Second View
+### 45 · PROCESS · Two builds
 - Kicker: Process
-- Title: Build twice: One View, then Second View
+- Title: Two builds
 - On-slide:
   - One View, from concept pages: 01 Break down, 02 Build the parts, 03 Check the pages
   - Second View, from One View and your flow: 01 Plan screens, 02 Build the journey, 03 Check and fix
@@ -1157,9 +1158,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 46 · IMAGE · Start from concept pages
+### 46 · IMAGE · Concept pages
 - Kicker: One View · input
-- Title: Start from concept pages
+- Title: Concept pages
 - On-slide:
   - From Figma or screenshots. Urban Farm: 11 screens
   - Ảnh: 11 màn concept của Urban Farm
@@ -1182,9 +1183,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 47 · NUMBERED · Ask AI to break them down
+### 47 · NUMBERED · Break down
 - Kicker: How to
-- Title: Ask AI to break them down
+- Title: Break down
 - On-slide:
   - 01 Attach the pages; 02 Ask for a breakdown, no code yet; 03 Correct the list; 04 Then build
   - Prompt: "Here are the concept pages of our app. I don’t code. Don’t build yet. Break them down for me: 1. Colours, text styles and spacing 2. Components that repeat 3. The shell: what stays on every screen 4. Templates: group pages with the same layout. Tell me what looks inconsistent or missing, and ask me."
@@ -1208,9 +1209,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 48 · DIAGRAM · 11 pages, one shell, a few templates
+### 48 · DIAGRAM · Page breakdown
 - Kicker: One View · breakdown
-- Title: 11 pages, one shell, a few templates
+- Title: Page breakdown
 - On-slide:
   - Browse (Main, Explore, Activities), Summary (Cart, Check out, Success), Form (Delivery type, Payment), You decide (Curated details, Account, Subscription)
   - Shell: one for all pages, a header plus an optional bottom area
@@ -1236,9 +1237,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 49 · DIAGRAM · Build from the bottom up
+### 49 · DIAGRAM · Bottom up
 - Kicker: One View · build
-- Title: Build from the bottom up
+- Title: Bottom up
 - On-slide:
   - 01 Parts: tokens and components; 02 Shell; 03 Templates; 04 Pages
   - Stop after each step. Check, then say “next”.
@@ -1262,9 +1263,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 50 · DIAGRAM · One View is ready when…
+### 50 · DIAGRAM · Ready check
 - Kicker: One View · check
-- Title: One View is ready when…
+- Title: Ready check
 - On-slide:
   - Same parts; Real content; All states; One place to look
 - Ví dụ: Không cần.
@@ -1288,9 +1289,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 51 · DIAGRAM · One View, bottom up
+### 51 · DIAGRAM · Build One View
 - Kicker: Recap · Build One View
-- Title: One View, *bottom up*
+- Title: Build One *View*
 - On-slide:
   - AI breaks your concept pages down first, and you fix the list.
   - Build tokens, components, shell, templates, then pages.
@@ -1336,9 +1337,9 @@ last_synced: 2026-12-18
 
 ---
 
-### 53 · PRACTICE · Set up, then build One View
+### 53 · PRACTICE · Build One View
 - Kicker: Practice
-- Title: Set up, then build One View
+- Title: Build One View
 - On-slide:
   - Prepare (Homework)
   - A design system in Figma (yours or an existing one)
