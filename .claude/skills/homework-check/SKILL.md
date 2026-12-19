@@ -129,6 +129,22 @@ Chữ tiếng Việt trong report chạy qua `vietnamese-writing:vi-edit` và `s
 
 Một bảng cả lớp (học viên, đạt bao nhiêu dòng, việc cần sửa nhất, cập nhật gì từ lần trước, lần cập nhật cuối), lỗi nhiều bạn cùng gặp để mentor nói trong buổi practice, và đường dẫn các report. Mentor tự gửi tin nhắn.
 
-### Nên chiếu trên lớp
+### Playback cho lớp
 
-Tối đa 3 phần, mỗi phần có tên học viên, link tới đúng chỗ trên hub và một câu hỏi để cả lớp thảo luận. Ưu tiên chỗ làm tốt hoặc lỗi nhiều bạn cùng gặp. Nhắc mentor hỏi học viên trước khi chiếu. Không chiếu report hay nhận xét riêng.
+Soạn khi mentor yêu cầu, lưu ở `course/classes/<batch>/private/homework/<NN>-playback-lop.md`. Chỉ có chữ, không ảnh.
+
+```markdown
+# Practice <N>: <tên buổi>
+
+## What went well
+## Cách hay có thể dùng lại
+**<tên cách làm> (<tên học viên>)**
+## What needs to improve
+## What else
+```
+
+- “What went well”, “What needs to improve”, “What else”: gạch đầu dòng về điểm nhiều bài cùng có, không ghi tên. Xưng “chúng ta”.
+- “Cách hay”: ý riêng của từng bài, giải thích ngắn để người chưa biết thuật ngữ cũng hiểu. Mỗi học viên một ý nếu có bằng chứng, không viết cho đủ.
+- Không đưa điểm Đạt, Chưa đạt vào playback.
+- Mentor cần thẻ dán board: mỗi thẻ một khối ```` ```text ````, gồm tiêu đề, một dòng làm gì, một dòng lợi ích.
+- Nhắc mentor hỏi học viên trước khi chiếu tên. Không chiếu report riêng.

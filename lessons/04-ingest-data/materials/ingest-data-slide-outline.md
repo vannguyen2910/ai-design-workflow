@@ -2,14 +2,17 @@
 title: "Ingest Data & AI Principles"
 lesson_file: "ingest-data-lesson.md"
 level: ""
-slide_count: 32
+slide_count: 30
 duration: "90 min (chia thời gian [to confirm])"
 status: draft
 built_deck: "https://claude.ai/artifact/Av9UQW5vPqNd7BPg2ohNy4"
-last_synced: 2026-12-13
+last_synced: 2026-12-18
+
 ---
 
 ## Slides
+
+---
 
 ### COVER
 - Title: Understand\n*your users*
@@ -49,30 +52,6 @@ last_synced: 2026-12-13
 
 ---
 
-### PRACTICE · Review, then improve
-- Kicker: Homework review
-- Title: Review, *then improve*
-- On-slide:
-  - Where we work: your interview notes and your project folder
-  - 01 · Look at interviews and drafts
-  - 02 · Comment on another draft
-  - 03 · Note what you will change
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đầu giờ chúng ta chữa bài về nhà. Chúng ta xem buổi phỏng vấn và bản nháp bạn đã làm sau Lesson 3.
-  - 1. Look at interviews and drafts
-    - Bạn mở bản ghi hoặc ghi chú phỏng vấn cùng bản nháp câu hỏi, rồi đánh dấu câu nào không thu được gì.
-    - Chưa phỏng vấn được thì bạn xem bản nháp câu hỏi và dùng transcript mẫu của khoá.
-  - 2. Comment on another draft
-    - Chúng ta xem một vài bài đã nộp và góp ý cho nhau.
-  - 3. Note what you will change
-    - Bạn ghi lại góp ý nào bạn sẽ áp dụng.
-  - Câu hỏi cho lớp: câu trả lời nào trong buổi phỏng vấn làm bạn bất ngờ nhất?
-- 🎨 Visual hint: SPLIT. Trái là tiêu đề và khung “Where we work”, phải là ba dòng đánh số.
-
----
-
 ## 3. Ingest data
 
 ---
@@ -92,6 +71,10 @@ last_synced: 2026-12-13
   - Đây cũng là lần đầu chúng ta áp dụng quy tắc ở Lesson 1: bản gốc không bị sửa, mỗi nguồn một mã, và lời người nói được giữ nguyên văn.
 
   > bạn đang có sẵn transcript hoặc tài liệu nào để ingest?
+
+  > Mọi người đã nghe chữ ingest data chưa?
+
+  > Theo bạn, vì sao không đưa thẳng bản phiên âm thô cho AI phân tích?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
 
 ---
@@ -101,7 +84,7 @@ last_synced: 2026-12-13
 - Title: Four steps, in order
 - On-slide:
   - Recording (Approved tool): The original with real names
-  - Anonymize (You): The P1, P2 version, not yet through AI
+  - Anonymize (AI and you): The P1, P2 version, not yet through AI
   - Clean up (AI): The clean version with turn numbers
   - Review (Script): List of passes and fails
 - Ví dụ: Không cần.
@@ -124,6 +107,7 @@ last_synced: 2026-12-13
   - Vì sao cần bước kiểm tra? Làm sạch là việc nhỏ nên chúng ta dễ bỏ qua phần kiểm tra. Nhưng nếu AI gọt một câu cho gọn, lời người nói đã bị đổi trước khi chúng ta trích nó ở Lesson 3.
 
   > trong quy trình hiện tại, chúng ta đưa recording hoặc transcript cho AI ở bước nào, và lúc đó đã ẩn danh chưa?
+  - Sau buổi này bạn làm sạch transcript của buổi phỏng vấn. Bạn chưa có transcript thì tập trên transcript mẫu của khoá.
 - 🎨 Visual hint: SCHEMATIC. Bốn card nối nhau bằng mũi tên, mỗi card một hình line-art, canh giữa theo chiều dọc.
 
 ---
@@ -152,30 +136,6 @@ last_synced: 2026-12-13
 
   > trong transcript của chúng ta, câu nào AI dễ muốn gọt nhất?
 - 🎨 Visual hint: TWO CARDS. Hai line-art feature card Được đổi và Không được đổi, cùng nền trắng, hình line-art đen, bullet bên dưới; một dòng potential skill dưới tiêu đề.
-
----
-
-### IMAGE · Transcript before and after cleaning
-- Kicker: Example
-- Title: A transcript before and after *cleaning*
-- On-slide:
-  - Trái, Before: anonymised, not yet cleaned. Lượt 01 đến 04 của `assets/starter-files/course-case/transcript-before-clean/I01-before-clean.txt`, timestamp và chữ đệm gạch ngang
-  - Phải, After: the clean version with turn numbers. Lượt 01 đến 04 của `assets/starter-files/course-case/raw/I01.txt`
-  - Cuối slide: Fictional sample data. Only timestamps and filler words are removed; the speaker’s words are unchanged.
-- Ví dụ: có (trên slide)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide trước nói AI được đổi gì và không được đổi gì. Slide này cho thấy đúng bốn lượt đầu của một buổi phỏng vấn, trước và sau khi làm sạch. Đây là dữ liệu mẫu hư cấu của khoá, về app giao đồ ăn.
-  - 1. Before: anonymised, not yet cleaned
-    - Bên trái là bản đã ẩn danh trên máy, xuất từ công cụ phiên âm.
-    - Mỗi lượt còn timestamp và chữ đệm, người tham gia đã mang tên P1.
-  - 2. After: clean, with turn numbers
-    - Bên phải là bản sạch. Timestamp được thay bằng số lượt, chữ đệm Um và Uh đã bỏ, chữ đứng sau được viết hoa lại.
-    - Mọi chữ còn lại giữ nguyên.
-    - Số lượt là thứ chúng ta dùng ở Lesson 5 để chỉ đúng chỗ một quote được lấy ra.
-
-  > so hai bên, có chữ nào bị đổi ngoài chữ đệm không?
-- 🎨 Visual hint: SPLIT. Hai khung chữ mono đặt cạnh nhau; mỗi click hiện một khung, click cuối hiện dòng chốt.
 
 ---
 
@@ -232,61 +192,6 @@ last_synced: 2026-12-13
 
 ---
 
-### COMPARE · The check program
-- Kicker: Ingest data
-- Title: A program compares the two versions
-- On-slide:
-  - The anonymised version and the cleaned-up version, compared turn by turn
-  - Ask an AI coding tool to write the script from instructions, with the filler list and the name list
-  - What does the program report? Turn 02 passed; turn 04 passed; turn 08 failed: a word was changed; turn 11 failed: the name Lan is still there
-  - It proves: AI changed no word other than the declared fillers; no name on the list remains
-  - It doesn’t prove: all indirect identifiers are gone; the transcription matches the recording
-- Trạng thái: đã xoá trên deck, giữ lại ở đây để tham khảo
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide trước nói về cách viết prompt. Slide này trả lời: làm sao biết AI không đổi lời người nói?
-  - Câu chuyện của slide đi theo bốn nhịp: so sánh cái gì, ai làm việc so sánh, kết quả trông thế nào, và kết quả đó nói được gì.
-  - Hai khối trên cùng là hai bản của cùng một buổi phỏng vấn: bản đã ẩn danh trước khi qua AI, và bản AI vừa làm sạch. Mũi tên “so từng lượt” là việc của chương trình.
-  - Chúng ta nhờ công cụ AI coding viết một script nhỏ theo instruction trong check-clean-instruction.md, kèm danh sách chữ đệm đã khai báo và danh sách tên cần chắc chắn đã bị xoá, rồi chạy nó. Script ghép từng lượt của bản sạch với dòng tương ứng của bản đã ẩn danh và kiểm tra: số lượt tăng đều, người nói giống nhau, dãy chữ giống hệt sau khi bỏ khác biệt về dấu câu, chữ hoa, khoảng trắng và chữ đệm đã khai báo, không còn [?], và không còn tên nào trong danh sách.
-  - Kết quả là danh sách từng lượt, như card “Chương trình báo gì?”. Trong ví dụ, lượt 08 không đạt vì chữ bị đổi, kiểu “I did not” thành “I didn’t” như ở slide trước, và lượt 11 không đạt vì còn tên Lan. Lượt không đạt thì chúng ta mở hai bản ở đúng lượt đó, sửa, rồi chạy lại cho tới khi không còn lượt nào không đạt.
-  - Đây là phép so khớp chuỗi do chương trình làm, không phải một AI khác đánh giá. Lý do là một AI duyệt giúp có thể bỏ qua chỗ bị đổi theo đúng cách mà AI đầu tiên đã đổi nó. Đây là suy luận, không phải kết quả đo.
-  - Script tham chiếu có mười test và đạt trên bản mẫu I01 (16 lượt). Chúng ta chưa thử với một công cụ AI tự viết script từ instruction.
-  - Phép kiểm tra này không thay được việc của chúng ta. Chúng ta vẫn đọc lại bản ẩn danh để tìm thông tin định danh gián tiếp như nơi làm, chức danh, chi tiết hiếm, và nghe lại recording ở những câu sẽ trích.
-  - Bản sạch đã qua kiểm là thứ chúng ta đưa vào hub, và Lesson 5 bắt đầu từ đó.
-
-  > Trong transcript của chúng ta, ngoài tên riêng thì chi tiết nào có thể làm lộ người tham gia?
-- 🎨 Visual hint: SCHEMATIC. Hàng trên: hai card transcript nối bằng mũi tên; hàng dưới: card kết quả và card chứng minh.
-
----
-
-
-### IMAGE · Check program output
-- Kicker: Ingest data
-- Title: The check *program*
-- On-slide:
-  - Trái, A correct clean version: output of running `docs/research/tooling/hub_quote_check/check_clean.py` on sample I01, turns 01 to 06 and a combined line for 07 to 16, all OK
-  - Phải, After deliberately editing one sentence in turn 04: turn 04 reports `NOT OK turn 04: words differ at word 15: draft 'did not think', clean 'didn't think about'`
-  - Cuối slide: The sentence changed for the test: “I did not think about whether I would be at my desk.” became “I didn’t think about being at my desk.”
-- Ví dụ: có (trên slide)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Làm sạch xong, chúng ta cho một chương trình so từng lượt của bản sạch với bản đã ẩn danh. Slide này cho thấy kết quả thật khi chạy trên buổi phỏng vấn mẫu I01, dữ liệu hư cấu của khoá.
-  - 1. A correct clean version
-    - Bên trái là bản sạch đúng: cả 16 lượt đều OK.
-  - 2. After deliberately editing one sentence in turn 04
-    - Bên phải là cùng bản đó sau khi chúng ta cố ý sửa một câu ở lượt 04 cho gọn.
-    - Chương trình báo NOT OK, chỉ ra lượt nào, chữ thứ mấy và hai bên khác nhau ra sao. 15 lượt còn lại vẫn OK.
-  - 3. The sentence changed for the test
-    - Câu gốc là “I did not think about whether I would be at my desk”, và bị gọt thành “I didn’t think about being at my desk”.
-    - Gặp một dòng NOT OK, chúng ta mở đúng lượt đó, so với bản đã ẩn danh rồi sửa.
-    - Cả 16 lượt OK cũng chưa chứng minh bản phiên âm khớp recording, nên chỗ nghi ngờ vẫn phải nghe lại.
-
-  > một câu bị gọt như vậy, đọc bằng mắt thì chúng ta có nhận ra không?
-- 🎨 Visual hint: SPLIT. Hai khung chữ mono; dòng NOT OK tô purple; mỗi click hiện một khung, click cuối hiện câu đã sửa.
-
----
-
 ### RECAP · Ingest data
 - Kicker: Recap · Ingest data
 - Title: Four steps\n*in order*
@@ -340,7 +245,7 @@ last_synced: 2026-12-13
 ---
 
 ### SECTION DIVIDER · Principles for AI
-- Num: 06
+- Num: 02
 - Kicker: Part two
 - Title: Principles for AI
 - On-slide:
@@ -348,11 +253,34 @@ last_synced: 2026-12-13
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đến đây chúng ta đã có tài liệu, scope và transcript sạch. Bước tiếp theo ở Lesson 5 là nhờ AI phân tích chúng, còn xác định vấn đề cần giải quyết vẫn là việc của team product. Muốn kiểm tra được AI, chúng ta cần một chuẩn để đối chiếu.
-  - Phần này trả lời ba câu: chuẩn đó là gì, ai viết, và viết lúc nào. Nói ngắn gọn thì team product là người viết, và viết trước khi AI chạy.
+  - Đến đây chúng ta đã có tài liệu, scope và transcript sạch. Bước tiếp theo ở Lesson 5 là nhờ AI phân tích chúng, còn xác định vấn đề cần giải quyết vẫn là việc của team product.
+  - Muốn kiểm tra được AI, chúng ta cần một chuẩn để đối chiếu.
+  - Phần này trả lời ba câu: chuẩn đó là gì, ai viết, và viết lúc nào.
 
-  > Khi chúng ta nhờ AI đánh giá một màn hình, AI đang so với chuẩn nào?
+  > Mọi người đã nghe tới design principles chưa?
+
+  > Theo bạn, principles cho AI dùng để làm gì?
+
+  > Team bạn đang dựa vào chuẩn nào để nói một output là đạt, ví dụ?
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
+
+---
+
+### IMAGE · AI responsibility
+- Kicker: AI responsibility
+- Title: AI helps us make more. *We’re still responsible for what we ship.*
+- On-slide:
+  - Ảnh nền: A yellow measuring tape stretched across a pale wall (`../../03-discover-the-problem/assets/ai-responsibility-measure.jpg`)
+  - Cuối slide: Inspired by Dan Saffer, UX Planet
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Trước khi vào principles của sản phẩm, có một điều áp dụng cho chính cách chúng ta dùng AI.
+  - AI giúp chúng ta làm được nhiều việc hơn, nhưng sản phẩm đến tay người dùng vẫn là trách nhiệm của team. Ví dụ, AI tóm tắt sai một buổi phỏng vấn và chúng ta thiết kế theo bản tóm tắt đó, thì người chịu trách nhiệm vẫn là chúng ta.
+  - Ý này lấy cảm hứng từ bài của Dan Saffer trên UX Planet về nguyên tắc dùng AI trong design. Design principles và business principles sẽ nói ngay sau, ở đây chỉ cần nhớ một dòng này.
+
+  > output nào của AI bạn từng dùng trong project mà chưa đọc lại?
+- 🎨 Visual hint: IMAGE. Ảnh thước dây phủ kín slide, chữ nằm ở khoảng trống phía trên bên trái.
 
 ---
 
@@ -362,7 +290,6 @@ last_synced: 2026-12-13
 - On-slide:
   - Trái, Without principles: run 1 gives ten findings, nine of them “make it clearer”; run 2 gives a completely different set; no one knows which set is right
   - Phải, With principles: every finding ties to a principle; run it again and the results are close; checking a finding takes a few dozen seconds
-  - Cuối slide: Once you have a standard, use it to check the brief itself.
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -381,11 +308,11 @@ last_synced: 2026-12-13
 
 ### NUMBERED · AI principles
 - Kicker: Definition
-- Title: AI\n*principles*
+- Title: What are *AI principles?*
 - On-slide:
-  - What: a rule for choosing when every direction sounds reasonable, true only for the product being designed; a good principle is specific and ordered by priority
-  - Why: AI and people check against the same standard, not gut feel; “Simple and easy to use” is true of every product, so it helps you choose nothing
-  - When: written before AI runs any step; saved as a markdown file AI can work from
+  - What: Rules for choosing when every direction sounds reasonable. Specific to the product we’re designing; each one can be checked with a yes or no question; few, and ordered by priority
+  - Why: AI and people check against one standard. Not gut feel or each person’s own knowledge; “Simple and easy to use” fits every product, so it picks nothing; e.g. changing your mind should be easier than committing
+  - When: Before AI runs any step. Saved as a markdown file AI can work from; about 3 to 5 for one case; they settle which wins when two directions clash
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -562,7 +489,7 @@ last_synced: 2026-12-13
 
 ### IMAGE · Principles as markdown files
 - Kicker: Example
-- Title: Principles saved as *markdown files*
+- Title: Principles saved as *file markdown*
 - On-slide:
   - Trái: ảnh file business-principles.md (`../../03-discover-the-problem/assets/example-principles-business.png`)
   - Phải: ảnh file service-principles.md (`../../03-discover-the-problem/assets/example-principles-service.png`)
@@ -581,24 +508,6 @@ last_synced: 2026-12-13
 
   > principle nào của sản phẩm bạn đang làm viết được thành câu hỏi có hoặc không?
 - 🎨 Visual hint: IMAGE. Hai ảnh chụp đặt cạnh nhau, tên file ở trên; mỗi click hiện một ảnh.
-
----
-
-### IMAGE · AI responsibility
-- Kicker: AI responsibility
-- Title: AI helps us make more. *We’re still responsible for what we ship.*
-- On-slide:
-  - Ảnh nền: A yellow measuring tape stretched across a pale wall (`../../03-discover-the-problem/assets/ai-responsibility-measure.jpg`)
-  - Cuối slide: Inspired by Dan Saffer, UX Planet
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Trước khi vào principles của sản phẩm, có một điều áp dụng cho chính cách chúng ta dùng AI.
-  - AI giúp chúng ta làm được nhiều việc hơn, nhưng sản phẩm đến tay người dùng vẫn là trách nhiệm của team. Ví dụ, AI tóm tắt sai một buổi phỏng vấn và chúng ta thiết kế theo bản tóm tắt đó, thì người chịu trách nhiệm vẫn là chúng ta.
-  - Ý này lấy cảm hứng từ bài của Dan Saffer trên UX Planet về nguyên tắc dùng AI trong design. Design principles và business principles sẽ nói ngay sau, ở đây chỉ cần nhớ một dòng này.
-
-  > output nào của AI bạn từng dùng trong project mà chưa đọc lại?
-- 🎨 Visual hint: IMAGE. Ảnh thước dây phủ kín slide, chữ nằm ở khoảng trống phía trên bên trái.
 
 ---
 
@@ -625,6 +534,297 @@ last_synced: 2026-12-13
 ---
 
 ## 5. Quick check, practice and close
+
+---
+
+### PRACTICE · Clean your transcript
+- Kicker: Practice · In class
+- Title: Clean your *transcript*
+- On-slide:
+  - 01 · Anonymise on your machine: Swap names and personal details before AI sees the file.
+  - 02 · Clean it with AI: Follow the cleaning rules. Keep the transcript code and turn numbers.
+  - 03 · Check it against the original: Compare turn by turn. Fix what fails, then check again.
+  - Where we work: Your raw transcript and your project folder
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Bây giờ bạn làm sạch transcript của chính bạn ngay trên lớp.
+  - 1. Anonymise on your machine
+    - Bạn thay tên và thông tin cá nhân trên máy trước, ví dụ thành P1 và P2. AI chỉ được thấy bản đã ẩn danh.
+  - 2. Clean it with AI
+    - Bạn nhờ AI làm sạch theo đúng quy tắc vừa học, và giữ mã transcript cùng số lượt.
+  - 3. Check it against the original
+    - Bạn chạy chương trình kiểm tra, hoặc so từng lượt với bản đã ẩn danh. Lượt nào không đạt thì sửa rồi kiểm lại.
+    - Chưa có transcript của bạn thì dùng transcript mẫu của khoá.
+
+  > AI đã đổi chỗ nào mà đáng ra phải giữ nguyên?
+- 🎨 Visual hint: CARDS. Ba card line-art cùng cấp, số tím, tiêu đề đậm, mô tả xám; hiện theo click.
+
+---
+
+### IMAGE · Practice demo video
+- On-slide:
+  - Video demo phủ kín slide, phát khi click, có tiếng (`../demo/practice-1-shared-repo/`)
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes: Không có trên deck.
+- 🎨 Visual hint: Video toàn màn hình.
+
+---
+
+### PRACTICE · Take it home
+- Kicker: Practice
+- Title: Take it *home*
+- On-slide:
+  - Finish ingest (Homework): finish cleaning your interview transcript; check it, then put it into your folders
+  - Principles (Homework): write your product and design principles; save them as a file AI can read
+  - Due Thursday 24/12, 20:00
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Sau buổi này, bạn có hai việc làm ở nhà, nộp trước 20:00 thứ 5 24/12.
+  - 1. Finish ingest (Homework)
+    - Phần làm sạch transcript bạn đã bắt đầu trên lớp, về nhà bạn làm nốt.
+    - Kiểm lại xong thì đưa vào folders của project, không cần đưa lên live hub.
+  - 2. Principles (Homework)
+    - Product principles nói sản phẩm ưu tiên điều gì khi hai hướng đều nghe hợp lý.
+    - Design principles là quy tắc cho trải nghiệm, đủ cụ thể để AI đối chiếu được. Bạn lưu cả hai thành file AI đọc được.
+  - Câu hỏi cho lớp: bạn sẽ làm việc nào trước?
+- 🎨 Visual hint: TWO CARDS. Hai card viền ink, mỗi card một nhãn pill Homework, theo slide “Take it home” của Lesson 2.
+
+---
+
+### SPLIT · Q&A
+- Title: Q&A
+- On-slide:
+  - What would you like to ask about
+  - Ingest data
+  - Principles
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Trước khi về, chúng ta dành vài phút cho Q&A.
+  - 1. Ingest data
+    - Nếu lớp im lặng, chúng ta gợi: transcript có chỗ nghe không rõ thì xử lý sao? Bạn đánh dấu [?] rồi nghe lại bản ghi.
+  - 2. Principles
+    - Nếu lớp im lặng, chúng ta gợi: chưa gặp được business thì viết principle ra sao? Bạn ghi đó là nháp và nêu người cần xác nhận.
+  - Câu hỏi cho lớp: trước khi làm ở nhà, bạn còn muốn hỏi điều gì?
+- 🎨 Visual hint: SPLIT. Nửa trái nền tím đậm, nửa phải hai card.
+
+---
+
+### STATEMENT · Next lesson: Synthesize the problem
+- Kicker: Next lesson
+- Title: Synthesize *the problem*
+- On-slide:
+  - Trái: ảnh Venn Delta Lake MERGE (`../../03-discover-the-problem/assets/delta-merge-venn.png`), chú thích “Delta Lake MERGE, a sketch of the idea. Source: THE BRICK LEARNING, Medium.”
+  - Phải: Each new interview either strengthens an insight we already have, or opens a new one.
+- Ví dụ: có (hình; xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Làm xong homework, bạn sẽ có transcript sạch, đánh số lượt, nằm trong folders. Giờ mở sang Lesson 5, Synthesize the problem: từ transcript sạch đến evidence và insight.
+  - Quay lại hình MERGE trên slide. Ở Lesson 5, mỗi đoạn quote mới cũng đi vào đúng hai nhánh này.
+    - Khớp với một insight đã có thì quote đó củng cố insight, chúng ta cập nhật độ chắc chắn của nó.
+    - Không khớp insight nào thì quote đó mở ra một insight mới, hoặc là một tín hiệu cần xem lại.
+  - Mỗi quote đều ghi mã transcript và số lượt, ví dụ I01, turn 04, nên chúng ta kiểm tra lại được AI ghép quote vào insight có đúng không.
+  - AI đề xuất cách ghép, chúng ta là người quyết định insight nào đủ chắc để đi tiếp.
+
+  > từ các buổi phỏng vấn bạn đã làm, điều nào bạn nghe lặp lại nhiều lần nhất?
+- 🎨 Visual hint: IMAGE. Ảnh Venn bên trái, một câu message lớn bên phải; câu hiện theo click.
+
+---
+
+### END · Takeaway
+- Kicker: Takeaway
+- Title: Ask real people, then set the standard before AI runs.
+- On-slide:
+  - Sign: Winnie Nguyen
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta mang về ba điều: hỏi người thật, tách điều họ nói khỏi điều mình đoán, và đặt chuẩn trước khi AI phân tích.
+  - Tiếp theo là homework principles và transcript sạch, rồi đến Lesson 5, nơi chúng ta đi từ transcript sạch đến insight.
+  - Nguyên tắc làm việc của chúng ta là AI soạn nháp, còn bạn kiểm tra rồi quyết định.
+- 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper, câu takeaway lớn, chữ ký ở cuối.
+
+---
+
+## Appendix. Outside the 90 minutes
+
+---
+
+### SECTION DIVIDER · Appendix
+- Num: A
+- Kicker: Appendix
+- Title: Appendix
+- On-slide:
+  - Sub: Beyond the 90-minute session
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là phần phụ lục, nằm ngoài 90 phút của buổi học. Chúng ta dùng khi còn thời gian hoặc khi lớp hỏi thêm.
+  - Phụ lục có một chủ đề: AI làm được gì với bộ principles, và đóng gói nó thành rules file và skill.
+- 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
+
+---
+
+### NUMBERED · What AI does with principles
+- Kicker: Where AI helps
+- Title: What AI can do with *your principles*
+- On-slide:
+  - 01 · Write principles. AI does: drafts principles from research and scope, vision, mission, or how AI understands our product; points out principles that conflict. You do: choose and decide each principle
+  - 02 · Cross-check. AI does: checks findings against principles. You do: double-check, because AI often pins the wrong principle on a finding
+  - 03 · Review. AI does: scores AI output against a rubric built from the principles. You do: write observable criteria and run a few rounds before you trust it
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Khi đã có principles, AI làm được nhiều việc hơn là chỉ đọc. Slide này trả lời ở từng bước, AI làm phần nào và chúng ta làm phần nào.
+  - 1. Write principles
+    - AI soạn nháp từ research và scope, rồi chỉ ra hai principle đang mâu thuẫn nhau.
+    - Chúng ta có thể nhờ AI chấm lại theo bốn tiêu chí của một principle tốt, sau đó tự chọn và quyết từng cái.
+  - 2. Cross-check
+    - AI cross-check finding với principle, ví dụ so finding “khách không tìm thấy nút đổi khung giờ” với principle “đổi ý phải dễ hơn cam kết”.
+    - Chúng ta kiểm tra lại, vì AI dễ gán sai principle cho finding.
+  - 3. Review
+    - AI chấm output của chính nó hoặc của AI khác theo rubric viết từ bộ principles.
+    - Chúng ta viết tiêu chí sao cho quan sát được, và chạy thử vài vòng trước khi tin.
+  - Lưu ý: AI rất giỏi biến principle thành những nhận xét nghe chắc chắn, như “vi phạm nhất quán”, mà không hỏi sự không nhất quán đó có giải quyết một vấn đề thật hay không. Principle giúp AI bám chuẩn, còn quyết định vẫn là của chúng ta.
+
+  > trong những việc này, việc nào bạn đang tự làm tay mỗi lần?
+- 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink. Nền tím, chữ trắng, card trắng.
+
+---
+
+### DIAGRAM · Principles to rules and skill
+- Kicker: Package it
+- Title: From *principles.md* to rules and a skill
+- On-slide:
+  - principles.md becomes a Rules file (loaded at the start of every step) and a Skill (loaded only when the task needs it), used in every later research step
+- Trạng thái: đang ẩn trên deck
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - AI làm được gì với principles thì chúng ta đã xem. Vậy làm sao để AI dùng lại bộ principles mà chúng ta không phải dán lại mỗi lần?
+  - 1. principles.md
+    - Đây là file gốc. Chúng ta đóng gói nó theo hai cách, và dùng cả hai cùng nhau.
+  - 2. Rules file
+    - Là file ngắn, được nạp ở đầu mỗi bước, chứa những điều luôn đúng như principle và ràng buộc business.
+    - Chúng ta giữ file dưới khoảng 200 dòng và viết đủ cụ thể để kiểm chứng được.
+  - 3. Skill
+    - Là một thư mục gói một quy trình lặp lại, ví dụ “đối chiếu một flow với principles.md”.
+    - Tên và mô tả của skill luôn có sẵn, còn nội dung đầy đủ chỉ được nạp khi cần, nên không chiếm chỗ khi không dùng.
+  - 4. Every later research step
+    - Cả hai đều phục vụ các bước research về sau. Cách chọn khá đơn giản: điều luôn đúng đặt vào rules file, còn việc lặp lại nhiều bước làm thành skill.
+  - Khi viết, chúng ta lưu ý ba điều. Câu chữ phải đủ cụ thể để kiểm chứng, ví dụ “đổi ý phải dễ hơn cam kết” thì kiểm tra được, còn “dễ dùng” thì không. Không để hai quy tắc mâu thuẫn nhau. Và rà lại định kỳ để bỏ những quy tắc đã cũ.
+  - Tất nhiên, rules file chỉ là ngữ cảnh cho AI chứ không phải ràng buộc cứng, nên chúng ta vẫn kiểm tra output ở các bước sau.
+
+  > bộ principles của bạn nên là rules luôn được nạp, hay là skill chỉ nạp khi cần đối chiếu?
+- 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
+
+---
+
+## Không có trong deck hiện tại (giữ để tham khảo)
+
+---
+
+### PRACTICE · Review, then improve
+- Kicker: Homework review
+- Title: Review, *then improve*
+- On-slide:
+  - Where we work: your interview notes and your project folder
+  - 01 · Look at interviews and drafts
+  - 02 · Comment on another draft
+  - 03 · Note what you will change
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đầu giờ chúng ta chữa bài về nhà. Chúng ta xem buổi phỏng vấn và bản nháp bạn đã làm sau Lesson 3.
+  - 1. Look at interviews and drafts
+    - Bạn mở bản ghi hoặc ghi chú phỏng vấn cùng bản nháp câu hỏi, rồi đánh dấu câu nào không thu được gì.
+    - Chưa phỏng vấn được thì bạn xem bản nháp câu hỏi và dùng transcript mẫu của khoá.
+  - 2. Comment on another draft
+    - Chúng ta xem một vài bài đã nộp và góp ý cho nhau.
+  - 3. Note what you will change
+    - Bạn ghi lại góp ý nào bạn sẽ áp dụng.
+  - Câu hỏi cho lớp: câu trả lời nào trong buổi phỏng vấn làm bạn bất ngờ nhất?
+- 🎨 Visual hint: SPLIT. Trái là tiêu đề và khung “Where we work”, phải là ba dòng đánh số.
+
+---
+
+### IMAGE · Transcript before and after cleaning
+- Kicker: Example
+- Title: A transcript before and after *cleaning*
+- On-slide:
+  - Trái, Before: anonymised, not yet cleaned. Lượt 01 đến 04 của `assets/starter-files/course-case/transcript-before-clean/I01-before-clean.txt`, timestamp và chữ đệm gạch ngang
+  - Phải, After: the clean version with turn numbers. Lượt 01 đến 04 của `assets/starter-files/course-case/raw/I01.txt`
+  - Cuối slide: Fictional sample data. Only timestamps and filler words are removed; the speaker’s words are unchanged.
+- Ví dụ: có (trên slide)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước nói AI được đổi gì và không được đổi gì. Slide này cho thấy đúng bốn lượt đầu của một buổi phỏng vấn, trước và sau khi làm sạch. Đây là dữ liệu mẫu hư cấu của khoá, về app giao đồ ăn.
+  - 1. Before: anonymised, not yet cleaned
+    - Bên trái là bản đã ẩn danh trên máy, xuất từ công cụ phiên âm.
+    - Mỗi lượt còn timestamp và chữ đệm, người tham gia đã mang tên P1.
+  - 2. After: clean, with turn numbers
+    - Bên phải là bản sạch. Timestamp được thay bằng số lượt, chữ đệm Um và Uh đã bỏ, chữ đứng sau được viết hoa lại.
+    - Mọi chữ còn lại giữ nguyên.
+    - Số lượt là thứ chúng ta dùng ở Lesson 5 để chỉ đúng chỗ một quote được lấy ra.
+
+  > so hai bên, có chữ nào bị đổi ngoài chữ đệm không?
+- 🎨 Visual hint: SPLIT. Hai khung chữ mono đặt cạnh nhau; mỗi click hiện một khung, click cuối hiện dòng chốt.
+
+---
+
+### COMPARE · The check program
+- Kicker: Ingest data
+- Title: A program compares the two versions
+- On-slide:
+  - The anonymised version and the cleaned-up version, compared turn by turn
+  - Ask an AI coding tool to write the script from instructions, with the filler list and the name list
+  - What does the program report? Turn 02 passed; turn 04 passed; turn 08 failed: a word was changed; turn 11 failed: the name Lan is still there
+  - It proves: AI changed no word other than the declared fillers; no name on the list remains
+  - It doesn’t prove: all indirect identifiers are gone; the transcription matches the recording
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Slide trước nói về cách viết prompt. Slide này trả lời: làm sao biết AI không đổi lời người nói?
+  - Câu chuyện của slide đi theo bốn nhịp: so sánh cái gì, ai làm việc so sánh, kết quả trông thế nào, và kết quả đó nói được gì.
+  - Hai khối trên cùng là hai bản của cùng một buổi phỏng vấn: bản đã ẩn danh trước khi qua AI, và bản AI vừa làm sạch. Mũi tên “so từng lượt” là việc của chương trình.
+  - Chúng ta nhờ công cụ AI coding viết một script nhỏ theo instruction trong check-clean-instruction.md, kèm danh sách chữ đệm đã khai báo và danh sách tên cần chắc chắn đã bị xoá, rồi chạy nó. Script ghép từng lượt của bản sạch với dòng tương ứng của bản đã ẩn danh và kiểm tra: số lượt tăng đều, người nói giống nhau, dãy chữ giống hệt sau khi bỏ khác biệt về dấu câu, chữ hoa, khoảng trắng và chữ đệm đã khai báo, không còn [?], và không còn tên nào trong danh sách.
+  - Kết quả là danh sách từng lượt, như card “Chương trình báo gì?”. Trong ví dụ, lượt 08 không đạt vì chữ bị đổi, kiểu “I did not” thành “I didn’t” như ở slide trước, và lượt 11 không đạt vì còn tên Lan. Lượt không đạt thì chúng ta mở hai bản ở đúng lượt đó, sửa, rồi chạy lại cho tới khi không còn lượt nào không đạt.
+  - Đây là phép so khớp chuỗi do chương trình làm, không phải một AI khác đánh giá. Lý do là một AI duyệt giúp có thể bỏ qua chỗ bị đổi theo đúng cách mà AI đầu tiên đã đổi nó. Đây là suy luận, không phải kết quả đo.
+  - Script tham chiếu có mười test và đạt trên bản mẫu I01 (16 lượt). Chúng ta chưa thử với một công cụ AI tự viết script từ instruction.
+  - Phép kiểm tra này không thay được việc của chúng ta. Chúng ta vẫn đọc lại bản ẩn danh để tìm thông tin định danh gián tiếp như nơi làm, chức danh, chi tiết hiếm, và nghe lại recording ở những câu sẽ trích.
+  - Bản sạch đã qua kiểm là thứ chúng ta đưa vào hub, và Lesson 5 bắt đầu từ đó.
+
+  > Trong transcript của chúng ta, ngoài tên riêng thì chi tiết nào có thể làm lộ người tham gia?
+- 🎨 Visual hint: SCHEMATIC. Hàng trên: hai card transcript nối bằng mũi tên; hàng dưới: card kết quả và card chứng minh.
+
+---
+
+### IMAGE · Check program output
+- Kicker: Ingest data
+- Title: The check *program*
+- On-slide:
+  - Trái, A correct clean version: output of running `docs/research/tooling/hub_quote_check/check_clean.py` on sample I01, turns 01 to 06 and a combined line for 07 to 16, all OK
+  - Phải, After deliberately editing one sentence in turn 04: turn 04 reports `NOT OK turn 04: words differ at word 15: draft 'did not think', clean 'didn't think about'`
+  - Cuối slide: The sentence changed for the test: “I did not think about whether I would be at my desk.” became “I didn’t think about being at my desk.”
+- Ví dụ: có (trên slide)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Làm sạch xong, chúng ta cho một chương trình so từng lượt của bản sạch với bản đã ẩn danh. Slide này cho thấy kết quả thật khi chạy trên buổi phỏng vấn mẫu I01, dữ liệu hư cấu của khoá.
+  - 1. A correct clean version
+    - Bên trái là bản sạch đúng: cả 16 lượt đều OK.
+  - 2. After deliberately editing one sentence in turn 04
+    - Bên phải là cùng bản đó sau khi chúng ta cố ý sửa một câu ở lượt 04 cho gọn.
+    - Chương trình báo NOT OK, chỉ ra lượt nào, chữ thứ mấy và hai bên khác nhau ra sao. 15 lượt còn lại vẫn OK.
+  - 3. The sentence changed for the test
+    - Câu gốc là “I did not think about whether I would be at my desk”, và bị gọt thành “I didn’t think about being at my desk”.
+    - Gặp một dòng NOT OK, chúng ta mở đúng lượt đó, so với bản đã ẩn danh rồi sửa.
+    - Cả 16 lượt OK cũng chưa chứng minh bản phiên âm khớp recording, nên chỗ nghi ngờ vẫn phải nghe lại.
+
+  > một câu bị gọt như vậy, đọc bằng mắt thì chúng ta có nhận ra không?
+- 🎨 Visual hint: SPLIT. Hai khung chữ mono; dòng NOT OK tô purple; mỗi click hiện một khung, click cuối hiện câu đã sửa.
 
 ---
 
@@ -752,167 +952,12 @@ last_synced: 2026-12-13
 
 ---
 
-### PRACTICE · Take it home
-- Kicker: Practice
-- Title: Take it *home*
-- On-slide:
-  - Finish ingest (Homework): finish cleaning your interview transcript; check it, then put it into your folders; no transcript yet, use the course sample
-  - Principles (Homework): write your product and design principles; save them as a file AI can read
-  - Due Thursday 24/12, 20:00
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Sau buổi này, bạn có hai việc làm ở nhà, nộp trước 20:00 thứ 5 24/12.
-  - 1. Finish ingest (Homework)
-    - Phần làm sạch transcript bạn đã bắt đầu trên lớp, về nhà bạn làm nốt.
-    - Kiểm lại xong thì đưa vào folders của project, không cần đưa lên live hub.
-    - Chưa có transcript của bạn thì dùng transcript mẫu của khoá.
-  - 2. Principles (Homework)
-    - Product principles nói sản phẩm ưu tiên điều gì khi hai hướng đều nghe hợp lý.
-    - Design principles là quy tắc cho trải nghiệm, đủ cụ thể để AI đối chiếu được. Bạn lưu cả hai thành file AI đọc được.
-  - Câu hỏi cho lớp: bạn sẽ làm việc nào trước?
-- 🎨 Visual hint: TWO CARDS. Hai card viền ink, mỗi card một nhãn pill Homework, theo slide “Take it home” của Lesson 2.
-
----
-
-### SPLIT · Q&A
-- Title: Q&A
-- On-slide:
-  - What would you like to ask about
-  - Ingest data
-  - Principles
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Trước khi về, chúng ta dành vài phút cho Q&A.
-  - 1. Ingest data
-    - Nếu lớp im lặng, chúng ta gợi: transcript có chỗ nghe không rõ thì xử lý sao? Bạn đánh dấu [?] rồi nghe lại bản ghi.
-  - 2. Principles
-    - Nếu lớp im lặng, chúng ta gợi: chưa gặp được business thì viết principle ra sao? Bạn ghi đó là nháp và nêu người cần xác nhận.
-  - Câu hỏi cho lớp: trước khi làm ở nhà, bạn còn muốn hỏi điều gì?
-- 🎨 Visual hint: SPLIT. Nửa trái nền tím đậm, nửa phải hai card.
-
----
-
-### STATEMENT · Next lesson: Synthesize the problem
-- Kicker: Next lesson
-- Title: Synthesize *the problem*
-- On-slide:
-  - Trái: ảnh Venn Delta Lake MERGE (`../../03-discover-the-problem/assets/delta-merge-venn.png`), chú thích “Delta Lake MERGE, a sketch of the idea. Source: THE BRICK LEARNING, Medium.”
-  - Phải: Each new interview either strengthens an insight we already have, or opens a new one.
-- Ví dụ: có (hình; xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Làm xong homework, bạn sẽ có transcript sạch, đánh số lượt, nằm trong folders. Giờ mở sang Lesson 5, Synthesize the problem: từ transcript sạch đến evidence và insight.
-  - Quay lại hình MERGE trên slide. Ở Lesson 5, mỗi đoạn quote mới cũng đi vào đúng hai nhánh này.
-    - Khớp với một insight đã có thì quote đó củng cố insight, chúng ta cập nhật độ chắc chắn của nó.
-    - Không khớp insight nào thì quote đó mở ra một insight mới, hoặc là một tín hiệu cần xem lại.
-  - Mỗi quote đều ghi mã transcript và số lượt, ví dụ I01, turn 04, nên chúng ta kiểm tra lại được AI ghép quote vào insight có đúng không.
-  - AI đề xuất cách ghép, chúng ta là người quyết định insight nào đủ chắc để đi tiếp.
-
-  > trong tài liệu bạn đang có, điều nào bạn thấy lặp lại nhiều lần nhất?
-- 🎨 Visual hint: IMAGE. Ảnh Venn bên trái, một câu message lớn bên phải; câu hiện theo click.
-
----
-
-### END · Takeaway
-- Kicker: Takeaway
-- Title: Ask real people, then set the standard before AI runs.
-- On-slide:
-  - Sign: Winnie Nguyen
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Chúng ta mang về ba điều: hỏi người thật, tách điều họ nói khỏi điều mình đoán, và đặt chuẩn trước khi AI phân tích.
-  - Tiếp theo là homework transcript sạch và principles, rồi đến Lesson 5, nơi chúng ta đi từ transcript sạch đến insight.
-  - Nguyên tắc làm việc của chúng ta là AI soạn nháp, còn bạn kiểm tra rồi quyết định.
-- 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper, câu takeaway lớn, chữ ký ở cuối.
-
----
-
-## Appendix. Outside the 90 minutes
-
----
-
-### SECTION DIVIDER · Appendix
-- Num: A
-- Kicker: Appendix
-- Title: Appendix
-- On-slide:
-  - Sub: Beyond the 90-minute session
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đây là phần phụ lục, nằm ngoài 90 phút của buổi học. Chúng ta dùng khi còn thời gian hoặc khi lớp hỏi thêm.
-  - Phụ lục có một chủ đề: AI làm được gì với bộ principles, và đóng gói nó thành rules file và skill.
-- 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
-
----
-
-### NUMBERED · What AI does with principles
-- Kicker: Where AI helps
-- Title: What AI can do with *your principles*
-- On-slide:
-  - 01 · Write principles. AI does: drafts principles from research and scope, vision, mission, or how AI understands our product; points out principles that conflict. You do: choose and decide each principle
-  - 02 · Cross-check. AI does: checks findings against principles. You do: double-check, because AI often pins the wrong principle on a finding
-  - 03 · Review. AI does: scores AI output against a rubric built from the principles. You do: write observable criteria and run a few rounds before you trust it
-- Trạng thái: đang ẩn trên deck
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Khi đã có principles, AI làm được nhiều việc hơn là chỉ đọc. Slide này trả lời ở từng bước, AI làm phần nào và chúng ta làm phần nào.
-  - 1. Write principles
-    - AI soạn nháp từ research và scope, rồi chỉ ra hai principle đang mâu thuẫn nhau.
-    - Chúng ta có thể nhờ AI chấm lại theo bốn tiêu chí của một principle tốt, sau đó tự chọn và quyết từng cái.
-  - 2. Cross-check
-    - AI cross-check finding với principle, ví dụ so finding “khách không tìm thấy nút đổi khung giờ” với principle “đổi ý phải dễ hơn cam kết”.
-    - Chúng ta kiểm tra lại, vì AI dễ gán sai principle cho finding.
-  - 3. Review
-    - AI chấm output của chính nó hoặc của AI khác theo rubric viết từ bộ principles.
-    - Chúng ta viết tiêu chí sao cho quan sát được, và chạy thử vài vòng trước khi tin.
-  - Lưu ý: AI rất giỏi biến principle thành những nhận xét nghe chắc chắn, như “vi phạm nhất quán”, mà không hỏi sự không nhất quán đó có giải quyết một vấn đề thật hay không. Principle giúp AI bám chuẩn, còn quyết định vẫn là của chúng ta.
-  - 
-
-  > trong những việc này, việc nào bạn đang tự làm tay mỗi lần?
-- 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink. Nền tím, chữ trắng, card trắng.
-
----
-
-### DIAGRAM · Principles to rules and skill
-- Kicker: Package it
-- Title: From *principles.md* to rules and a skill
-- On-slide:
-  - principles.md becomes a Rules file (loaded at the start of every step) and a Skill (loaded only when the task needs it), used in every later research step
-- Trạng thái: đang ẩn trên deck
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - AI làm được gì với principles thì chúng ta đã xem. Vậy làm sao để AI dùng lại bộ principles mà chúng ta không phải dán lại mỗi lần?
-  - 1. principles.md
-    - Đây là file gốc. Chúng ta đóng gói nó theo hai cách, và dùng cả hai cùng nhau.
-  - 2. Rules file
-    - Là file ngắn, được nạp ở đầu mỗi bước, chứa những điều luôn đúng như principle và ràng buộc business.
-    - Chúng ta giữ file dưới khoảng 200 dòng và viết đủ cụ thể để kiểm chứng được.
-  - 3. Skill
-    - Là một thư mục gói một quy trình lặp lại, ví dụ “đối chiếu một flow với principles.md”.
-    - Tên và mô tả của skill luôn có sẵn, còn nội dung đầy đủ chỉ được nạp khi cần, nên không chiếm chỗ khi không dùng.
-  - 4. Every later research step
-    - Cả hai đều phục vụ các bước research về sau. Cách chọn khá đơn giản: điều luôn đúng đặt vào rules file, còn việc lặp lại nhiều bước làm thành skill.
-  - Khi viết, chúng ta lưu ý ba điều. Câu chữ phải đủ cụ thể để kiểm chứng, ví dụ “đổi ý phải dễ hơn cam kết” thì kiểm tra được, còn “dễ dùng” thì không. Không để hai quy tắc mâu thuẫn nhau. Và rà lại định kỳ để bỏ những quy tắc đã cũ.
-  - Tất nhiên, rules file chỉ là ngữ cảnh cho AI chứ không phải ràng buộc cứng, nên chúng ta vẫn kiểm tra output ở các bước sau.
-
-  > bộ principles của bạn nên là rules luôn được nạp, hay là skill chỉ nạp khi cần đối chiếu?
-- 🎨 Visual hint: SCHEMATIC. Diagram line-art đen trắng, accent purple ở phần được nhấn.
-
----
-
 ### IMAGE · Rules file and skill example
 - Kicker: Example
 - Title: What a rules file and a skill *look like*
 - On-slide:
   - Trái, Rules file: CLAUDE.md (`../../01-design-process-with-ai/assets/example-claude-md.webp`)
   - Phải, Skill: một folder có SKILL.md (`../../01-design-process-with-ai/assets/example-skill-md.webp`)
-- Trạng thái: đang ẩn trên deck
 - Ví dụ: có (hình)
 - Câu hỏi hay gặp: None.
 - Speaker notes:

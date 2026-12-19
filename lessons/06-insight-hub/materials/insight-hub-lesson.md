@@ -38,16 +38,9 @@ Insight hub là một phần của One shared brain của project (thư mục `i
 | **How with AI** | AI giúp tìm entry liên quan, gợi ý tag, và thêm hoặc gộp card theo rule bạn viết. Chỉ được trích entry có ID |
 | **AI không làm** | Đưa insight chưa qua Challenge vào hub, hoặc tự quyết khi insight mâu thuẫn |
 
-**Ví dụ hub thật.** Hai ảnh trên lớp lấy từ hub của project demo Travel Buddy: trang Insights liệt kê card theo loại, tìm được theo ID, và trang một finding cho thấy các đường nối từ opportunity qua hypothesis và evidence.
+**Ví dụ trên lớp.** Có bốn ảnh. Ảnh đầu là một bảng gom feedback của khách theo điều khách muốn làm, mỗi card giữ người nói, câu nguyên văn và ngày; đây là ví dụ ngoài khoá, chưa rõ nguồn. Ba ảnh sau lấy từ hub của project demo Travel Buddy: trang Insights liệt kê card theo loại và tìm được theo ID, trang một insight có bảng Sources với câu trích nguyên văn, và trang một finding cho thấy các đường đi từ opportunity qua hypothesis và evidence.
 
 **Phát hiện.** Atomic research được đề xuất năm 2018 sau khi một team làm lại nghiên cứu vì không tìm được câu trả lời cũ. NN/g ghi nhận chỉ một tỷ lệ nhỏ tổ chức có vai trò riêng quản lý repository. Nguồn về atomic research chủ yếu là blog của agency và vendor.
-
-**Thói quen** (xem [insight-hub-loop.html](../assets/insight-hub-loop.html)):
-
-- Đóng góp mỗi insight đã kiểm tra thành một entry gồm insight ID, mã quote dẫn về, ngày, độ mạnh evidence, tag và người phụ trách.
-- Tìm trước khi hỏi.
-- Cập nhật khi có evidence mới thay vì thêm bản trùng.
-- Có người chăm sóc hub (với người làm một mình, chính là bạn).
 
 **Dựng hub theo rule.** Bạn viết bộ rule một lần, rồi đưa cho AI cùng một folder các insight đã qua Challenge, mỗi insight là một file card có ID:
 
@@ -57,7 +50,19 @@ Insight hub là một phần của One shared brain của project (thư mục `i
 
 Sau đó script dựng một trang từ các card để cả team lọc theo loại, tag và mức mạnh. Trước mỗi lần chạy, lưu một checkpoint (commit hoặc copy folder) và cho AI ghi log card nào được thêm hay gộp, để hoàn tác được. Workflow `add-insights` của workspace duyệt từng dòng trước khi tạo card. Dùng rule như trên thì ít duyệt hơn, nên hãy thử trên một folder nhỏ trước.
 
-**Insight hub ở practice.** Bạn dựng một hub cho cả team từ các card đã duyệt, gồm insight và opportunity (thêm persona và journey map nếu muốn). Hub cần ô tìm theo ID và từ khoá, bộ lọc theo loại card, tag, mức mạnh evidence, và liên kết giữa các card. Hub mở được bằng link hoặc file. Bạn kiểm tra bằng cách tìm ba mục theo ba cách, chạy kiểm tra liên kết, và nhờ một người khác tìm một insight mà không hướng dẫn.
+**Thói quen** (xem [insight-hub-loop.html](../assets/insight-hub-loop.html)):
+
+- Đóng góp mỗi insight đã kiểm tra thành một entry gồm insight ID, mã quote dẫn về, ngày, độ mạnh evidence, tag và người phụ trách.
+- Tìm trước khi hỏi.
+- Cập nhật khi có evidence mới thay vì thêm bản trùng.
+- Có người chăm sóc hub (với người làm một mình, chính là bạn).
+
+**Insight hub ở practice.** Trên lớp bạn dựng một hub cho cả team theo hai bước:
+
+1. **Make insights ready to use:** mỗi insight đã qua Challenge thành một card có ID, nguồn kèm mã quote, mức mạnh và tag. Lưu một checkpoint trước khi AI chạy.
+2. **Build Insight Hub:** AI chạy theo bộ rule và ghi log, dòng nào AI dừng lại thì bạn quyết. Trang hub có ô tìm theo ID và từ khoá, bộ lọc theo loại card, tag, mức mạnh evidence, và liên kết giữa các card. Thêm opportunity và gắn với insight của nó (thêm persona và journey map nếu muốn), rồi tự kiểm bằng cách tìm một insight theo ID, theo từ khoá và theo bộ lọc.
+
+Về nhà bạn thêm các insight còn lại và nhờ một người khác tìm một insight mà không hướng dẫn.
 
 Công cụ nào cũng được (Notion, Obsidian, Figma, thư mục md), miễn là mỗi insight một card có ID, có rule rõ cho gộp, thêm mới và dừng, và có một trang cả team lọc được. Đây là cách làm của khoá, chưa có nguồn ngoài so sánh với cách khác.
 

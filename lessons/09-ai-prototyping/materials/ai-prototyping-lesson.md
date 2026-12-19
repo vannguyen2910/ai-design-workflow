@@ -32,6 +32,8 @@ Chúng ta đưa design system riêng vào code và viết rules file, để AI k
 2. Tách thiết kế thành những mảnh dùng lại được, và thấy mình đang thiếu mảnh nào
 3. Dặn AI trước khi nó dựng: được dùng gì, phải theo gì
 4. Chuẩn bị nền trước, rồi mới dựng màn hình
+5. Thấy một màn sai ở đâu và nên sửa ở chỗ nào
+6. Gửi prototype cho team theo cách hợp với tình huống
 
 ---
 
@@ -39,25 +41,25 @@ Chúng ta đưa design system riêng vào code và viết rules file, để AI k
 
 ### 1.1 Dựng từng màn hình từ đầu thì lệch dần
 
-Quy trình thường gặp: mô tả một màn, để AI dựng, rồi sang màn kế. Màn một và hai thường ổn; từ màn ba, bốn vấn đề bắt đầu xuất hiện:
+Quy trình thường gặp: mô tả một màn, để AI dựng, rồi sang màn kế. Chưa có design system thì AI đoán từng màn, và bốn lỗi này hay xuất hiện:
 
-- **Component bị lệch.** Nút ở màn một hơi khác nút ở màn ba; mỗi màn một kiểu điều hướng.
-- **Không có trí nhớ giữa các prompt.** Mỗi yêu cầu bắt đầu lại từ đầu.
-- **Trạng thái bị quên.** Trạng thái rỗng, đang tải, lỗi thường chỉ lộ ra sau khi ra mắt.
-- **Mỗi lần làm lại đều tốn token.**
+- **Màu lệch dần.** Mỗi màn AI chọn một sắc độ khác.
+- **Nút mới liên tục.** Cùng một việc mà nút mỗi màn một kiểu.
+- **Menu và tên gọi đổi.** “Orders” thành “Purchases”, menu có lúc mất. AI không nhớ lần trước đã đặt tên gì.
+- **Phải sửa từng màn.** Muốn đổi một thứ thì sửa tay từng màn, dựng thêm là lệch thêm.
 
 Khi thiết kế đổi, mọi màn đều phải sửa lại. Với Delivery App, ba màn "Giỏ hàng", "Chọn thời gian giao" và "Thanh toán" dựng ở ba lần prompt riêng dễ cho ra ba thanh điều hướng khác nhau và màu nút chính lệch. Sửa từng màn không chặn được lỗi tiếp theo; phải đổi thứ AI được đưa vào trước khi dựng. Mô tả này đến từ thực hành của chương trình, chưa có số đo.
 
 ### 1.2 Pattern first
 
-Design system là **đầu vào** của prototype, không phải đầu ra của việc thiết kế. Bắt đầu từ thứ đã có: component (kể cả trạng thái) và cách các màn nối với nhau; mỗi màn chỉ là một cách sắp xếp những thứ đã tồn tại. Bộ nền này là design system của bạn. Bốn vấn đề ở 1.1 có cùng một cách sửa:
+Design system là **đầu vào** của prototype, không phải đầu ra của việc thiết kế. Bắt đầu từ thứ đã có: component (kể cả trạng thái) và cách đi từ màn này sang màn khác; mỗi màn chỉ là một cách sắp xếp những thứ đã tồn tại. Bộ nền này là design system của bạn. Bốn vấn đề ở 1.1 có cùng một cách sửa:
 
 | Vấn đề | Cách sửa |
 |---|---|
-| Mọi thứ lệch dần | Template cho mọi màn cùng một bố cục |
-| AI quên hết | Một pattern viết sẵn, được đọc lại ở mỗi prompt |
-| Trạng thái bị quên | Component inventory ghi mọi trạng thái ngay từ đầu |
-| Làm lại tốn token | Ít phải suy lại thì ít phải thử lại |
+| Màu lệch dần | Mọi màn lấy màu từ token |
+| Nút mới liên tục | Component inventory: chỉ dùng cái đã có |
+| Menu và tên gọi đổi | Một shell chung và content voice ghi trong rules file |
+| Phải sửa từng màn | Sửa ở token hoặc component, mọi màn đổi theo |
 
 Giống lập trình: định nghĩa một mẫu một lần, dùng lại nhiều lần, chỉ tuỳ chỉnh phần khác biệt. Mỗi màn do AI dựng là một bản sao của cùng một mẫu.
 
@@ -112,7 +114,7 @@ Khi chuyển cho người khác, ba thứ đi cùng prototype: link chạy đư�
 
 ### 2.1 One View là gì
 
-**One View** là nền chuẩn mà mọi prototype xuất phát từ nó: cùng parent prototype, cấu trúc folder, component và content voice, gồm ba layer (2.2) và một journey chuẩn (2.4). Trong khoá AI Prototype Development, One View là trang `design-system.html`: gom token, component inventory và template (gồm cả shell) để bạn kiểm tra hệ thống trước khi dựng màn hình. The Second View là prototype dựng từ trang này.
+**One View** là nền chuẩn mà mọi prototype xuất phát từ nó: cùng parent prototype, cấu trúc folder, component và content voice, gồm ba layer (2.2). Sửa một lần ở nền, rồi dựng các page từ đó. Trong khoá AI Prototype Development, One View là trang `design-system.html`: gom token, component inventory và template (gồm cả shell) để bạn kiểm tra hệ thống trước khi dựng màn hình. The Second View là prototype dựng từ trang này.
 
 **Content voice** là cách đặt nhãn, thông báo và thuật ngữ nhất quán giữa các màn hình. Ví dụ trong Delivery App: luôn gọi là "Đơn hàng", không lúc "Đơn" lúc "Order".
 
@@ -121,12 +123,14 @@ Khi chuyển cho người khác, ba thứ đi cùng prototype: link chạy đư�
 | Layer | Là gì | Ví dụ trong Delivery App | Ai định nghĩa |
 |---|---|---|---|
 | **Token** | Màu, cỡ chữ, khoảng cách, bo góc | Màu chính, cỡ chữ tiêu đề | Design system |
-| **Component** | Đơn vị nhỏ nhất | Nút, ô nhập, thẻ chọn | Design system |
+| **Component** | Phần giao diện dùng lại được, dựng từ token, đủ các trạng thái cần có | Nút, ô nhập, thẻ chọn | Design system |
 | **Template** | Bố cục dùng lại được | Header và menu của app (shell), trang danh sách, trang chi tiết | Từng product |
 
-Template là bố cục dùng lại được. Template gốc, còn gọi là shell, là khung bao mọi màn hình; các template theo loại màn nằm bên trong nó.
+Template là bố cục dùng lại được. Template gốc, còn gọi là shell, là khung bao mọi màn hình; các template theo loại màn nằm bên trong nó. Với shell, bạn quyết một lần năm thứ: header, side nav, mục điều hướng, vị trí nút chính và màn hình hẹp.
 
-**Page** là template đã có nội dung thật. Đây là chỗ thử cả ba layer chứ không thêm layer nào: tên dài, thiếu ảnh hay không có kết quả sẽ cho thấy layer nào chưa chịu được. Khi page vỡ, bạn sửa ở layer bên dưới rồi dựng lại page.
+Cả trăm màn hình thường chỉ có khoảng mười layout khác nhau, và một flow thì hai đến ba template là đủ. Một màn hình dùng một template; không có template hợp thì AI phải dừng và hỏi.
+
+**Page** là template đã có nội dung thật. Đây là chỗ thử cả ba layer chứ không thêm layer nào: tên dài, thiếu ảnh hay không có kết quả sẽ cho thấy layer nào chưa chịu được. Khi page vỡ, bạn sửa ở layer bên dưới rồi dựng lại page. Sai ở mọi màn thì sửa ở token; sai ở một màn thì sửa ngay màn đó.
 
 ```mermaid
 flowchart LR
@@ -167,22 +171,21 @@ Phần này dành cho người không code. Bạn export, giao việc và kiểm
 | 1. Export token | Mở Variables trong Figma, [Export modes](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables), lưu vào folder `tokens` | | Đủ collection và mode |
 | 2. Build token | Dán prompt | Cài và chạy [Style Dictionary](https://styledictionary.com/info/dtcg/), sinh CSS | Đọc danh sách lỗi và phần thiếu |
 | 3. Component | Chọn cái journey cần, mỗi lần một cái | Viết component và trang xem thử (Storybook) | Đặt cạnh Figma: màu, chữ, khoảng cách, state |
-| 4. Template | Duyệt shell, rồi các khung màn dùng lại | Dựng từ component đã có | Xem ở độ rộng điện thoại và máy tính |
+| 4. Để sau | Đưa concept page (phần 5) | Tách và dựng shell, template | Xem ở độ rộng điện thoại và máy tính |
 
 **Dựng một lần bằng một prompt.** Kết nối công cụ AI với Figma qua [Figma MCP](https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/) (làm một lần), copy link frame design system, rồi dán prompt này. Chỗ trong ngoặc vuông là bạn điền.
 
 ```text
 I am a designer and I don't code. Here is our design system in Figma:
 [paste the link]
-Build it as web pages I can open in my browser, in three parts:
+Build it as web pages I can open in my browser, in two parts:
 1. Colours, text styles and spacing
 2. Buttons, inputs and cards
-3. The frame every screen shares: header and menu
 After each part, show me the page, tell me what to compare with Figma, and wait.
 Use only what is in my file. If something is missing, ask me.
 ```
 
-Sau mỗi phần, bạn so với Figma rồi mới cho làm tiếp. Không kết nối được thì đính ảnh chụp các frame và kiểm màu kỹ hơn, hoặc làm theo từng bước ở bảng trên với file export.
+Sau mỗi phần, bạn so với Figma rồi mới cho làm tiếp. Shell và template làm sau, từ concept page ở phần 5. Không kết nối được thì đính ảnh chụp các frame và kiểm màu kỹ hơn, hoặc làm theo từng bước ở bảng trên với file export.
 
 **Đưa luôn file `.fig` cho AI được không?** Không nên. File từ Save local copy là định dạng riêng của Figma, và [Figma khuyên không đưa nó cho công cụ bên thứ ba](https://help.figma.com/hc/en-us/articles/8403626871063) vì có thể đọc sai. Token thì đưa file JSON, component và màn hình thì đưa link từng frame.
 
@@ -220,7 +223,7 @@ Khi design system dùng cho sản phẩm thật, phần đóng gói, phiên bả
 | Material UI | MIT | Cài package, đổi theme | Team quen Material Design |
 | Ant Design | MIT | Cài package, đổi theme | Sản phẩm quản trị, nhiều bảng và form |
 
-Thứ tự làm: chọn một bộ, đổi token (màu, chữ, khoảng cách, bo góc), giữ những component mà journey đang cần, rồi viết rule "chỉ dùng component đã có". Đừng trộn hai bộ. License của code không đồng nghĩa bạn được dùng logo hay thương hiệu của họ `[to confirm]`.
+Thứ tự làm: chọn một bộ, đổi token (màu, chữ, khoảng cách, bo góc), giữ những component mà journey đang cần, rồi viết rule "chỉ dùng component đã có" và dựng prototype để test. Thiếu component thì quay lại bước giữ component, đừng để AI tự vẽ cái mới. Đừng trộn hai bộ. License của code không đồng nghĩa bạn được dùng logo hay thương hiệu của họ `[to confirm]`.
 
 **Ví dụ: tìm được repo Ant Design trên mạng.**
 
@@ -337,7 +340,7 @@ Rules giữ giới hạn chung; dòng bốn phần nói khi nào chọn pattern 
 
 ### 4.9 Skill cho một prototype
 
-Ví dụ skill Build a screen: chọn template, đọc pattern, dựng màn, kiểm tra, ghi phần chưa làm. Skill `prototype` của toolkit thì rộng hơn, đi từ design system, shell, Screen plan và journey, đến review và Known gaps, với một chỗ kiểm tra sau mỗi bước (Check A đến E, xem bài practice của buổi này). Skill là file nằm trong folder của bạn nên không tự đổi; bạn nên ghi phiên bản hoặc ngày vào đầu `SKILL.md`. Nhiều công ty cũng không cho skill, plugin hay connector tự cập nhật, vì phần được nạp vào có thể đổi sau khi đã được duyệt.
+Ví dụ skill Build a screen: chọn template, đọc pattern, dựng màn, kiểm tra, ghi phần chưa làm. Skill `prototype` của toolkit thì rộng hơn, đi từ design system, shell, Screen plan và journey, đến review và Known gaps, với một chỗ kiểm tra sau mỗi bước (Check A đến E, xem bài practice của buổi này). Skill là file nằm trong folder của bạn nên không tự đổi; bạn nên ghi phiên bản hoặc ngày vào đầu `SKILL.md`. Nhiều công ty cũng không cho skill, plugin hay connector tự cập nhật, vì phần được load vào có thể đổi sau khi đã được duyệt.
 
 **Prototype cần build skill nào.** Rule là điều lúc nào cũng đúng; skill là các bước bạn chạy lại nhiều lần.
 
@@ -347,21 +350,12 @@ Ví dụ skill Build a screen: chọn template, đọc pattern, dựng màn, ki�
 | Build a screen | Thêm một màn | Chọn template, đọc pattern, dựng, tự kiểm tra |
 | Write a pattern | Một cách tương tác lặp lại | File When, Use, Because, Not for |
 | Review the prototype | Trước khi gửi link | Danh sách lỗi và known gaps |
+| Set up the prototype | Bắt đầu prototype | Folder, rules và shell |
+| Connect the flow | Gắn link giữa các màn theo flow | Mỗi nút đi tới màn kế |
+| Add the states | Màn mới chỉ có đường thuận | Trạng thái trống, đang tải, lỗi |
+| Prepare the test | Trước khi test với người dùng | Task, dữ liệu test và danh sách việc còn thiếu |
 
-Mới làm thì viết Build a screen và Review the prototype trước. Bốn skill này là đề xuất của khoá, chưa thử với lớp thật.
-
-Ví dụ một bộ skill đầy đủ hơn cho một prototype. Bạn không cần viết đủ tám cái ngay từ đầu.
-
-| Skill | Dùng khi | Nó làm gì |
-|---|---|---|
-| `ds-audit` | Mới nhận một file Figma hoặc code | Liệt kê token, component đã có và còn thiếu so với màn hình thật |
-| `ds-extract-tokens` | Lấy token từ Figma | Xuất ra `tokens.css`, đo contrast, báo giá trị lệch |
-| `ds-wrap-component` | Thêm một component | Viết test trước, bọc cho dùng được bàn phím, thêm tài liệu |
-| `ds-docs-page` | Làm trang tài liệu | Mỗi component một trang: dùng khi nào, trạng thái, code, lỗi đã biết |
-| `prototype-setup` | Bắt đầu prototype mới | Tạo sẵn folder, `AGENTS.md`, `rules/`, `check.js` |
-| `prototype-screen` | Thêm một màn hình | Chọn template, đọc pattern, làm đủ trạng thái, chạy check |
-| `prototype-verify` | Trước khi báo xong hoặc đem đi test | Chạy check, mở từng màn hình ở bề rộng điện thoại, ghi chỗ chưa làm |
-| `prototype-test-prep` | Chuẩn bị usability test | Từ câu hỏi nghiên cứu ra task, tiêu chí đạt và phiếu ghi chép |
+Bốn skill cuối dành riêng cho việc build prototype. Mới làm thì viết Build a screen và Review the prototype trước. Tám skill này là đề xuất của khoá, chưa thử với lớp thật.
 
 ### 4.10 Package trong toolkit (tuỳ chọn)
 
