@@ -1033,10 +1033,14 @@ last_synced: 2026-12-18
 - Kicker: Skills
 - Title: Which skills to build
 - On-slide:
-  - Set up design system
-  - Build a screen (start here)
-  - Write a pattern
-  - Review the prototype (start here)
+  - Set up design system: Token and component files from Figma
+  - Build a screen: Pick a template, read the pattern, build, check
+  - Write a pattern: A When, Use, Because, Not for file
+  - Review the prototype: A list of problems and known gaps
+  - Set up the prototype: Folder, rules and shell ready
+  - Connect the flow: Every button goes to the next screen
+  - Add the states: Empty, loading and error
+  - Prepare the test: Tasks, test data and known gaps
   - A rule is always true. A skill is steps you run again and again.
 - Ví dụ: Urban Farm.
 - Speaker notes:
@@ -1051,12 +1055,14 @@ last_synced: 2026-12-18
 
   4. Review the prototype: chạy trước khi gửi link.
 
+  - Bốn skill bên phải dành riêng cho việc build prototype: Set up the prototype dựng folder, rules và shell; Connect the flow gắn link giữa các màn theo đúng flow; Add the states thêm trạng thái trống, đang tải, lỗi; Prepare the test chuẩn bị task, dữ liệu test và danh sách việc còn thiếu.
+
   - Mới làm thì viết hai skill: Build a screen và Review the prototype.
 
-  - Bốn skill này là đề xuất của khoá, chưa thử với lớp thật.
+  - Tám skill này là đề xuất của khoá, chưa thử với lớp thật.
 
   > Câu hỏi cho lớp: Việc nào bạn đã dặn AI lại từ đầu hơn hai lần?
-- 🎨 Visual hint: Trái: bốn card skill có line-art; phải: các bước của Build a screen; dưới: một câu phân biệt.
+- 🎨 Visual hint: Hai cột, mỗi cột bốn card ngang có line-art; bốn card trái hiện từng click, bốn card phải hiện cùng lúc ở click thứ năm; dưới: một câu phân biệt.
 
 ---
 

@@ -21,6 +21,8 @@ Làm ở nhà, nộp trước 20:00 thứ 7. Đầu Lesson 8 cả lớp chữa b
 | Phần | Làm ở đâu |
 |---|---|
 | 1. Dựng hướng giải pháp | Homework (trước Lesson 8) |
+| 2. User flow, process map | Homework (trước Lesson 8) |
+| 3. Concept sketch | Homework (trước Lesson 8) |
 
 ## Trước khi bắt đầu
 
@@ -35,8 +37,17 @@ Cách làm và công cụ là do bạn chọn.
 ### 1. Dựng hướng giải pháp (Homework)
 
 - Thêm solution dưới mỗi opportunity. Solution không dẫn về opportunity thì ghi là hypothesis.
-- Chọn hướng và ghi lý do. Dựng user flow hoặc process map theo solution đã chọn. Chỗ chưa biết thì ghi "unknown".
+- Chọn hướng và ghi lý do.
+
+### 2. User flow, process map (Homework)
+
+- Dựng user flow hoặc process map theo solution đã chọn.
+- Chỗ chưa có nguồn thì ghi "unknown".
+
+### 3. Concept sketch (Homework)
+
 - Vẽ concept sketch cho hai solution trên giấy, từ một khoảnh khắc trong flow. Hai concept nên khác nhau về assumption.
+- Mang hai sketch đến Lesson 8.
 
 ## Ví dụ tham khảo
 

@@ -21,7 +21,7 @@ Lesson 5 dừng ở một map đi từ Goal hoặc Problem xuống Opportunity, 
 ## Nội dung buổi học
 
 1. Từ opportunity đến solution: mở lại map của Lesson 5, thêm tầng solution, để AI mở rộng sau khi bạn nghĩ trước, rồi làm activity
-2. User flow và process map: đường đi của một người dùng, rồi zoom out phía sau màn hình
+2. User flow và process map: đường đi của một người dùng, bảng flow narrative, rồi zoom out phía sau màn hình
 3. Concept sketching: một khoảnh khắc trong flow, vẽ thô trên giấy, đọc hiểu trong 30 giây
 
 Xem cấu trúc của Lesson 7 và Lesson 8 trong [lesson-structure.html](../assets/lesson-structure.html).
@@ -67,7 +67,11 @@ GOAL hoặc PROBLEM          (Lesson 5)
 
 Journey map và flow hiện tại (từ Lesson 5 hoặc từ mục 2 của buổi này) cho thấy các friction point: bước người dùng gặp khó, chỗ chuyển giao bị đứt, bước mất nhiều thời gian. Mỗi friction point là một opportunity tiềm năng, và mỗi opportunity nên gắn với một bước thật trong flow; nếu không gắn được, flow chưa đủ hoặc opportunity yếu hơn dự kiến.
 
-Ví dụ trong Delivery App: IN-01 (khách mới không biết khung giờ giao đã chốt) và IN-02 (khó tìm chỗ huỷ đơn, cut-off không hiện) đều rơi vào bước "chọn và đổi khung giờ giao", nên thuộc cùng một nhánh opportunity: *khách mới gặp khó khi muốn đổi hoặc huỷ đơn vì không thấy cut-off đúng lúc đang quyết định.*
+Ví dụ trong Delivery App: IN-01 (khách mới không biết khung giờ giao đã chốt) và IN-02 (khó tìm chỗ tạm dừng, cut-off không hiện) đều rơi vào bước "chọn và đổi khung giờ giao", nên thuộc cùng một nhánh opportunity: *khách mới gặp khó khi muốn đổi hoặc huỷ đơn vì không thấy cut-off đúng lúc đang quyết định.*
+
+### How might we
+
+Trước khi nghĩ giải pháp, viết lại vấn đề thành một câu hỏi "How might we". Theo [Nielsen Norman Group](https://www.nngroup.com/articles/how-might-we-questions/), câu hỏi này bắt đầu từ một insight, nói rõ kết quả muốn đạt và chưa chứa giải pháp; viết khi cả team đã đồng ý các phát hiện chính, trước khi nghĩ ý tưởng. *Ví dụ (bản nháp, Delivery App):* "How might we show the slot is final before they commit?". Nhận định của khoá: AI sinh ý rất rẻ, nên thống nhất câu hỏi trước khi đưa cho AI.
 
 ### 1.3 Opportunity or solution
 
@@ -104,7 +108,7 @@ Chương trình dùng AI sau khi bạn đã có ý của mình, và ở chỗ AI
 
 **Dùng map làm ngữ cảnh.** Đưa map (markdown, mỗi dòng có ID) vào AI và yêu cầu mỗi solution kèm opportunity ID; câu trả lời không có ID nào là câu đoán.
 
-*Ví dụ trong Delivery App:* "nhắc cut-off 30 phút trước" kèm opportunity về cut-off thì được đưa vào map; "giảm giá đơn đầu" không kèm ID thì ghi hypothesis, và IN-04 cho thấy giá không phải lý do chính.
+*Ví dụ trong Delivery App:* "nhắc cut-off 24 giờ trước" kèm opportunity về cut-off thì được đưa vào map; "giảm giá hộp đầu" không kèm ID thì ghi hypothesis, và IN-04 cho thấy giá không phải lý do chính.
 
 
 ### 1.5 Activity: add solutions to one branch (10 phút)
@@ -135,6 +139,10 @@ Bạn kiểm: ba ý có thật sự đi ngược giả định không, ý nào k
 
 ## 2. User flow and process map
 
+**Mở phần bằng một câu chuyện:** bạn kể một lần làm ra sản phẩm rồi mới thấy thiếu một bước vì chưa ai vẽ flow.
+
+**Khi AI không có bước tiếp theo.** Hai ca đăng trên The Register: bot hỗ trợ của Cursor (2025) trả lời khách bằng một chính sách không có thật, và chatbot của DPD (2024) chửi và chê chính công ty khi khách yêu cầu. Hai bài báo không kết luận là do thiếu flow; câu hỏi để lớp suy đoán là nếu có flow, bước nào sẽ nằm ở đó, ví dụ "không biết thì chuyển người". Một AI agent trả lời đơn hàng cũng là một flow: xác thực khách, lấy đơn, lấy sự kiện giao vận, chỉ trả lời dựa trên kết quả công cụ, không xử lý được thì chuyển người (vẽ lại theo bài hướng dẫn của Arbisoft, blog của một công ty dịch vụ).
+
 ### 2.1 User flow
 
 | | |
@@ -147,7 +155,7 @@ Bạn kiểm: ba ý có thật sự đi ngược giả định không, ý nào k
 
 **Flow narrative** là bản kể lại flow bằng chữ, viết thành bảng từng bước: bước, người làm, điều xảy ra và nguồn ghi chú. Đây là tên dùng trong buổi này, không phải thuật ngữ chuẩn của ngành. Chưa biết nguồn thì ghi unknown, không đoán. Nó là bản để kiểm tra với sản phẩm thật và là đầu vào để AI vẽ diagram; AI chỉ vẽ những gì có trong đó. *Ví dụ trong Delivery App:* hàng "Kiểm tra cut-off | App | Qua cut-off thì báo không đổi được | Ghi chú team".
 
-**Task flow và user flow.** Task flow là chuỗi tuyến tính của đường đi dự kiến, không có nhánh lỗi, dùng để thống nhất phạm vi. User flow có đủ nhánh, lỗi và điểm kết, dùng trước khi vẽ concept sketch và dựng prototype. Bạn vẽ task flow trước rồi mở rộng. *Ví dụ trong Delivery App:* task flow "đổi khung giờ giao của đơn đã đặt" có bốn bước, user flow thêm nhánh "đã qua cut-off" và "lỗi thanh toán".
+**Làm tay và làm với AI.** Cùng một flow đăng thu hoạch của người nông dân (Urban Farming): [bản làm tay](../assets/trad-user-flow-harvest.png) và [bản AI vẽ lại](../assets/ai-user-flow-harvest.png). Người vẫn quyết định có bước nào, rẽ ở đâu, quay về đâu; AI giúp vẽ và sắp xếp.
 
 **Vì sao AI không được vẽ trước.** AI vẽ ra một flow gọn từ mô tả một dòng, và người xem không còn phân biệt được đâu là thật. *Ví dụ trong Delivery App:* AI vẽ flow đổi khung giờ có sáu bước, sản phẩm thật có bảy vì có bước xác nhận cut-off. Nên quy trình đi theo flow narrative trước, diagram sau:
 
@@ -158,6 +166,10 @@ Bạn kiểm: ba ý có thật sự đi ngược giả định không, ý nào k
 
 Flow narrative là nguồn chuẩn, diagram chỉ là cách nhìn nó. Có ba gate: flow narrative khớp sản phẩm thật, fix bảo vệ được, và diagram khớp flow narrative. Xem bốn bước ở [flow-to-map.html](../assets/flow-to-map.html).
 
+
+**Có flow và không có flow.** Cùng yêu cầu "khách đổi ngày giao hộp tuần sau", giao cho AI hai lần trong hai phiên trắng. Bản chỉ có một câu xử lý 0 trên 4 ngoại lệ; bản có thêm flow narrative bảy bước xử lý đủ 4: quá cut-off, món không còn, chờ kho, kho từ chối. Mỗi bên chạy một lần, nên đây là một ví dụ, chưa phải kết luận. [Demo](https://claude.ai/artifact/S9xkpP8XnDhZUwkpstnVDG) (cần bật chia sẻ trước buổi học).
+
+**Bạn và AI thay phiên.** (1) Bạn chỉ AI vào các file đã chốt: map, opportunity, solution. (2) AI soạn flow narrative dạng markdown. (3) Bạn sửa và kiểm với sản phẩm thật. (4) Agent vẽ diagram HTML. Muốn đổi flow thì quay lại sửa flow narrative rồi vẽ lại.
 
 ### 2.2 Process map: zoom out
 
@@ -171,7 +183,13 @@ Flow narrative là nguồn chuẩn, diagram chỉ là cách nhìn nó. Có ba ga
 
 Process map dùng lại flow narrative đã kiểm tra, thêm ba cột (lane, chuyển giao, chờ) cùng các sự kiện back-stage, mỗi sự kiện có nguồn. Điều chưa biết thì ghi unknown và đổi thành câu hỏi cho team.
 
-**Ví dụ.** Đặt và giao một đơn đồ ăn, với bốn lane: Khách, App, Nhà hàng, Shipper. Chỗ chuyển giao từ nhà hàng sang shipper là nơi dễ phải chờ.
+**Bộ hình.** Dùng chung cho user flow và process map: pill (bắt đầu, kết thúc), rectangle (màn hình hoặc hành động), diamond (quyết định, đủ nhánh Yes và No), arrow (hướng đi), note (ngữ cảnh). Chỉ process map có: swimlane (mỗi lane một actor), parallelogram (bước tự động), handoff arrow (công việc đổi người làm).
+
+**Cách đọc.** Đọc từ trái sang phải theo bốn dấu hiệu: lane, chuyển giao, chờ, unknown. *Ví dụ (bản nháp, Delivery App):* bốn lane Khách, App, Kho, Shipper. Khách chờ kho nhận là bước dễ bị bỏ mất; tuyến giao đổi ra sao chưa biết nên ghi unknown và hỏi team.
+
+**Làm tay và làm với AI.** Process map của Urban Farming: [bản làm tay](../assets/trad-process-map-farming.png) đủ từng bước và nhánh; [bản AI gộp theo giai đoạn](../assets/ai-process-map-farming.png) để nhìn toàn cảnh nhưng lược mất nhánh đổi ngày lấy hàng và không nhận được hàng. Kiểm xem AI có gộp mất nhánh quan trọng không.
+
+**Từ file markdown ra map.** (1) Viết mỗi bước thành một hàng. (2) Kiểm cột Who và Source, chưa ai biết thì ghi unknown. (3) Đưa file cho AI vẽ: Who thành lane. (4) Muốn đổi thì sửa file rồi vẽ lại.
 
 **Quay lại phần đầu.** Mỗi thay đổi đề xuất trên process map phải trả lời một pain point có thật. AI dễ vẽ ra một tương lai trơn tru không có thật, nên bạn kiểm tra từng thay đổi với pain point, và các phụ thuộc với người sở hữu chúng.
 
@@ -206,6 +224,8 @@ Bạn kiểm bảng với sản phẩm thật trước, rồi mới nhờ agent 
 
 
 
+**Thử ở nhà** `[to confirm: chưa thử trong lớp]`: Figma Make (figma.com/solutions), Taskade (taskade.com/generate/ai/flowchart), Flowchart2Mermaid (flowchart-to-mermaid.vercel.app). Đối chiếu kết quả với sản phẩm thật.
+
 **Recap cuối mục (slide Recap trên deck).** Một nguồn, nhiều cách nhìn; bảng trước, diagram sau; unknown giữ là unknown và thành câu hỏi cho team. Dừng ở đây để hỏi thêm.
 
 ---
@@ -234,7 +254,9 @@ Do not redesign it. Do not add features. Ask me up to 3 questions.
 
 Bạn kiểm: chỗ AI hiểu sai thường là nhãn còn thiếu; sửa nhãn, đừng sửa AI. Không đính được ảnh thì gõ mỗi nhãn một dòng và dán vào.
 
-**Ví dụ thật.** Hai sketch từ các lớp trước: sản phẩm QR seat-unlock với hai hành trình đặt cạnh nhau, mỗi hành trình có nhãn viết tay và khung Pros/Cons; và ba concept urban farming vẽ trong 10 phút với mức hoàn thiện khác nhau. Bạn thử xem concept nào đọc nhanh nhất trong 30 giây, và vì sao.
+**Ví dụ.** Bản làm tay: [Crazy 8s của Urban Farming](../assets/trad-crazy8s-farming.png), nhiều ý, nét thô, là lúc bạn tự nghĩ. Bản đưa cho AI (Delivery App, task đổi ngày giao): sketch có nhãn, ý đồ và câu "This works because...", AI dựng một lần, giữ đúng thứ tự và độ nhấn, chỗ sketch không nói thì để ô giữ chỗ.
+
+**Trước khi dựng, bảo AI hỏi tối đa ba câu.** Với sketch trên, AI hỏi: quá cut-off thì sao, bấm vào thì đi đâu, hiện các món thế nào. Hai câu đầu là câu hỏi về flow, sketch một màn không trả lời được.
 
 **Vì sao AI dựng được mockup mà vẫn sketch.** Ba lý do, mỗi lý do có nguồn nhưng còn sơ bộ:
 
@@ -246,21 +268,16 @@ Bạn kiểm: chỗ AI hiểu sai thường là nhãn còn thiếu; sửa nhãn,
 
 **Khi đưa sketch cho AI.** Sketch2Code (Li, Zhang, Yang, 2024, preprint) là benchmark cho 10 mô hình thị giác biến sketch thành trang web; ngay cả mô hình mạnh vẫn đọc sketch chưa chính xác, và chuyên gia UI/UX ưa mô hình chủ động hỏi câu làm rõ. Từ đó chương trình suy ra (không phải kết quả của bài): ghi nhãn từng thành phần, ghi chú ý đồ, viết "This works because...", rồi bảo AI hỏi lại chỗ chưa rõ trước khi dựng. Cách đưa sketch cho AI trong khoá này chưa chốt `[to confirm]`.
 
-**Case thật: một team Adobe.** Một designer trong team Adobe Firefly kể lại (Adobe Design, bài tự thuật, chưa phải nghiên cứu độc lập): chỉ sketch vài màn chính, khoảng 20 phút đến một giờ, rồi dựng phần còn lại trong codebase thật. Nhóm 5 người (product manager, ba engineer, một designer) đưa hai tính năng lên production trong 8 ngày làm việc. Dựng thật lộ ra điều mockup tĩnh không thấy: thời gian, chuyển động, phản hồi và trạng thái. Phần dựng prototype nằm ở Lesson 9 và 10; hình dáng và màu của key screens nằm ở mục 4.
+**Case thật: một team Adobe.** Một designer trong team Adobe Firefly kể lại (Adobe Design, bài tự thuật, chưa phải nghiên cứu độc lập): chỉ sketch vài màn chính, khoảng 20 phút đến một giờ, rồi dựng phần còn lại trong codebase thật. Nhóm 5 người (product manager, ba engineer, một designer) đưa hai tính năng lên production trong 8 ngày làm việc. Dựng thật lộ ra điều mockup tĩnh không thấy: thời gian, chuyển động, phản hồi và trạng thái. Phần dựng prototype nằm ở Lesson 9 và 10.
 
-**Giữa ý tưởng và prototype có một lớp nữa.** Đi từ solution thẳng sang prototype thì bỏ mất lúc so các hướng khi sửa còn rẻ. Lớp sketch và concept nằm ở giữa:
+**Sau sketch là visual direction.** Solution trả lời một opportunity; sketch và concept là bản thô để so các hướng khi sửa còn rẻ; rồi đến moodboard và style cho concept đã chọn ở [Lesson 8](../../08-visual-direction/materials/visual-direction-lesson.md). Prototype đến sau đó.
 
-| Câu hỏi | Cách làm | Người xem làm gì |
-|---|---|---|
-| Nên chọn ý tưởng nào? | Sketch và concept thô, nhiều bản, chưa cần design system | Phản ứng với ý tưởng |
-| Nó hoạt động ra sao? | Một prototype đủ trạng thái (Lesson 9 và 10) | Làm thử một việc |
+*Ví dụ cho lớp sketch và concept:* [WRI Product Studio](https://www.wri.org/update/how-wri-product-studio-using-ai-sharpen-product-discovery) (2026-09) dùng AI vẽ hàng chục concept thô, chọn năm, cho 46 người trong nghề xếp hạng. Một concept được 11 phiếu "giá trị nhất" và không phiếu nào "ít giá trị nhất". Đây là bản cập nhật dự án, không phải nghiên cứu. Case [Adobe Firefly](https://adobe.design/ideas/unexpected-lessons-from-an-ai-assisted-prototyping-experiment) ở trên cho thấy bước dựng thật sau đó.
 
-*Ví dụ cho câu hỏi đầu:* [WRI Product Studio](https://www.wri.org/update/how-wri-product-studio-using-ai-sharpen-product-discovery) (2026-09) dùng AI vẽ hàng chục concept thô, chọn năm, cho 46 người trong nghề xếp hạng. Một concept được 11 phiếu "giá trị nhất" và không phiếu nào "ít giá trị nhất". Đây là bản cập nhật dự án, không phải nghiên cứu. Case [Adobe Firefly](https://adobe.design/ideas/unexpected-lessons-from-an-ai-assisted-prototyping-experiment) ở trên thuộc câu hỏi thứ hai.
-
-Bạn làm concept sketch cho project của mình ở bài tập về nhà 1, rồi mang đến buổi Chủ nhật.
+Bạn làm concept sketch cho project của mình ở bài tập về nhà, rồi mang đến Lesson 8.
 
 
-**Recap cuối mục (slide Recap trên deck).** Sketch để nghĩ, một khoảnh khắc có nhãn; "This works because..." không kèm điều kiện; AI đọc sketch như người lạ, chỗ hiểu sai thường là nhãn thiếu. Dừng ở đây để hỏi thêm trước bài tập về nhà 1.
+**Recap cuối mục (slide Recap trên deck).** Sketch để nghĩ, một khoảnh khắc có nhãn; "This works because..." không kèm điều kiện; AI đọc sketch như người lạ, chỗ hiểu sai thường là nhãn thiếu. Dừng ở đây để hỏi thêm trước bài tập về nhà.
 
 ---
 

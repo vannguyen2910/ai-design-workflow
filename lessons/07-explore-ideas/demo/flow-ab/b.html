@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Change delivery date · Prototype</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e9e7e2;color:#1d1d1b;font:15px/1.45 system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:24px;justify-content:center;padding:24px 8px}
+main{width:375px;max-width:100%;height:740px;overflow:auto;background:#fff;border:1px solid #ccc;border-radius:32px;padding:28px 20px}
+aside{width:260px;border:2px dashed #888;border-radius:12px;padding:16px;align-self:flex-start}
+h1{font-size:24px;margin:0 0 16px}h1:focus{outline:none}
+h2{font-size:16px;margin:20px 0 8px}
+p{margin:6px 0}small{color:#555}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #eee}
+.box{background:#f3f2ee;border-radius:12px;padding:12px 14px;margin:0 0 12px}
+.warn{background:#fff1cc}.bad{background:#fde3df}.good{background:#ddf2e1}
+button{display:block;width:100%;font:inherit;font-weight:600;padding:13px;margin-top:10px;border-radius:12px;border:1px solid #1d5c3a;background:#1d5c3a;color:#fff;cursor:pointer}
+button.alt{background:#fff;color:#1d5c3a}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid #e08a00;outline-offset:2px}
+label{display:flex;gap:10px;align-items:center;border:1px solid #ccc;border-radius:12px;padding:12px;margin-bottom:8px;cursor:pointer}
+</style>
+</head>
+<body>
+<main id="app" aria-live="polite"></main>
+<aside aria-label="Prototype controls">
+  <strong>Prototype controls</strong>
+  <p><small>Not part of the app. Use these to play the warehouse and time.</small></p>
+  <button class="alt" data-act="cutoff" id="cutoff">Pass the cut-off</button>
+  <button class="alt" data-act="accept" id="accept">Warehouse: accept</button>
+  <button class="alt" data-act="reject" id="reject">Warehouse: reject</button>
+  <button class="alt" data-act="reset">Reset</button>
+</aside>
+<script>
+const ITEMS = ['Lemon chicken & rice', 'Salmon teriyaki bowl', 'Mushroom risotto', 'Mango sticky rice'];
+// Only dates the warehouse can still fill. Sample data.
+const DATES = {
+  wed: {day:'Wed 23 Dec', cutoff:'Sun 20 Dec, 23:59', fee:2,   missing:[]},
+  thu: {day:'Thu 24 Dec', cutoff:'Mon 21 Dec, 23:59', fee:3.5, missing:['Salmon teriyaki bowl']},
+  sat: {day:'Sat 26 Dec', cutoff:'Wed 23 Dec, 23:59', fee:5,   missing:['Salmon teriyaki bowl','Mango sticky rice']}
+};
+const ORIGINAL = {day:'Tue 22 Dec', cutoff:'Sat 19 Dec, 23:59', fee:2, missing:[]};
+const fresh = () => ({screen:'box', passed:false, current:ORIGINAL, pick:null, status:'none', full:[], skipped:false});
+let s = fresh();
+
+const money = n => '$' + n.toFixed(2);
+const btn = (act, text, alt, off) => `<button data-act="${act}"${alt ? ' class="alt"' : ''}${off ? ' disabled' : ''}>${text}</button>`;
+const open = () => Object.keys(DATES).filter(k => !s.full.includes(k) && DATES[k] !== s.current);
+
+const views = {
+  box() {
+    const d = s.current, p = DATES[s.pick];
+    let note = '';
+    if (s.status === 'waiting') note = `<div class="box warn"><strong>Waiting for warehouse</strong><p>You asked for ${p.day}. Until the warehouse accepts, your box is still set for ${d.day}.</p></div>`;
+    if (s.status === 'rejected') note = `<div class="box bad"><strong>${p.day} was not accepted</strong><p>The warehouse has no delivery slots left that day. Your box stays on ${d.day}.</p></div>`;
+    if (s.status === 'confirmed') note = `<div class="box good"><strong>Confirmed</strong><p>Your box arrives ${d.day}.</p><p>You can change it until ${d.cutoff}.</p></div>`;
+    const items = ITEMS.map(i => `<li><span>${i}</span>${d.missing.includes(i) ? '<small>Not included</small>' : ''}</li>`).join('');
+    return `<h1>Next box</h1>${note}
+      <div class="box"><small>Delivery date</small><p><strong>${d.day}</strong></p>
+      <small>${s.passed ? 'Changes closed on' : 'Change by'} ${d.cutoff}</small></div>
+      <h2>In this box</h2><ul>${items}</ul>
+      <p>Delivery fee: ${money(d.fee)}</p>
+      ${s.status === 'waiting' ? '' : btn('change', 'Change date')}`;
+  },
+  closed() {
+    return `<h1>Too late to change this box</h1>
+      <div class="box warn"><p>Changes closed on ${s.current.cutoff}. The warehouse is already packing for ${s.current.day}.</p></div>
+      <p>${s.skipped ? '<strong>Done.</strong> The box for Tue 29 Dec is skipped. You will not be charged for it.' : 'You can still skip the following week, Tue 29 Dec. This week’s box will arrive as planned.'}</p>
+      ${s.skipped ? '' : btn('skip', 'Skip the box on 29 Dec')}
+      ${btn('back', 'Back to next box', true)}`;
+  },
+  dates() {
+    const list = open().map(k => `<label><input type="radio" name="date" value="${k}"${s.pick === k ? ' checked' : ''}>${DATES[k].day}</label>`).join('');
+    return `<h1>Pick a new date</h1>
+      <p><small>Only dates the warehouse can still fill are shown.</small></p>
+      ${list || '<p>No other dates are left this week.</p>'}
+      ${btn('review', 'See what changes', false, !open().includes(s.pick))}
+      ${btn('back', 'Keep ' + s.current.day, true)}`;
+  },
+  review() {
+    const p = DATES[s.pick], d = s.current;
+    const items = p.missing.length
+      ? `<ul>${p.missing.map(i => `<li><span>${i}</span><small>Not available</small></li>`).join('')}</ul><p><small>These are left out and not charged.</small></p>`
+      : '<p>All items are available.</p>';
+    return `<h1>What changes</h1>
+      <div class="box"><p>${d.day} → <strong>${p.day}</strong></p></div>
+      <h2>Items</h2>${items}
+      <h2>Delivery fee</h2><p>${money(d.fee)} → <strong>${money(p.fee)}</strong></p>
+      <h2>New cut-off</h2><p>${p.cutoff}</p>
+      ${btn('confirm', 'Confirm change')}
+      ${btn('change', 'Pick another date', true)}`;
+  }
+};
+
+const actions = {
+  change() { if (s.passed) s.screen = 'closed'; else { if (s.status !== 'none') s.pick = null; s.status = 'none'; s.screen = 'dates'; } },
+  review() { if (open().includes(s.pick)) s.screen = 'review'; },
+  back()   { s.screen = 'box'; },
+  skip()   { s.skipped = true; },
+  confirm(){ if (s.passed) s.screen = 'closed'; else { s.status = 'waiting'; s.screen = 'box'; } },
+  accept() { if (s.status !== 'waiting') return; s.current = DATES[s.pick]; s.status = 'confirmed'; s.passed = false; s.screen = 'box'; },
+  reject() { if (s.status !== 'waiting') return; s.full.push(s.pick); s.status = 'rejected'; s.screen = 'box'; },
+  cutoff() { s.passed = true; if (s.screen !== 'box') s.screen = 'closed'; },
+  reset()  { s = fresh(); }
+};
+
+function render() {
+  app.innerHTML = views[s.screen]();
+  document.getElementById('accept').disabled = document.getElementById('reject').disabled = s.status !== 'waiting';
+  document.getElementById('cutoff').disabled = s.passed;
+}
+const app = document.getElementById('app');
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-act]');
+  if (!b) return;
+  const before = s.screen;
+  actions[b.dataset.act]();
+  render();
+  if (s.screen !== before) { const h = app.querySelector('h1'); h.tabIndex = -1; h.focus(); app.scrollTop = 0; }
+});
+document.addEventListener('change', e => {
+  if (e.target.name !== 'date') return;
+  s.pick = e.target.value;
+  app.querySelector('[data-act="review"]').disabled = false;
+});
+render();
+</script>
+</body>
+</html>

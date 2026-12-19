@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Change delivery date</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #e9e6e1; font: 16px/1.45 system-ui, sans-serif; color: #1f2421; }
+  main { width: 375px; max-width: 100%; min-height: 720px; margin: 0 auto; background: #fff; padding: 24px 20px; display: flex; flex-direction: column; }
+  section { flex: 1; display: flex; flex-direction: column; gap: 14px; }
+  [hidden] { display: none !important; }
+  h1 { font-size: 24px; margin: 0; outline: none; }
+  p { margin: 0; }
+  .muted { color: #5c645f; font-size: 14px; }
+  .card { border: 1px solid #d8d8d4; border-radius: 14px; padding: 16px; }
+  .card strong { display: block; font-size: 19px; }
+  fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; }
+  legend { position: absolute; width: 1px; height: 1px; overflow: hidden; }
+  label { display: flex; gap: 12px; align-items: center; border: 1px solid #d8d8d4; border-radius: 12px; padding: 12px 14px; cursor: pointer; }
+  label:has(:checked) { border-color: #146c43; background: #edf7f1; }
+  label:has(:disabled) { color: #6b6f6c; background: #f4f4f2; cursor: not-allowed; }
+  label small { margin-left: auto; font-size: 13px; }
+  input { accent-color: #146c43; width: 18px; height: 18px; }
+  .actions { margin-top: auto; display: grid; gap: 8px; }
+  button { font: inherit; font-weight: 600; min-height: 50px; border-radius: 12px; border: 1px solid #146c43; background: #146c43; color: #fff; cursor: pointer; }
+  button.alt { background: #fff; color: #146c43; }
+  button:disabled { background: #c9cdca; border-color: #c9cdca; color: #3f4441; cursor: not-allowed; }
+</style>
+</head>
+<body>
+<main>
+  <section id="home">
+    <h1 tabindex="-1">Next week's box</h1>
+    <div class="card">
+      <p class="muted">Arrives</p>
+      <strong id="current"></strong>
+      <p class="muted">12 Pasteur Street · 3 meals, 2 people</p>
+    </div>
+    <p class="muted">You can change the date until Sunday, December 20, 11:59 PM.</p>
+    <div class="actions"><button data-go="pick">Change delivery date</button></div>
+  </section>
+
+  <section id="pick" hidden>
+    <h1 tabindex="-1">Pick a new date</h1>
+    <p class="muted">Week of December 21. This changes next week's box only.</p>
+    <fieldset id="dates"><legend>Delivery date</legend></fieldset>
+    <div class="actions">
+      <button id="review" data-go="confirm" disabled>Review change</button>
+      <button class="alt" data-go="home">Back</button>
+    </div>
+  </section>
+
+  <section id="confirm" hidden>
+    <h1 tabindex="-1">Confirm the change</h1>
+    <div class="card"><p class="muted">From</p><s id="from"></s></div>
+    <div class="card"><p class="muted">To</p><strong id="to"></strong></div>
+    <p class="muted">Same address and meals. No extra charge.</p>
+    <div class="actions">
+      <button id="save">Confirm new date</button>
+      <button class="alt" data-go="pick">Back</button>
+    </div>
+  </section>
+
+  <section id="done" hidden>
+    <h1 tabindex="-1">✓ Date changed</h1>
+    <div class="card"><p class="muted">Your box now arrives</p><strong id="saved"></strong></div>
+    <div class="actions">
+      <button data-go="home">Done</button>
+      <button class="alt" id="undo">Undo change</button>
+    </div>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const fmt = day => new Date(2026, 11, day).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
+let current = 22, previous = 22, picked = null;
+
+function show(id) {
+  if (id === 'pick') renderDates();
+  document.querySelectorAll('section').forEach(s => s.hidden = s.id !== id);
+  $('current').textContent = $('saved').textContent = fmt(current);
+  $('from').textContent = fmt(current);
+  if (picked) $('to').textContent = fmt(picked);
+  $(id).querySelector('h1').focus();
+}
+
+function renderDates() {
+  picked = null;
+  $('review').disabled = true;
+  $('dates').querySelectorAll('label').forEach(l => l.remove());
+  for (let day = 21; day <= 26; day++) {
+    const full = day === 24; // sample sold-out day
+    const note = day === current ? 'Current' : full ? 'Fully booked' : '';
+    $('dates').insertAdjacentHTML('beforeend',
+      `<label><input type="radio" name="date" value="${day}" ${note ? 'disabled' : ''}>${fmt(day)}<small>${note}</small></label>`);
+  }
+}
+
+$('dates').onchange = e => { picked = +e.target.value; $('review').disabled = false; };
+document.querySelectorAll('[data-go]').forEach(b => b.onclick = () => show(b.dataset.go));
+$('save').onclick = () => { previous = current; current = picked; show('done'); };
+$('undo').onclick = () => { current = previous; show('home'); };
+show('home');
+
+// self-check
+renderDates();
+console.assert(document.querySelectorAll('#dates input:disabled').length === 2, 'current and full days must be disabled');
+</script>
+</body>
+</html>
