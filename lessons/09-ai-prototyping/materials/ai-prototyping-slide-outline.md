@@ -2,7 +2,7 @@
 title: "Design System in Code"
 lesson_file: "ai-prototyping-lesson.md"
 level: ""
-slide_count: 53
+slide_count: 54
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/XeNWGZiasHHRgF1Sai5bak"
@@ -103,8 +103,6 @@ last_synced: 2026-12-19
   - Các lỗi trên bảng có chung một gốc: AI không có gì cố định để bám.
 
   - Để thấy rõ, bạn sắp tự tìm lỗi trên ba màn hình.
-  - Câu hỏi cho lớp: Bạn đã gặp cảnh mỗi màn hình AI dựng ra một kiểu chưa?
-  - Câu hỏi cho lớp: Theo bạn, vì sao các màn hình lại lệch nhau?
 - 🎨 Visual hint: Typographic / layout chữ
 
 ---
@@ -120,19 +118,25 @@ last_synced: 2026-12-19
   - Fix screen by screen
 - Speaker notes:
 
-- Đây là bốn lỗi hay gặp khi dựng prototype bằng AI mà chưa có design system. Bạn đối chiếu với bảng lỗi chúng ta vừa ghi.
-1. Colours drift
-- Mỗi màn AI chọn một sắc độ khác.
-2. New buttons
-- Cùng một việc mà nút mỗi màn một kiểu.
-3. Menu and names change
-- “Orders” thành “Purchases”, menu có lúc mất. AI không nhớ lần trước đã đặt tên gì.
-4. Fix screen by screen
-- Muốn đổi một thứ thì phải sửa tay từng màn, dựng thêm là lệch thêm.
-- Đây là quan sát từ thực hành, không phải kết quả đo.
+  - Đây là bốn lỗi hay gặp khi dựng prototype bằng AI mà chưa có design system. Bạn đối chiếu với bảng lỗi chúng ta vừa ghi.
 
-> Câu hỏi cho lớp: Prototype của bạn đang gặp lỗi nào trong bốn lỗi này?
+  1. Colours drift
 
+  - Mỗi màn AI chọn một sắc độ khác.
+
+  2. New buttons
+
+  - Cùng một việc mà nút mỗi màn một kiểu.
+
+  3. Menu and names change
+
+  - “Orders” thành “Purchases”, menu có lúc mất. AI không nhớ lần trước đã đặt tên gì.
+
+  4. Fix screen by screen
+
+  - Muốn đổi một thứ thì phải sửa tay từng màn, dựng thêm là lệch thêm.
+
+  - Đây là quan sát từ thực hành, không phải kết quả đo.
 - 🎨 Visual hint: Bốn card line-art
 
 ---
@@ -147,20 +151,20 @@ last_synced: 2026-12-19
   - Tell AI what to follow before it builds
   - Set up the base first, then build screens
   - Spot what went wrong and where to fix it
-  - Share your prototype with your team
 - Speaker notes:
 
-- Sáu việc bạn làm được sau buổi này, theo đúng thứ tự buổi học.
-1. Hiểu vì sao các màn AI dựng ra càng làm càng lệch nhau.
-2. Tách thiết kế thành những mảnh dùng lại được, và thấy mình đang thiếu mảnh nào.
-3. Dặn AI trước khi nó dựng: được dùng gì, phải theo gì.
-4. Chuẩn bị nền trước, rồi mới dựng màn hình.
-5. Thấy một màn sai ở đâu và nên sửa ở chỗ nào.
-6. Gửi prototype cho team theo cách hợp với tình huống.
+  - Năm việc bạn làm được sau buổi này, theo đúng thứ tự buổi học.
 
-> Câu hỏi cho lớp: Trong sáu việc này, bạn cần việc nào nhất?
+  1. Hiểu vì sao các màn AI dựng ra càng làm càng lệch nhau.
 
-- 🎨 Visual hint: Nền tím, sáu card
+  2. Tách thiết kế thành những mảnh dùng lại được, và thấy mình đang thiếu mảnh nào.
+
+  3. Dặn AI trước khi nó dựng: được dùng gì, phải theo gì.
+
+  4. Chuẩn bị nền trước, rồi mới dựng màn hình.
+
+  5. Thấy một màn sai ở đâu và nên sửa ở chỗ nào.
+- 🎨 Visual hint: Nền tím, năm card
 
 ---
 
@@ -183,13 +187,11 @@ last_synced: 2026-12-19
 
   - Prototype là bản tham chiếu cho developer và thứ để test. Buổi test ở Lesson 11 mới cho biết thiết kế có ổn không.
 
-  - Khi chuyển cho người khác, gửi kèm link chạy được, rules file và danh sách điều chưa làm.
+  - Khi chuyển cho người khác, gửi kèm link chạy được, rules file (file ghi những điều AI phải theo) và danh sách điều chưa làm.
 
   - Ví dụ thật: KNOWN-GAPS.md của Urban Farm ghi chưa dựng sửa số lượng trong giỏ, chưa có trường hợp thanh toán lỗi.
 
   - Mức hoàn thiện để đem đi test sẽ chốt ở Lesson 10. Plan ghi prototype “có thể là final design” [to confirm].
-
-  > Câu hỏi cho lớp: Stakeholder xem prototype chạy mượt rồi bảo “xong rồi, code thôi”, bạn trả lời sao?
 - 🎨 Visual hint: Typographic / layout chữ
 
 ---
@@ -232,9 +234,6 @@ last_synced: 2026-12-19
   - AI cần thứ gì cố định để bám. Phần này đặt tên cho thứ đó.
 
   - Chúng ta đi từ token lên component, template, page, rồi xem chưa có design system thì lấy từ đâu.
-  - Câu hỏi cho lớp: Mọi người đã nghe tới design token chưa?
-  - Câu hỏi cho lớp: Theo bạn, token, component và template khác nhau ở đâu?
-  - Câu hỏi cho lớp: Team bạn đang có design system nào không?
 - 🎨 Visual hint: Typographic / layout chữ
 
 ---
@@ -249,17 +248,21 @@ last_synced: 2026-12-19
   - Fix it once here, build pages from it
 - Speaker notes:
 
-- Mở delivery app: chỗ này ghi “Orders”, chỗ kia ghi “Purchases”. Đó là lệch content voice.
-1. One View
-- Là nền chuẩn mọi prototype xuất phát từ đó: chung folder, component, content voice. Bên trong có ba layer.
-- Hàng Page viền nét đứt vì nó không phải layer thứ tư. Page là chỗ ba layer ghép lại thành màn có nội dung thật, chúng ta sẽ gặp lại ở slide Page.
-2. Các page
-- Lấy Grab làm ví dụ: trang chủ, trang danh mục và trang kết quả tìm là ba page khác nhau trên cùng một nền, nên sửa ở nền một lần.
-- Content voice là cách đặt nhãn, viết thông báo và dùng thuật ngữ cho nhất quán. Nó nằm trong rules file.
-- One View là nền, còn The Second View là prototype thật.
+  - Mở delivery app: chỗ này ghi “Orders”, chỗ kia ghi “Purchases”. Đó là lệch content voice.
 
-> Câu hỏi cho lớp: Product của bạn có bao nhiêu cách gọi cho cùng một thứ?
+  1. One View
 
+  - Là nền chuẩn mọi prototype xuất phát từ đó: chung folder, component, content voice. Bên trong có ba layer.
+
+  - Hàng Page viền nét đứt vì nó không phải layer thứ tư. Page là chỗ ba layer ghép lại thành màn có nội dung thật, chúng ta sẽ gặp lại ở slide Page.
+
+  2. Các page
+
+  - Lấy Grab làm ví dụ: trang chủ, trang danh mục và trang kết quả tìm là ba page khác nhau trên cùng một nền, nên sửa ở nền một lần.
+
+  - Content voice là cách đặt nhãn, viết thông báo và dùng thuật ngữ cho nhất quán. Nó nằm trong rules file.
+
+  - One View là nền, còn The Second View là prototype thật.
 - 🎨 Visual hint: Khối One View ba layer và hàng Page viền nét đứt ở trên, ba page Grab dựng lên từ đó (Home, Category, Search; `assets/grab/`).
 
 ---
@@ -316,8 +319,6 @@ last_synced: 2026-12-19
   - Token là layer thấp nhất. Đổi một token thì mọi nơi dùng nó đổi theo, và đây là layer duy nhất tự cập nhật.
 
   - Quy tắc 2 trong rules file bắt AI chỉ dùng token, thiếu token nào thì báo. Nhờ vậy AI không tự bịa mã màu.
-
-  > Câu hỏi cho lớp: Design system của bạn đã có token nào?
 - 🎨 Visual hint: Mockup Cart cạnh ba chip token: color-primary, text-title, space-16.
 
 ---
@@ -338,9 +339,7 @@ last_synced: 2026-12-19
 
   - Mỗi component ghi đủ những trạng thái nó cần, ví dụ nút bị khoá, đang tải, báo lỗi. Thiếu trạng thái thì đến lúc người dùng gặp chúng ta mới biết.
 
-  - Component inventory liệt kê mọi component. AI chỉ được dùng những gì có trong đó, thiếu thì thêm vào trước.
-
-  > Câu hỏi cho lớp: Component nào trong product của bạn hay bị làm lại ở từng màn?
+  - Component inventory là danh sách mọi component đang có. AI chỉ được dùng những gì có trong đó, thiếu thì thêm vào trước.
 - 🎨 Visual hint: Ba khung Button, Input, Choice card, mỗi khung hai ảnh cắt từ Grab (`assets/grab/btn-*`, `inp-*`, `chc-*`). Chú thích: Each one is built once and used on every screen.
 
 ---
@@ -356,19 +355,15 @@ last_synced: 2026-12-19
 - Ví dụ: Không cần.
 - Speaker notes:
 
-  - Một màn là danh mục Coffee - Tea - Juice, một màn là kết quả tìm “Matcha”. Nội dung khác nhau, nhưng mỗi quán đều hiện cùng một bố cục: ảnh quán, tên và đánh giá, ưu đãi, rồi một hàng ba món. Bộ lọc nằm trên danh sách cũng giống nhau. Bố cục đó là template. Travel Buddy cũng vậy với danh sách ở màn Discover và màn Plan.
+  - Danh mục Coffee - Tea - Juice và kết quả tìm “Matcha” khác nội dung, nhưng quán nào cũng hiện cùng bố cục: ảnh, tên và đánh giá, ưu đãi, hàng ba món. Đó là template.
 
-  - Template quyết nội dung của một loại trang đặt ở đâu. Slide kế là cái khung bao quanh mọi template.
+  - Template quyết nội dung của một loại trang đặt ở đâu.
 
-  - Cả trăm màn hình thường chỉ có khoảng mười layout khác nhau. Một flow thì hai đến ba template là đủ.
+  - Cả trăm màn thường chỉ có khoảng mười layout. Một flow thì hai đến ba template là đủ.
 
-  - Một màn hình, một template. Không có template hợp thì AI phải dừng và hỏi.
+  - Một màn, một template. Không có template hợp thì AI phải dừng và hỏi.
 
-  - Hai màn bên phải đã có nội dung thật, đó là hai page. Lát nữa chúng ta tách template và page ra.
-
-  Nếu có người hỏi chọn template thế nào: nhìn flow, màn chính của mỗi loại trang thành một template.
-
-  > Câu hỏi cho lớp: Flow của bạn có mấy kiểu trang?
+  - Hai màn có nội dung thật là hai page.
 - 🎨 Visual hint: Hai màn Grab (`assets/grab/04-browse-by-category.jpg`, `06-search-results.jpg`), khung nét đứt quanh một khối quán. Chú thích: Two sets of content, one restaurant card layout.
 
 ---
@@ -390,8 +385,6 @@ last_synced: 2026-12-19
   - Không cố định thì AI hay tự thêm hoặc đổi điều hướng ở từng màn.
 
   Nếu có người hỏi shell có phải component không: nó là một nhóm component đặt cố định. Carbon Design System gọi là UI shell và tách thành header và panel. Product nhỏ vẫn cần, ít nhất để quyết có điều hướng hay không.
-
-  > Câu hỏi cho lớp: Product của bạn đang có mấy kiểu điều hướng?
 - 🎨 Visual hint: Hai màn Grab Food (`assets/grab/02-food-section.jpg`, `04-browse-by-category.jpg`), khung nét đứt quanh header và menu dưới. Chú thích: Dashed frames are the shell: both screens have them.
 
 ---
@@ -411,21 +404,19 @@ last_synced: 2026-12-19
 
   - Bốn khung đi từ nhỏ đến lớn, cùng lấy từ Grab.
 
-  1. Token: màu, cỡ chữ, khoảng cách. Giá trị trong khung Token là ví dụ minh hoạ.
+  1. Token: màu, cỡ chữ, khoảng cách. Giá trị trong khung là ví dụ minh hoạ.
 
-  2. Component: nút, ô nhập, thẻ lựa chọn, dựng từ token.
+  2. Component: dựng từ token.
 
-  3. Template: ô tìm, bộ lọc, khối quán đặt đúng chỗ, tất cả còn trống.
+  3. Template: các khối đặt đúng chỗ, còn trống.
 
-  4. Page: cùng bố cục đó, nhưng có tên quán, giá và ưu đãi thật.
+  4. Page: cùng bố cục, có tên quán, giá, ưu đãi thật.
 
-  - Brad Frost tính page là một tầng riêng. Ở khoá này, page không phải layer thứ tư. Chúng ta không dựng thêm gì mới, page là chỗ để thử ba layer với nội dung thật.
+  - Page không phải layer thứ tư, dù Brad Frost tính là một tầng riêng. Nó là chỗ thử ba layer với nội dung thật.
 
-  - Nội dung thật hay làm vỡ giao diện: tên quán dài quá bị cắt, quán chưa có ảnh, tìm không ra kết quả nào. Ở khung Page, tên quán đã bị cắt bằng dấu ba chấm.
+  - Nội dung thật hay làm vỡ giao diện, ví dụ tên quán dài bị cắt.
 
-  - Page vỡ thì sửa ở layer bên dưới, rồi mới dựng lại page. Sửa riêng một page thì page khác vẫn lỗi.
-
-  > Câu hỏi cho lớp: Nội dung thật nào trong product của bạn hay làm vỡ layout?
+  - Page vỡ thì sửa ở layer bên dưới, rồi dựng lại page.
 - 🎨 Visual hint: Bốn khung cùng cỡ: Token (ô màu, cỡ chữ, khoảng cách), Component (`assets/grab/btn-*`, `inp-*`, `chc-*`), Template (khối xám), Page (`assets/grab/06-search-results.jpg`).
 
 ---
@@ -440,14 +431,15 @@ last_synced: 2026-12-19
   - Template: Cart và Check out
 - Speaker notes:
 
-- Ba layer vừa học, trên một dự án thật.
-1. Token: các giá trị màu trong tokens.css, đổi một chỗ là đổi hết.
-2. Component: một nút với vài cỡ và kiểu, các màn dùng chung.
-3. Template: Cart và Check out chung một bố cục trang. Còn hai ảnh chụp là hai page.
-- Bốn nút vẽ lại theo biến thể trong Figma, hai màn chụp từ prototype ngày 2026-12-08.
+  - Ba layer vừa học, trên một dự án thật.
 
-> Câu hỏi cho lớp: Trên hai màn này, chỗ nào giống nhau?
+  1. Token: các giá trị màu trong tokens.css, đổi một chỗ là đổi hết.
 
+  2. Component: một nút với vài cỡ và kiểu, các màn dùng chung.
+
+  3. Template: Cart và Check out chung một bố cục trang. Còn hai ảnh chụp là hai page.
+
+  - Bốn nút vẽ lại theo biến thể trong Figma, hai màn chụp từ prototype ngày 2026-12-08.
 - 🎨 Visual hint: Ba cột
 
 ---
@@ -518,7 +510,34 @@ last_synced: 2026-12-19
 
 ---
 
-### 21 · SECTION DIVIDER · Design system
+### 21 · DIAGRAM · Whole process
+- Kicker: Real project · Urban Farm
+- Title: Whole *process*
+- On-slide:
+  - 03 · Design system: Put it in code. Tokens and components
+  - 04 · Rules: Set the limits. What AI must follow
+  - 05 · Break down: Read the concept. Before any code
+  - 05 · Build and check: One View. Pages from shared parts
+  - Check after each step. Fix the layer below, not just one screen.
+- Ví dụ: Urban Farm, dự án thật.
+- Speaker notes:
+
+  Trước khi vào từng bước, chúng ta nhìn trọn đường đi trên Urban Farm. Ba phần còn lại của buổi đi đúng theo bốn ô này.
+
+  1. Design system: đưa token và component vào code, từ Figma hoặc từ một open kit.
+
+  2. Rules: ghi cho AI biết dựng đến đâu, được dùng gì, và thế nào là xong.
+
+  3. Break down: đưa các trang concept để AI tách ra shell, template và bộ phận. Lúc này danh sách token và component dùng để kiểm xem phần đã làm còn thiếu gì.
+
+  4. Build and check: dựng shell, template rồi page, và đặt từng trang cạnh concept. Ra được One View thì Lesson 10 mới dựng tiếp prototype.
+
+  - Đây là thứ tự của khoá, minh hoạ bằng file của Urban Farm.
+- 🎨 Visual hint: Bốn card theo thứ tự, ảnh Urban Farm. Năm click.
+
+---
+
+### 22 · SECTION DIVIDER · Design system
 - Kicker: 03
 - Title: Design *system*
 - On-slide:
@@ -526,16 +545,16 @@ last_synced: 2026-12-19
 - Ví dụ: Không cần.
 - Speaker notes:
 
+  - Đây là ô 1 trong Whole process: Design system. One View đã rõ, phần này ra token và component chạy được trong code.
+
   - Chúng ta đã gọi tên được token, component, template và shell.
 
   - Giờ đưa chúng vào code. Có file Figma thì đi đường Figma, chưa có thì bắt đầu từ một open kit.
-  - Câu hỏi cho lớp: Mọi người đã từng đưa design system từ Figma vào code chưa?
-  - Câu hỏi cho lớp: Theo bạn, open kit là gì, dùng khi nào?
 - 🎨 Visual hint: Typographic / layout chữ
 
 ---
 
-### 22 · DIAGRAM · Who does what
+### 23 · DIAGRAM · Who does what
 - Kicker: Setup · who does what
 - Title: Who does *what*
 - On-slide:
@@ -558,7 +577,7 @@ last_synced: 2026-12-19
 
 ---
 
-### 23 · DIAGRAM · One prompt
+### 24 · DIAGRAM · One prompt
 - Kicker: How to
 - Title: One *prompt*
 - On-slide:
@@ -573,26 +592,20 @@ last_synced: 2026-12-19
 - Ví dụ: Prompt mẫu nằm trên slide.
 - Speaker notes:
 
-  - Đây là prompt mẫu để dựng design system từ file Figma, viết bằng lời thường.
+  1. Kết nối công cụ AI với Figma một lần, qua Figma MCP. Kẹt thì hỏi chính công cụ AI.
 
-  1. Kết nối công cụ AI với Figma làm một lần, qua Figma MCP. Kẹt ở bước này thì hỏi chính công cụ AI từng bước.
+  2. Copy link đúng frame design system, không phải cả file.
 
-  2. Copy link đúng frame design system, không phải link cả file.
+  3. Prompt chia hai phần: token, rồi component. Shell và template làm ở phần Build.
 
-  3. Prompt chia hai phần: màu, chữ, khoảng cách (token); nút, ô nhập, thẻ (component). Shell và template làm sau, từ concept page ở phần Build.
+  - Sau mỗi phần, bạn đặt trang cạnh Figma và so bằng mắt. Sai thì nói bằng lời thường, ví dụ “nút này bo góc nhiều hơn Figma”.
 
-  - Sau mỗi phần, bạn đặt trang đó cạnh Figma và so bằng mắt: màu, chữ, khoảng cách, nút ở các trạng thái. Sai thì nói bằng lời thường, ví dụ “nút này bo góc nhiều hơn Figma”.
-
-  - Không kết nối được với Figma thì đính ảnh chụp các frame. Lúc đó AI phải đoán mã màu, nên export Variables ra file JSON sẽ chính xác hơn.
-
-  - Đừng mong một lần là đúng ngay. Chỗ dừng là để bạn sửa trước khi phần sau làm theo chỗ sai.
-
-  > Câu hỏi cho lớp: File Figma của bạn đã có frame nào gom design system chưa?
+  - Không kết nối được thì đính ảnh chụp frame. AI phải đoán mã màu, nên export Variables ra JSON sẽ chính xác hơn.
 - 🎨 Visual hint: Trái là bốn card bước line-art, có mũi tên; phải là prompt dạng ô chat, hiện cùng bước 3; câu dự phòng dưới ô chat.
 
 ---
 
-### 24 · DIAGRAM · Figma to code
+### 25 · DIAGRAM · Figma to code
 - Kicker: Or step by step · no coding needed
 - Title: Figma to *code*
 - On-slide:
@@ -602,24 +615,22 @@ last_synced: 2026-12-19
   - 04 Later: Shell and templates come from your concept pages.
 - Speaker notes:
 
-  - Bạn không cần viết code. Bạn cần biết giao việc gì và kiểm cái gì.
+  - Bạn không cần viết code, chỉ cần biết giao gì và kiểm gì.
 
-  1. Trong Figma, mở bảng Variables, chuột phải vào collection, chọn Export modes. Bạn nhận file JSON, lưu vào folder tokens trong dự án. Mode có từ gói Professional trở lên [to confirm cho gói bạn đang dùng].
+  1. Trong Figma, mở bảng Variables, chuột phải vào collection, chọn Export modes, lưu JSON vào folder tokens. Mode có từ gói Professional trở lên [to confirm cho gói bạn đang dùng].
 
-  2. Công cụ AI đọc các file đó và tạo file CSS, tức là file giữ màu, chữ và khoảng cách của giao diện. Màu sai thì sửa ở Figma rồi export lại, đừng sửa CSS.
+  2. AI đọc file đó và tạo file CSS. Màu sai thì sửa ở Figma rồi export lại, đừng sửa CSS.
 
-  3. Mỗi lần một component, có trang xem thử để đặt cạnh Figma.
+  3. Mỗi lần một component, đặt cạnh Figma.
 
-  4. Shell và template chưa dựng ở đây. Chúng ta tách chúng từ concept page ở phần Build.
+  4. Shell và template tách từ concept page ở phần Build.
 
-  Nếu có người hỏi “đưa luôn file .fig cho AI được không?”: không nên. Đó là định dạng riêng của Figma, và Figma khuyên không đưa nó cho công cụ bên thứ ba vì có thể đọc sai. Đưa file JSON cho token, link từng frame cho component.
-
-  > Câu hỏi cho lớp: Màu và spacing trong file Figma của bạn đã là Variables chưa?
+  Nếu có người hỏi về file .fig: không nên đưa, AI có thể đọc sai. Đưa JSON cho token, link frame cho component.
 - 🎨 Visual hint: Bốn card line-art: export, token, component, màn hình. Hiện theo bốn click.
 
 ---
 
-### 25 · DIAGRAM · Open kit path
+### 26 · DIAGRAM · Open kit path
 - Kicker: No Figma file? Start from an open kit
 - Title: Open kit *path*
 - On-slide:
@@ -635,20 +646,18 @@ last_synced: 2026-12-19
 
   2. Đổi token cho ra giao diện của mình.
 
-  3. Giữ những component journey cần.
+  3. Giữ những component journey cần. Journey là đường chính, từ lúc bắt đầu đến khi người dùng đạt mục tiêu.
 
   4. Viết rule: chỉ dùng cái đã có.
 
   5. Dựng prototype và test.
 
   6. Thiếu component thì quay lại bước ba, đừng để AI tự vẽ cái mới.
-
-  > Câu hỏi cho lớp: Bước nào team bạn hay bỏ qua?
 - 🎨 Visual hint: Năm card line-art theo hàng ngang, mũi tên giữa các bước, nét đứt quay lại bước ba.
 
 ---
 
-### 26 · DIAGRAM · Open kits (skip)
+### 27 · DIAGRAM · Open kits (skip)
 - Kicker: No design system yet?
 - Title: Open *kits*
 - On-slide:
@@ -668,13 +677,11 @@ last_synced: 2026-12-19
   - Bốn bộ này license MIT. License của code không đồng nghĩa được dùng thương hiệu của họ [to confirm].
 
   - Thiếu giờ thì lướt slide này và slide sau.
-
-  > Câu hỏi cho lớp: Journey của bạn cần mấy component?
 - 🎨 Visual hint: Ba card line-art, hiện theo ba click.
 
 ---
 
-### 27 · DIAGRAM · Check the repo
+### 28 · DIAGRAM · Check the repo
 - Kicker: Example · Ant Design
 - Title: Check the *repo*
 - On-slide:
@@ -687,13 +694,11 @@ last_synced: 2026-12-19
   2. Mở trang component, tìm đúng những cái journey cần. Chưa cần tải code về.
 
   - Không cần fork cả repo. Fork thì bạn phải tự bảo trì cả một thư viện.
-
-  > Câu hỏi cho lớp: Nếu repo này một năm không ai cập nhật, bạn có dùng không?
 - 🎨 Visual hint: Hai ảnh chụp thật ngày 2026-12-08 (assets/ant-design/ant-repo.png, ant-components.png).
 
 ---
 
-### 28 · DIAGRAM · Change tokens
+### 29 · DIAGRAM · Change tokens
 - Kicker: Example · Ant Design
 - Title: Change *tokens*
 - On-slide:
@@ -705,17 +710,14 @@ last_synced: 2026-12-19
 
   2. Đổi token trong một chỗ. Hai thẻ này dùng đúng cùng component, chỉ khác bốn giá trị.
 
-
   - Đổi màu xong phải kiểm tra lại contrast.
 
   - Trang tài liệu của Ant có mục riêng cho AI agent (design.md, LLMs.txt), đưa cho công cụ AI đọc được.
-
-  > Câu hỏi cho lớp: Brand của bạn cần đổi token nào trước?
 - 🎨 Visual hint: Ảnh render thật trước và sau khi đổi token (assets/ant-design/ant-demo.png, dựng từ demo.html), ở giữa slide.
 
 ---
 
-### 29 · DIAGRAM · Shared system (skip)
+### 30 · DIAGRAM · Shared system (skip)
 - Kicker: Many teams
 - Title: Shared *system*
 - On-slide:
@@ -734,13 +736,11 @@ last_synced: 2026-12-19
   4. Một team làm hết trong một repo thì giữ design system ngay trong dự án.
 
   - Token đăng nhập để lấy package private không được commit.
-
-  > Câu hỏi cho lớp: Ở team bạn, ai được quyền đổi một component dùng chung?
 - 🎨 Visual hint: Sơ đồ: một repo design system, ba repo team, mũi tên phát hành đi xuống, nét đứt pull request đi ngược lên.
 
 ---
 
-### 30 · DIAGRAM · Design system
+### 31 · DIAGRAM · Design system
 - Kicker: Recap · Design system into code
 - Title: Design *system*
 - On-slide:
@@ -767,7 +767,7 @@ last_synced: 2026-12-19
 
 ---
 
-### 31 · SECTION DIVIDER · Rules for AI
+### 32 · SECTION DIVIDER · Rules for AI
 - Kicker: 04
 - Title: *Rules* for AI
 - On-slide:
@@ -775,17 +775,16 @@ last_synced: 2026-12-19
 - Ví dụ: Không cần.
 - Speaker notes:
 
+  - Đây là ô 2 trong Whole process: Rules. Token và component đã vào code, phần này ra file rules và skill để AI làm theo.
+
   - Có design system rồi, chưa dựng vội.
 
   - Chúng ta chốt dựng journey nào, folder ra sao, rồi set up rules và skill. Lần thứ mười và người thứ hai trong team cũng phải dựng đúng.
-  - Câu hỏi cho lớp: Mọi người đã viết file rules hay skill cho AI bao giờ chưa?
-  - Câu hỏi cho lớp: Theo bạn, rules dùng để làm gì?
-  - Câu hỏi cho lớp: Có điều gì bạn phải nhắc AI đi nhắc lại, ví dụ?
 - 🎨 Visual hint: Typographic / layout chữ
 
 ---
 
-### 32 · DIAGRAM · Scope
+### 33 · DIAGRAM · Scope
 - Status: Ẩn trên deck
 - Kicker: Scope
 - Title: Scope
@@ -821,7 +820,7 @@ last_synced: 2026-12-19
 
 ---
 
-### 33 · DIAGRAM · Project folder
+### 34 · DIAGRAM · Project folder
 - Kicker: Real project · Urban Farm
 - Title: Project folder
 - On-slide:
@@ -833,16 +832,14 @@ last_synced: 2026-12-19
 
   - AGENTS.md để AI đọc trước. rules/ là cách dựng, design-system/ là token và component.
 
-  - templates/ là bố cục trang, patterns/ là cách màn hình phản ứng.
+  - templates/ là bố cục trang, patterns/ là cách giải một việc của người dùng, ví dụ chọn giờ giao. Phần này đọc thêm trong lesson.
 
   - KNOWN-GAPS.md ghi những gì chưa làm, để người xem không tưởng prototype đã đủ.
-
-  > Câu hỏi cho lớp: Folder prototype của bạn đang có chỗ nào để ghi rules?
 - 🎨 Visual hint: Cây thư mục thật (rút gọn) bên phải, bốn ô folder line-art bên trái.
 
 ---
 
-### 34 · MILESTONE · Keep or drop?
+### 35 · MILESTONE · Keep or drop?
 - Title: Keep or drop?
 - On-slide:
   - AI builds a screen nicer than your team's design system. Do you keep it, or make it redo the work?
@@ -862,7 +859,7 @@ last_synced: 2026-12-19
 
 ---
 
-### 35 · NUMBERED · Core rules
+### 36 · NUMBERED · Core rules
 - Kicker: Rules file
 - Title: Core rules
 - On-slide:
@@ -892,27 +889,25 @@ last_synced: 2026-12-19
 
 ---
 
-### 36 · DIAGRAM · Rules file
+### 37 · DIAGRAM · Rules file
 - Kicker: Real project · Urban Farm
 - Title: Rules file
 - On-slide:
   - AGENTS.md is a short index
-  - Each rule file has Do, Don’t and a Check
+  - Each rule file ends with a Check
 - Ví dụ: Urban Farm, dự án thật.
 - Speaker notes:
 
-  - Bên trái là AGENTS.md: bốn điều luôn đúng. Phần dưới của file chỉ đường sang từng rule file.
+  - Bên trái là AGENTS.md, trích hai trong bốn điều luôn đúng. Phần dưới của file chỉ đường sang từng rule file.
 
-  - Bên phải là rules/tokens.md, rút gọn. Có Do, Don’t và một lệnh Check để biết rule có được giữ hay không.
+  - Bên phải là rules/tokens.md, rút gọn còn Do và Check. File thật còn có Don’t. Check là một lệnh cho biết rule có được giữ hay không.
 
   - Tách nhỏ như vậy thì AI chỉ đọc file cần cho việc đang làm.
-
-  > Câu hỏi cho lớp: Rule nào của bạn kiểm tra được bằng một bước cụ thể?
 - 🎨 Visual hint: Hai khung file chữ mono cùng cỡ: AGENTS.md và rules/tokens.md.
 
 ---
 
-### 37 · STATEMENT · Own your rules
+### 38 · STATEMENT · Own your rules
 - Kicker: Principle
 - Title: Own your *rules*
 - On-slide:
@@ -932,13 +927,12 @@ last_synced: 2026-12-19
   - Đổi token hoặc thêm component thì cập nhật cả design-system notes và rules file trong cùng lượt. Rủi ro lệch nhau do một agency kể, chưa phải kết quả đo.
 
   - Dòng nào chưa bắt được gì thì đánh dấu, chưa xoá. Xem lại sau journey thứ hai.
-
-  > Câu hỏi cho lớp: Thiếu component thì rules file nên bảo AI làm gì: tạo cái gần giống nhất, hay dừng và hỏi?
 - 🎨 Visual hint: Có diagram SVG line-art. Nền tím, chữ trắng.
 
 ---
 
-### 38 · DIAGRAM · Template vs pattern
+### 39 · DIAGRAM · Template vs pattern
+- Status: Ẩn trên deck
 - Kicker: Pattern
 - Title: Template vs *pattern*
 - On-slide:
@@ -964,7 +958,8 @@ last_synced: 2026-12-19
 
 ---
 
-### 39 · DIAGRAM · Design laws
+### 40 · DIAGRAM · Design laws
+- Status: Ẩn trên deck
 - Kicker: Use case
 - Title: Design *laws*
 - On-slide:
@@ -1008,7 +1003,8 @@ last_synced: 2026-12-19
 
 ---
 
-### 40 · DIAGRAM · Pattern file
+### 41 · DIAGRAM · Pattern file
+- Status: Ẩn trên deck
 - Kicker: Real project · Urban Farm
 - Title: Pattern file
 - On-slide:
@@ -1029,7 +1025,7 @@ last_synced: 2026-12-19
 
 ---
 
-### 41 · NUMBERED · Core skills
+### 42 · NUMBERED · Core skills
 - Kicker: Skills
 - Title: Core skills
 - On-slide:
@@ -1047,26 +1043,24 @@ last_synced: 2026-12-19
 
   - Skill dành cho việc bạn làm lại nhiều lần theo cùng các bước.
 
-  1. Set up design system: chạy lúc bắt đầu dự án.
+  1. Set up design system: lúc bắt đầu dự án.
 
-  2. Build a screen: chọn template, đọc pattern, dựng, tự kiểm tra.
+  2. Build a screen: chọn template, đọc pattern, dựng, tự kiểm.
 
   3. Write a pattern: khi một cách tương tác lặp lại.
 
-  4. Review the prototype: chạy trước khi gửi link.
+  4. Review the prototype: trước khi gửi link.
 
-  - Bốn skill bên phải dành riêng cho việc build prototype: Set up the prototype dựng folder, rules và shell; Connect the flow gắn link giữa các màn theo đúng flow; Add the states thêm trạng thái trống, đang tải, lỗi; Prepare the test chuẩn bị task, dữ liệu test và danh sách việc còn thiếu.
+  - Bốn skill bên phải dành cho việc build prototype: dựng folder, rules và shell; gắn link giữa các màn theo flow; thêm trạng thái trống, đang tải, lỗi; chuẩn bị test.
 
   - Mới làm thì viết hai skill: Build a screen và Review the prototype.
 
   - Tám skill này là đề xuất của khoá, chưa thử với lớp thật.
-
-  > Câu hỏi cho lớp: Việc nào bạn đã dặn AI lại từ đầu hơn hai lần?
 - 🎨 Visual hint: Hai cột, mỗi cột bốn card ngang có line-art; bốn card trái hiện từng click, bốn card phải hiện cùng lúc ở click thứ năm; dưới: một câu phân biệt.
 
 ---
 
-### 42 · DIAGRAM · Skill examples
+### 43 · DIAGRAM · Skill examples
 - Status: Ẩn trên deck
 - Kicker: Example
 - Title: Skill examples
@@ -1089,34 +1083,33 @@ last_synced: 2026-12-19
 
 ---
 
-### 43 · DIAGRAM · Rules for AI
+### 44 · DIAGRAM · Rules for AI
 - Kicker: Recap · Rules for AI
 - Title: Rules for *AI*
 - On-slide:
   - Rules hold the limits that are always true. Keep the ones you would still defend.
-  - A pattern is a decision: when, use, because, not for. An example alone does not tell AI when.
+  - One folder per job, and a short index file tells AI what to read.
   - A skill is steps you run again and again. Start with Build a screen and Review the prototype.
   - Your turn · type it in chat: Which job have you told AI more than twice?
 - Ví dụ: Không cần.
 - Speaker notes:
 
-  - Chúng ta dừng ở đây trước khi sang phần Build and check. Phần Rules cho AI có ba ý.
+  Chúng ta dừng ở đây trước khi sang phần Build and check. Phần Rules cho AI có ba ý.
 
   1. Rules giữ những giới hạn luôn đúng. Chúng ta chỉ giữ những rule còn bảo vệ được.
 
-  2. Pattern viết thành một quyết định bốn phần: when, use, because, not for. Chỉ đưa HTML mẫu thì AI chưa biết khi nào dùng.
+  2. Mỗi việc một folder, và một file index ngắn chỉ cho AI đọc gì.
 
   3. Skill là các bước chúng ta lặp lại. Mới làm thì bắt đầu với hai skill: Build a screen và Review the prototype.
 
-  - Chỗ này dành cho câu hỏi của bạn. Câu nào còn lại, chúng ta để đến phần Q&A cuối buổi.
+  Chỗ này dành cho câu hỏi của bạn. Câu nào còn lại, chúng ta để đến phần Q&A cuối buổi.
 
   > Câu hỏi cho lớp: việc nào bạn đã dặn AI lại từ đầu hơn hai lần?
-
 - 🎨 Visual hint: Recap: ba card hàng ngang có line-art nhỏ, một ô tím nhạt cho câu hỏi gõ vào chat. Bốn click.
 
 ---
 
-### 44 · SECTION DIVIDER · Build One View
+### 45 · SECTION DIVIDER · Build One View
 - Kicker: 05
 - Title: Build One View
 - On-slide:
@@ -1124,16 +1117,19 @@ last_synced: 2026-12-19
 - Ví dụ: Không cần.
 - Speaker notes:
 
+  - Đây là ô 3 và ô 4 trong Whole process: Break down, rồi Build and check. Rules đã có, phần này ra One View.
+
+  - Second View, tức prototype thật, chúng ta dựng ở Lesson 10: thêm flow và requirement lên One View.
+
   - Rules và skill đã có, giờ chúng ta dựng nền chuẩn.
 
   - One View dựng từ concept page: AI tách ra trước, rồi dựng từ dưới lên, mỗi bước đều có bước kiểm.
-
-  > Câu hỏi cho lớp: Theo bạn, kiểm một trang AI dựng thì kiểm những gì?
 - 🎨 Visual hint: Typographic / layout chữ
 
 ---
 
-### 45 · PROCESS · Two builds
+### 46 · PROCESS · Two builds
+- Status: Ẩn trên deck
 - Kicker: Process
 - Title: Two builds
 - On-slide:
@@ -1158,7 +1154,7 @@ last_synced: 2026-12-19
 
 ---
 
-### 46 · IMAGE · Concept pages
+### 47 · IMAGE · Concept pages
 - Kicker: One View · input
 - Title: Concept pages
 - On-slide:
@@ -1167,23 +1163,20 @@ last_synced: 2026-12-19
 - Ví dụ: Không cần.
 - Speaker notes:
 
-  - Đầu vào của One View là các trang concept: bạn đã thiết kế xem app trông ra sao, chưa cần chạy được.
+  - Đầu vào của One View là trang concept: thiết kế cho thấy app trông ra sao, chưa cần chạy được.
 
-  - Đây là 11 màn của Urban Farm, app đặt rau củ: trang chủ, khám phá, chi tiết túi rau, giỏ, thanh toán, giao hàng, tài khoản, hoạt động.
+  - Đây là 11 màn của Urban Farm, app đặt rau củ.
 
-  - Concept có thể là frame trong Figma, hoặc ảnh chụp từng màn. Có Figma thì AI đọc được màu và component. Chỉ có ảnh thì AI phải đoán, bạn nhớ dặn nó đánh dấu giá trị đoán.
+  - Concept là frame Figma hoặc ảnh chụp. Có Figma thì AI đọc được màu và component. Chỉ có ảnh thì AI phải đoán, bạn dặn nó đánh dấu giá trị đoán.
 
-  - Đưa ảnh thì đưa từng màn, đừng dồn tất cả vào một ảnh như slide này. Ảnh quá to thì AI dễ bỏ sót chi tiết.
+  - Đưa từng màn, đừng dồn vào một ảnh như slide này.
 
-  - Chưa cần đủ cả app. Bắt đầu với các màn chính của journey, thường năm đến mười màn là đủ để thấy chỗ lặp.
-
-  > Câu hỏi cho lớp: Trong 11 màn này, bạn thấy thứ gì lặp lại?
-
+  - Chưa cần đủ cả app. Bài tập làm tối đa năm màn chính của journey, đủ để thấy chỗ lặp.
 - 🎨 Visual hint: Ảnh `assets/urban-farm/concept-pages.webp` full width.
 
 ---
 
-### 47 · NUMBERED · Break down
+### 48 · NUMBERED · Break down
 - Kicker: How to
 - Title: Break down
 - On-slide:
@@ -1191,6 +1184,8 @@ last_synced: 2026-12-19
   - Prompt: "Here are the concept pages of our app. I don’t code. Don’t build yet. Break them down for me: 1. Colours, text styles and spacing 2. Components that repeat 3. The shell: what stays on every screen 4. Templates: group pages with the same layout. Tell me what looks inconsistent or missing, and ask me."
 - Ví dụ: Không cần.
 - Speaker notes:
+
+  - Bạn đã có token và component từ phần Design system. Ở đây dùng danh sách này để xem còn thiếu gì, không dựng lại.
 
   - Đừng bảo AI “dựng app này” ngay. Xin nó đọc các trang và tách ra trước.
 
@@ -1203,13 +1198,11 @@ last_synced: 2026-12-19
   4. Duyệt xong mới cho dựng. Sửa một dòng trong danh sách rẻ hơn sửa mười một màn.
 
   - Câu cuối của prompt quan trọng: concept thường có chỗ không khớp nhau, ví dụ cùng một nút mà hai kiểu. AI nên hỏi, đừng tự chọn.
-
-  > Câu hỏi cho lớp: Concept của bạn có chỗ nào hai màn làm khác nhau không?
 - 🎨 Visual hint: Trái là bốn card bước line-art, có mũi tên; phải là prompt dạng ô chat, hiện cùng bước 2.
 
 ---
 
-### 48 · DIAGRAM · Page breakdown
+### 49 · DIAGRAM · Page breakdown
 - Kicker: One View · breakdown
 - Title: Page breakdown
 - On-slide:
@@ -1218,26 +1211,26 @@ last_synced: 2026-12-19
 - Ví dụ: Không cần.
 - Speaker notes:
 
-  - Đây là bản phân rã gợi ý cho Urban Farm. Của bạn sẽ khác, quan trọng là nhìn theo bố cục, đừng nhìn theo nội dung.
+  - Đây là bản phân rã gợi ý cho Urban Farm. Của bạn sẽ khác: nhìn theo bố cục, đừng theo nội dung.
 
-  1. Browse: trang chủ, khám phá, hoạt động. Người dùng lướt xem, nội dung xếp thành từng hàng.
+  1. Browse: trang chủ, khám phá, hoạt động. Lướt xem theo hàng.
 
-  2. Summary: giỏ, thanh toán, đặt thành công. Đọc thông tin rồi làm một bước tiếp.
+  2. Summary: giỏ, thanh toán, đặt thành công. Đọc rồi làm một bước.
 
-  3. Form: cách giao và cách trả tiền. Chọn hoặc nhập rồi gửi.
+  3. Form: cách giao, cách trả tiền.
 
-  4. Chi tiết túi rau, tài khoản, gói đăng ký chưa rõ thuộc nhóm nào. Đây là chỗ AI nên hỏi và bạn quyết: gộp vào template có sẵn hay thêm template mới.
+  4. Chi tiết túi rau, tài khoản, gói đăng ký chưa rõ nhóm. AI nên hỏi, bạn quyết.
 
-  5. Shell chỉ có một: thanh đầu trang, cộng phần đáy tuỳ màn, là thanh tab hoặc nút hành động.
+  5. Shell chỉ có một: thanh đầu trang, cộng thanh tab hoặc nút ở đáy.
 
-  - Prototype thật của Urban Farm có một shell và ba template tên Browse, Summary, Form. Browse hiện còn là bản nháp, chưa màn nào dùng. Cách xếp các màn vào nhóm ở đây là đề xuất để dạy.
+  - Prototype thật có một shell và ba template tên Browse, Summary, Form. Browse còn là bản nháp. Cách xếp ở đây là đề xuất để dạy.
 
   > Câu hỏi cho lớp: Bạn sẽ xếp màn chi tiết túi rau vào đâu?
 - 🎨 Visual hint: Bốn card nhóm chứa ảnh cắt từng màn (nhóm "You decide" viền đứt), một thanh Shell ở dưới.
 
 ---
 
-### 49 · DIAGRAM · Bottom up
+### 50 · DIAGRAM · Bottom up
 - Kicker: One View · build
 - Title: Bottom up
 - On-slide:
@@ -1257,13 +1250,11 @@ last_synced: 2026-12-19
   4. Page: đổ nội dung thật vào template rồi đặt cạnh concept. Lệch thì sửa ở bộ phận bên dưới, đừng vá riêng trang đó.
 
   5. Prompt cho cả bốn bước: “Build in this order: tokens, components, shell, templates, pages. Stop after each one. Show me the page next to my concept and wait.”
-
-  > Câu hỏi cho lớp: Nếu một page lệch concept, bạn sửa ở đâu trước?
 - 🎨 Visual hint: Bốn card line-art ngang hàng, một dòng nhắc ở dưới.
 
 ---
 
-### 50 · DIAGRAM · Ready check
+### 51 · DIAGRAM · Ready check
 - Kicker: One View · check
 - Title: Ready check
 - On-slide:
@@ -1282,14 +1273,11 @@ last_synced: 2026-12-19
   4. Có một trang xem được hết token, component và template. Trong khoá, đó là design-system.html.
 
   - Xong bốn điều này thì lượt hai nhanh hơn nhiều, vì AI chỉ còn việc ráp.
-
-  > Câu hỏi cho lớp: Concept của bạn đang thiếu trạng thái nào?
-
 - 🎨 Visual hint: Bốn card line-art ngang hàng.
 
 ---
 
-### 51 · DIAGRAM · Build One View
+### 52 · DIAGRAM · Build One View
 - Kicker: Recap · Build One View
 - Title: Build One *View*
 - On-slide:
@@ -1314,7 +1302,7 @@ last_synced: 2026-12-19
 
 ---
 
-### 52 · STATEMENT · Q&A
+### 53 · STATEMENT · Q&A
 - Kicker: Your questions on
 - Title: Q&A
 - On-slide:
@@ -1323,6 +1311,8 @@ last_synced: 2026-12-19
   - Building One View
 - Ví dụ: Không cần.
 - Speaker notes:
+
+  - Mở lại bảng lỗi đầu buổi: lỗi nào giờ đã có chỗ chặn, chặn bằng token, rules hay bước kiểm?
 
   - Bắt đầu với những câu đã ghi trong chat suốt buổi.
 
@@ -1337,7 +1327,7 @@ last_synced: 2026-12-19
 
 ---
 
-### 53 · PRACTICE · Build One View
+### 54 · PRACTICE · Build One View
 - Kicker: Practice
 - Title: Build One View
 - On-slide:
@@ -1362,8 +1352,6 @@ last_synced: 2026-12-19
   - Design system công ty có thể mật, không chắc thì dùng bản của giảng viên.
 
   - Design system chưa đúng thì sửa trước, nếu không màn nào cũng sai theo.
-
-  > Câu hỏi cho lớp: Bạn sẽ dùng design system nào?
 - 🎨 Visual hint: Typographic / layout chữ
 
 ---

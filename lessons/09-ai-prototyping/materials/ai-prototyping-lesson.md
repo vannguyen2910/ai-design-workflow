@@ -33,7 +33,6 @@ Chúng ta đưa design system riêng vào code và viết rules file, để AI k
 3. Dặn AI trước khi nó dựng: được dùng gì, phải theo gì
 4. Chuẩn bị nền trước, rồi mới dựng màn hình
 5. Thấy một màn sai ở đâu và nên sửa ở chỗ nào
-6. Gửi prototype cho team theo cách hợp với tình huống
 
 ---
 
@@ -157,6 +156,19 @@ Mỗi nơi gọi khác nhau, nên bộ từ của buổi này là bộ ở 2.2. 
 - **Phát hiện:** Material khuyên tạo layout mới bằng scaffold, bắt đầu từ một canonical layout, và kiểm tra qua các breakpoint. Brad Frost mô tả template là bộ khung cấp trang, và nội dung thật là nơi kiểm tra hệ thống: nội dung làm vỡ một pattern thì quay lại sửa layer dưới.
 - **Suy luận:** layer càng thấp càng ít thay đổi và càng nhiều thứ phụ thuộc, nên cố định trước. Đổi shell là đổi mọi màn; đổi một màn thì không ảnh hưởng layer nào.
 - **Phương pháp của chương trình:** cố định quy tắc, rồi shell, rồi đưa flow vào, rồi dựng. Chưa có nghiên cứu đo hiệu quả của thứ tự này. Điều các công ty ở 1.4 đang làm là đưa design system cho AI trước; cách chia ba layer và thứ tự dựng là đề xuất của khoá.
+
+---
+
+## Trọn quy trình
+
+Trước khi vào từng bước, nhìn trọn đường đi trên Urban Farm. Ba phần còn lại đi theo đúng thứ tự này:
+
+1. **Design system (phần 3):** đưa token và component vào code, từ Figma hoặc từ một open kit.
+2. **Rules (phần 4):** ghi cho AI biết dựng đến đâu, được dùng gì, và thế nào là xong.
+3. **Break down (phần 5):** đưa các trang concept để AI tách ra shell, template và bộ phận. Danh sách token và component dùng để kiểm xem phần đã làm còn thiếu gì.
+4. **Build and check (phần 5):** dựng shell, template rồi page, và đặt từng trang cạnh concept. Có One View rồi thì Lesson 10 mới dựng tiếp prototype.
+
+Kiểm sau mỗi bước. Sai thì sửa ở layer bên dưới, đừng chỉ vá một màn. Đây là thứ tự của khoá.
 
 ---
 
@@ -316,7 +328,7 @@ Rules file và design system có thể lệch nhau khi một bên đổi mà bê
 
 Bộ quy tắc mẫu đến từ kinh nghiệm của người khác. Nó chỉ thuộc về bạn sau khi bạn dựng một lần, thấy quy tắc nào AI vẫn vi phạm hoặc còn thiếu, và viết lại bằng lời riêng. Quy tắc không bắt được gì chưa chắc là sai: đánh dấu, đừng xoá, xem lại sau journey thứ hai.
 
-### 4.8 Biến pattern thành định luật thiết kế
+### 4.8 Đọc thêm: biến pattern thành định luật thiết kế
 
 **Design pattern** là cách giải đã dùng được cho một việc của người dùng, ví dụ chọn khung giờ giao ([GOV.UK Design System](https://design-system.service.gov.uk/patterns/)). Template cho biết mỗi thứ đặt ở đâu. Pattern cho biết người dùng làm việc đó ra sao, kể cả khi không còn khung giờ nào hợp. Một pattern có thể trải qua nhiều màn.
 
@@ -373,7 +385,7 @@ Bộ này là cách khoá xếp lại các thực hành có thật, không phả
 
 Dựng prototype là dựng hai lượt. Lượt một dựng One View từ các **concept page**: những trang bạn đã thiết kế trong Figma hoặc có ảnh chụp. Lượt hai dựng The Second View (Lesson 10) từ One View và flow. Phần 3 mới đưa token và component vào code, còn shell, template và page thì dựng ở đây.
 
-Ví dụ là 11 màn concept của Urban Farm (`assets/urban-farm/concept-pages.webp`). Bạn thường chỉ cần năm đến mười màn để thấy chỗ lặp lại.
+Ví dụ là 11 màn concept của Urban Farm (`assets/urban-farm/concept-pages.webp`). Bài tập làm tối đa năm màn chính, đủ để thấy chỗ lặp lại.
 
 **Bước 1: nhờ AI tách ra, chưa dựng.** Đính các trang (mỗi màn một frame hoặc một ảnh) rồi dán prompt:
 
