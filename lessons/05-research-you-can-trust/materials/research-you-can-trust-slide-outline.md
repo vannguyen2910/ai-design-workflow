@@ -290,10 +290,34 @@ last_synced: 2026-12-17
     - Hai yêu cầu cần giữ: quote nguyên văn kèm mã, và có group unclassified. Không có group này thì AI hay nhét mọi quote vào một theme nào đó.
   - 3. Mở quote
     - Kiểm mọi quote của các theme đứng đầu có đúng từng chữ không, rồi đọc thử một ít quote unclassified xem AI có bỏ sót điều gì quan trọng.
-    - Có bảng theme rồi, chúng ta qua bước Insight, bắt đầu từ định nghĩa insight statement.
+    - Slide sau cho xem kết quả AI gom từ hai transcript của Delivery App. Sau đó chúng ta qua bước Insight, bắt đầu từ định nghĩa insight statement.
 
   > Câu hỏi thêm (bỏ qua nếu trễ giờ): theme nào của bạn chỉ có một người nói?
 - 🎨 Visual hint: STEPS. Ba thẻ dọc bên trái nối bằng mũi tên, hiện lần lượt; khung chat giả bên phải chứa prompt.
+
+---
+
+### IMAGE · AI's first pass
+- Kicker: Example · AI's first pass
+- Title: AI groups *the quotes*
+- On-slide:
+  - Delivery App, two interviews, 15 quotes. AI's first pass, not edited yet.
+  - Ảnh: board sticky note do AI gom (`assets/ai-affinity-board.png`): bốn theme và một cột “Not in any theme yet”
+- Ví dụ: Có (Delivery App, dữ liệu thật của khoá).
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Ban nãy là affinity map làm tay. Đây là kết quả khi chạy prompt vừa rồi trên hai transcript của Delivery App: 15 quote, mỗi note ghi người nói là P1 hay P2.
+  - 1. Bốn theme
+    - AI chỉ có transcript và research question, nên nó đặt tên theme theo điều participant nói: khung giờ giao, huỷ hoặc đổi đơn, thời gian chờ, giá và phí giao.
+  - 2. Quote nằm hai nơi
+    - Một quote của P2 có hai ý: chờ lâu và so với giá. AI để cả quote ở theme chờ, rồi lặp lại phần nói về giá ở theme giá. Khi phân vân, nhân đôi note là cách làm của affinity mapping.
+  - 3. Cột “Not in any theme yet”
+    - Bốn quote AI không xếp vào đâu: hai quote chỉ là bối cảnh, một lời khen từ một người, một quote nói không chắc đơn đã vào. Cột này cho thấy điều AI bỏ qua, không chỉ điều nó chọn.
+  - 4. Đây mới là bản đầu
+    - Chúng ta chưa sửa gì. Bước validate kiểm từng nhóm: có từ hai người không, là pattern hay chỉ là nhãn chủ đề. Bảng chi tiết nằm ở Appendix.
+
+  > note nào trên board này bạn sẽ chuyển sang theme khác?
+- 🎨 Visual hint: IMAGE. Ảnh to chiếm gần hết slide dưới tiêu đề, không có credit.
 
 ---
 
