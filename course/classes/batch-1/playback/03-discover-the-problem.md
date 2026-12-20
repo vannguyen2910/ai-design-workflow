@@ -2,6 +2,7 @@
 title: "Playback · Week 2"
 description: "Video, slides và ghi chú sau buổi học Week 2, Batch 1."
 video: "https://youtu.be/4bs-QeplM_A"
+video-session-2: "https://youtu.be/SrEvg9SEoUo"
 slides: "https://claude.ai/artifact/5imC8V6rhuh6XrztMw32F6"
 ---
 
