@@ -57,12 +57,12 @@ test('weekGroups: a split odd lesson is theory then homework', () => {
 test('weekGroups: an even lesson opens with the homework review', () => {
 	const g = weekGroups(4, [{ title: 'B', kind: 'inclass' }, { title: 'C', kind: 'after' }]);
 	assert.deepEqual(titles(g), [['Trên lớp', ['Review homework', 'Học lý thuyết', 'B']], ['Homework', ['C']]]);
-	assert.equal(g[1].when, 'Deadline: 20:00 Thứ 5, 24/12');
+	assert.equal(g[1].when, 'Deadline: 20:00 Thứ 3, 22/12');
 });
 
 test('afterDue: Sunday homework is due Wednesday, except Batch 1 weeks 2 and 3; week 6 has none yet', () => {
 	assert.equal(afterDue(2), '20:00 Thứ 4');
-	assert.equal(afterDue(4), '20:00 Thứ 5, 24/12');
+	assert.equal(afterDue(4), '20:00 Thứ 3, 22/12');
 	assert.equal(afterDue(6), '20:00 Thứ 3, 29/12');
 	assert.equal(afterDue(8), '20:00 Thứ 4');
 	assert.equal(afterDue(12), '');

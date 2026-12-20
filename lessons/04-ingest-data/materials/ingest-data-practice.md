@@ -17,8 +17,8 @@ draft: true
 | Phần | Làm ở đâu | Hạn nộp |
 |---|---|---|
 | Review bài nộp | In class | Trong buổi học |
-| 1. Ingest data | In class | 20:00 thứ 5 24/12 |
-| 2. Product và design principles | Homework | 20:00 thứ 5 24/12 |
+| 1. Ingest data | In class | 20:00 thứ 3 22/12 |
+| 2. Product và design principles | Homework | 20:00 thứ 3 22/12 |
 
 ## Trước khi bắt đầu
 
