@@ -77,7 +77,7 @@ export const HOMEWORK_DUE = '20:00 Thứ 7';
 export const AFTER_DUE = '20:00 Thứ 4';
 // Batch 1, by week: Lessons 5 and 7 move to Wednesday 19:30, so the Sunday homework before them is due another day.
 // Week 6 has no deadline yet ('' shows none).
-const AFTER_DUE_BY_WEEK = { 2: '20:00 Thứ 5, 24/12', 3: '20:00 Thứ 3, 29/12', 6: '' };
+const AFTER_DUE_BY_WEEK = { 2: '20:00 Thứ 3, 22/12', 3: '20:00 Thứ 3, 29/12', 6: '' };
 export const afterDue = (num) => AFTER_DUE_BY_WEEK[weekOf(num)] ?? AFTER_DUE;
 
 // The deadlines of one lesson, one per kind of homework it has: { label, due }
