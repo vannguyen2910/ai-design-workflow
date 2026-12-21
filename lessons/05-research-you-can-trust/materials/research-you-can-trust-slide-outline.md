@@ -2,7 +2,7 @@
 title: "Insights, Persona & Opportunity"
 lesson_file: "research-you-can-trust-lesson.md"
 level: ""
-slide_count: 98
+slide_count: 99
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/4AFDgey1QNAkFuXdiRGvvu"
@@ -1358,6 +1358,25 @@ last_synced: 2026-12-20
 
 ---
 
+### IMAGE · Problem statements with evidence
+- Kicker: Example · Travel Buddy
+- Title: Statements *with evidence*
+- On-slide:
+  - Ảnh: A problem brief table for Travel Buddy: four problems, each with a problem statement, the evidence it rests on, and what is not covered yet
+- Ví dụ: Có (Travel Buddy problem-brief.md).
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là phần Problem statements trong problem-brief.md của Travel Buddy. Bốn câu đều viết từ survey và interview, và được giữ ở dạng bản nháp để team chọn.
+  - Mỗi dòng có bốn cột: Problem, Problem statement, Evidence và Not covered yet.
+  - Cột Evidence cho biết câu đó dựa vào nguồn nào. Ba câu đầu có cả survey và interview.
+  - Câu cuối ghi rõ là thin: chỉ có survey và một interview, và hiệu ứng chưa được đo.
+  - Cột Not covered yet nói điều dữ liệu chưa cho biết, ví dụ người không lên kế hoạch gì hoặc người chọn theo giá.
+
+  > trong bốn câu này, bạn chọn câu nào làm trước, và cột Evidence giúp bạn quyết định thế nào?
+- 🎨 Visual hint: IMAGE. Tiêu đề ở trên, ảnh bảng problem statement kèm evidence ở dưới.
+
+---
+
 ### TYPOGRAPHIC · Problem to opportunities
 - Kicker: Không có
 - Title: Problem *to opportunities*
@@ -2549,6 +2568,31 @@ last_synced: 2026-12-20
 ## Không có trong deck hiện tại
 
 > **Không có trong deck hiện tại.** Giữ ở đây để dùng lại hoặc xoá. Đây là các slide của bản outline cũ chưa có slide tương ứng.
+
+---
+
+### COMPARE · Do and don't: map with a persona
+- Kicker: Using AI
+- Title: With or without *a persona*
+- On-slide:
+  - Don't: no persona
+  - AI fills the gaps to look complete, and the map stops matching the target user.
+  - Do: one persona, one map
+  - Every cell needs an insight ID or says assumption. Here the dish-choosing cell is filled, but only on one insight (IN-05).
+- Ví dụ: có
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Cách dùng AI 3 hỏi: persona làm journey map tốt hơn hay chỉ làm nó đầy hơn? Bên trái là cách nên làm (Do), bên phải là cách không nên (Don't).
+  - Chúng ta nhờ AI dựng journey map hai lần, một lần không persona, một lần có persona. Ô nào không có insight thì ghi đúng chữ assumption.
+  - Trên bộ mẫu 10 lượt trích, hai bản gần giống nhau: bản không persona có 4 ô assumption, bản có persona có 5. Bản có persona điền thêm ô hành động ở giai đoạn chọn món và gắn IN-05, nhưng IN-05 chỉ có một note nói khách đánh giá cao số lượng nhà hàng.
+  - Ở lần chạy trước trên bộ 24 note cũ, bản có persona điền thêm quá tay. Lần này không lặp lại, nên đừng coi là kết quả chắc chắn.
+  - Lặp lại ở cả hai bản: cảm xúc “Tốt” ở bước chọn món gắn IN-05, và cảm xúc ở bước nhận hàng gắn IN-01, trong khi hai insight này không nói thẳng cảm xúc.
+  - Journey map không có persona là bad practice: map bị điền cho đủ chứ không khớp với người dùng mục tiêu. Nguyên tắc: một persona có một journey map. Hai bản ở đây chỉ để so sánh.
+  - Khi so, tìm ô chỉ có ở một bản, và ô có insight ID nhưng insight không nói điều ô ghi.
+  - Mức cơ sở: untested. Chúng ta không tìm thấy nghiên cứu đo journey map do AI dựng, chỉ có bài của practitioner nói map do AI sinh là giả thuyết. Đây là cách làm của khoá, chưa được đo.
+
+  > Câu hỏi thêm (bỏ qua nếu trễ giờ): Persona của chúng ta đang làm journey map đầy hơn hay đúng hơn?
+- 🎨 Visual hint: COMPARE. Hai cột Do (trái) và Don't (phải), icon dấu tick và dấu gạch chéo.
 
 ---
 
