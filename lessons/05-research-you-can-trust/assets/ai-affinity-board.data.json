@@ -1,0 +1,23 @@
+{"columns":[
+{"theme":"Khung giờ giao: chọn mà thiếu thông tin rõ","notes":[
+{"code":"I-02","who":"P1","quote":"I ordered at lunch and just tapped the first time slot it showed. I did not think about whether I would be at my desk.","duplicate":false},
+{"code":"I-07","who":"P1","quote":"Probably, but I would pick the time very carefully now.","duplicate":false},
+{"code":"I-10","who":"P2","quote":"When I picked the delivery time, I assumed I could change it later like in other apps. I only learned it was locked when I tried.","duplicate":false},
+{"code":"I-14","who":"P2","quote":"To a colleague, yes, with a warning about the time slot.","duplicate":false}]},
+{"theme":"Huỷ hoặc đổi đơn: khó tìm, đã quá muộn","notes":[
+{"code":"I-03","who":"P1","quote":"I wanted to cancel because my plans changed. I went through the whole order screen and could not find it.","duplicate":false},
+{"code":"I-04","who":"P1","quote":"Support was polite. They said it was too late to change it anyway.","duplicate":false},
+{"code":"I-11","who":"P2","quote":"I thought cancelling would be easy. It is not obvious.","duplicate":false}]},
+{"theme":"Thời gian chờ dài hơn mong đợi","notes":[
+{"code":"I-05","who":"P1","quote":"The estimate said 30 minutes and I was still waiting at 60.","duplicate":false},
+{"code":"I-13","who":"P2","quote":"Honestly, the waiting time bothered me more than the price. After a long day I do not want to wait an hour for dinner.","duplicate":false}]},
+{"theme":"Giá và phí giao","notes":[
+{"code":"I-08","who":"P1","quote":"A bit expensive with the delivery fee, but the food is good so I keep ordering.","duplicate":false},
+{"code":"I-15","who":"P2","quote":"Too pricey for what it is.","duplicate":false},
+{"code":"I-13","who":"P2","quote":"the waiting time bothered me more than the price","duplicate":true}]},
+{"theme":"Not in any theme yet","notes":[
+{"code":"I-01","who":"P1","quote":"Sure. It was a few weeks ago, my first order actually.","duplicate":false},
+{"code":"I-09","who":"P2","quote":"Last Thursday, dinner for myself.","duplicate":false},
+{"code":"I-06","who":"P1","quote":"I love how many restaurants there are.","duplicate":false},
+{"code":"I-12","who":"P2","quote":"The first time I was not sure the order had gone through.","duplicate":false}]}
+]}
