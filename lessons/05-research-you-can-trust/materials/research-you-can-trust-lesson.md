@@ -322,6 +322,8 @@ Bạn có thể dùng một skill tải từ internet (hoặc skill `customer-jo
 3. Đường cảm xúc trơn: hỏi insight nào nằm ở điểm thấp nhất.
 4. Pain không có insight ID: thêm ID, không có thì xoá hoặc ghi assumption.
 
+**Sáu lỗi chung của persona và journey map.** Trên lớp, chúng ta gộp lỗi của hai thứ vào một slide: chia theo tuổi và nghề (gom theo hành vi thì sửa được), dòng không có insight ID (xoá hoặc ghi assumption), điền kín ô cho đẹp (ghi assumption), một nhóm chỉ dựa trên một insight (gộp hoặc ghi weak), đường cảm xúc trơn (hỏi insight nào nằm ở điểm thấp nhất), và chi tiết lấy từ kiến thức chung (đọc lại, chi tiết không có trong insight thì bỏ). Hai lỗi chia theo tuổi, nghề và chi tiết từ kiến thức chung có nguồn: Salminen và cộng sự, CHI 2024, phân tích 450 persona do LLM sinh và thấy bias về tuổi, nghề, pain point và nghiêng về người Mỹ (mẫu đánh giá nhỏ, không so với persona dựng từ dữ liệu thật). Bốn lỗi còn lại là cách làm của khoá, chưa có nghiên cứu đo riêng.
+
 **Từ map đến opportunity.** Tìm điểm thấp nhất và các pain quanh nó, viết lại pain thành user need (không phải tính năng), rồi đặt dưới root outcome trong cây opportunity, kèm insight ID. Ở Delivery App, bước huỷ đơn không hiện hạn chót huỷ (IN-02), nên user need là khách cần biết còn huỷ được đến khi nào.
 
 ### 3.1 cách dùng AI 3: Dựng map không cần persona, rồi so
@@ -356,7 +358,7 @@ Phần này là nửa **Chọn** của Define. Câu kiểm tra cho cả phần: 
 |---|---|
 | **What** | Một câu nói ai đang kẹt, họ cần gì và vì sao, cùng format với insight statement nhưng khác vai: do team chọn và đồng ý, có thể gộp nhiều insight |
 | **Why** | Cả team đồng ý về vấn đề trước khi liệt kê hướng giải. Nếu không, mỗi người đọc vấn đề một kiểu và mọi ý tưởng khó so sánh |
-| **When** | Sau journey map, trước opportunity map. Nó mở Phần 3 và có thể làm gốc của cây opportunity; đã có outcome rõ thì dùng outcome làm gốc |
+| **When** | Khi insight chỉ ra nhiều vấn đề, hoặc mỗi người trong team mô tả vấn đề một kiểu. Team chọn một câu đáng giải quyết trước, câu đó làm gốc của cây opportunity; đã có outcome rõ thì dùng outcome làm gốc |
 
 Theo NN/g, user need statement còn được gọi là problem statement hoặc point-of-view statement ([NN/g](https://www.nngroup.com/articles/user-need-statements/)).
 
@@ -367,7 +369,11 @@ Theo NN/g, user need statement còn được gọi là problem statement hoặc 
 - "Add a popup reminding people of the slot": là giải pháp, chốt sớm thì team không xét hướng khác.
 - "New customers need to know what they can still change after paying, so they don't pay for an order they can't use": có người (khách mới), nhu cầu (biết còn đổi được gì) và lý do (khỏi trả tiền cho một đơn không dùng được). Câu này dựa trên IN-01 và IN-02.
 
+**Ví dụ Travel Buddy.** "Travellers use multiple apps per trip because no single place brings together discovery, trustworthy peer context and planning." Câu này có người (người đi du lịch), chuyện đang kẹt (mỗi chuyến phải dùng 8 đến 10 app) và lý do (chưa có chỗ nào gộp khám phá, ngữ cảnh đáng tin từ người đi trước và lập kế hoạch). Nó được rút gọn từ tài liệu Explore requirements của project demo.
+
 **Ví dụ làm theo cách truyền thống.** Sau synthesis, team viết rất nhiều bản nháp problem statement lên sticky note (project urban farming, bên consumer và bên farmer), rồi mỗi bên chốt một câu. Câu của consumer có "ai" và "cần gì", không chứa giải pháp, nhưng thiếu phần "vì sao họ cần" (thay bằng ba rào cản gộp trong một câu) và không có insight ID. Đây là hình minh hoạ, không phải dữ liệu của project mẫu.
+
+**Nhiều problem statement, chọn một.** Một product không chỉ có một problem statement. Insight chỉ ra nhiều vấn đề khác nhau, nên team viết nhiều câu rồi chọn câu nào đáng giải quyết trước. Chỉ câu được chọn làm gốc của một opportunity map. Các câu còn lại giữ lại, ghi lý do chưa chọn, để xem lại khi evidence đổi. Ví dụ Travel Buddy: I1 chỉ ra việc phải dùng 8 đến 10 tool mỗi chuyến, I2 chỉ ra tip địa phương khó tin, I5 chỉ ra những rào cản trước khi thử. Ba vấn đề này đều có evidence, nhưng không làm cùng lúc được. Câu hỏi cho lớp: nếu project của bạn có ba problem statement, bạn chọn câu nào làm trước, và dựa vào đâu?
 
 **Từ problem đến opportunity.** Problem statement cho một góc nhìn, chưa cho biết có những cách nào để giải. Opportunity map tách vấn đề đó thành nhiều nhu cầu, mỗi nhu cầu truy về một insight, để team so sánh rồi mới chọn. Ví dụ chung: vấn đề "người dùng bỏ giữa chừng khi thanh toán" tách thành biết tổng tiền từ trước, tin rằng thanh toán an toàn, sửa lại giỏ hàng dễ dàng; ba nhu cầu này dẫn tới ba hướng thiết kế khác nhau.
 
@@ -393,6 +399,8 @@ Torres định nghĩa opportunity là một nhu cầu, pain point hoặc mong mu
 
 **Xếp opportunity.** Một opportunity chỉ một người gặp nhưng khiến họ bỏ dở task vẫn quan trọng hơn một khó chịu nhỏ nhiều người nhắc. Opportunity được xếp theo severity (hậu quả), context (hoàn cảnh xảy ra) và reach (bao nhiêu người, thuộc nhóm nào), không theo số lần nhắc, và đi kèm một câu nêu mẫu không cho biết điều gì.
 
+**Demo.** Trang opportunity-mapping của Travel Buddy dựng cùng một bộ opportunity thành HTML: https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/index.html#/opportunity-mapping. Gốc là outcome "visitors who press Save sign up" (mục tiêu 25% trở lên chưa được xác nhận), bên dưới là năm opportunity xếp hạng, opportunity 1 được đánh dấu test first.
+
 **Quy trình làm việc với opportunity.** AI soạn nháp từ insight, bạn chỉnh sửa, rồi AI đối chiếu từng ô với evidence và bạn mở mã quote để xác nhận. Khi bản nháp đã chỉnh xong, lưu thành file markdown và đặt vào `hub/artifacts/` (`type: opportunity`).
 
 **Insight, problem statement, opportunity, design challenge.** Bốn thứ này hay bị lẫn. Ở Delivery App:
@@ -406,7 +414,7 @@ Thêm popup nhắc khung giờ giao mới chỉ là một solution, để dành 
 
 **Năm bước dựng opportunity map.** Mỗi opportunity truy về ít nhất một insight. Không có insight nguồn thì ghi rõ là assumption. Cây dừng ở opportunity, còn ý tưởng thuộc Lesson 7.
 
-1. **Chọn gốc.** Gốc là outcome (hành vi team muốn thấy, lấy từ mục tiêu business, ví dụ "nhiều khách mới đặt lại sau đơn đầu tiên") hoặc problem statement khi chưa có outcome rõ, ví dụ "khách mới không biết khung giờ giao đã chốt cho đến khi quá muộn". Metric ("tăng tần suất đặt đơn 15%") hay câu không kiểm chứng được ("cải thiện trải nghiệm giao hàng") không làm gốc được. Kiểm tra: nếu gốc xảy ra, con số kinh doanh có nhích không? Nếu không, ghi vào map.
+1. **Chọn gốc.** Gốc là outcome (hành vi team muốn thấy, lấy từ mục tiêu business, ví dụ "nhiều khách mới đặt lại sau đơn đầu tiên") hoặc problem statement đã chọn khi chưa có outcome rõ, ví dụ "khách mới không biết khung giờ giao đã chốt cho đến khi quá muộn". Metric ("tăng tần suất đặt đơn 15%") hay câu không kiểm chứng được ("cải thiện trải nghiệm giao hàng") không làm gốc được. Kiểm tra: nếu gốc xảy ra, con số kinh doanh có nhích không? Nếu không, ghi vào map.
 2. **Liệt kê opportunity** từ phía người dùng theo mẫu "[Người dùng] gặp khó khi [tình huống] vì [lý do]". Mong muốn của business cũng tính nếu cả team cam kết, chưa có số liệu thì ghi assumption. Câu có động từ làm ra một thứ (thêm, xây, làm lại) là giải pháp, hãy viết lại thành nhu cầu. Kể được ba cách khác nhau để thoả một dòng thì dòng đó là user need.
 3. **Dựng cây.** Gom thành nhánh lớn và nhánh nhỏ. Dòng không gắn được lên gốc thì nằm sai chỗ hoặc gốc chưa đủ rộng, hãy ghi lại thay vì bỏ.
 4. **Chấm** các nhánh theo bốn yếu tố: sizing, importance, company fit, market position. Chưa chấm effort khi chưa có cách làm. Lúc trình bày dùng impact và effort. Thứ tự vẫn theo severity, context và reach. Opportunity bị loại thì ghi kèm lý do để xem lại khi evidence đổi.

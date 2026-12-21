@@ -1,6 +1,6 @@
 ---
 title: "From Transcript to Opportunity"
-summary: "Đi từ transcript đã được clean up đến insight, persona, journey map và design challenge."
+summary: "Đi từ transcript đã được clean up đến insight và research report ở nhà, rồi persona, journey map và opportunity map trên lớp."
 type: practice
 program: ai-design-workflow
 lesson: research-you-can-trust
@@ -10,16 +10,16 @@ draft: true
 
 ## Bạn sẽ có gì
 
-- Mỗi insight là một file markdown, gom thành một research report
-- Persona, journey map, opportunity map và design challenge
-- Bản đầu problem brief một trang cho lead, có design challenge
+- Mỗi insight là một file markdown, gom thành một research report (Homework)
+- Persona, journey map và opportunity map dựng từ chính insight của bạn (In class, Lesson 6)
 
-Cả hai phần đều làm ở nhà. Đầu buổi Lesson 6 chúng ta chữa bài.
+Hai task đầu làm ở nhà. Persona, journey map và opportunity map để bữa sau làm trên lớp. Đầu Lesson 6 chúng ta chữa bài.
 
 | Phần | Làm ở đâu | Hạn nộp |
 |---|---|---|
-| 1. Synthesis từ transcript | Homework | 20:00 thứ 7 26/12 |
-| 2. Persona, journey map, opportunity | Homework | 20:00 thứ 7 26/12 |
+| 1. Insight files | Homework | 20:00 thứ 7 26/12 |
+| 2. Research report | Homework | 20:00 thứ 7 26/12 |
+| 3. Persona, journey map, opportunity map | In class, Lesson 6 | Trên lớp |
 
 ## Trước khi bắt đầu
 
@@ -31,18 +31,22 @@ Cả hai phần đều làm ở nhà. Đầu buổi Lesson 6 chúng ta chữa b�
 
 Cách làm và cách sắp xếp file là do bạn chọn.
 
-### 1. Synthesis từ transcript (Homework)
+### 1. Insight files (Homework)
 
+- Đầu vào là transcript đã được clean up từ Lesson 4 và bộ nguyên tắc.
 - Mỗi insight là một file markdown, viết thành insight statement (người dùng cần … để …) và kèm mã quote, ví dụ `I-02`.
 - AI soạn, bạn validate. Theme nào chỉ một người nói thì để riêng, không ép. Giữ ý kiến trái chiều cùng trang với insight, và ghi điều dữ liệu không cho biết.
-- Gom các file insight thành một research report cho team Product và Design: summary of key insights, objectives và methodology, insight list, detailed findings and evidence, recommendations (chỗ đau nhất, opportunity nên cân nhắc, việc cần research thêm), limitations. Đây là đầu vào cho phần 2.
 
-### 2. Persona, journey map, opportunity map (Homework)
+### 2. Research report (Homework)
+
+- Gom các file insight thành một research report cho team Product và Design, mỗi ý dẫn về insight ID: summary of key insights, objectives và methodology, insight list, detailed findings and evidence, recommendations (chỗ đau nhất, opportunity nên cân nhắc, việc cần research thêm), limitations.
+- Report này là đầu vào cho phần 3 trên lớp.
+- Bạn bấm giờ từng task. Đó là cách bạn tự trả lời câu hỏi AI tiết kiệm bao nhiêu thời gian.
+
+### 3. Persona, journey map, opportunity map (In class, Lesson 6)
 
 - Cùng AI dựng persona, journey map và opportunity map từ insight đã kiểm tra. Mỗi dòng dẫn về insight ID; ô nào chưa có insight thì ghi "assumption".
 - Opportunity là khó khăn hoặc nhu cầu của người dùng, chưa phải tính năng.
-- Viết design challenge và ghi trạng thái đồng ý: "agreed" hoặc "pending". Ghi design challenge vào problem brief.
-- Bấm giờ từng bước. Đó là cách bạn tự trả lời câu hỏi AI tiết kiệm bao nhiêu thời gian.
 
 ## Ví dụ tham khảo
 
@@ -56,20 +60,18 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, một phần dữ li�
 | Persona | [Persona của Travel Buddy](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/personas.md) |
 | Journey map | [Trang journey map](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/journey-map-diagram/journey-map.html) |
 | Opportunity map | [Trang opportunity map](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/opportunity-mapping/opportunity-map.html) |
-| Design challenge trong problem brief | [Problem brief mẫu](../../../assets/starter-files/course-case/problem-brief-example.md) |
 | Kiểm quote và truy vết bằng chương trình | [Kiểm quote](../../../assets/starter-files/course-case/check-synthesis-instruction.md), [kiểm truy vết](../../../assets/starter-files/course-case/check-trace-instruction.md) |
 | Skill | [User voice synthesis skill](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/skills/user-voice-synthesis/SKILL.md) |
 
 ## Tự kiểm trước khi nộp
 
-- [ ] Mỗi opportunity viết như một nhu cầu và dẫn về insight ID.
 - [ ] Insight có ý kiến trái chiều và điều chưa biết.
+- [ ] Mỗi ý trong research report dẫn về insight ID.
 - [ ] Bạn đã mở mã quote và đọc ngữ cảnh trong transcript.
-- [ ] Design challenge không quá rộng, không quá hẹp, không giấu giải pháp, có measure và có trạng thái.
 - [ ] Tắt AI đi, bạn vẫn giải thích được insight.
 
 ## Troubleshooting
 
 - **Chưa có transcript:** làm thử với [transcript mẫu](../../../assets/starter-files/course-case/raw/I01.txt) và [bộ insight mẫu](../../../assets/starter-files/course-case/insight-set.md), rồi làm lại với dữ liệu của bạn.
 - **AI trích mã quote không tồn tại:** đó là nguồn bịa, bạn bỏ dòng đó.
-- **Không làm hết được:** làm synthesis trước.
+- **Không làm hết được:** làm insight files trước.
