@@ -38,7 +38,7 @@ Insight hub là một phần của One shared brain của project (thư mục `i
 | **How with AI** | AI giúp tìm entry liên quan, gợi ý tag, và thêm hoặc gộp card theo rule bạn viết. Chỉ được trích entry có ID |
 | **AI không làm** | Đưa insight chưa qua Challenge vào hub, hoặc tự quyết khi insight mâu thuẫn |
 
-**Ví dụ trên lớp.** Có bốn ảnh. Ảnh đầu là một bảng gom feedback của khách theo điều khách muốn làm, mỗi card giữ người nói, câu nguyên văn và ngày; đây là ví dụ ngoài khoá, chưa rõ nguồn. Ba ảnh sau lấy từ hub của project demo Travel Buddy: trang Insights liệt kê card theo loại và tìm được theo ID, trang một insight có bảng Sources với câu trích nguyên văn, và trang một finding cho thấy các đường đi từ opportunity qua hypothesis và evidence.
+**Ví dụ trên lớp.** Có năm ảnh. Hai ảnh đầu là cách làm truyền thống. Ảnh đầu là bảng gom feedback của khách theo điều khách muốn làm, mỗi card giữ người nói, câu nguyên văn và ngày (credit: Winnie @ Go1, Research Hub in Dovetail). Ảnh thứ hai là bảng Insights trong mẫu UX Research Hub của Notion: mỗi insight là một dòng có confidence, ngày, impact, severity và study nguồn, nhưng mọi ô đều do người nhập tay, không có gì kiểm tra insight có quote đỡ phía sau. Ba ảnh sau lấy từ hub của project demo Travel Buddy: trang Insights liệt kê card theo loại và tìm được theo ID, trang một insight có bảng Sources với câu trích nguyên văn, và trang một finding cho thấy các đường đi từ opportunity qua hypothesis và evidence.
 
 **Phát hiện.** Atomic research được đề xuất năm 2018 sau khi một team làm lại nghiên cứu vì không tìm được câu trả lời cũ. NN/g ghi nhận chỉ một tỷ lệ nhỏ tổ chức có vai trò riêng quản lý repository. Nguồn về atomic research chủ yếu là blog của agency và vendor.
 

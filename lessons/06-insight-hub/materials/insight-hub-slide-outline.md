@@ -2,11 +2,11 @@
 title: "Insight Hub"
 lesson_file: "insight-hub-lesson.md"
 level: ""
-slide_count: 17
+slide_count: 18
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/1Wy4E1oBRUytK8DYL7b1h9"
-last_synced: 2026-12-18
+last_synced: 2026-12-21
 ---
 
 ## Session metadata
@@ -185,6 +185,7 @@ last_synced: 2026-12-18
 - Title: (không có, ảnh tràn slide)
 - On-slide:
   - Ảnh bảng "Content curation - Customer feedback summary": bốn cột feedback của khách gom theo điều khách muốn làm (4, 6, 11 và 21 mục), mỗi card có người nói, câu nguyên văn và ngày. File ảnh: assets/feedback-board-example.webp
+  - Dòng credit góc dưới trái: Credit: Winnie @ Go1 | Research Hub in Dovetail
 - Ví dụ: Có.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -196,6 +197,25 @@ last_synced: 2026-12-18
 
   > nếu mỗi cột này thành một insight trong hub, bạn sẽ đặt tên và gắn tag gì?
 - 🎨 Visual hint: Ảnh tràn slide.
+
+---
+
+### IMAGE · Notion insights table
+- Kicker: (không có)
+- Title: (không có, ảnh tràn slide)
+- On-slide:
+  - Ảnh bảng Insights trong Notion, từ mẫu UX Research Hub (Studies, Insights, Personas): mỗi dòng là một insight, kèm cột Action Items, Confidence, Date Identified, Impact, Severity và Study
+  - Dòng nguồn góc dưới trái: Source: Notion template, UX Research Hub: Studies, Insights, Personas
+- Ví dụ: Có.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là một cách traditional khác: insight hub làm trong Notion, từ mẫu “UX research hub: studies, insights, personas”. Mỗi insight là một dòng trong bảng.
+  - Slide trước gom feedback thành card. Bảng này đi thêm một bước: mỗi insight có confidence, ngày, impact, severity và study nguồn. Tìm lại và lọc theo thuộc tính thì dễ hơn nhiều.
+  - Nhưng mọi ô đều do người nhập tay. Không có gì kiểm tra insight có quote hay transcript đỡ phía sau không, và confidence “High” chỉ là một nhãn người chọn.
+  - Muốn biết insight này đến từ lượt nào của buổi phỏng vấn nào, người đọc vẫn phải mở study rồi tự tìm.
+
+  > trong bảng này, bạn tin cột nào nhất, và vì sao?
+- 🎨 Visual hint: Ảnh tràn slide, kèm một dòng nguồn trong khung viền góc dưới trái.
 
 ---
 
@@ -259,6 +279,46 @@ last_synced: 2026-12-18
 
 ---
 
+### NUMBERED · Build the insight hub by rule
+- Kicker: Using AI
+- Title: Build the insight hub *by rule*
+- On-slide:
+  - Put it into a folder
+  - Every insight that has passed Challenge is a card file with an ID
+  - Only accepts checked insights
+  - Write the rule once, and AI reads it every run
+  - AI runs by the rule
+  - Same as an existing card: merge the new source into it
+  - New insight: add a new card
+  - Conflict or unsure: stop and tell you
+  - AI builds a page
+  - A script builds the page from the cards
+  - Everyone views and shares in one place
+  - Filter by type, tag, strength
+  - Merging means adding sources to the same card, never deleting contradicting views. You write the rule once.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Hai slide ở phần chính cho thấy hub trông thế nào. Slide này trả lời: làm sao dựng hub từ các insight vừa làm xong, mà không phải ghi tay từng card. Chúng ta viết một bộ rule một lần, đưa AI cùng một folder các insight đã qua Challenge, rồi AI tự chạy theo rule mỗi khi có insight mới.
+  - 1. Đưa vào một folder
+    - Insight nào đã qua Challenge thì thành một file card có ID, chỉ những insight đó mới được vào folder. Rule viết sẵn một lần để AI đọc mỗi lần chạy.
+  - 2. AI chạy theo rule
+    - Insight giống một card cũ thì gộp nguồn mới vào card đó, nên card mạnh lên chứ không có hai bản trùng. Insight mới thì thêm một card mới. Insight mâu thuẫn với card cũ, hoặc AI không chắc, thì dừng và báo chúng ta.
+  - 3. AI dựng một trang
+    - Một script dựng trang từ các card, để cả team xem chung một chỗ và lọc theo loại, tag, mức mạnh.
+  - 4. Hai điểm giữ chặt
+    - Gộp nghĩa là gộp nguồn vào cùng một card, không gộp lời và không xoá ý kiến trái chiều. Insight mâu thuẫn thì không gộp, đúng như ở bước Challenge.
+    - AI chỉ tự chạy với hai trường hợp rõ (giống hoặc mới). Mâu thuẫn hay không chắc thì quay về chúng ta quyết, và AI không tự đặt decision thành accepted.
+  - 5. An toàn và công cụ
+    - Lưu một checkpoint trước mỗi lần chạy (commit hoặc copy folder) và cho AI ghi log: card nào được thêm, card nào được gộp.
+    - Workflow add-insights của workspace hiện duyệt từng dòng trước khi tạo card. Cách dùng rule ở đây là bản ít duyệt hơn, nên thử trên một folder nhỏ trước. Đây là cách làm của khoá, chưa có nguồn ngoài so sánh.
+    - Mỗi người có workflow riêng (Notion, Obsidian, Figma, thư mục md). Ba điều giữ nguyên bất kể công cụ: mỗi insight một card có ID, rule rõ cho gộp, thêm mới và dừng, và một trang cả team lọc được.
+
+  > nếu chúng ta cho AI tự gộp, trường hợp nào chúng ta muốn nó dừng lại hỏi?
+- 🎨 Visual hint: Ba bước ngang (folder, AI chạy theo rule, AI dựng một trang), icon line-art, mũi tên giữa các bước, hiện theo click; một dòng lưu ý ở cuối.
+
+---
+
 ### DIAGRAM · Search before asking
 - Kicker: Habit
 - Title: Search first\n*before asking again*
@@ -285,42 +345,7 @@ last_synced: 2026-12-18
 
 ---
 
-## 3. Using AI in research
-
----
-
-### NUMBERED · Four questions
-- Kicker: Using AI in research
-- Title: Four questions
-- On-slide:
-  - What people ask before relying on it
-  - 01
-  - What do we hand to the lead?
-  - 02
-  - How much time does it save?
-  - 03
-  - When shouldn't we use AI?
-  - 04
-  - Which tool should we use?
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đây là bốn câu mọi người hay hỏi khi dùng AI cho research. Năm câu còn lại đã trả lời ở Lesson 5.
-  - 1. Đưa gì cho lead
-    - Đưa một trang: design challenge, ba insight đứng sau, và chỗ còn là assumption.
-  - 2. Tiết kiệm bao nhiêu thời gian
-    - Bước soạn nháp nhanh hơn nhiều, nhưng chúng ta vẫn tốn thời gian kiểm tra. Con số nào chưa đo trên chính công việc của team thì chưa hứa.
-  - 3. Khi nào không dùng AI
-    - Ví dụ khi chưa chắc được phép đưa dữ liệu vào, hoặc chủ đề nhạy cảm.
-  - 4. Dùng công cụ nào
-    - Chọn công cụ công ty đã cho phép, truy được nguồn và xuất được dữ liệu.
-
-  > câu nào trong bốn câu này bạn thấy chưa rõ?
-- 🎨 Visual hint: TWO COLUMNS. Nửa tím với tiêu đề, bốn câu hỏi đánh số bên phải.
-
----
-
-## 4. Practice, Q&A and close
+## 3. Practice, Q&A and close
 
 ---
 
@@ -328,8 +353,8 @@ last_synced: 2026-12-18
 - Kicker: Practice
 - Title: Build your *insight hub*
 - On-slide:
-  - Card 1, Build Insight Hub (In class): Step 1. Make insights ready to use: one card per checked insight; Step 2. Build Insight Hub: AI follows your rule and logs each insight; a page your team can search and filter by themselves
-  - Card 2, Finish the hub (Homework): add the insights that are left; ask someone else to find one insight, without guiding them
+  - Card 1, Homework · Step 1: Make insights ready to use. One card per checked insight
+  - Card 2, Homework · Step 2: Build Insight Hub. AI follows your rule and logs each insight; a page your team can search and filter by themselves
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -342,7 +367,7 @@ last_synced: 2026-12-18
     - Bạn thêm các insight còn lại, rồi nhờ một người khác tìm một insight mà không hướng dẫn họ. Họ tìm không ra thì sửa tên, tag hoặc bộ lọc.
 
   > ai trong team sẽ là người đầu tiên bạn nhờ tìm thử?
-- 🎨 Visual hint: TWO CARDS. In class và Homework.
+- 🎨 Visual hint: TWO CARDS. Hai card ngang nhau, mỗi card một icon line-art, tag Homework dạng viền, Step 1 và Step 2.
 
 ---
 
@@ -404,6 +429,38 @@ last_synced: 2026-12-18
 
 ---
 
+### NUMBERED · Four questions
+- Status: Không có trong deck hiện tại, giữ ở đây để dùng lại.
+- Kicker: Using AI in research
+- Title: Four questions
+- On-slide:
+  - What people ask before relying on it
+  - 01
+  - What do we hand to the lead?
+  - 02
+  - How much time does it save?
+  - 03
+  - When shouldn't we use AI?
+  - 04
+  - Which tool should we use?
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là bốn câu mọi người hay hỏi khi dùng AI cho research. Năm câu còn lại đã trả lời ở Lesson 5.
+  - 1. Đưa gì cho lead
+    - Đưa một trang: design challenge, ba insight đứng sau, và chỗ còn là assumption.
+  - 2. Tiết kiệm bao nhiêu thời gian
+    - Bước soạn nháp nhanh hơn nhiều, nhưng chúng ta vẫn tốn thời gian kiểm tra. Con số nào chưa đo trên chính công việc của team thì chưa hứa.
+  - 3. Khi nào không dùng AI
+    - Ví dụ khi chưa chắc được phép đưa dữ liệu vào, hoặc chủ đề nhạy cảm.
+  - 4. Dùng công cụ nào
+    - Chọn công cụ công ty đã cho phép, truy được nguồn và xuất được dữ liệu.
+
+  > câu nào trong bốn câu này bạn thấy chưa rõ?
+- 🎨 Visual hint: TWO COLUMNS. Nửa tím với tiêu đề, bốn câu hỏi đánh số bên phải.
+
+---
+
 ### NUMBERED · Agenda
 - Status: Không có trong deck hiện tại, giữ ở đây để dùng lại.
 - Kicker: Roadmap
@@ -459,6 +516,7 @@ last_synced: 2026-12-18
 ---
 
 ### NUMBERED · Từ ghi chú đến card trên hub
+- Status: Không có trong deck hiện tại, bản cũ của slide Build the insight hub by rule, giữ ở đây để dùng lại.
 - Kicker: Leverage AI
 - Title: Từ ghi chú *đến card trên hub*
 - On-slide:
