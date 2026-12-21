@@ -578,11 +578,11 @@ last_synced: 2026-12-18
 - On-slide:
   - Finish ingest (Homework): finish cleaning your interview transcript; check it, then put it into your folders
   - Principles (Homework): write your product and design principles; save them as a file AI can read
-  - Due Thursday 24/12, 20:00
+  - Due Tuesday 22/12, 20:00
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Sau buổi này, bạn có hai việc làm ở nhà, nộp trước 20:00 thứ 5 24/12.
+  - Sau buổi này, bạn có hai việc làm ở nhà, nộp trước 20:00 thứ 3 22/12.
   - 1. Finish ingest (Homework)
     - Phần làm sạch transcript bạn đã bắt đầu trên lớp, về nhà bạn làm nốt.
     - Kiểm lại xong thì đưa vào folders của project, không cần đưa lên live hub.
