@@ -1664,7 +1664,7 @@ last_synced: 2026-12-22
   - What would you like to ask about
   - Synthesis
   - Persona and journey map
-  - Opportunity and design challenge
+  - Problem statement and opportunity map
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -1673,7 +1673,7 @@ last_synced: 2026-12-22
     - Nếu lớp im lặng, chúng ta gợi: hai insight nói ngược nhau thì giữ cái nào? Giữ cả hai, ghi rõ ai nói và trong bối cảnh nào.
   - 2. Persona và journey map
     - Nếu lớp im lặng, chúng ta gợi: ô không có insight thì sao? Bạn ghi assumption và thêm vào câu hỏi phỏng vấn.
-  - 3. Opportunity và design challenge
+  - 3. Problem statement và opportunity map
     - Nếu lớp im lặng, chúng ta gợi: ai quyết định chọn opportunity nào? Team cùng Product và Business, AI không quyết.
 
   > Phần nào bạn muốn xem lại trước khi làm ở nhà?
