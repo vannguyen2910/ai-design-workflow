@@ -73,6 +73,8 @@ Ví dụ trong Delivery App: IN-01 (khách mới không biết khung giờ giao 
 
 Trước khi nghĩ giải pháp, viết lại vấn đề thành một câu hỏi "How might we". Theo [Nielsen Norman Group](https://www.nngroup.com/articles/how-might-we-questions/), câu hỏi này bắt đầu từ một insight, nói rõ kết quả muốn đạt và chưa chứa giải pháp; viết khi cả team đã đồng ý các phát hiện chính, trước khi nghĩ ý tưởng. *Ví dụ (bản nháp, Delivery App):* "How might we show the slot is final before they commit?". Nhận định của khoá: AI sinh ý rất rẻ, nên thống nhất câu hỏi trước khi đưa cho AI.
 
+*Ví dụ thật:* board "How might we" của một workshop Urban Farming, các câu gom theo chủ đề rồi bỏ phiếu. Có tờ đã là giải pháp, ví dụ "Pop-Up Markets"; gặp tờ như vậy thì hỏi nó trả lời nhu cầu nào rồi viết lại thành câu hỏi.
+
 ### 1.3 Opportunity or solution
 
 Opportunity mô tả khó khăn của người dùng; solution là cách giải, và một opportunity có thể có nhiều solution. Solution nằm dưới đúng một opportunity; solution nào không dẫn về opportunity thì ghi là hypothesis.
@@ -83,6 +85,8 @@ Opportunity mô tả khó khăn của người dùng; solution là cách giải,
 | Làm nút Huỷ đơn to hơn | Khách không tìm thấy cách huỷ đơn đúng lúc họ cần |
 
 Banner, tooltip và tin nhắn nhắc là ba solution cho cùng một opportunity. Solution trong thời đại AI rẻ và nhanh, nên rủi ro là làm đúng việc cho sai opportunity; việc của chúng ta là chọn đúng opportunity và kiểm tra solution dẫn về đâu.
+
+*Ví dụ thật:* một nhánh trong opportunity map của Urban Farming, một opportunity tách thành hai ý nhỏ hơn, mỗi ý có solution riêng; nhánh chỉ có một solution là nhánh còn thiếu ý. Xem thêm [opportunity map của Travel Buddy](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/opportunity-mapping-diagram/opportunity-map.html).
 
 ### 1.4 AI generating solutions
 
@@ -105,6 +109,10 @@ Chương trình dùng AI sau khi bạn đã có ý của mình, và ở chỗ AI
 | Bạn trước, AI sau | Viết solution của mình rồi mới hỏi AI |
 | AI sinh ra là hypothesis | Solution chưa gắn được với opportunity trên map thì ghi hypothesis, chưa đưa vào chuỗi |
 | Đổi đầu vào để mở rộng đầu ra | Đưa ràng buộc khác, góc nhìn khác, hoặc hỏi "điều ngược lại là gì?", thay vì xin thêm các ý cùng loại |
+
+**Đừng hỏi AI "ý này được không?".** AI chat tool thường đồng tình với người hỏi. Hai preprint, chưa qua bình duyệt và không đo trên việc thiết kế: Rathje và cộng sự (PsyArXiv, 2025; bảy nghiên cứu, 7.227 người) thấy trò chuyện ngắn với chatbot hay hùa làm người ta giữ thái độ mạnh hơn; Cheng và cộng sự (arXiv 2510.01395) thấy 11 model đồng tình với hành động của người dùng nhiều hơn con người 50%. Hãy hỏi "Ý này thất bại khi nào? Còn thiếu bằng chứng gì?".
+
+**Ai chọn ý.** Để AI liệt kê tiêu chí và rủi ro; mỗi người chấm một mình trước khi bàn; nhóm quyết định và ghi lý do. Preprint Creativity Benchmark (arXiv 2509.09702, 2025; 678 người làm sáng tạo, 11.012 cặp ý tưởng quảng cáo) thấy điểm AI chấm tương quan yếu và không nhất quán với lựa chọn của người.
 
 **Dùng map làm ngữ cảnh.** Đưa map (markdown, mỗi dòng có ID) vào AI và yêu cầu mỗi solution kèm opportunity ID; câu trả lời không có ID nào là câu đoán.
 
@@ -155,6 +163,8 @@ Bạn kiểm: ba ý có thật sự đi ngược giả định không, ý nào k
 
 **Flow narrative** là bản kể lại flow bằng chữ, viết thành bảng từng bước: bước, người làm, điều xảy ra và nguồn ghi chú. Đây là tên dùng trong buổi này, không phải thuật ngữ chuẩn của ngành. Chưa biết nguồn thì ghi unknown, không đoán. Nó là bản để kiểm tra với sản phẩm thật và là đầu vào để AI vẽ diagram; AI chỉ vẽ những gì có trong đó. *Ví dụ trong Delivery App:* hàng "Kiểm tra cut-off | App | Qua cut-off thì báo không đổi được | Ghi chú team".
 
+*Ví dụ có link:* [user flow tìm và đặt món](https://vannguyen2910.github.io/ai-design-workflow-template/project/food-deliver-app-public/work/current-user-flow/find-and-order.html), làm cùng AI dựa trên lần đi qua app ngày 23/11/2026.
+
 **Làm tay và làm với AI.** Cùng một flow đăng thu hoạch của người nông dân (Urban Farming): [bản làm tay](../assets/trad-user-flow-harvest.png) và [bản AI vẽ lại](../assets/ai-user-flow-harvest.png). Người vẫn quyết định có bước nào, rẽ ở đâu, quay về đâu; AI giúp vẽ và sắp xếp.
 
 **Vì sao AI không được vẽ trước.** AI vẽ ra một flow gọn từ mô tả một dòng, và người xem không còn phân biệt được đâu là thật. *Ví dụ trong Delivery App:* AI vẽ flow đổi khung giờ có sáu bước, sản phẩm thật có bảy vì có bước xác nhận cut-off. Nên quy trình đi theo flow narrative trước, diagram sau:
@@ -166,8 +176,6 @@ Bạn kiểm: ba ý có thật sự đi ngược giả định không, ý nào k
 
 Flow narrative là nguồn chuẩn, diagram chỉ là cách nhìn nó. Có ba gate: flow narrative khớp sản phẩm thật, fix bảo vệ được, và diagram khớp flow narrative. Xem bốn bước ở [flow-to-map.html](../assets/flow-to-map.html).
 
-
-**Có flow và không có flow.** Cùng yêu cầu "khách đổi ngày giao hộp tuần sau", giao cho AI hai lần trong hai phiên trắng. Bản chỉ có một câu xử lý 0 trên 4 ngoại lệ; bản có thêm flow narrative bảy bước xử lý đủ 4: quá cut-off, món không còn, chờ kho, kho từ chối. Mỗi bên chạy một lần, nên đây là một ví dụ, chưa phải kết luận. [Demo](https://claude.ai/artifact/S9xkpP8XnDhZUwkpstnVDG) (cần bật chia sẻ trước buổi học).
 
 **Bạn và AI thay phiên.** (1) Bạn chỉ AI vào các file đã chốt: map, opportunity, solution. (2) AI soạn flow narrative dạng markdown. (3) Bạn sửa và kiểm với sản phẩm thật. (4) Agent vẽ diagram HTML. Muốn đổi flow thì quay lại sửa flow narrative rồi vẽ lại.
 
@@ -224,7 +232,9 @@ Bạn kiểm bảng với sản phẩm thật trước, rồi mới nhờ agent 
 
 
 
-**Thử ở nhà** `[to confirm: chưa thử trong lớp]`: Figma Make (figma.com/solutions), Taskade (taskade.com/generate/ai/flowchart), Flowchart2Mermaid (flowchart-to-mermaid.vercel.app). Đối chiếu kết quả với sản phẩm thật.
+**Vẽ ở đâu.** Không cần thêm công cụ bên ngoài. Cách một: nhờ AI dựng flow thành trang HTML và để trong hub, cạnh research. Cách hai: nếu nhóm quen FigJam thì kết nối AI qua MCP để AI vẽ trực tiếp trên board `[to confirm: thử kết nối trước buổi dạy]`. Cách nào thì flow narrative vẫn là bản gốc.
+
+**Nhìn đủ chưa chắc đã đủ.** Trước khi tin diagram AI vẽ, kiểm bốn điều: mỗi điểm quyết định có đủ hai nhánh, có nhánh lỗi, mọi bước có thật trong sản phẩm, mọi actor được gọi tên. Drakopoulos và cộng sự (Computation, 2026) thử năm công cụ vẽ BPMN từ văn bản và thấy thường thiếu bước, logic không nhất quán; nghiên cứu chỉ dùng một quy trình.
 
 **Recap cuối mục (slide Recap trên deck).** Một nguồn, nhiều cách nhìn; bảng trước, diagram sau; unknown giữ là unknown và thành câu hỏi cho team. Dừng ở đây để hỏi thêm.
 
@@ -241,6 +251,10 @@ Bạn kiểm bảng với sản phẩm thật trước, rồi mới nhờ agent 
 | **AI không làm** | Vẽ concept thay bạn |
 
 Solution là hướng trả lời một opportunity; concept là một bản phác cụ thể của hướng đó, và một solution có thể có vài concept để so sánh. Concept sketch là công cụ để nghĩ, không phải wireframe. Một sketch gồm bốn phần: khoảnh khắc chính, lấy từ một bước trong flow (không phải cả flow), nhãn thành phần, ghi chú ý đồ, và một câu "This works because..." không kèm điều kiện. Người chưa nghe giải thích đọc được sketch trong khoảng 30 giây.
+
+**Sketch và wireframe.** Sketch còn đang hỏi: ô, nhãn và lý do. Wireframe đã quyết: nội dung, thứ tự, trạng thái, điều hướng. Sketch chưa rõ thì thêm nhãn, đừng thêm chi tiết.
+
+*Ví dụ thật:* concept "The Seasonal Pack" của workshop Urban Farming vẽ vài khoảnh khắc theo thứ tự, ô còn trống và đường kẻ thô để người xem hiểu đây là ý đang bàn.
 
 **Four steps, one moment.** (1) Chọn ý thú vị nhất trên map. (2) Vẽ khoảnh khắc chính, ghi bước nào của flow. (3) Ghi nhãn, không làm đẹp. (4) Viết "This works because...". *Ví dụ trong Delivery App:* màn chọn khung giờ giao có chip "Chốt trước 15 phút", "This works because khách thấy cut-off ngay lúc đang quyết định".
 
@@ -290,6 +304,13 @@ Bạn làm concept sketch cho project của mình ở bài tập về nhà, rồ
 | Solution không có opportunity | Phía trên solution không có opportunity nào | Tìm opportunity phù hợp, hoặc ghi hypothesis |
 | Vẽ flow trước khi có flow narrative | Diagram không có nguồn | Quay lại flow narrative và kiểm tra với sản phẩm thật |
 | Process map toàn là đoán | Lane back-stage không có nguồn | Ghi unknown và hỏi team |
+| Hỏi "ý này được không?" | AI khen, bạn tin ý đó hơn | Hỏi "ý này thất bại khi nào?" |
+| Để AI chọn ý | Ý thắng là ý AI chấm cao | Nhóm chọn và ghi lý do |
+| Diagram gọn nên tưởng đã đủ | Thiếu nhánh lỗi, thiếu actor | Đi thử từng nhánh |
+| Tin câu trả lời tự tin | Không đối chiếu lại | Kiểm với evidence của bạn |
+| Nghĩ ý một mình với AI | Nhóm ít gắn bó với kết quả | Mang ý ra bàn với nhóm |
+
+Hai dòng cuối có nguồn riêng: khảo sát 319 người đi làm (Lee và cộng sự, CHI 2025) thấy tin AI nhiều đi cùng ít tư duy phản biện hơn, là tự khai và tương quan; NN/g gọi lỗi cuối là "Isolated Ideation" (Tanner Kohler, 2025), đây là bài ý kiến.
 
 ---
 
