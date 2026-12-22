@@ -679,26 +679,27 @@ last_synced: 2026-12-22
 - Ví dụ: Có (Delivery App).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Team Product và Design chỉ có vài phút để scan cái report, cần thấy kết quả trước, rồi mới tới phương pháp và bằng chứng.
-  - 1. Khung report.md
-    - Cả file là một research report. Bản đầy đủ là `synthesis-example.md` trong course case.
-  - 2. Summary of key insights
-    - Ba đến năm điều chính, đọc trong một phút. Thường viết phần này sau cùng.
-  - 3. Objectives và methodology
+  - Team Product và Design chỉ có vài phút để scan report, nên cần thấy kết quả trước, rồi mới tới phương pháp và bằng chứng. Cả file là `report.md`, bản đầy đủ là `synthesis-example.md` trong course case.
+  - 1. Summary of key insights
+    - Ba đến năm điều chính, đọc trong một phút. Thường viết sau cùng.
+    - AI soạn, chúng ta kiểm: AI tóm tắt nhanh nhưng dễ nói quá dữ liệu.
+  - 2. Objectives và methodology
     - Nghiên cứu để làm gì, dữ liệu nào, làm thế nào.
-  - 4. Insight list
-    - Mỗi insight là một insight statement
-    - Đừng có insight nào cũng bỏ vào, hãy để Insight có impact cao vào
-  - 5. Detailed findings and evidence
-    - Các content support nhưng cái insight chính như là
+    - Chúng ta viết: chỉ chúng ta biết đã hỏi ai và hỏi thế nào.
+  - 3. Insight list
+    - Mỗi insight là một insight statement. Chỉ đưa vào những insight có impact cao.
+    - AI soạn, chúng ta kiểm: AI gom nhanh từ các insight, còn chọn cái nào đáng đưa vào là việc của chúng ta.
+  - 4. Detailed findings
     - Theme, quote nguyên văn và bảng Challenge, để ai muốn kiểm lại cũng làm được.
-  - 6. Recommendations
-    - Chỗ đau nhất, opportunity nên cân nhắc, điều cần research thêm. Đây là đề xuất để thảo luận
-  - 7. Limitations
+    - AI soạn, chúng ta đối chiếu quote: quote đọc trôi chảy vẫn có thể bị bịa.
+  - 5. Recommendations
+    - Chỗ đau nhất, opportunity nên cân nhắc, điều cần research thêm. Đây là đề xuất để thảo luận.
+    - AI gợi ý, chúng ta quyết định: quyết định cần bối cảnh business mà AI không có đủ.
+  - 6. Limitations
     - Những điều dữ liệu này chưa kết luận được.
-    - Ai làm gì ở mỗi phần: Summary, Insight list và Detailed findings do AI soạn, chúng ta validate và đối chiếu quote. Objectives & methodology và Limitations là việc của chúng ta, vì chỉ chúng ta biết đã làm gì. Recommendations: AI gợi ý, chúng ta quyết định.
-    - Các phần dẫn nhau bằng ID: quote I-02, theme T-01, insight IN-01. Từ một insight chúng ta lần ngược về quote, rồi về transcript.
-    - Insight đã validate thành card trong hub. Opportunity trong recommendations là đầu vào cho Phần 3.
+    - Chúng ta viết: chúng ta biết mẫu còn thiếu ai và chưa hỏi gì.
+  - Các phần dẫn nhau bằng ID: quote I-02, theme T-01, insight IN-01. Từ một insight chúng ta lần ngược về quote, rồi về transcript.
+  - Insight đã validate thành card trong hub. Opportunity trong recommendations là đầu vào cho Phần 3.
 
   > Câu hỏi thêm (bỏ qua nếu trễ giờ): Người đọc report của chúng ta có thể lấy gì từ đó để tạo ticket ngay trong buổi họp?
 - 🎨 Visual hint: SPLIT (code-and-list). Trái: khung file report.md; phải: sáu mục đánh số.
