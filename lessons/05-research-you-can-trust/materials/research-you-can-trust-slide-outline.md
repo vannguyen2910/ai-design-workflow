@@ -94,7 +94,7 @@ last_synced: 2026-12-22
   - 2. Define your user
     - Nửa Hiểu của Define: persona và journey map dựng từ insight.
   - 3. Choose
-    - Nửa Chọn: problem statement và opportunity map. Việc nào đáng giải quyết.
+    - Chọn những problem nào xứng đáng để giải quyết
 - 🎨 Visual hint: TYPOGRAPHIC. Numbered, các mục đánh số lớn; số in purple, nhãn in ink.
 
 ---
@@ -147,9 +147,7 @@ last_synced: 2026-12-22
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Phần 1: từ transcript đã được clean up, qua hai bước Theme và Insight, đến một insight đã kiểm tra.
-  - Quy tắc xuyên suốt: mọi insight đều phải dẫn về một mã quote.
-  - Trong UX, quote thường chỉ câu trích dẫn trực tiếp từ user mà chúng ta interview hay nhận được thì các feedback theo dạng verbal
+  - Phần 1: từ transcript đã được clean up cho tới Insight
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số phần lớn ở góc trên trái, tiêu đề giữa, một dòng phụ.
 
 ---
@@ -181,6 +179,7 @@ last_synced: 2026-12-22
   - Từ transcript đã được clean up, chúng ta đi hai bước:
   - 1. Theme (affinity map bản đầu)
     - Theme là cụm các quote cùng nói về một ý, rồi đặt tên cho cụm đó.
+    - Trong UX, **quote** thường chỉ câu trích dẫn trực tiếp từ user mà chúng ta interview hay nhận được thì các feedback theo dạng verbal
     - AI gom theme từ dữ liệu thô, chúng ta kiểm lại xem các cụm có hợp lý không.
   - 2. Insight
     - Cluster theme chỉ cho biết người dùng nói về chuyện gì.
@@ -281,18 +280,18 @@ last_synced: 2026-12-22
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Common mistake đầu tiên: AI group theo mặt chữ.
-  - Hai quote cùng dùng chữ “late” nên nằm chung một theme, dù một người vội để order còn một người ngại phí.
-  - Nên khi theme nó lại nó không còn đúng với ngữ cảnh ban đầu
+  - Hai quote cùng dùng chữ “late” nên nằm chung một theme, dù **một người vội để order còn một người ngại phí.**
+  - Nên khi theme nó lại nó không còn đúng với context ban đầu
   - Bốn cách sửa:
   - Give context first -> Đó là tại sao chúng ta cần context library
-  - đưa vào prompt trước khi theme: research question, persona của người được interview, tình huống của từng người.
-  - Nói AI group theo “vì sao họ làm vậy”, không theo từ khoá
+      - Point AI thẳng tới: research question, persona của người được interview, tình huống của từng người.
+      - Nói AI group theo “vì sao họ làm vậy”, không theo từ khoá
   - Ask for evidence per theme:
-  - mỗi theme kèm turn code, quote gốc, và một dòng “những quote này giống nhau ở điểm nào ngoài từ ngữ”
+      - mỗi theme kèm turn code, quote gốc, và một dòng “những quote này giống nhau ở điểm nào ngoài từ ngữ”
   - Test it with a trap: cho AI một nhóm thử làm sai
-  - ví dụ “hai quote dùng cùng từ nhưng khác ý để coi nó thông minh tới đâu
+      - ví dụ “hai quote dùng cùng từ nhưng khác ý để coi nó thông minh tới đâu
   - Then you check the themes:
-  - bạn đọc từng theme
+      - bạn đọc từng theme
 - 🎨 Visual hint: DIAGRAM. Trái: thẻ "The mistake" với ví dụ hai quote cùng chữ late gom thành theme Late orders; phải: bốn cách sửa đánh số; dưới: một dòng kết.
 
 ---
@@ -350,19 +349,19 @@ last_synced: 2026-12-22
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - WHAT
-  - Insight statement là một câu ngắn về một cái finding của một nhóm người dùng cần gì và vì sao, chưa nói tới giải pháp.
-  - Format: [user] needs [need] so that [goal].
-  - Theme chỉ cho biết người dùng nói về chuyện gì, insight statement nói thêm họ cần gì.
+    - Insight statement là một **câu ngắn về một cái finding của một nhóm người dùng cần gì và vì sao, chưa nói tới giải pháp.**
+    - Format: [user] needs [need] so that [goal].
+    - Theme chỉ cho biết người dùng nói về chuyện gì, **insight statement nói thêm họ cần gì.**
   - WHY
-  - Trong research, giá trị của một finding nằm ở chỗ truy ngược được về dữ liệu gốc. Insight statement giữ được điều đó.
-  - Mỗi ô kiểm được với quote, ô nào thiếu quote thì thấy ngay, trước khi team ra quyết định dựa trên nó.
+    - Trong research, **giá trị của một finding nằm ở chỗ truy ngược được về dữ liệu gốc**. Insight statement giữ được điều đó.
+    - Mỗi ô kiểm được với quote, ô nào thiếu quote thì thấy ngay, trước khi team ra quyết định dựa trên nó.
   - WHEN
-  - Khi theme còn quá chung để chúng ta có thể take action
-  - Khi cần một statement để cả team cùng bàn, hoặc so sánh insight giữa các lần nghiên cứu.
-  - Không nên skip.
-  - Theme chỉ nói người dùng nhắc tới chuyện gì, chưa nói họ cần gì và vì sao, nên nhảy thẳng từ theme sang persona, journey map hay ý tưởng giải pháp là đang đoán phần còn thiếu.
-  - Insight statement cũng là chỗ cuối cùng kiểm được từng ô với quote.
-  - Bỏ bước này thì thiếu quote cũng không ai thấy, và team dễ làm theo một cách hiểu mà không ai kiểm lại.
+    - Khi theme còn quá chung để chúng ta có thể take action
+    - Khi cần một statement để cả team cùng bàn, hoặc so sánh insight giữa các lần nghiên cứu.
+    - Không nên skip.
+    - **Không có ai ngồi rảnh mà đi đọc từng transcript và coi trích dẫn**
+    - Insight statement cũng là chỗ cuối cùng kiểm được từng fingdinds với quote.
+    - Bỏ bước này thì thiếu quote cũng không ai thấy, và team dễ làm theo một cách hiểu mà không ai kiểm lại.
 
   > Có khi nào mng skip qua cái bước Insight Statement này không?
 - 🎨 Visual hint: DIAGRAM. Tiêu đề trái, icon khung viền phải; ba cột What / Why / When, mỗi cột một câu chính và ba dòng, hiện lần lượt theo click.
@@ -392,8 +391,6 @@ last_synced: 2026-12-22
     - “A new customer who has just changed their plan needs to know how to cancel or change an order, and the cut-off for doing so, so they aren't charged for an order they no longer want.” Số người nói và mức mạnh ghi riêng, không nằm trong câu.
     - 🟠 Common mistake: không check lại source thì AI dễ bịa thêm, hoặc fill the gap bằng thông tin không chính xác.
     - Vì vậy mỗi câu trong insight phải trỏ được về một quote để có thể validate được
-
-  > Trong insight của chúng ta, câu nào chưa chỉ ra được quote làm căn cứ?
 - 🎨 Visual hint: DIAGRAM. Hai khối: theme với hai quote và chip, mũi tên, statement với chữ "khách mới" tô tím.
 
 ---
@@ -424,15 +421,16 @@ last_synced: 2026-12-22
   - interview không ra root cause, hoặc không đủ session.
   - AI vẫn viết ra một insight nghe rất chắc, dù chỉ một người nói hoặc là tự bịa dữ liệu để fill the gaps
   - Bốn cách xử lý:
+  - Phải biết được how many people nói về vấn đề đó
   - Add a follow-up session: interview đã xong thì không sửa lại được source, nhưng chúng ta vẫn bổ sung được.
-    - hẹn lại vài người đã phỏng vấn, hoặc phỏng vấn thêm vài người, chỉ hỏi phần còn thiếu, ví dụ giá.
-    - dùng câu hỏi “kể lần gần nhất”, “vì sao”, “sau đó thì sao” để lấy hành vi và lý do. AI không bù được phần data chưa hỏi
+      - hẹn lại vài người đã phỏng vấn, hoặc phỏng vấn thêm vài người, chỉ hỏi phần còn thiếu, ví dụ giá.
+      - dùng câu hỏi “kể lần gần nhất”, “vì sao”, “sau đó thì sao” để lấy hành vi và lý do. AI không bù được phần data chưa hỏi
   - Label the evidence strength:
-    - theme chỉ có một hoặc hai người thì gắn nhãn “yếu”, không viết thành insight
+      - theme chỉ có một hoặc hai người thì gắn nhãn “yếu”, không viết thành insight
   - Mark “missing data”:
-    - đánh dấu thiếu data thay vì để AI đoán, và liệt kê câu hỏi cần hỏi thêm ở session sau
+      - đánh dấu thiếu data thay vì để AI đoán, và liệt kê câu hỏi cần hỏi thêm ở session sau
   - Keep it as a hypothesis:
-    - nếu không đủ session thì giữ ở mức hypothesis và đưa vào kế hoạch interview tiếp
+      - nếu không đủ session thì giữ ở mức hypothesis và đưa vào kế hoạch interview tiếp
 - 🎨 Visual hint: DIAGRAM. Trái: thẻ "The mistake" (1 trong 8 interview nói về giá, AI vẫn viết insight); phải: bốn cách sửa đánh số; dưới: một dòng kết.
 
 ---
@@ -472,7 +470,7 @@ last_synced: 2026-12-22
 - Title: Survey *insights*
 - On-slide:
   - Evidence
-  - 88 completed responses, self-reported only.
+  - 136 completed responses, self-reported only.
   - Findings
   - Four findings, each with numbers and its source.
   - Open
@@ -483,9 +481,9 @@ last_synced: 2026-12-22
 - Speaker notes:
   - Hoặc là nếu như mọi người đang làm survey xong
   - Trong hình ảnh mình đã done 1 survey report rồi, và muốn contribute vào Insight chung
-  - Output sẽ là là
-  - Evidence: AI tạo một record cho survey trước, ghi 88 người trả lời hoàn thành và nói rõ chỉ có câu trả lời tự khai, chưa có hành vi.
-  - Findings: bốn finding F1 đến F4, mỗi cái có con số và nguồn là survey. Ví dụ F3: nhiều người nói sẽ trả tiền (42 có, 35 chỉ khi không có lựa chọn miễn phí, 10 không).
+  - AI sẽ check là có existing insight hay chưa
+      - Nếu có thì contribute vào
+      - Chưa có thì tạo ra insight mới
 - 🎨 Visual hint: IMAGE. Ảnh chat bên phải, ba thẻ tóm tắt bên trái (Evidence, Findings, Open; thẻ cuối nền ink).
 
 ---
@@ -499,17 +497,14 @@ last_synced: 2026-12-22
 - Ví dụ: Có.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là một insight khi nằm trong project: một file markdown. Mỗi insight một file, ví dụ I1.md, I2.md, và cột bên phải ảnh là danh sách các file đó.
+  - Đây là một insight khi nằm trong project: mỗi insight là một file markdown
   - 1. Insight
-    - Phần giữa là câu insight. Câu này gom từ nhiều theme, nên không phải một quote duy nhất.
+    - Phần giữa là câu insight statement
+    - Câu này gom từ nhiều theme, nên không phải một quote duy nhất.
   - 2. Sources
-    - Bảng Sources ở dưới cho thấy một insight có thể tổng hợp từ nhiều nguồn: survey, store review của app đối thủ, phỏng vấn. Mỗi dòng có Source ID, loại nguồn, quote nguyên văn và nguồn đó ủng hộ điều gì.
-  - 3. Strength
-    - Phần thuộc tính ở đầu file ghi bốn thứ. Rank là thứ tự ưu tiên giữa các insight. Impact là mức ảnh hưởng nếu insight đúng. Confidence là mức chúng ta tin insight này. Strength là các nguồn đỡ insight tới đâu. Dòng Rank reason ghi vì sao xếp hạng như vậy.
-    - Ảnh lấy từ project demo Travel Buddy, nên mã nguồn và tên file (I1.md, SV-03) khác bộ Delivery App (IN-nn). Cấu trúc mới là điều chúng ta nhìn, còn mã thì mỗi project đặt một kiểu.
+    - Bảng Sources ở dưới cho thấy một insight có thể tổng hợp từ nhiều nguồn: survey, store review của app đối thủ, phỏng vấn.
+    - Mỗi dòng có **Source ID,** loại nguồn, quote nguyên văn và nguồn đó ủng hộ điều gì.
     - Vì có Source ID, chúng ta lần ngược từ insight về quote bất cứ lúc nào. Đây cũng là chỗ để kiểm câu insight ở bước tiếp theo.
-
-  > Insight của chúng ta hiện có bao nhiêu nguồn đứng sau, và loại nguồn nào đang thiếu?
 - 🎨 Visual hint: IMAGE. Ảnh file insight bên phải, ba ô tóm tắt bên trái.
 
 ---
@@ -560,12 +555,12 @@ last_synced: 2026-12-22
   - 3. What else could explain it? (other explanations)
     - Insight đang giải thích một hành vi bằng một lý do. Câu hỏi là: còn lý do nào khác cũng giải thích được hành vi đó không?
     - Ví dụ: insight nói người dùng bỏ giữa chừng vì giá. Nhưng họ cũng có thể bỏ vì giao diện khó hiểu, hoặc vì khuyến mãi đã hết.
-    - Chúng ta xem transcript có câu nào loại được lý do nào không.
-    - Nếu không loại được, insight chưa đủ chắc chắn
+      - Chúng ta xem transcript có câu nào loại được lý do nào không.
+      - Nếu không loại được, insight chưa đủ chắc chắn
   - 4. What data was missed?
     - Dữ liệu nào mâu thuẫn với insight, hoặc nằm ngoài scope?
   - 5. What data would disprove it?
-    - Câu hỏi là: nếu gặp người dùng nào, hay thấy câu nói nào, thì chúng ta phải bỏ insight này?
+    - Khi gặp interview mới conflict với interview cũ, thì liệu data đó còn đúng hay không?
     - Ví dụ: insight nói người dùng mới sợ lộ thông tin khi đăng ký. Nếu phỏng vấn thêm một người mới và họ nói chẳng lo gì cả, insight phải thu hẹp lại hoặc bỏ. Nghĩ trước điều này giúp chúng ta biết cần hỏi thêm ai.
   - 6. Chạy tự động
     - Không cần kiểm tay mỗi lần. Viết năm câu thành rule hoặc skill synthesis để AI tự chạy, chúng ta chỉ duyệt kết quả.
@@ -628,7 +623,8 @@ last_synced: 2026-12-22
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Sau một đợt phỏng vấn, việc cuối cùng là giao một research report, không phải gửi một đống transcript hay bảng theme.
+  - Sau một đợt phỏng vấn hay survey, việc cuối cùng là giao cho stakeholder một cái report
+  - không phải gửi một đống transcript hay bảng theme.
   - 1. Stays with you
     - Transcript, bảng theme và Insight. Nhưng mà khi người khác không cần đọc, nhưng khi có ai hỏi thì chúng ta mở ra kiểm lại được.
   - 2. Bạn giao
@@ -638,12 +634,9 @@ last_synced: 2026-12-22
   - 3. Product và Design
     - Ở nhiều công ty, người đọc report là hai team này.
     - Việc thứ hai là đối chiếu assumption của team với bằng chứng: giả định nào được xác nhận, giả định nào bị bác.
-    - Tạo opportunity
-    - Report này đi tới stakeholder, nên AI không làm hết. AI soạn nháp, chúng ta đọc lại, sửa và chịu trách nhiệm trước khi gửi.
-    - Kgoong
-    - Giờ xem report gồm những phần nào.
-
-  > Câu hỏi thêm (bỏ qua nếu trễ giờ): Ở team của chúng ta, ai đọc kết quả phỏng vấn, và họ làm gì sau khi đọc?
+    - Tạo  opportunity
+    - Report này đi tới stakeholder, nên AI không làm hết.
+    - AI soạn nháp, chúng ta đọc lại, sửa và chịu trách nhiệm trước khi gửi.
 - 🎨 Visual hint: DIAGRAM. Ba cột: Stays with you (viền nét đứt), You deliver (nền ink), Product and design; mũi tên giữa các cột, hiện lần lượt.
 
 ---
@@ -933,12 +926,12 @@ last_synced: 2026-12-22
 - Ví dụ: Có (Travel Buddy demo).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là bước 2: AI draft persona thành một file markdown. Mỗi persona có Who, Goals, Frustrations, Evidence và Design implications.
+  - Đây là bước 2: AI draft persona thành một file markdown.
+  - Mỗi persona có Who, Goals, Frustrations, Evidence và Design implications.
   - Phần Supports ghi insight nào đứng sau persona này, và Evidence ghi persona dựng từ bao nhiêu người, để chúng ta không viết quá dữ liệu.
   - Hình là phần đầu của file personas.md.
   - Nguồn: Travel Buddy demo
-
-  > dòng nào trong persona này chưa có insight đỡ?
+  - vậy là xong Persona, dừng lại cho mng hỏi Xong rồi brean 5'
 - 🎨 Visual hint: IMAGE. Ảnh chụp toàn màn hình, không chữ trên slide.
 
 ---
@@ -1003,10 +996,8 @@ last_synced: 2026-12-22
   - 2. WHY
     - Cho thấy chỗ đau xảy ra ở bước nào và sau điều gì, thay cho một danh sách pain point rời rạc. Lúc cùng vẽ, cả team cũng phải thống nhất cách hiểu.
   - 3. WHEN
-    - Dùng khi mục tiêu kéo dài qua nhiều bước hoặc nhiều kênh. Vấn đề chỉ nằm trong một màn hình thì không cần.
-    - Chúng ta liệt kê giai đoạn trước, AI đề xuất bước còn thiếu và điền ô từ insight. Ô nào không có insight thì ghi assumption.
-
-  > Câu hỏi thêm (bỏ qua nếu trễ giờ): Journey chúng ta đang vẽ có mấy giai đoạn? Gõ một con số vào chat.
+    - Dùng khi mục tiêu kéo dài qua nhiều bước hoặc nhiều kênh.
+    - Vấn đề không chỉ nằm trong một design screen
 - 🎨 Visual hint: DIAGRAM. Tiêu đề trái, icon đường đi ba điểm dừng phải; ba cột What / Why / When hiện lần lượt theo click.
 
 ---
@@ -1025,9 +1016,9 @@ last_synced: 2026-12-22
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Một journey map có năm hàng: stage, actions, cảm xúc, pain và insight ID.
-  - Stage do chúng ta liệt kê trước.
+  - Stage do chúng ta liệt kê trước. **Nó phải được align với high level product mà AI không giúp cho bạn quyết đjnh được**
   - Actions là việc người dùng làm ở từng giai đoạn.
-  - Cảm xúc là đường đi qua năm giai đoạn; điểm thấp nhất là chỗ đau chính.
+  - Cảm xúc là đường đi qua các stage của journey; điểm thấp nhất là chỗ nhiều challedge mà user complaint
   - Pain đặt đúng ở bước gây ra nó.
   - Insight ID là hàng chương trình thêm vào. Ô nào không có insight thì ghi assumption.
   - Nghĩa là pain point nêu ở persona phải xuất hiện lại ở đúng bước gây ra nó, và chỗ nào còn là suy đoán thì phải được đánh dấu.
@@ -1319,33 +1310,15 @@ last_synced: 2026-12-22
   - 1. WHAT
     - Theo NN/g, user need statement còn được gọi là problem statement hoặc point-of-view statement (NN/g).
     - Insight statement và problem statement cùng format nhưng khác vai trò.
-    - Insight statement viết từ một theme.
-    - Problem statement là câu team chọn và đồng ý, và có thể gộp nhiều insight.
+      - Insight statement viết từ một theme.
+      - Problem statement là câu team chọn và đồng ý, và có thể gộp nhiều insight.
   - 2. WHY
     - Team đồng ý với nhau về vấn đề trước, rồi mới liệt kê các hướng giải.
-    - Nếu mỗi người hiểu vấn đề một kiểu thì ý tưởng nào cũng khó so sánh.
+    - **Nếu mỗi người hiểu vấn đề một kiểu thì ý tưởng nào cũng khó so sánh.**
   - 3. WHEN
     - Viết khi insight chỉ ra nhiều vấn đề khác nhau, hoặc mỗi người trong team đang mô tả vấn đề một kiểu.
     - Một product không chỉ có một problem statement. Team viết nhiều câu rồi chọn câu nào đáng giải quyết trước.
-    - Câu được chọn có thể làm gốc của opportunity map. Nếu team đã có outcome rõ thì outcome làm gốc.
 - 🎨 Visual hint: DIAGRAM. Tiêu đề trái, icon người đứng trước rào cản phải; ba cột What / Why / When hiện lần lượt theo click.
-
----
-
-### SPLIT · A problem statement, Travel Buddy
-- Kicker: Example · Travel Buddy
-- Title: Selected problem *statement*
-- On-slide:
-  - Travelers use multiple apps per trip because no single place brings together discovery, trustworthy peer context and planning.
-  - Source: Travel Buddy demo project · 1 interview, survey of 13
-- Ví dụ: Có.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đây là một problem statement thật trong project demo Travel Buddy, được rút gọn từ tài liệu Explore requirements.
-  - 1. Câu vấn đề
-    - Ai: người đi du lịch. Chuyện gì: mỗi chuyến phải dùng 8 đến 10 app. Vì sao: chưa có chỗ nào gộp việc khám phá, ngữ cảnh đáng tin từ người đi trước và việc lên kế hoạch.
-  - 2. Và cái statement này là được ghi ra từ rất nhiều Insight
-- 🎨 Visual hint: SPLIT. Trái: câu problem statement và hai khoảng trống; phải: icon line-art điện thoại với nhiều app rời nhau; dòng nguồn ở đáy.
 
 ---
 
@@ -1362,6 +1335,22 @@ last_synced: 2026-12-22
 
 ---
 
+### SPLIT · A problem statement, Travel Buddy
+- Kicker: Example · Travel Buddy
+- Title: Selected problem *statement*
+- On-slide:
+  - Travelers use multiple apps per trip because no single place brings together discovery, trustworthy peer context and planning.
+  - Source: Travel Buddy demo project · 1 interview, survey of 13
+- Ví dụ: Có.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - 1. Câu vấn đề
+    - Ai: người đi du lịch. Chuyện gì: mỗi chuyến phải dùng 8 đến 10 app. Vì sao: chưa có chỗ nào gộp việc khám phá, ngữ cảnh đáng tin từ người đi trước và việc lên kế hoạch.
+  - 2. Và cái statement này là được ghi ra từ rất nhiều Insight
+- 🎨 Visual hint: SPLIT. Trái: câu problem statement và hai khoảng trống; phải: icon line-art điện thoại với nhiều app rời nhau; dòng nguồn ở đáy.
+
+---
+
 ### IMAGE · Problem statements with evidence
 - Kicker: Example · Travel Buddy
 - Title: Statements *with evidence*
@@ -1375,8 +1364,6 @@ last_synced: 2026-12-22
   - Cột Evidence cho biết câu đó dựa vào nguồn nào. Ba câu đầu có cả survey và interview.
   - Câu cuối ghi rõ là thin: chỉ có survey và một interview, và hiệu ứng chưa được đo.
   - Cột Not covered yet nói điều dữ liệu chưa cho biết, ví dụ người không lên kế hoạch gì hoặc người chọn theo giá.
-
-  > trong bốn câu này, bạn chọn câu nào làm trước, và cột Evidence giúp bạn quyết định thế nào?
 - 🎨 Visual hint: IMAGE. Tiêu đề ở trên, ảnh bảng problem statement kèm evidence ở dưới.
 
 ---
@@ -1389,17 +1376,16 @@ last_synced: 2026-12-22
 - Ví dụ: Có (Travel Buddy I1, I2, I5 và ví dụ thanh toán trong notes).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Chúng ta vừa thấy problem statement. Mỗi câu là một góc nhìn, chưa cho biết cách giải.
+  - Chúng ta vừa thấy problem statement.
+  - Mỗi câu statment là một góc nhìn, chưa cho biết cơ hội giải quyết
+  - Câu statement trước có thể làm root cause của opportunity map. Nếu team đã có outcome rõ thì outcome làm gốc.
   - 1. Chọn một câu để làm trước
-    - Insight thường chỉ ra nhiều vấn đề, nên sẽ có nhiều problem statement. Team chọn câu nào đáng giải quyết trước, rồi mới đi tiếp.
-    - Ví dụ Travel Buddy: I1 chỉ ra việc phải dùng 8 đến 10 tool mỗi chuyến, I2 chỉ ra tip địa phương khó tin, I5 chỉ ra những rào cản trước khi thử. Ba vấn đề đều có evidence, nhưng không làm cùng lúc được.
+    - Insight thường chỉ ra nhiều vấn đề, nên sẽ có nhiều problem statement.
+    - Team chọn problem nào đáng giải quyết trước, rồi mới đi tiếp.
   - 2. Opportunity map
-    - Câu được chọn làm gốc của cây. Cây tách vấn đề đó thành nhiều nhu cầu, mỗi nhu cầu truy về một insight, để team so sánh rồi mới chọn.
-    - Ví dụ chung: vấn đề “người dùng bỏ giữa chừng khi thanh toán” có thể tách thành các nhu cầu như biết tổng tiền từ trước, tin rằng thanh toán an toàn, sửa lại giỏ hàng dễ dàng. Ba nhu cầu này dẫn tới ba hướng thiết kế khác nhau.
+    - Câu được chọn làm gốc của cây.
   - 3. Khi đã có outcome rõ
     - Outcome làm gốc luôn, không cần viết problem statement.
-
-  > Nếu project của bạn có ba problem statement, bạn chọn câu nào làm trước, và dựa vào đâu?
 - 🎨 Visual hint: TYPOGRAPHIC. Slide chuyển tiếp: nền ink, icon line-art (một ô problem, mũi tên tím, cây nhu cầu), một câu hai dòng căn giữa, dòng hai tím nhạt.
 
 ---
@@ -1416,10 +1402,9 @@ last_synced: 2026-12-22
 - Speaker notes:
   - Opportunity map là một cây. Trong khoá này, cây dừng ở opportunity.
   - 1. WHAT
-    - Gốc là outcome mà team muốn thấy, hoặc problem statement đã chốt từ insight. Các nhánh là opportunity, mỗi nhánh truy về insight ID.
+    - Gốc là outcome mà team muốn thấy, hoặc problem statement đã chốt từ insight. Các nhánh là opportunity
     - Teresa Torres định nghĩa opportunity là một nhu cầu, pain point hoặc mong muốn chưa được đáp ứng. Cách thử của Torres: nếu chỉ có đúng một cách giải thì đó là giải pháp chứ chưa phải opportunity (Product Talk).
     - Cây của Torres còn có tầng solution và assumption test, chúng ta để cho buổi sau.
-    - Ví dụ chung: gốc là nhiều người dùng mới quay lại dùng sau lần đầu. Một nhánh là người dùng mới cần biết tổng chi phí trước khi cam kết.
   - 2. WHY
     - Cả team thấy mọi thứ có thể giải trên một trang. Mỗi nhánh có evidence, nên chọn nhánh nào là chọn có căn cứ.
     - Cây gắn nhu cầu của khách với outcome của business, nên khi nói chuyện với stakeholder cũng dễ hơn.
@@ -1533,21 +1518,18 @@ last_synced: 2026-12-22
     - Bốn yếu tố: sizing, importance, company fit và market position.
     - Sizing là bao nhiêu người, bao lâu một lần; importance là mức quan trọng với mục tiêu kinh doanh; company fit là độ hợp với công ty; market position là vị thế nó mang lại.
     - Trước bốn yếu tố này, xếp ưu tiên theo severity, context và reach, không theo số lần được nhắc.
-  - **Ai làm gì:**
+    - **Ai làm gì:**
     - AI draft cả bốn cột, chúng ta review rồi mới chốt Pick hay Drop. Review theo tiêu chí rõ ràng:
-    - Importance: so với Business Principles đã setup. Principle nào bị ảnh hưởng, và ảnh hưởng mạnh hay nhẹ
-    - Sizing: đối chiếu với số problems trong insights. Bao nhiêu người nói, ở bao nhiêu interview, có đúng với mức AI chấm không
-    - Company fit: so với chiến lược và năng lực hiện tại của công ty. AI chỉ chấm đúng nếu chúng ta đưa chiến lược vào prompt
-    - Market: so với đối thủ và vị thế sản phẩm, cần dữ liệu thị trường do chúng ta cung cấp
-    - Pick hay Drop là quyết định của chúng ta.
+      - Importance: so với Business Principles đã setup. Principle nào bị ảnh hưởng, và ảnh hưởng mạnh hay nhẹ
+      - Sizing: đối chiếu với số problems trong insights. Bao nhiêu người nói, ở bao nhiêu interview, có đúng với mức AI chấm không
+      - Company fit: so với chiến lược và năng lực hiện tại của công ty. AI chỉ chấm đúng nếu chúng ta đưa chiến lược vào prompt
+      - Market: so với đối thủ và vị thế sản phẩm, cần dữ liệu thị trường do chúng ta cung cấp
+      - Pick hay Drop là quyết định của chúng ta.
   - 2. **Quyết định nằm ở chúng ta**
-    - Opportunity 1 được chọn vì điểm cao ở cả importance và company fit. Opportunity 2 gần giống, có thể đi cùng nhóm với 1 nếu cùng một vấn đề gốc.
-    - Opportunity 3 bị loại vòng này vì company fit thấp, hoặc chưa đủ evidence. Ghi lý do thì khi evidence đổi chúng ta mở lại được.
+    - **Chỗ này rất là quan trọng cho việc HUMAN JUDGEMENT  - yếu yếu là bị AI dắt liền**
   - 3. **Severity cũng rất quan trọng**
     - Chúng ta nên viết Severity thành một standard riêng, để AI và cả team chấm theo cùng một thang.
     - Mở Travel App cho lớp xem: standards/severity-levels.md. Thang 0 đến 4 dựa theo Nielsen: 0 không phải vấn đề, 1 thẩm mỹ, 2 nhỏ, 3 lớn, 4 nghiêm trọng.
-    - Chấm theo ba yếu tố, xét cùng nhau: frequency (gặp thường không), impact (vượt qua khó không), persistence (có gặp lại không).
-    - Mức 4 phải sửa trước khi release. Mức 3 cần quyết định rõ: sửa, hoặc chấp nhận và ghi lại lý do.
 - 🎨 Visual hint: TABLE. Bảng không viền dọc, năm cột, ba dòng; cột cuối là nhãn Pick (nền ink) hoặc Drop (viền nét đứt); hiện dần theo click.
 
 ---
