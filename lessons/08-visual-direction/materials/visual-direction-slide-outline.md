@@ -33,7 +33,7 @@ last_synced: 2026-12-23
   - Chào cả nhóm, đây là Lesson 8
   - Đầu giờ chúng ta chữa bài của Lesson 7
   - Sau đó là moodboard, visual direction và key screens
-  - Cuối buổi bạn làm moodboard và visual direction ngay trên lớp; key screens làm ở nhà
+  - Cuối buổi bạn làm moodboard và bắt đầu visual direction ngay trên lớp. Về nhà bạn viết nốt visual direction, rồi dựng key screens
 
 ---
 
@@ -95,7 +95,7 @@ last_synced: 2026-12-23
   - Câu hỏi cho lớp: Bạn lấy tham khảo hình ảnh ở đâu, ví dụ?
 
   > Concept sketch cho biết ý tưởng là gì. Giờ chúng ta chọn nó trông ra sao.
-- 🎨 Visual hint: TYPOGRAPHIC. Nền paper-deeper.
+- 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, số 01 lớn ở góc trên bên trái.
 
 ---
 
@@ -109,13 +109,13 @@ last_synced: 2026-12-23
   - 04 Key screens
 - Ví dụ: có (bản nháp, Urban Farming hoặc project của học viên, demo chưa chốt)
 - Câu hỏi hay gặp:
-  - Key screens có phải prototype không? Không. Là 5 đến 7 màn hình tĩnh; prototype ở Lesson 9.
+  - Key screens có phải prototype không? Không. Là 5 đến 7 màn hình tĩnh; prototype ở Lesson 9 và 10.
 - Speaker notes:
   - Mỗi bước dùng output của bước trước làm input: sketch và flow vào moodboard, moodboard ra vài bản style, bản được chọn thành visual direction, rồi visual direction cộng sketch ra key screens
   - Output của buổi này là input của Lesson 9
 
   > **Output của bước này là input của bước sau.**
-- 🎨 Visual hint: SCHEMATIC. Process bốn bước ngang, mũi tên input và output giữa các bước.
+- 🎨 Visual hint: SCHEMATIC. Bốn hình line art xếp ngang, giữa các hình có mũi tên: sketch và flow, moodboard với ba style, màn được chọn với trang direction, năm key screens. Mỗi hình có số và nhãn bên dưới.
 
 ---
 
@@ -201,7 +201,7 @@ last_synced: 2026-12-23
 ### IMAGE · Traditional boards
 - Kicker: Examples
 - Title: A board before AI
-- On-slide: Two boards compiled by a designer (credit and link on the slide)
+- On-slide: Two boards compiled by a designer (credit on the slide)
 - Ví dụ: có (hai ảnh Tubik trong assets: moodboard-tubik-style-1.webp, moodboard-tubik-ui-2.webp; link bài gốc chưa có `[to confirm]`)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -228,7 +228,7 @@ last_synced: 2026-12-23
   - Đây là nghiên cứu nhỏ, chỉ là tín hiệu; thứ tự bạn trước AI sau là suy luận của chương trình
 
   > **Bạn chọn trước. AI mở rộng sau.**
-- 🎨 Visual hint: COMPARE. Hai cột, cột "You first" là hướng nên làm; không dùng card nổi bật.
+- 🎨 Visual hint: COMPARE. Hai hình line art cạnh nhau. "You first" là board sáu hình khác nhau, thêm hai ô nét đứt của AI ở cuối. "AI first" là một hình AI kéo theo bốn bản gần giống nó. Dòng evidence nằm dưới cùng.
 
 ---
 
@@ -284,7 +284,7 @@ last_synced: 2026-12-23
   - Câu hỏi cho lớp: Board không có từ mood thì khác gì một bộ sưu tập hình đẹp?
 
   > **Board không có từ mood chỉ là một bộ sưu tập hình đẹp.**
-- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+- 🎨 Visual hint: Khuôn How to. Bên trái là bốn bước có icon line-art, giữa các bước có mũi tên xuống. Bên phải là ảnh khung chat chứa prompt, bên dưới là dòng dự phòng. Khung chat hiện cùng bước 03.
 
 ---
 
@@ -312,7 +312,7 @@ last_synced: 2026-12-23
   - Câu hỏi cho lớp: Nếu AI đề xuất một hình rất đẹp mà không gắn với từ mood nào, bạn làm gì?
 
   > **Bạn quyết định giữ hay bỏ.**
-- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+- 🎨 Visual hint: Khuôn How to. Bên trái là bốn bước có icon line-art, giữa các bước có mũi tên xuống. Bên phải là ảnh khung chat chứa prompt, bên dưới là dòng dự phòng. Khung chat hiện cùng bước 03.
 
 ---
 
@@ -337,7 +337,7 @@ last_synced: 2026-12-23
   - Một preprint thấy việc cho model nêu vài phương án theme trước khi viết code làm kết quả đa dạng hơn (arXiv 2609.15078, chấm bằng LLM)
 
   > **Sửa bằng chữ trước, rồi mới dựng.**
-- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+- 🎨 Visual hint: Khuôn How to. Bên trái là bốn bước đánh số 01 đến 04. Bên phải là khung chat chứa prompt (bo góc, viền nhạt, có nút thêm, gửi và micro), bên dưới là dòng dự phòng. Khung chat hiện cùng bước 03.
 
 ---
 
@@ -364,7 +364,7 @@ last_synced: 2026-12-23
   - Slide sau là ba màn demo của Urban Farming
 
   > **Chỉ đổi style, giữ nguyên phần còn lại.**
-- 🎨 Visual hint: Khuôn How to của Lesson 1, như slide trước.
+- 🎨 Visual hint: Khuôn How to có khung chat, như slide trước.
 
 ---
 
@@ -392,6 +392,7 @@ last_synced: 2026-12-23
 - Speaker notes:
   - Ở vòng này chúng ta giữ layout, chữ và ảnh, chỉ đổi màu, nên so được riêng màu
   - Chữ và số trên các trang là chữ mẫu, không phải số liệu thật
+  - Vòng trước đó chúng ta đổi cả bố cục, nên khó biết người xem thích style hay thích layout
   - Muốn trộn yếu tố của hai bản thì ghi lý do; Warren cảnh báo đưa nhiều bản đầy đủ dễ dẫn đến một bản chắp vá
   - Câu hỏi cho lớp: Bạn thấy bản nào "tươi" nhất, và vì sao?
 - 🎨 Visual hint: IMAGE. Một ảnh rộng, dòng chú thích nhỏ phía dưới.
@@ -440,7 +441,7 @@ last_synced: 2026-12-23
   - Câu hỏi cho lớp: Trang này đủ để người khác dựng màn hình mà không phải hỏi lại bạn chưa?
 
   > **Đủ để người khác dựng màn hình mà không phải hỏi lại.**
-- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+- 🎨 Visual hint: Khuôn How to. Bên trái là bốn bước có icon line-art, giữa các bước có mũi tên xuống. Bên phải là ảnh khung chat chứa prompt, bên dưới là dòng dự phòng. Khung chat hiện cùng bước 03.
 
 ---
 
@@ -483,7 +484,7 @@ last_synced: 2026-12-23
   - Màu đất làm nền, xanh lá để nhấn
   - Ảnh nhìn từ trên xuống, chừa khoảng trống bên trái cho headline
   - Kiểu hình là ảnh chụp thật, không dùng 3D
-  - Cần loại ảnh trông dàn dựng và chữ nằm trong ảnh
+  - Loại ảnh trông dàn dựng và chữ nằm trong ảnh
   - Câu hỏi cho lớp: Trong sáu mục này, mục nào sản phẩm của bạn chưa có câu trả lời?
 - 🎨 Visual hint: Hình line art ở giữa, sáu nhãn ở hai bên, mỗi nhãn một đường kẻ vào hình.
 
@@ -560,7 +561,7 @@ last_synced: 2026-12-23
   - Câu hỏi cho lớp: Mỗi màn của bạn đến từ bước nào của flow?
 
   > **Mỗi màn ghi rõ nó đến từ bước nào của flow.**
-- 🎨 Visual hint: Khuôn How to của Lesson 1: trái là bốn bước đánh số, phải là khung Prompt viền đậm, dưới trái là đường dự phòng. Khung Prompt hiện cùng bước 03.
+- 🎨 Visual hint: Khuôn How to. Bên trái là bốn bước có icon line-art, giữa các bước có mũi tên xuống. Bên phải là ảnh khung chat chứa prompt và ba file đính kèm (sketch, đoạn flow, visual direction), bên dưới là dòng dự phòng. Khung chat hiện cùng bước 03.
 
 ---
 
@@ -580,7 +581,7 @@ last_synced: 2026-12-23
   - Khi lấy cảm hứng: học vì sao hình hợp mood, đổi ít nhất hai yếu tố, ghi nguồn
 
   > **Hai đường, cùng một input.**
-- 🎨 Visual hint: COMPARE. Hai cột bằng nhau, không card nổi bật.
+- 🎨 Visual hint: SCHEMATIC. Ba input bên trái tách thành hai đường Figma và AI, rồi gặp lại ở năm key screens bên phải. Mỗi đường là một khung có hình line art và một câu.
 
 ---
 ### RECAP · Visual direction
@@ -636,7 +637,7 @@ last_synced: 2026-12-23
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Phần thực hành làm trên project của bạn, từ concept sketch của Lesson 7. Moodboard và visual direction làm trên lớp, key screens làm ở nhà.
+  > Phần thực hành làm trên project của bạn, từ concept sketch của Lesson 7. Trên lớp bạn làm moodboard và bắt đầu visual direction. Về nhà bạn viết nốt visual direction, rồi dựng key screens.
 
   - Chi tiết từng bước nằm trong practice sheet
   - Moodboard: chọn từ mood và reference trước, rồi thử 2 đến 3 style trên cùng một màn
