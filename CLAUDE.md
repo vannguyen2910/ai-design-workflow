@@ -21,7 +21,7 @@ Mọi chữ tiếng Việt trong repo này (lesson, slide outline, practice, và
 Khi được yêu cầu đồng bộ:
 
 - Deck, slide outline và lesson của cùng một buổi phải khớp nhau. Winnie hay sửa thẳng trên deck, nên đối chiếu deck đang chạy trước.
-- Deck practice và file practice `.md` phải khớp nhau, nhất là phần nào làm ở nhà và phần nào làm trên lớp. Mỗi mục trong "Việc cần làm" ghi "(Homework)", "(In class)" hoặc "(Homework, sau buổi)" đúng như deck.
+- Practice chỉ có file `.md`, không có deck riêng. Mỗi mục trong "Việc cần làm" ghi rõ "(Homework)", "(In class)" hoặc "(Homework, sau buổi)".
 
 ## File mới để ở đâu
 

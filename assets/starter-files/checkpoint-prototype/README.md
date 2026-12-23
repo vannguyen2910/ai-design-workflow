@@ -1,6 +1,6 @@
 # Checkpoint prototype (week 6)
 
-A working three-screen first-order flow for the fictional Delivery App project, built on the starter design system. Use it if you missed week 5, or if you want a known starting point for the refine and alignment-check practice. Open `index.html` in a browser.
+A working three-screen first-order flow for the fictional Delivery App project, built on the starter design system. Use it if you missed week 5, or if you want a known starting point for the UX audit in Lesson 11. Open `index.html` in a browser.
 
 **Flow:** Start, Choose your delivery time, Check your first order (then "You are set").
 

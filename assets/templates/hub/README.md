@@ -6,7 +6,7 @@ One hub per project: a folder of linked pages that stores every output of the pr
 | File | You edit it? | What it is |
 |---|---|---|
 | `hub-data.js` | **Yes** | The list of every item (O opportunity, H hypothesis, D decision, P principle, T test, M metric), what each links to, the gate status, and the agreement status |
-| `index.html` … `case-log.html` (9 pages) | **Yes (content)** | One page per lesson. Write your content; keep the structure |
+| `index.html` … `case-log.html` (9 pages) | **Yes (content)** | One page per stage of the project. Write your content; keep the structure |
 | `hub.css` | No | The look: black, white and purple only |
 | `hub.js` | No | Builds the menu, turns IDs into links, shows what each item connects to, and builds the alignment table and warnings |
 
@@ -16,7 +16,7 @@ One hub per project: a folder of linked pages that stores every output of the pr
 3. Open `index.html`. The alignment table and warnings (decisions with no user need behind them, opportunities no decision serves, untested hypotheses, a decision pulling against a principle, missing principles, broken links) build themselves.
 4. Any ID you type in the text of a page becomes a link automatically.
 
-## One page per lesson
+## One page per stage
 Scope (shape the brief) → Evidence (discover) → Problem brief (define) → Options, flows, prototype (develop) → Alignment check → Findings (deliver) → Handoff and measurement → Project log. The Overview fills itself.
 
 
