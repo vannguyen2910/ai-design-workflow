@@ -10,7 +10,7 @@ duration: "90 min"
 date: 2026-12-13
 draft: true
 previous-session: "Explore Ideas"
-next-session: "AI Prototyping"
+next-session: "Design System in Code"
 ---
 Buổi này đầu giờ chữa bài về nhà của [Lesson 7](../../07-explore-ideas/materials/explore-ideas-lesson.md). Sau đó bạn học cách đi từ moodboard đến vài bản style của cùng một màn, chọn một bản và viết visual direction (mục 1). Trên lớp bạn làm phần này trong một activity (mục 1.7, [bài practice](visual-direction-practice.md)). Key screens là bài tập về nhà.
 
@@ -19,12 +19,14 @@ Buổi này đầu giờ chữa bài về nhà của [Lesson 7](../../07-explore
 ## Nội dung buổi học
 
 1. Moodboard, style, visual direction và key screens
+2. Brand imagery: chọn loại hình, giữ phong cách nhất quán và kiểm ảnh trước khi dùng
 
 ## Sau buổi học, bạn có thể
 
 1. Dựng moodboard từ reference bạn chọn, viết visual direction, và dùng AI mở rộng sau khi bạn đã có board của mình
 2. Đọc board ra màu, chữ, hình khối, mật độ, rồi thử 2 đến 3 style trên cùng một màn trước khi chọn
 3. Dựng 5 đến 7 key screens từ concept sketch cộng visual direction, bằng Figma hoặc bằng AI
+4. Viết khối Imagery cho visual direction và kiểm một ảnh brand trước khi dùng
 
 ---
 
@@ -156,6 +158,10 @@ Do not add features that are not on my sketch.
 
 Công cụ AI không đọc được ảnh thì dán mô tả từng hình và từng nhãn thay cho ảnh. Nếu AI không dựng được màn, hãy làm style tile trong Figma hoặc FigJam từ mô tả đã sửa.
 
+![Cùng một màn chọn gói theo mùa trong ba style](../assets/urban-three-styles.png)
+
+*Demo Urban Farming: ba hướng Chợ sáng, Bếp nhà và Vườn thoáng trên cùng một màn, cùng nội dung và layout. Tên gói và giá là chữ mẫu, không phải số liệu thật.*
+
 **Bạn kiểm ba điều:** nội dung và layout có giữ nguyên không; người không làm thiết kế có thấy các bản khác nhau không; mỗi bản có khớp nhóm từ mood của nó không. NN/g khuyên khi so biến thể thì khác biệt phải rõ và nên đảo thứ tự cho xem ([Megan Chan, 2024](https://www.nngroup.com/articles/testing-visual-design/)).
 
 **Xem 5 giây.** Đưa người bên cạnh xem mỗi bản 5 giây rồi hỏi: "What is the first word that comes to mind?" So từ họ nói với từ mood của bạn. 5 giây đủ để có ấn tượng về style, không đủ để đọc chữ (NN/g, bài trên).
@@ -174,7 +180,7 @@ Chuỗi board, mô tả style rồi dựng màn là thiết kế của chương 
 
 ### 1.5 Visual direction
 
-Visual direction là một trang ghi lại điều board và bản style được chọn đã chốt: bốn đến năm từ mood, bảng màu, kiểu chữ, phong cách hình (bo góc, đổ bóng, mật độ), và lý do cho từng lựa chọn. Đủ để người khác dựng màn hình theo mà không phải hỏi lại. Đây là input của key screens và là một phần input của design system ở Lesson 9.
+Visual direction là một trang ghi lại điều board và bản style được chọn đã chốt: bốn đến năm từ mood, bảng màu, kiểu chữ, phong cách hình (bo góc, đổ bóng, mật độ), và lý do cho từng lựa chọn. Đủ để người khác dựng màn hình theo mà không phải hỏi lại. Đây là input của key screens và là một phần input của design system ở Lesson 9. Nếu sản phẩm có ảnh hoặc minh hoạ, trang này cần thêm khối Imagery (mục 2.2).
 
 **Carry to Lesson 9.** Cuối trang visual direction thêm một khối ba dòng, để Lesson 9 dùng lại mà không phải làm lại:
 
@@ -244,7 +250,78 @@ Bạn làm một mình trên project của mình, người bên cạnh làm ngư
 
 ---
 
-## 2. Common mistakes
+## 2. Brand imagery
+
+Màu, chữ và hình khối chưa đủ để nhận ra một brand. Ảnh và minh hoạ trên trang cũng cho người xem một cảm giác, vì vậy bạn cần chọn chúng theo từ mood như đã làm với style.
+
+| | |
+|---|---|
+| **What** | Ảnh, minh hoạ, icon và hình dùng cho hero hoặc chiến dịch, theo cùng một hướng |
+| **Why** | Người xem thấy sản phẩm là một thể thống nhất qua nhiều màn và nhiều trang |
+| **When** | Sau khi đã chọn style, trước khi đưa hình vào key screens |
+| **How with AI** | Bạn viết khối Imagery trước, AI soạn các phương án ảnh, bạn chọn và kiểm |
+| **AI không làm** | Quyết định brand trông ra sao, hoặc kiểm quyền sử dụng thay bạn |
+
+### 2.1 Chọn loại hình theo từ mood
+
+Các hình dưới đây lấy từ vòng thử brand cho trang của chính khoá học. Bạn xem từng loại rồi tự hỏi: loại nào khớp với từ mood của mình?
+
+| Loại hình | Ví dụ | Câu hỏi nên hỏi |
+|---|---|---|
+| Ảnh công việc thật | ![Tay cầm sticky note các research method](../assets/imagery-work-notes.jpg) ![Bàn làm việc với sổ vẽ flow](../assets/imagery-work-desk.jpg) | Người xem có thấy công việc của họ trong đó không? |
+| Nhân vật 3D | ![Bốn robot ngồi trước laptop](../assets/imagery-robots.jpg) ![Một robot trước bàn phím](../assets/imagery-robot.jpg) | Nhân vật này nói gì về brand, ngoài việc "có AI"? |
+| Hình khái niệm về AI | ![Người chạm vào màn hình hologram](../assets/imagery-hologram.jpg) | Đổi logo sang brand khác thì hình còn dùng được không? Nếu còn thì hình đang quá chung chung. |
+| Minh hoạ phẳng theo màu brand | ![Trang landing với các khối màu xếp thành bậc thang](../assets/imagery-flat-illustration.png) | Hình khối và màu có theo đúng visual direction không? |
+
+### 2.2 Khối Imagery trên trang visual direction
+
+Thêm khối này vào trang visual direction. Mỗi dòng viết đủ cụ thể để người khác chọn ảnh mà không phải hỏi lại.
+
+| Mục | Cần ghi | Ví dụ Urban Farming (bản nháp `[to confirm]`) |
+|---|---|---|
+| Chủ thể và con người | Ai hoặc cái gì xuất hiện, đang làm gì | Rau theo mùa, tay người trồng đang đóng gói |
+| Ánh sáng | Nguồn sáng và độ tương phản | Ánh sáng tự nhiên buổi sáng, bóng mềm |
+| Màu | Màu theo vai trò, lấy từ visual direction | Màu đất làm nền, xanh lá để nhấn |
+| Bố cục | Góc chụp, chỗ chừa cho headline | Nhìn từ trên xuống, chừa khoảng trống bên trái |
+| Kiểu hình | Ảnh chụp, minh hoạ hay 3D | Ảnh chụp |
+| Điều cần loại | Những thứ không được xuất hiện | Ảnh trông dàn dựng, chữ nằm trong ảnh |
+
+### 2.3 Giữ một phong cách qua nhiều ảnh
+
+Tạo một ảnh đẹp thì dễ hơn tạo sáu ảnh trông cùng một brand. **Suy luận của chương trình:** bạn biến khối Imagery thành một đoạn prompt cố định, đính kèm một ảnh tham chiếu style và mỗi lần chỉ đổi dòng chủ thể. Ảnh tham chiếu đôi khi kéo theo cả nội dung của nó `[to confirm]` (preprint, chưa đọc bài), nên bạn kiểm lại từng ảnh.
+
+```
+Style for every image (do not change):
+[subject and people rules, lighting, colour roles, composition, image type, things to leave out].
+Use the attached image for style only, not for its content.
+This image shows: [the only line you change].
+Do not put text or a logo in the image.
+```
+
+Logo và chữ nên đặt trong công cụ thiết kế, không để AI vẽ vào ảnh. Icon nên lấy từ icon library, còn AI chỉ dùng để thử ý.
+
+### 2.4 Kiểm trước khi dùng
+
+Thử trước với hình trên slide: hình này cài năm lỗi. Đó là bàn tay sáu ngón, biển viết sai chính tả, bóng đổ về phía mặt trời, lời khen năm sao bịa ra và một robot neon không thuộc style của brand.
+
+Sau đó kiểm ảnh của bạn theo sáu mục. Checklist này do chương trình suy ra và chưa được kiểm chứng.
+
+| Mục | Câu hỏi để kiểm |
+|---|---|
+| On brand | Ảnh có đúng màu, ánh sáng, bố cục và từ mood trong khối Imagery không? |
+| Consistent | Đặt sáu ảnh cạnh nhau, nhân vật, style, nét và phối cảnh có nhất quán không? |
+| No errors | Tay, mặt, chữ, logo, chi tiết sản phẩm và bóng đổ có lỗi không? |
+| Honest | Ảnh có hứa điều sản phẩm không làm được, hoặc dựng khách hàng và lời khen giả không? Ảnh có lặp lại định kiến, hoặc dùng gương mặt người thật chưa đồng ý không? |
+| Rights | Bạn có quyền với ảnh tham chiếu đã tải lên, và gói đang dùng có cho phép dùng ảnh tạo ra cho mục đích này không? |
+| Label | Người xem có thể tưởng là ảnh thật không? Nếu có thì kiểm nghĩa vụ gắn nhãn. |
+
+Hai mục Consistent và Rights không nhìn ra được từ một ảnh. Bạn cũng ghi lại công cụ, ngày, prompt, ảnh tham chiếu và phần người sửa. Ở mỗi vị trí trong sản phẩm, hãy tự hỏi ảnh thật, ảnh stock có giấy phép hoặc hình vẽ tay có an toàn hơn không.
+
+**Về gắn nhãn.** EU AI Act (Article 50) và Nghị định 142/2026/NĐ-CP của Việt Nam đều có yêu cầu gắn nhãn cho một số loại nội dung do AI tạo, đặc biệt là hình chân thực có người thật hoặc sự kiện thật `[to confirm]` (mới đọc tóm tắt, chưa đọc văn bản gốc). Đây không phải tư vấn pháp lý. Khi người xem nghi một ảnh là do AI tạo, họ có thể phản ứng xấu (NN/g) `[to confirm]`.
+
+---
+
+## 3. Common mistakes
 
 | Sai lầm | Biểu hiện | Cách sửa |
 |---|---|---|
@@ -253,6 +330,7 @@ Bạn làm một mình trên project của mình, người bên cạnh làm ngư
 | Đổi cả layout khi so style | Không biết người xem thích style hay thích layout | Giữ nguyên nội dung và layout, chỉ đổi style |
 | Để AI dựng board hoặc key screens trước | Hình đầu tiên của AI thành hướng nhìn | Bạn chọn reference và từ mood trước, sửa mô tả style rồi mới cho AI dựng |
 | Key screens không theo concept sketch | Màn hình đẹp nhưng sai khoảnh khắc hoặc thiếu nhãn | Đối chiếu từng màn với sketch và visual direction |
+| Mỗi ảnh một phong cách | Trang trông như ghép từ nhiều brand | Viết khối Imagery trước, giữ nguyên phần style và chỉ đổi chủ thể |
 
 ---
 
@@ -261,3 +339,4 @@ Bạn làm một mình trên project của mình, người bên cạnh làm ngư
 - Activity thử style và thời lượng từng bước chưa dạy thử `[to confirm]`. Nguồn cho bước này gồm một bài của người làm nghề, một bài NN/g và một preprint.
 - Buổi về moodboard và key screens được thiết kế lại ngày 2026-12-12, chưa dạy thử. Thời lượng từng phần là ước tính `[to confirm]`.
 - Bằng chứng về moodboard với AI dựa trên NN/g và vài nghiên cứu nhỏ (research ghi ở docs/research/reference/2026-12-12-visual-concept-ideation-with-ai.md); chưa có nghiên cứu nào đo đúng quy trình sketch cộng moodboard để ra key screens, phần đó là suy luận của chương trình. Dự án demo (Urban Farming hay project học viên) chưa chốt `[to confirm]`.
+- Mục brand imagery chưa dạy thử. Nguồn cho mục này mới được đọc qua tóm tắt tìm kiếm (research ghi ở docs/research/reference/2026-12-23-ai-visual-exploration.md) `[to confirm]`.
