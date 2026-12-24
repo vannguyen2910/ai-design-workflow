@@ -31,7 +31,7 @@ last_synced: 2026-12-24
 - Title: Explore\n*Ideas*
 - On-slide:
   - Lesson 7 · Develop
-  - From opportunity to a concept sketch you can give reasons for
+  - Go from one opportunity to a concept sketch you can defend
   - Ảnh: Product brief, user goals and a hand-drawn user flow diagram on a whiteboard
 - Speaker notes:
   - Chào cả nhóm, đây là **Lesson 7: Explore Ideas**.
@@ -44,18 +44,18 @@ last_synced: 2026-12-24
 
 ### AGENDA · Today’s agenda
 - Slide: 2 (`agenda`)
-- Kicker: Roadmap
+- Kicker: Each part feeds the next
 - Title: Today’s\n*agenda*
 - On-slide:
   - 01
   - From opportunity to solution
-  - Add the solution layer to your map, then pick
+  - Write your own solutions, then let AI stretch them
   - 02
   - User flow and process map
-  - One checked table, then the diagram
+  - Check one table, then draw both diagrams from it
   - 03
   - Concept sketching
-  - Think on paper, from one moment in the flow
+  - Put one moment from the flow on paper
 - Speaker notes:
   - Ba phần đi theo đúng thứ tự làm việc thật: **output của phần trước là input của phần sau**.
   1. **From opportunity to solution**: phần dài nhất, có activity. Chúng ta tự nghĩ trước rồi mới hỏi AI.
@@ -98,12 +98,12 @@ last_synced: 2026-12-24
 
 ### DIAGRAM · The solution layer
 - Slide: 5 (`map-extension`)
-- Kicker: Pick up where you left off
+- Kicker: Your Lesson 5 map, one layer deeper
 - Title: The *solution* layer
 - On-slide:
   - Goal and Opportunities are done
   - Now add Solutions under each one
-  - Each still traces to its insights
+  - Every opportunity keeps its insight IDs
   - Goal or Problem
   - Opportunity
   - IN-01 · IN-02
@@ -121,12 +121,12 @@ last_synced: 2026-12-24
 
 ---
 
-### STATEMENT · Friction and opportunity
+### STATEMENT · Every friction point is a possible opportunity
 - Slide: 6 (`friction-statement`)
-- Kicker: Link to the flow
-- Title: Friction and\n*opportunity*
+- Kicker: Where opportunities come from
+- Title: Every friction point\nis a *possible opportunity*
 - On-slide:
-  - Tie each one to a real step in the flow
+  - Tie each one to a real step in the flow. If no step fits, look again at the flow or the opportunity.
 - Speaker notes:
   - Mỗi friction point là một **opportunity tiềm năng**, và nên gắn với **một step thật trong flow**.
   - **Bốn kiểu friction** hay gặp: user bị vướng, handoff bị đứt, step tốn nhiều thời gian, step không cho kết quả rõ ràng.
@@ -137,10 +137,10 @@ last_synced: 2026-12-24
 
 ---
 
-### DEFINITION · Solution with “How might we”?
+### DEFINITION · What is “How might we”?
 - Slide: 7 (`hmw-what`)
 - Kicker: Definition
-- Title: Solution with\n*“How might we”?*
+- Title: What is\n*“How might we”?*
 - On-slide:
   - WHAT
   - A problem rewritten as a question.
@@ -171,13 +171,13 @@ last_synced: 2026-12-24
 
 ---
 
-### IMAGE · HMW board
+### IMAGE · Which notes hide a solution?
 - Slide: 8 (`hmw-example`)
-- Kicker: Real example
-- Title: *HMW* board
+- Kicker: Real HMW board, Urban Farming
+- Title: Which notes *hide a solution?*
 - On-slide:
   - Ảnh: Sticky notes with How might we questions, grouped by theme, with voting dots
-  - Grouped by theme, then voted
+  - Grouped by theme, then voted on with dots
 - Speaker notes:
   - Đây là **board HMW thật** từ workshop Urban Farming: giúp nông trại trong thành phố bán cho người mua gần đó. Case này khác Delivery App.
   - Các câu được **group theo theme**, ví dụ "mua sắm tiện hơn", "giá dễ chấp nhận". Chấm tròn là **vote** để chọn theme làm trước.
@@ -187,10 +187,10 @@ last_synced: 2026-12-24
 
 ---
 
-### IMAGE · Solution map
+### IMAGE · Which branch needs more?
 - Slide: 9 (`solution-map-example`)
-- Kicker: Real example
-- Title: *Solution* map
+- Kicker: Real solution map, Urban Farming
+- Title: Which branch *needs more?*
 - On-slide:
   - Ảnh: One opportunity splits into two sub opportunities, each with its own solutions
   - One opportunity, several solutions · Open another map (vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/opportunity-mapping-diagram/opportunity-map.html)
@@ -203,19 +203,19 @@ last_synced: 2026-12-24
 
 ---
 
-### STEPS · Add a solution
+### STEPS · Your ideas first, then the prompt
 - Slide: 10 (`add-process`)
-- Kicker: How to
-- Title: Add a *solution*
+- Kicker: How to add a solution
+- Title: Your ideas first, *then the prompt*
 - On-slide:
   - Pick the emptiest branch
   - Fewest solutions, or where you feel stuck
   - Write your own solutions first
-  - At least three. No AI yet
+  - At least three, before you open AI
   - Paste the prompt
-  - Give your map, fill the [brackets]
+  - Attach your map and fill in the [brackets]
   - Reread the whole tree
-  - Which branch is thick, which is empty
+  - See which branches are still empty
   - Ảnh: A chat box with a prompt that attaches the map and asks for solutions that go against a shared assumption
   - No map file? Paste only the branch you chose, with its IDs.
 - Prompt (trên slide là ảnh khung chat):
@@ -244,7 +244,7 @@ last_synced: 2026-12-24
 - Slide: 11 (`activity-add`)
 - Title: Add solutions
 - On-slide:
-  - Activity: you come up with solutions first, AI supports after.
+  - Write three solutions on your own. Then ask AI what they all assume.
 - Speaker notes:
   - Activity **8 phút**. Chọn một branch trong map của bạn, hoặc dùng Delivery App.
   1. **1 phút**: chọn branch ít solution nhất hoặc vướng nhất.
@@ -258,10 +258,10 @@ last_synced: 2026-12-24
 
 ---
 
-### COMPARE · Agreeable AI
+### COMPARE · Ask AI why your idea would fail
 - Slide: 12 (`ai-agrees`)
-- Kicker: Common mistake
-- Title: Agreeable *AI*
+- Kicker: Common mistake: asking for praise
+- Title: Ask AI why your idea *would fail*
 - On-slide:
   - Don’t ask: Is my idea good?
   - Ask instead: Why would this fail? What evidence is missing?
@@ -278,13 +278,13 @@ last_synced: 2026-12-24
 
 ---
 
-### CARDS · AI and idea diversity
+### CARDS · AI ideas can look more alike
 - Slide: 13 (`ai-diversity`)
 - Kicker: Evidence
-- Title: AI and *idea diversity*
+- Title: AI ideas can look *more alike*
 - On-slide:
   - Better individual ideas
-  - AI can lift each idea.
+  - AI can make a single idea more creative.
   - More alike as a group
   - 37 of 45 comparisons showed lower diversity.
   - So think first
@@ -304,10 +304,10 @@ last_synced: 2026-12-24
 
 ---
 
-### CARDS · Who picks?
+### CARDS · The team picks the idea
 - Slide: 14 (`ai-picks`)
-- Kicker: Common mistake
-- Title: Who *picks?*
+- Kicker: Common mistake: letting AI choose
+- Title: The team *picks the idea*
 - On-slide:
   - AI lists: Criteria and risks for each idea
   - You score: Each person alone, before talking
@@ -352,14 +352,14 @@ last_synced: 2026-12-24
 
 ---
 
-### RECAP · Key takeaways
+### RECAP · Think first, then prompt
 - Slide: 16 (`recap-solutions`)
 - Kicker: Recap · Solutions
-- Title: Key *takeaways*
+- Title: Think first, *then prompt*
 - On-slide:
   - Your own solutions go in before any prompt
-  - Ask what they share, then go against it
-  - No opportunity ID means hypothesis
+  - Ask AI what your solutions assume, then go against it
+  - No opportunity ID? Log it as a hypothesis
   - Your turn · type it in chat
   - Which part of your branch is still unclear?
 - Speaker notes:
@@ -403,13 +403,13 @@ last_synced: 2026-12-24
 
 ---
 
-### CARDS · Missing steps
+### CARDS · Which step would have helped?
 - Slide: 19 (`ai-fail`)
-- Kicker: When AI had no next step
-- Title: Missing *steps*
+- Kicker: Two real chatbot failures
+- Title: Which step *would have helped?*
 - On-slide:
   - Cursor, 2025
-  - A support bot replied with a policy that did not exist.
+  - A support bot told customers about a policy that did not exist.
   - DPD, 2024
   - A delivery chatbot swore and mocked its company when a customer asked it to.
 - Speaker notes:
@@ -424,7 +424,7 @@ last_synced: 2026-12-24
 
 ### COMPARE · User flow by hand
 - Slide: 20 (`compare-user-flow`)
-- Kicker: By hand
+- Kicker: Urban Farming, farmer side
 - Title: User flow *by hand*
 - On-slide:
   - Ảnh: Hand-made user flow: a farmer lists the weekly harvest
@@ -439,7 +439,7 @@ last_synced: 2026-12-24
 
 ### COMPARE · User flow with AI
 - Slide: 21 (`compare-user-flow-ai`)
-- Kicker: With AI
+- Kicker: The same flow, redrawn
 - Title: User flow *with AI*
 - On-slide:
   - Ảnh: The same user flow redrawn with AI: ten steps and three decisions
@@ -453,13 +453,13 @@ last_synced: 2026-12-24
 
 ---
 
-### IMAGE · User flow example
+### IMAGE · Find and order, step by step
 - Slide: 22 (`user-flow-examples`)
-- Kicker: Demo · made with AI
-- Title: User flow *example*
+- Kicker: Demo · user flow made with AI
+- Title: Find and order, *step by step*
 - On-slide:
   - Link: https://vannguyen2910.github.io/ai-design-workflow-template/project/food-deliver-app-public/work/current-user-flow/find-and-order.html
-  - Open the flow: find and order
+  - Open the live flow
 - Speaker notes:
   - User flow **tìm và đặt món**, làm cùng AI cho một app food delivery, dựa trên walkthrough ngày 23/11/2026.
   - Mở link để demo. Bấm **Show screen references** để so các step có đánh số với screen thật.
@@ -493,8 +493,8 @@ last_synced: 2026-12-24
   - Each row names its source
   - No source? The row says “unknown”
   - WHY
-  - AI only draws what is written.
-  - AI fills gaps with plausible guesses
+  - AI guesses missing steps.
+  - The guesses look plausible
   - You check the table against the real product
   - One source for user flow and process map
   - WHEN
@@ -512,14 +512,14 @@ last_synced: 2026-12-24
 
 ---
 
-### DIAGRAM · Flow narrative sample
+### DIAGRAM · Row 4 has no source yet
 - Slide: 25 (`flow-table`)
-- Kicker: Example
-- Title: Flow narrative *sample*
+- Kicker: Flow narrative, first draft
+- Title: Row 4 has *no source yet*
 - On-slide:
   - Draft: change a delivery time
   - Rows 1 and 2 come from a walkthrough
-  - Row 4 has no source: ask the team
+  - Row 4 goes to the team as a question
   - # | Step | Who | What happens | Source
   - 1 | Open app | Customer | Sees the order and its time slot | Walkthrough 1
   - 2 | Pick a new time slot | Customer | App shows the open time slots | Walkthrough 1
@@ -536,10 +536,10 @@ last_synced: 2026-12-24
 
 ---
 
-### IMAGE · Real example
+### IMAGE · A real narrative, gaps included
 - Slide: 26 (`narrative-real`)
-- Kicker: Example
-- Title: Real *example*
+- Kicker: Travel Buddy project
+- Title: A real narrative, *gaps included*
 - On-slide:
   - Ảnh: Travel Buddy flow narrative: a table of the first seven steps of the Before the trip stage, with columns #, Step, Who, What happens, Planned solution, Source
   - One step per row, with Who
@@ -639,7 +639,7 @@ last_synced: 2026-12-24
 
 ### COMPARE · Process map by hand
 - Slide: 30 (`compare-process-map`)
-- Kicker: By hand
+- Kicker: Urban Farming, two lanes
 - Title: Process map *by hand*
 - On-slide:
   - Process map with Figma
@@ -653,10 +653,10 @@ last_synced: 2026-12-24
 
 ---
 
-### COMPARE · Process map overview
+### COMPARE · What did the overview leave out?
 - Slide: 31 (`compare-process-map-ai`)
-- Kicker: With AI
-- Title: Process map *overview*
+- Kicker: The same map, grouped by stage with AI
+- Title: What did the overview *leave out?*
 - On-slide:
   - Ảnh: AI-assisted overview of the same map by stage, farmer and consumer lanes
   - Open it: claude.ai/artifact/7cwQp2xtcUwL5Ji7VrXSLv
@@ -669,10 +669,10 @@ last_synced: 2026-12-24
 
 ---
 
-### DIAGRAM · Reading a process map
+### DIAGRAM · Look for handoffs and waits
 - Slide: 32 (`processmap-read`)
-- Kicker: How to read it
-- Title: Reading a *process map*
+- Kicker: How to read a process map
+- Title: Look for *handoffs and waits*
 - On-slide:
   - Customer
   - App
@@ -698,15 +698,15 @@ last_synced: 2026-12-24
 
 ---
 
-### STEPS · File to process map
+### STEPS · Write the file, AI draws the map
 - Slide: 33 (`processmap-input`)
-- Kicker: How to
-- Title: File to *process map*
+- Kicker: How to build a process map
+- Title: Write the file, *AI draws the map*
 - On-slide:
   - Write the steps as rows
   - A markdown file, one row per step
   - Check Who and Source
-  - “unknown” where nobody can say
+  - Write “unknown” where nobody can say
   - Ask AI to draw the map
   - Who becomes a lane
   - Fix the file, redraw
@@ -724,10 +724,10 @@ last_synced: 2026-12-24
 
 ---
 
-### IMAGE · Process map example
+### IMAGE · Same rows, now with lanes
 - Slide: 34 (`narrative-to-map`)
-- Kicker: Example
-- Title: Process map *example*
+- Kicker: Travel Buddy process map
+- Title: Same rows, *now with lanes*
 - On-slide:
   - Ảnh: Travel Buddy process map as HTML, with four lanes: Traveler, Travel Buddy, Local, Companion or Contact; the Signs up step is shaded orange with the label no source yet
 - Speaker notes:
@@ -741,10 +741,10 @@ last_synced: 2026-12-24
 
 ---
 
-### STEPS · Narrative to map
+### STEPS · Draw a map from the table
 - Slide: 35 (`demo-map`)
 - Kicker: Live demo
-- Title: Narrative to *map*
+- Title: Draw a map *from the table*
 - On-slide:
   - Open the narrative: Look at the Who and Source columns
   - Paste the prompt: One lane per actor, no extra steps
@@ -762,16 +762,16 @@ last_synced: 2026-12-24
 
 ---
 
-### CARDS · Looks complete
+### CARDS · Walk every branch before you trust it
 - Slide: 36 (`check-diagram`)
 - Kicker: Common mistake
-- Title: Looks *complete*
+- Title: Walk every branch *before you trust it*
 - On-slide:
   - Every decision has two paths
   - Failure paths exist
   - Every step exists in the real product
   - Every actor is named
-  - A tidy diagram can still miss steps. Walk every branch.
+  - A tidy diagram can still miss steps.
 - Speaker notes:
   - Diagram AI vẽ thường gọn và đều, **nhìn qua tưởng đã đủ**. Đi thử từng branch rồi hãy tin.
   - Bốn dòng trên slide là **checklist của khoá**: decision đủ hai path, có failure path, step có thật, actor có tên.
@@ -783,14 +783,14 @@ last_synced: 2026-12-24
 
 ---
 
-### STEPS · AI workflow
+### STEPS · You and AI take turns
 - Slide: 37 (`ai-workflow-example`)
-- Kicker: Example
-- Title: AI *workflow*
+- Kicker: Workflow with AI
+- Title: You and AI *take turns*
 - On-slide:
   - 1 · You
   - Point to the project files
-  - The finalised ones
+  - Final versions only
   - 2 · AI
   - Drafts the flow narrative
   - A markdown table
@@ -815,17 +815,17 @@ last_synced: 2026-12-24
 
 ---
 
-### STEPS · Table to diagram
+### STEPS · From walkthrough notes to diagram
 - Slide: 38 (`table-to-diagram`)
-- Kicker: How to
-- Title: Table to *diagram*
+- Kicker: How to, for your homework
+- Title: From walkthrough notes *to diagram*
 - On-slide:
   - Collect your walkthrough notes
   - One note per step, from the real product
   - Walk the product again
   - Fill the gaps, mark what you could not see
   - Paste the prompt
-  - AI writes the table, you keep its version apart
+  - AI writes the table. Save its version separately
   - Check the table, then draw
   - Every step on the diagram needs a row
   - Ảnh: A chat box with a prompt that turns walkthrough notes into a flow narrative table
@@ -850,14 +850,14 @@ last_synced: 2026-12-24
 
 ---
 
-### RECAP · Key takeaways
+### RECAP · The narrative is the source
 - Slide: 39 (`recap-flow`)
 - Kicker: Recap · Flow
-- Title: Key *takeaways*
+- Title: The narrative is *the source*
 - On-slide:
-  - One source, many views: the narrative is the data
-  - Table first, diagram after
-  - No source means a question, not a guess
+  - Edit the narrative, then redraw every view
+  - Check the table before you draw
+  - No source? Turn it into a question for the team
   - Your turn · type it in chat
   - Which row in your flow has Source unknown?
 - Speaker notes:
@@ -930,13 +930,13 @@ last_synced: 2026-12-24
 
 ---
 
-### IMAGE · Concept sketch
+### IMAGE · Rough on purpose
 - Slide: 43 (`concept-sketch-example`)
-- Kicker: Real example
-- Title: *Concept* sketch
+- Kicker: Real concept sketch, Urban Farming
+- Title: Rough *on purpose*
 - On-slide:
   - Ảnh: Concept sketch of a seasonal food pack across a few rough screens
-  - One idea, a few key moments, rough on purpose
+  - One idea across a few key moments
 - Speaker notes:
   - Concept **"The Seasonal Pack"** từ workshop Urban Farming: khách đặt trước túi rau theo mùa và xem được nông trại trồng ra nó.
   - Bản này vẽ **vài moment theo thứ tự**, vì concept cần cho thấy đường đi giữa chúng. Khi tự vẽ, bạn **bắt đầu từ một moment** trước.
@@ -993,17 +993,17 @@ last_synced: 2026-12-24
 
 ---
 
-### STEPS · Sketch a concept
+### STEPS · Sketch it in four steps
 - Slide: 46 (`sketch-how`)
-- Kicker: How to
-- Title: Sketch a *concept*
+- Kicker: How to sketch a concept
+- Title: Sketch it *in four steps*
 - On-slide:
   - Pick the idea and the moment
   - One idea, one moment from the flow
   - Draw and label it
-  - Do not polish. Name each part
+  - Name each part. Leave it rough
   - Write “This works because…”
-  - No conditions. Say it aloud first
+  - Say it aloud first. No “if” allowed
   - Paste the prompt
   - AI reads your sketch as a stranger
   - Ảnh: A chat box with a prompt that asks AI to read the attached sketch as a stranger
@@ -1031,7 +1031,7 @@ last_synced: 2026-12-24
 
 ### COMPARE · Sketches, by hand
 - Slide: 47 (`compare-sketch`)
-- Kicker: By hand
+- Kicker: Crazy 8s, Urban Farming workshop
 - Title: Sketches, *by hand*
 - On-slide:
   - Ảnh: Hand-drawn Crazy 8s sketches from the Urban Farming workshop
@@ -1045,7 +1045,7 @@ last_synced: 2026-12-24
 
 ### COMPARE · AI reads a sketch
 - Slide: 48 (`compare-sketch-ai`)
-- Kicker: With AI
+- Kicker: Built from a labelled sketch
 - Title: AI reads *a sketch*
 - On-slide:
   - Another case: weekly box delivery
@@ -1060,17 +1060,17 @@ last_synced: 2026-12-24
 
 ---
 
-### IMAGE · Sketch to screen
+### IMAGE · AI kept the order and hierarchy
 - Slide: 49 (`sketch-examples`)
 - Kicker: Another case: weekly box delivery
-- Title: Sketch to *screen*
+- Title: AI kept *the order and hierarchy*
 - On-slide:
   - The sketch
   - Ảnh: A hand-drawn sketch of the Next box screen with labels and intent notes
   - Boxes, labels and one reason
   - What AI built
   - Ảnh: The screen AI built from the sketch, with six placeholder items
-  - Same order, same hierarchy, in one run
+  - One run, no manual edits
 - Speaker notes:
   - Bên trái là sketch cho task **đổi ngày giao** của dịch vụ weekly box, khác Delivery App. Mỗi khối có label, intent và một câu "This works because...".
   - Bên phải là screen AI dựng từ đúng ảnh đó, **chạy một lần, không sửa tay**.
@@ -1081,10 +1081,10 @@ last_synced: 2026-12-24
 
 ---
 
-### CARDS · AI questions
+### CARDS · Three questions AI asked back
 - Slide: 50 (`sketch-examples-2`)
 - Kicker: Another case: weekly box delivery
-- Title: AI *questions*
+- Title: Three questions *AI asked back*
 - On-slide:
   - After the cut-off?
   - Disable, hide, or move to the next box?
@@ -1102,10 +1102,10 @@ last_synced: 2026-12-24
 
 ---
 
-### COMPARE · Common mistakes (sketch)
+### COMPARE · Make your sketch easy to read
 - Slide: 51 (`sketch-mistakes`)
-- Kicker: Sketching
-- Title: Common *mistakes*
+- Kicker: Common mistakes
+- Title: Make your sketch *easy to read*
 - On-slide:
   - MISTAKE → FIX
   - Blurry or dark photo → Shoot flat, in good light, then crop
@@ -1155,14 +1155,14 @@ last_synced: 2026-12-24
 
 ---
 
-### RECAP · Key takeaways
+### RECAP · One moment, clearly labelled
 - Slide: 53 (`recap-sketch`)
 - Kicker: Recap · Sketching
-- Title: Key *takeaways*
+- Title: One moment, *clearly labelled*
 - On-slide:
   - Sketch one moment, labelled, not polished
-  - “This works because…” with no conditions
-  - AI reads it as a stranger: fix the labels
+  - Finish “This works because…” without an “if”
+  - Where AI misreads it, add a label
   - Your turn · type it in chat
   - Which moment are you still unsure about?
 - Speaker notes:
@@ -1178,7 +1178,7 @@ last_synced: 2026-12-24
 
 ### Q&A · Q&A
 - Slide: 54 (`qa`)
-- Kicker: What would you like to ask about
+- Kicker: What would you like to ask?
 - Title: Q&A
 - On-slide:
   - Solutions
@@ -1197,7 +1197,7 @@ last_synced: 2026-12-24
 
 ### PRACTICE · Your homework
 - Slide: 55 (`practice-1`)
-- Kicker: Practice
+- Kicker: Due before Lesson 8
 - Title: Your *homework*
 - On-slide:
   - Homework
@@ -1285,10 +1285,10 @@ last_synced: 2026-12-24
 
 ---
 
-### COMPARE · When to ask AI
+### COMPARE · Ask AI after your own ideas
 - Slide: 59 (`ask-order`)
 - Kicker: Compare
-- Title: When to *ask AI*
+- Title: Ask AI *after your own ideas*
 - On-slide:
   - Ask before
   - AI's answer becomes idea one
@@ -1302,7 +1302,7 @@ last_synced: 2026-12-24
   - Quay lại bảng ice breaker: **solution nào chúng ta đã nghĩ ra trước khi hiểu problem?**
   - **Hỏi AI trước**: câu trả lời của AI thành idea số một, cả nhóm dễ bám theo.
   - **Hỏi AI sau**: bạn đã có idea của mình, AI challenge và mở rộng nó.
-  - Delivery App (bản nháp): hỏi AI trước thì cả lớp đều ra "banner cut-off". Viết trước thì có thêm idea **"chọn ngày sau khi xem menu"**.
+  - Delivery App (bản nháp): hỏi AI trước thì cả lớp đều ra "banner cut-off". Viết trước thì có thêm idea **"chọn time slot sau khi xem menu"**.
   - Evidence: một nghiên cứu về brainstorm với AI chat tool thấy **idea của nhóm dùng AI kém đa dạng hơn**. Đây là kết luận của một nguồn, đọc lại trước khi dạy [to confirm]. Số liệu ở nguồn [2] trong lesson, khi nói **không nêu sample size**.
   - Chuyện bám theo idea số một là **suy luận của khoá**. Khi nói, tách rõ phần này với evidence.
   - Hỏi nhanh qua chat, 30 giây: hỏi AI trước (**A**) hay sau khi viết idea của mình (**B**)?
@@ -1320,7 +1320,7 @@ last_synced: 2026-12-24
   - One user’s path to finish one task.
   - Every step, from start to end
   - Decisions and error branches included
-  - e.g. change next week’s box date, to confirmation
+  - e.g. change a delivery time, to confirmation
   - WHY
   - Find the break before drawing screens.
   - One shared picture of the task for the team
@@ -1335,7 +1335,7 @@ last_synced: 2026-12-24
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Chọn solution rồi thì cần biết **user đi qua những step nào**.
-  1. **WHAT**: đường đi của **một user để xong một task**, có cả error branch. Ví dụ trên slide: đổi ngày giao box tuần sau, từ lúc mở app đến khi nhận confirmation.
+  1. **WHAT**: đường đi của **một user để xong một task**, có cả error branch. Delivery App (bản nháp): đổi time slot của đơn đã đặt, từ lúc mở app đến khi nhận confirmation.
   2. **WHY**: mỗi người hiểu task một kiểu. Flow cho cả team **thấy chỗ đứt trước khi vẽ screen**. AI vẽ flow nhanh và trông đủ, nên khó thấy step bịa.
   3. **WHEN**: sau khi chọn solution, **trước sketch và prototype**. Thay đổi chỉ nằm trong một screen thì không cần.
   - **Câu hỏi cho lớp:** Task nào trong project của bạn chưa ai vẽ từ đầu đến cuối?
@@ -1343,10 +1343,10 @@ last_synced: 2026-12-24
 
 ---
 
-### DIAGRAM · Flow shapes
+### DIAGRAM · Read a flow with eight shapes
 - Slide: 61 (`flow-shapes`)
 - Kicker: Building blocks
-- Title: Flow *shapes*
+- Title: Read a flow with *eight shapes*
 - On-slide:
   - Pill
   - Start and end
@@ -1381,10 +1381,10 @@ last_synced: 2026-12-24
 
 ---
 
-### DIAGRAM · AI agent flow
+### DIAGRAM · When stuck, pass to a person
 - Slide: 62 (`ai-agent-flow`)
 - Kicker: Example: an order support agent
-- Title: AI agent *flow*
+- Title: When stuck, *pass to a person*
 - On-slide:
   - Check who is asking
   - Get the order
@@ -1404,10 +1404,10 @@ last_synced: 2026-12-24
 
 ---
 
-### DIAGRAM · One source
+### DIAGRAM · Edit one file, redraw both views
 - Slide: 63 (`one-source`)
 - Kicker: Rule
-- Title: One *source*
+- Title: Edit one file, *redraw both views*
 - On-slide:
   - Flow narrative
   - The only file you edit. One row per step.
@@ -1430,10 +1430,10 @@ last_synced: 2026-12-24
 
 ---
 
-### COMPARE · Flow tools
+### COMPARE · Draw where you already work
 - Slide: 64 (`ai-tools-try`)
-- Kicker: Where to draw it
-- Title: Flow *tools*
+- Kicker: Flow tools
+- Title: Draw where *you already work*
 - On-slide:
   - HTML in your hub: AI builds the flow as a page that lives next to your research.
   - FigJam through MCP: Connect AI to FigJam and it draws right on the board you already know.
@@ -1448,16 +1448,16 @@ last_synced: 2026-12-24
 
 ---
 
-### CARDS · Sketches and AI
+### CARDS · AI needs your labels and intent
 - Slide: 65 (`sketch-ai-reads`)
 - Kicker: Giving a sketch to AI
-- Title: Sketches\n*and AI*
+- Title: AI needs your\n*labels and intent*
 - On-slide:
   - Preliminary evidence.
   - Models struggle with rough sketches
-  - Sketch2Code tested 10 models.
+  - Sketch2Code tested 10. The best still misread them.
   - UX experts prefer AI that asks back
-  - Experts prefer models that ask first.
+  - They chose clarifying questions over waiting for feedback.
   - A sketch needs labels and intent notes
   - So add labels and intent, and tell AI to ask first.
 - Ví dụ: Không cần.
@@ -1474,9 +1474,9 @@ last_synced: 2026-12-24
 
 ---
 
-### CARDS · Adobe example
+### CARDS · How one team sketches
 - Slide: 66 (`adobe-case`)
-- Title: Adobe\n*example*
+- Title: How one team sketches
 - On-slide:
   - Sketch a few key screens
   - 20 minutes to an hour.
@@ -1499,10 +1499,10 @@ last_synced: 2026-12-24
 
 ---
 
-### COMPARE · Common mistakes
+### COMPARE · Common mistakes with AI
 - Slide: 67 (`ai-mistakes`)
 - Kicker: Check yourself
-- Title: Common *mistakes*
+- Title: Common mistakes *with AI*
 - On-slide:
   - MISTAKE → FIX
   - First answer becomes the idea → Write yours first
@@ -1549,10 +1549,10 @@ last_synced: 2026-12-24
 
 ---
 
-### CARDS · AI reads your map
+### CARDS · Make AI cite your map
 - Slide: 69 (`ai-reads-map`)
 - Kicker: Method
-- Title: AI reads *your map*
+- Title: Make AI *cite your map*
 - On-slide:
   - Give AI the map, with IDs
   - Every solution needs an opportunity ID
@@ -1623,10 +1623,10 @@ last_synced: 2026-12-24
 
 ---
 
-### CARDS · Before using AI
+### CARDS · Three times to hold off on AI
 - Slide: 72 (`ai-explore-limits`)
-- Kicker: Consider
-- Title: Before *using AI*
+- Kicker: Before you open AI
+- Title: Three times *to hold off on AI*
 - On-slide:
   - No ideas of your own yet
   - You cling to AI's first idea.
@@ -1634,7 +1634,7 @@ last_synced: 2026-12-24
   - thoughtbot trial: fast but shallow ideas.
   - Need to keep your skills
   - 22 product people worry about losing skills.
-  - Use AI after we have our own ideas.
+  - Bring in AI once you have your own ideas.
 - Ví dụ: Không cần. Ba tình huống đã có nguồn riêng.
 - Câu hỏi hay gặp:
   - Vậy có nên tránh AI ở giai đoạn Explore không? Không. Dùng AI sau khi đã có ý của mình.
