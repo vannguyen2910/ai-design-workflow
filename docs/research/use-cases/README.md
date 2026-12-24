@@ -30,4 +30,4 @@ Một case có thể vào bài trước khi được xác nhận. Khi đó ghi c
 
 | Use case | Chủ đề | Lesson liên quan | Trạng thái |
 |---|---|---|---|
-| [Designer tự dựng tool test bằng AI](bank-testing-tool.md) | Concept testing, A/B testing, guerrilla testing | 6 · Test with Real Users | Mới ghi, đã vào bài |
+| [Designer tự dựng tool test bằng AI](bank-testing-tool.md) | Concept testing, A/B testing, guerrilla testing | 11 · Audit & Test Plan | Mới ghi, đã vào bài |

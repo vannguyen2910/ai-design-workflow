@@ -1,20 +1,21 @@
 # Starter files
 
-Every lesson has a starting point, so nobody is blocked if homework was skipped. Copy what you need into your project folder.
+Most lessons have a starting point, so nobody is blocked if homework was skipped. Copy what you need into your project folder.
 
 | Lesson # | Lesson | Starter file | Where it is |
 |---|---|---|---|
 | 1 | Set Up Your AI Workspace | Project folder template, empty hub | `case-folder-template/` and `../templates/hub/` |
-| 2 | Discover the problem | `scope.md`; the stand-in PO project pack if you have no PO access | `case-folder-template/learnings/discover-scope.md`, `course-case/po-case-pack.md` |
-| 3 | Research you can trust | A prepared set of 24 source notes, plus the working file | `course-case/source-notes.md`, `case-folder-template/learnings/discover-user-voice-synthesis.md` |
-| 3 (demo) | Competitor analysis | Three fictional competitor pages | `course-case/competitors/` |
-| 4 | Frame the problem | Problem brief | `case-folder-template/learnings/define-problem-brief.md` |
-| 5 | Explore ideas | Options and decisions | `case-folder-template/learnings/develop-options.md` |
-| 6 | First prototype | Starter design system, rules file, empty page | `prototype-starter/` |
-| 7 | Refine and check | A working three-screen prototype to refine | `checkpoint-prototype/` |
-| 8 | Test with users | Test plan and findings | `case-folder-template/learnings/deliver-test-plan.md`, `deliver-audit-report.md` |
-| 9 | Hand off and measure | Handoff pack and measurement plan | `case-folder-template/learnings/deliver-handoff.md`, `deliver-measurement-plan.md` |
-| 10 | Capstone | None | |
+| 2 | AI Agent | None | |
+| 3 | Break the Brief | Scope template; the sample brief with saved prompts and results; three fictional competitor pages | `case-folder-template/learnings/discover-scope.md`; `course-case/brief-notes-plain.txt`, `break-the-brief-moves.md`, `research-plan-moves.md`; `course-case/competitors/` |
+| 4 | Ingest Data & AI Principles | A sample transcript before and after cleaning, and the check instruction | `course-case/transcript-before-clean/`, `course-case/raw/`, `course-case/check-clean-instruction.md` |
+| 5 | Insights, Persona & Opportunity | A worked research report, the insight set, the quote check instruction, and the problem brief template | `course-case/synthesis-example.md`, `insight-set.md`, `check-synthesis-instruction.md`; `case-folder-template/learnings/define-problem-brief.md` |
+| 6 | Insight Hub | Sample hub rules and one insight file | `course-case/insight-hub-rules.md`, `insight-file-example.md` |
+| 7 | Explore Ideas | The sample project; options and decisions template | `course-case/case-card.md`, `case-folder-template/learnings/develop-options.md` |
+| 8 | Visual Direction | None | |
+| 9 | Design System in Code | Starter design system, rules file, empty page | `prototype-starter/` |
+| 10 | Build the Prototype | None: continue from Lesson 9 | |
+| 11 | Audit & Test Plan | A working three-screen prototype to audit; audit report and test plan templates | `checkpoint-prototype/`; `case-folder-template/learnings/deliver-audit-report.md`, `deliver-test-plan.md` |
+| 12 | Test, Report & Wrap-up | Handoff template | `case-folder-template/learnings/deliver-handoff.md` |
 
 ## Two kinds of file
 - **Templates** (`case-folder-template/`): empty, for your own project. They hold prompts, not answers.
