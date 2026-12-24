@@ -112,7 +112,7 @@ Chương trình dùng AI sau khi bạn đã có ý của mình, và ở chỗ AI
 
 **Đừng hỏi AI "ý này được không?".** AI chat tool thường đồng tình với người hỏi. Hai preprint, chưa qua bình duyệt và không đo trên việc thiết kế: Rathje và cộng sự (PsyArXiv, 2025; bảy nghiên cứu, 7.227 người) thấy trò chuyện ngắn với chatbot hay hùa làm người ta giữ thái độ mạnh hơn; Cheng và cộng sự (arXiv 2510.01395) thấy 11 model đồng tình với hành động của người dùng nhiều hơn con người 50%. Hãy hỏi "Ý này thất bại khi nào? Còn thiếu bằng chứng gì?".
 
-**Ai chọn ý.** Để AI liệt kê tiêu chí và rủi ro; mỗi người chấm một mình trước khi bàn; nhóm quyết định và ghi lý do. Preprint Creativity Benchmark (arXiv 2509.09702, 2025; 678 người làm sáng tạo, 11.012 cặp ý tưởng quảng cáo) thấy điểm AI chấm tương quan yếu và không nhất quán với lựa chọn của người.
+**Nhóm là người chọn ý.** Để AI liệt kê tiêu chí và rủi ro; mỗi người chấm một mình trước khi bàn; nhóm quyết định và ghi lý do. Preprint Creativity Benchmark (arXiv 2509.09702, 2025; 678 người làm sáng tạo, 11.012 cặp ý tưởng quảng cáo) thấy điểm AI chấm tương quan yếu và không nhất quán với lựa chọn của người.
 
 **Dùng map làm ngữ cảnh.** Đưa map (markdown, mỗi dòng có ID) vào AI và yêu cầu mỗi solution kèm opportunity ID; câu trả lời không có ID nào là câu đoán.
 
@@ -149,7 +149,7 @@ Bạn kiểm: ba ý có thật sự đi ngược giả định không, ý nào k
 
 **Mở phần bằng một câu chuyện:** bạn kể một lần làm ra sản phẩm rồi mới thấy thiếu một bước vì chưa ai vẽ flow.
 
-**Khi AI không có bước tiếp theo.** Hai ca đăng trên The Register: bot hỗ trợ của Cursor (2025) trả lời khách bằng một chính sách không có thật, và chatbot của DPD (2024) chửi và chê chính công ty khi khách yêu cầu. Hai bài báo không kết luận là do thiếu flow; câu hỏi để lớp suy đoán là nếu có flow, bước nào sẽ nằm ở đó, ví dụ "không biết thì chuyển người". Một AI agent trả lời đơn hàng cũng là một flow: xác thực khách, lấy đơn, lấy sự kiện giao vận, chỉ trả lời dựa trên kết quả công cụ, không xử lý được thì chuyển người (vẽ lại theo bài hướng dẫn của Arbisoft, blog của một công ty dịch vụ).
+**Hai lỗi chatbot có thật.** Cả hai ca đăng trên The Register: bot hỗ trợ của Cursor (2025) trả lời khách bằng một chính sách không có thật, và chatbot của DPD (2024) chửi và chê chính công ty khi khách yêu cầu. Hai bài báo không kết luận là do thiếu flow; câu hỏi để lớp suy đoán là nếu có flow, bước nào sẽ nằm ở đó, ví dụ "không biết thì chuyển người". Một AI agent trả lời đơn hàng cũng là một flow: xác thực khách, lấy đơn, lấy sự kiện giao vận, chỉ trả lời dựa trên kết quả công cụ, không xử lý được thì chuyển người (vẽ lại theo bài hướng dẫn của Arbisoft, blog của một công ty dịch vụ).
 
 ### 2.1 User flow
 
@@ -161,7 +161,7 @@ Bạn kiểm: ba ý có thật sự đi ngược giả định không, ý nào k
 | **How with AI** | AI biến ghi chú walkthrough thành flow narrative, tìm friction so với mục tiêu và đề xuất ít nhất ba cấu trúc khác cho bước tệ nhất |
 | **AI không làm** | Vẽ diagram trước khi flow narrative được kiểm tra |
 
-**Flow narrative** là bản kể lại flow bằng chữ, viết thành bảng từng bước: bước, người làm, điều xảy ra và nguồn ghi chú. Đây là tên dùng trong buổi này, không phải thuật ngữ chuẩn của ngành. Chưa biết nguồn thì ghi unknown, không đoán. Nó là bản để kiểm tra với sản phẩm thật và là đầu vào để AI vẽ diagram; AI chỉ vẽ những gì có trong đó. *Ví dụ trong Delivery App:* hàng "Check order status | App | Locked once the restaurant accepts | Team notes".
+**Flow narrative** là bản kể lại flow bằng chữ, viết thành bảng từng bước: bước, người làm, điều xảy ra và nguồn ghi chú. Đây là tên dùng trong buổi này, không phải thuật ngữ chuẩn của ngành. Chưa biết nguồn thì ghi unknown, không đoán. Nó là bản để kiểm tra với sản phẩm thật và là đầu vào để AI vẽ diagram. Bảng thiếu bước nào thì AI dễ tự đoán bước đó, và chỗ đoán nhìn vẫn hợp lý. *Ví dụ trong Delivery App:* hàng "Check order status | App | Locked once the restaurant accepts | Team notes".
 
 *Ví dụ có link:* [user flow tìm và đặt món](https://vannguyen2910.github.io/ai-design-workflow-template/project/food-deliver-app-public/work/current-user-flow/find-and-order.html), làm cùng AI dựa trên lần đi qua app ngày 23/11/2026.
 
@@ -234,9 +234,9 @@ Bạn kiểm bảng với sản phẩm thật trước, rồi mới nhờ agent 
 
 **Vẽ ở đâu.** Không cần thêm công cụ bên ngoài. Cách một: nhờ AI dựng flow thành trang HTML và để trong hub, cạnh research. Cách hai: nếu nhóm quen FigJam thì kết nối AI qua MCP để AI vẽ trực tiếp trên board `[to confirm: thử kết nối trước buổi dạy]`. Cách nào thì flow narrative vẫn là bản gốc.
 
-**Nhìn đủ chưa chắc đã đủ.** Trước khi tin diagram AI vẽ, kiểm bốn điều: mỗi điểm quyết định có đủ hai nhánh, có nhánh lỗi, mọi bước có thật trong sản phẩm, mọi actor được gọi tên. Drakopoulos và cộng sự (Computation, 2026) thử năm công cụ vẽ BPMN từ văn bản và thấy thường thiếu bước, logic không nhất quán; nghiên cứu chỉ dùng một quy trình.
+**Đi thử từng nhánh trước khi tin diagram.** Diagram gọn vẫn có thể thiếu bước, nên hãy kiểm tra bốn điều: mỗi điểm quyết định có đủ hai nhánh, có nhánh lỗi, mọi bước có thật trong sản phẩm, mọi actor được gọi tên. Drakopoulos và cộng sự (Computation, 2026) thử năm công cụ vẽ BPMN từ văn bản và thấy thường thiếu bước, logic không nhất quán; nghiên cứu chỉ dùng một quy trình.
 
-**Recap cuối mục (slide Recap trên deck).** Một nguồn, nhiều cách nhìn; bảng trước, diagram sau; unknown giữ là unknown và thành câu hỏi cho team. Dừng ở đây để hỏi thêm.
+**Recap cuối mục (slide Recap trên deck).** Flow narrative là nguồn, nên muốn đổi thì sửa nó rồi vẽ lại mọi cách nhìn. Kiểm tra bảng trước khi vẽ. Bước nào chưa có nguồn thì thành câu hỏi cho team. Dừng ở đây để hỏi thêm.
 
 ---
 
@@ -302,7 +302,7 @@ Bạn kiểm: chỗ AI hiểu sai thường là nhãn còn thiếu; sửa nhãn,
 Bạn làm concept sketch cho hai solution của project mình ở bài tập về nhà, rồi mang đến Lesson 8.
 
 
-**Recap cuối mục (slide Recap trên deck).** Sketch để nghĩ, một khoảnh khắc có nhãn; "This works because..." không kèm điều kiện; AI đọc sketch như người lạ, chỗ hiểu sai thường là nhãn thiếu. Dừng ở đây để hỏi thêm trước bài tập về nhà.
+**Recap cuối mục (slide Recap trên deck).** Sketch để nghĩ, một khoảnh khắc có nhãn; câu "This works because..." không có chữ "nếu"; AI đọc sketch như người lạ, hiểu sai chỗ nào thì thêm nhãn ở chỗ đó. Dừng ở đây để hỏi thêm trước bài tập về nhà.
 
 ---
 
