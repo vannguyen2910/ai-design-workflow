@@ -65,9 +65,9 @@ GOAL hoặc PROBLEM          (Lesson 5)
 
 ### 1.2 Every friction point is a candidate opportunity
 
-Journey map và flow hiện tại (từ Lesson 5 hoặc từ mục 2 của buổi này) cho thấy các friction point: bước người dùng gặp khó, chỗ chuyển giao bị đứt, bước mất nhiều thời gian. Mỗi friction point là một opportunity tiềm năng, và mỗi opportunity nên gắn với một bước thật trong flow; nếu không gắn được, flow chưa đủ hoặc opportunity yếu hơn dự kiến.
+Journey map và flow hiện tại (từ Lesson 5 hoặc từ mục 2 của buổi này) cho thấy các friction point: bước người dùng gặp khó, chỗ chuyển giao bị đứt, bước mất nhiều thời gian, bước không cho kết quả rõ ràng. Mỗi friction point là một opportunity tiềm năng, và mỗi opportunity nên gắn với một bước thật trong flow; nếu không gắn được, flow chưa đủ hoặc opportunity yếu hơn dự kiến.
 
-Ví dụ trong Delivery App: IN-01 (khách mới không biết khung giờ giao đã chốt) và IN-02 (khó tìm chỗ tạm dừng, cut-off không hiện) đều rơi vào bước "chọn và đổi khung giờ giao", nên thuộc cùng một nhánh opportunity: *khách mới gặp khó khi muốn đổi hoặc huỷ đơn vì không thấy cut-off đúng lúc đang quyết định.*
+Ví dụ trong Delivery App: IN-01 rơi vào bước chọn khung giờ giao, IN-02 rơi vào bước huỷ hoặc sửa đơn. Hai friction ở hai bước khác nhau nhưng là evidence cho cùng một opportunity: *khách mới gặp khó khi muốn đổi hoặc huỷ đơn vì không thấy cut-off đúng lúc đang quyết định.*
 
 ### How might we
 
@@ -119,14 +119,14 @@ Chương trình dùng AI sau khi bạn đã có ý của mình, và ở chỗ AI
 *Ví dụ trong Delivery App:* "nhắc cut-off 24 giờ trước" kèm opportunity về cut-off thì được đưa vào map; "giảm giá hộp đầu" không kèm ID thì ghi hypothesis, và IN-04 cho thấy giá không phải lý do chính.
 
 
-### 1.5 Activity: add solutions to one branch (10 phút)
+### 1.5 Activity: add solutions to one branch (8 phút)
 
 1. (1 phút) Chọn một nhánh opportunity có ít solution nhất hoặc nhánh bạn thấy vướng nhất.
-2. (4 phút, một mình, không dùng AI) Viết ít nhất ba solution dưới opportunity đó.
-3. (4 phút) Hỏi AI: "Các solution này cùng dựa trên giả định nào? Cho tôi ba solution đi ngược giả định đó, mỗi solution kèm opportunity ID." Ý thật sự mới thì thêm vào map và ghi là từ AI.
+2. (3 phút, một mình, không dùng AI) Viết ít nhất ba solution dưới opportunity đó.
+3. (3 phút) Hỏi AI: "Các solution này cùng dựa trên giả định nào? Cho tôi ba solution đi ngược giả định đó, mỗi solution kèm opportunity ID." Ý thật sự mới thì thêm vào map và ghi là từ AI.
 4. (1 phút) Đọc lại cả cây: nhánh nào dày, nhánh nào còn trống, solution nào chưa dẫn về opportunity.
 
-*Ví dụ trong Delivery App:* AI chỉ ra các solution của người viết đều giả định khách sẽ nhìn thấy màn đổi khung giờ; một ý đi ngược là nhắc cut-off qua tin nhắn. Hỏi AI trước thì cả lớp ra "banner cut-off"; viết trước thì lớp có thêm ý "chốt khung giờ sau khi xem menu".
+*Ví dụ trong Delivery App:* AI chỉ ra các solution của người viết đều giả định khách sẽ nhìn thấy màn đổi khung giờ; một ý đi ngược là nhắn tin nhắc khách trước khi quán nhận đơn. Hỏi AI trước thì cả lớp ra "banner cut-off"; viết trước thì lớp có thêm ý "chốt khung giờ sau khi xem menu".
 
 Dữ liệu là map của bạn, hoặc Delivery App. Kết quả là map có tầng solution, mỗi solution ghi do bạn nghĩ hay do AI đề xuất. Điều kiện duy nhất: không hỏi AI trước bước 2.
 
@@ -161,13 +161,13 @@ Bạn kiểm: ba ý có thật sự đi ngược giả định không, ý nào k
 | **How with AI** | AI biến ghi chú walkthrough thành flow narrative, tìm friction so với mục tiêu và đề xuất ít nhất ba cấu trúc khác cho bước tệ nhất |
 | **AI không làm** | Vẽ diagram trước khi flow narrative được kiểm tra |
 
-**Flow narrative** là bản kể lại flow bằng chữ, viết thành bảng từng bước: bước, người làm, điều xảy ra và nguồn ghi chú. Đây là tên dùng trong buổi này, không phải thuật ngữ chuẩn của ngành. Chưa biết nguồn thì ghi unknown, không đoán. Nó là bản để kiểm tra với sản phẩm thật và là đầu vào để AI vẽ diagram; AI chỉ vẽ những gì có trong đó. *Ví dụ trong Delivery App:* hàng "Kiểm tra cut-off | App | Qua cut-off thì báo không đổi được | Ghi chú team".
+**Flow narrative** là bản kể lại flow bằng chữ, viết thành bảng từng bước: bước, người làm, điều xảy ra và nguồn ghi chú. Đây là tên dùng trong buổi này, không phải thuật ngữ chuẩn của ngành. Chưa biết nguồn thì ghi unknown, không đoán. Nó là bản để kiểm tra với sản phẩm thật và là đầu vào để AI vẽ diagram; AI chỉ vẽ những gì có trong đó. *Ví dụ trong Delivery App:* hàng "Check order status | App | Locked once the restaurant accepts | Team notes".
 
 *Ví dụ có link:* [user flow tìm và đặt món](https://vannguyen2910.github.io/ai-design-workflow-template/project/food-deliver-app-public/work/current-user-flow/find-and-order.html), làm cùng AI dựa trên lần đi qua app ngày 23/11/2026.
 
 **Làm tay và làm với AI.** Cùng một flow đăng thu hoạch của người nông dân (Urban Farming): [bản làm tay](../assets/trad-user-flow-harvest.png) và [bản AI vẽ lại](../assets/ai-user-flow-harvest.png). Người vẫn quyết định có bước nào, rẽ ở đâu, quay về đâu; AI giúp vẽ và sắp xếp.
 
-**Vì sao AI không được vẽ trước.** AI vẽ ra một flow gọn từ mô tả một dòng, và người xem không còn phân biệt được đâu là thật. *Ví dụ trong Delivery App:* AI vẽ flow đổi khung giờ có sáu bước, sản phẩm thật có bảy vì có bước xác nhận cut-off. Nên quy trình đi theo flow narrative trước, diagram sau:
+**Vì sao AI không được vẽ trước.** AI vẽ ra một flow gọn từ mô tả một dòng, và người xem không còn phân biệt được đâu là thật. *Ví dụ trong Delivery App:* AI vẽ flow đổi khung giờ có sáu bước, sản phẩm thật có bảy vì có bước kiểm tra quán đã nhận đơn chưa. Nên quy trình đi theo flow narrative trước, diagram sau:
 
 1. Bạn thu thập ghi chú walkthrough; AI soạn nháp flow narrative.
 2. Bạn kiểm tra flow narrative với sản phẩm thật; AI phân tích nó.
@@ -193,7 +193,7 @@ Process map dùng lại flow narrative đã kiểm tra, thêm ba cột (lane, ch
 
 **Bộ hình.** Dùng chung cho user flow và process map: pill (bắt đầu, kết thúc), rectangle (màn hình hoặc hành động), diamond (quyết định, đủ nhánh Yes và No), arrow (hướng đi), note (ngữ cảnh). Chỉ process map có: swimlane (mỗi lane một actor), parallelogram (bước tự động), handoff arrow (công việc đổi người làm).
 
-**Cách đọc.** Đọc từ trái sang phải theo bốn dấu hiệu: lane, chuyển giao, chờ, unknown. *Ví dụ (bản nháp, Delivery App):* bốn lane Khách, App, Kho, Shipper. Khách chờ kho nhận là bước dễ bị bỏ mất; tuyến giao đổi ra sao chưa biết nên ghi unknown và hỏi team.
+**Cách đọc.** Đọc từ trái sang phải theo bốn dấu hiệu: lane, chuyển giao, chờ, unknown. *Ví dụ (bản nháp, Delivery App):* bốn lane Customer, App, Restaurant, Driver. Khách chờ quán nhận là bước dễ bị bỏ mất; đổi khung giờ thì có đổi tài xế không, chưa biết nên ghi unknown và hỏi team.
 
 **Làm tay và làm với AI.** Process map của Urban Farming: [bản làm tay](../assets/trad-process-map-farming.png) đủ từng bước và nhánh; [bản AI gộp theo giai đoạn](../assets/ai-process-map-farming.png) để nhìn toàn cảnh nhưng lược mất nhánh đổi ngày lấy hàng và không nhận được hàng. Kiểm xem AI có gộp mất nhánh quan trọng không.
 
@@ -256,7 +256,7 @@ Solution là hướng trả lời một opportunity; concept là một bản ph�
 
 *Ví dụ thật:* concept "The Seasonal Pack" của workshop Urban Farming vẽ vài khoảnh khắc theo thứ tự, ô còn trống và đường kẻ thô để người xem hiểu đây là ý đang bàn.
 
-**Four steps, one moment.** (1) Chọn ý thú vị nhất trên map. (2) Vẽ khoảnh khắc chính, ghi bước nào của flow. (3) Ghi nhãn, không làm đẹp. (4) Viết "This works because...". *Ví dụ trong Delivery App:* màn chọn khung giờ giao có chip "Chốt trước 15 phút", "This works because khách thấy cut-off ngay lúc đang quyết định".
+**Four steps, one moment.** (1) Chọn ý thú vị nhất trên map. (2) Vẽ khoảnh khắc chính, ghi bước nào của flow. (3) Ghi nhãn, không làm đẹp. (4) Viết "This works because...". *Ví dụ trong Delivery App:* màn chọn khung giờ giao có chip "Khoá trước 15 phút", "This works because khách thấy cut-off ngay lúc đang quyết định".
 
 **Prompt mẫu: nhờ AI đọc sketch như người lạ.** Dùng sau khi sketch đã có nhãn và câu "This works because...":
 
@@ -268,7 +268,7 @@ Do not redesign it. Do not add features. Ask me up to 3 questions.
 
 Bạn kiểm: chỗ AI hiểu sai thường là nhãn còn thiếu; sửa nhãn, đừng sửa AI. Không đính được ảnh thì gõ mỗi nhãn một dòng và dán vào.
 
-**Ví dụ.** Bản làm tay: [Crazy 8s của Urban Farming](../assets/trad-crazy8s-farming.png), nhiều ý, nét thô, là lúc bạn tự nghĩ. Bản đưa cho AI (Delivery App, task đổi ngày giao): sketch có nhãn, ý đồ và câu "This works because...", AI dựng một lần, giữ đúng thứ tự và độ nhấn, chỗ sketch không nói thì để ô giữ chỗ.
+**Ví dụ.** Bản làm tay: [Crazy 8s của Urban Farming](../assets/trad-crazy8s-farming.png), nhiều ý, nét thô, là lúc bạn tự nghĩ. Bản đưa cho AI lấy từ một case khác, dịch vụ weekly box delivery, task đổi ngày giao: sketch có nhãn, ý đồ và câu "This works because...", AI dựng một lần, giữ đúng thứ tự và độ nhấn, chỗ sketch không nói thì để ô giữ chỗ.
 
 **Trước khi dựng, bảo AI hỏi tối đa ba câu.** Với sketch trên, AI hỏi: quá cut-off thì sao, bấm vào thì đi đâu, hiện các món thế nào. Hai câu đầu là câu hỏi về flow, sketch một màn không trả lời được.
 
@@ -288,7 +288,18 @@ Bạn kiểm: chỗ AI hiểu sai thường là nhãn còn thiếu; sửa nhãn,
 
 *Ví dụ cho lớp sketch và concept:* [WRI Product Studio](https://www.wri.org/update/how-wri-product-studio-using-ai-sharpen-product-discovery) (2026-09) dùng AI vẽ hàng chục concept thô, chọn năm, cho 46 người trong nghề xếp hạng. Một concept được 11 phiếu "giá trị nhất" và không phiếu nào "ít giá trị nhất". Đây là bản cập nhật dự án, không phải nghiên cứu. Case [Adobe Firefly](https://adobe.design/ideas/unexpected-lessons-from-an-ai-assisted-prototyping-experiment) ở trên cho thấy bước dựng thật sau đó.
 
-Bạn làm concept sketch cho project của mình ở bài tập về nhà, rồi mang đến Lesson 8.
+**Lỗi hay gặp khi đưa sketch cho AI.** Tự soát trước khi nộp bài:
+
+| Lỗi | Cách sửa |
+|---|---|
+| Ảnh mờ hoặc tối, AI không đọc hết được | Đặt giấy phẳng, chụp thẳng từ trên xuống, đủ sáng, rồi crop sát tờ giấy |
+| Nét chì nhạt, chữ nhỏ | Dùng bút đậm, viết chữ to |
+| Ô không có nhãn | Ghi tên từng phần |
+| Nhiều màn trong một ảnh | Mỗi khoảnh khắc chụp một ảnh |
+| Làm đẹp quá sớm | Dừng ở ô, nhãn và một câu lý do |
+| Tin luôn cách AI đọc | Bảo AI liệt kê lại từng nhãn nó thấy, so với tờ giấy rồi mới cho dựng |
+
+Bạn làm concept sketch cho hai solution của project mình ở bài tập về nhà, rồi mang đến Lesson 8.
 
 
 **Recap cuối mục (slide Recap trên deck).** Sketch để nghĩ, một khoảnh khắc có nhãn; "This works because..." không kèm điều kiện; AI đọc sketch như người lạ, chỗ hiểu sai thường là nhãn thiếu. Dừng ở đây để hỏi thêm trước bài tập về nhà.
