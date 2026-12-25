@@ -30,7 +30,7 @@ Xem cấu trúc của Lesson 7 và Lesson 8 trong [lesson-structure.html](../ass
 ## Sau buổi học, bạn có thể
 
 1. Kéo dài map từ Lesson 5 xuống solution, mỗi solution nằm dưới một opportunity và dẫn về insight ID
-2. Phân biệt opportunity với solution: opportunity mô tả khó khăn của người dùng, solution là cách giải, và một opportunity có thể có nhiều solution
+2. Phân biệt opportunity với solution: opportunity là nhu cầu của người dùng, solution là cách đáp ứng nhu cầu đó, và một opportunity có thể có nhiều solution
 3. Sinh solution theo thứ tự bạn nghĩ trước, AI sau, và ghi hypothesis cho solution AI đề xuất mà không gắn được với opportunity nào
 4. Chọn vai cho AI trong một workshop theo từng giai đoạn: nghĩ ý, gom ý và chọn ý, còn nhóm là người quyết định
 5. Dựng user flow cho một task từ flow narrative đã kiểm tra, rồi mở rộng thành process map bằng các lane phía sau
@@ -42,7 +42,13 @@ Xem cấu trúc của Lesson 7 và Lesson 8 trong [lesson-structure.html](../ass
 
 Phần này đi tiếp một bước trên cùng một map; design challenge là thước đo cho các solution.
 
-### 1.1 One map, one more level
+### 1.1 Every friction point is a candidate opportunity
+
+Journey map và flow hiện tại (từ Lesson 5 hoặc từ mục 3 của buổi này) cho thấy các friction point: bước người dùng gặp khó, chỗ chuyển giao bị đứt, bước mất nhiều thời gian, bước không cho kết quả rõ ràng. Mỗi friction point là một opportunity tiềm năng, và mỗi opportunity nên gắn với một bước thật trong flow; nếu không gắn được, flow chưa đủ hoặc opportunity yếu hơn dự kiến.
+
+Ví dụ trong Delivery App: IN-01 rơi vào bước chọn khung giờ giao, IN-02 rơi vào bước huỷ hoặc sửa đơn. Hai friction ở hai bước khác nhau nhưng là evidence cho cùng một opportunity: *khách mới gặp khó khi muốn đổi hoặc huỷ đơn vì không thấy cut-off đúng lúc đang quyết định.*
+
+### 1.2 One map, one more level
 
 ```
 GOAL hoặc PROBLEM          (Lesson 5)
@@ -65,30 +71,32 @@ GOAL hoặc PROBLEM          (Lesson 5)
 | **How with AI** | Sau khi bạn viết solution của mình, AI đề xuất thêm solution cho cùng opportunity, kèm opportunity ID, và chỉ ra nhánh còn trống hoặc solution trùng nhau |
 | **AI không làm** | Sinh solution trước khi bạn viết, hoặc đề xuất solution cho opportunity không có trên map |
 
-### 1.2 Every friction point is a candidate opportunity
-
-Journey map và flow hiện tại (từ Lesson 5 hoặc từ mục 3 của buổi này) cho thấy các friction point: bước người dùng gặp khó, chỗ chuyển giao bị đứt, bước mất nhiều thời gian, bước không cho kết quả rõ ràng. Mỗi friction point là một opportunity tiềm năng, và mỗi opportunity nên gắn với một bước thật trong flow; nếu không gắn được, flow chưa đủ hoặc opportunity yếu hơn dự kiến.
-
-Ví dụ trong Delivery App: IN-01 rơi vào bước chọn khung giờ giao, IN-02 rơi vào bước huỷ hoặc sửa đơn. Hai friction ở hai bước khác nhau nhưng là evidence cho cùng một opportunity: *khách mới gặp khó khi muốn đổi hoặc huỷ đơn vì không thấy cut-off đúng lúc đang quyết định.*
-
-### How might we
-
-Trước khi nghĩ giải pháp, viết lại vấn đề thành một câu hỏi "How might we". Theo [Nielsen Norman Group](https://www.nngroup.com/articles/how-might-we-questions/), câu hỏi này bắt đầu từ một insight, nói rõ kết quả muốn đạt và chưa chứa giải pháp; viết khi cả team đã đồng ý các phát hiện chính, trước khi nghĩ ý tưởng. *Ví dụ (bản nháp, Delivery App):* "How might we show the slot is final before they commit?". Nhận định của khoá: AI sinh ý rất rẻ, nên thống nhất câu hỏi trước khi đưa cho AI.
-
-*Ví dụ thật:* board "How might we" của một workshop Urban Farming, các câu gom theo chủ đề rồi bỏ phiếu. Có tờ đã là giải pháp, ví dụ "Pop-Up Markets"; gặp tờ như vậy thì hỏi nó trả lời nhu cầu nào rồi viết lại thành câu hỏi.
-
 ### 1.3 Opportunity or solution
 
-Opportunity mô tả khó khăn của người dùng; solution là cách giải, và một opportunity có thể có nhiều solution. Solution nằm dưới đúng một opportunity; solution nào không dẫn về opportunity thì ghi là hypothesis.
+Opportunity là nhu cầu của người dùng; solution là cách đáp ứng nhu cầu đó, và một opportunity có thể có nhiều solution. Solution nằm dưới đúng một opportunity; solution nào không dẫn về opportunity thì ghi là hypothesis.
+
+*Ví dụ đời thường:* đi xe máy đi làm gặp trời mưa.
+
+| Opportunity | Solution |
+|---|---|
+| Tôi cần đến chỗ làm mà không bị ướt | Mua áo mưa để sẵn trên xe; nhận báo mưa trước khi ra khỏi nhà; đặt xe hơi vào ngày mưa |
+
+Cách phân biệt nhanh: opportunity nói người dùng cần gì, solution nói làm gì. Viết "Tôi cần áo mưa" ở tầng opportunity là đã chọn sẵn solution, và nhóm sẽ không nghĩ tới app báo mưa hay đặt xe. Trong Delivery App cũng vậy:
 
 | Viết nhầm (đây đã là solution) | Opportunity đúng |
 |---|---|
-| Thêm banner cảnh báo cut-off | Khách chọn ngày giao mà không thấy cut-off đã qua |
-| Làm nút Huỷ đơn to hơn | Khách không tìm thấy cách huỷ đơn đúng lúc họ cần |
+| Thêm banner cảnh báo cut-off | Khách cần biết cut-off ngay lúc chọn ngày giao |
+| Làm nút Huỷ đơn to hơn | Khách cần thấy cách huỷ đơn đúng lúc họ cần |
 
 Banner, tooltip và tin nhắn nhắc là ba solution cho cùng một opportunity. Solution trong thời đại AI rẻ và nhanh, nên rủi ro là làm đúng việc cho sai opportunity; việc của chúng ta là chọn đúng opportunity và kiểm tra solution dẫn về đâu.
 
 *Ví dụ thật:* một nhánh trong opportunity map của Urban Farming, một opportunity tách thành hai ý nhỏ hơn, mỗi ý có solution riêng; nhánh chỉ có một solution là nhánh còn thiếu ý. Xem thêm [opportunity map của Travel Buddy](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/opportunity-mapping-diagram/opportunity-map.html).
+
+### How might we
+
+Dùng sau khi đã chọn một opportunity và ngay trước khi brainstorm: viết lại nhu cầu thành một câu hỏi "How might we" để mở đường cho nhiều solution. Cách làm đã rõ thì có thể bỏ qua. Theo [Nielsen Norman Group](https://www.nngroup.com/articles/how-might-we-questions/), câu hỏi này bắt đầu từ một insight, nói rõ kết quả muốn đạt và chưa chứa giải pháp; viết khi cả team đã đồng ý các phát hiện chính, trước khi nghĩ ý tưởng. *Ví dụ:* với nhu cầu đi làm không bị ướt, câu hỏi là "How might we keep riders dry on the way?". Nhận định của khoá: AI sinh ý rất rẻ, nên thống nhất câu hỏi trước khi đưa cho AI.
+
+*Ví dụ thật:* board "How might we" của một workshop Urban Farming, các câu gom theo chủ đề rồi bỏ phiếu. Có tờ đã là giải pháp, ví dụ "Pop-Up Markets"; gặp tờ như vậy thì hỏi nó trả lời nhu cầu nào rồi viết lại thành câu hỏi.
 
 ### 1.4 AI generating solutions
 
