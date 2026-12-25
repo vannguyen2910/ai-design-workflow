@@ -36,8 +36,24 @@ Cách làm và công cụ là do bạn chọn.
 
 ### 1. Dựng hướng giải pháp (Homework)
 
-- Thêm solution dưới mỗi opportunity. Solution không dẫn về opportunity thì ghi là hypothesis.
-- Chọn hướng và ghi lý do.
+Làm theo đúng thứ tự này, giống trò vẽ nét cong ở đầu buổi: bạn nghĩ trước, rồi mới hỏi AI.
+
+1. Chọn một opportunity có ít solution nhất, hoặc chỗ bạn thấy bí nhất.
+2. Tự viết ít nhất ba solution, chưa mở AI.
+3. Paste prompt bên dưới kèm map của bạn. AI chỉ ra assumption chung, rồi đưa ba solution đi ngược lại.
+4. Ghi rõ solution nào của bạn, solution nào của AI. Solution không dẫn về opportunity thì ghi là hypothesis.
+5. Đọc lại cả tree, xem branch nào còn trống, rồi thêm solution cho các opportunity còn lại.
+6. Chọn một hướng và ghi lý do.
+
+```text
+Here is my map [paste the markdown, one ID per line] and my solutions for [opportunity ID] [paste].
+
+What assumption do my solutions share? Then give me 3 solutions that go against that assumption.
+
+If two solutions work the same way, keep one and replace the other with a different mechanism. Show what you replaced.
+
+Each solution must name the opportunity ID it answers. If it does not fit any ID, mark it hypothesis.
+```
 
 ### 2. User flow, process map (Homework)
 
