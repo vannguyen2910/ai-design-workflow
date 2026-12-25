@@ -65,7 +65,6 @@ last_synced: 2026-12-25
   2. **Facilitate a workshop with AI**: dùng AI khi cả nhóm cùng nghĩ, gom và chọn ý.
   3. **User flow and process map**: một cái cho một user, một cái cho cả hệ thống phía sau. Cả hai vẽ từ flow narrative.
   4. **Concept sketching**: vẽ từ một moment trong flow.
-  - Cuối buổi là **Q&A và homework**.
 - 🎨 Visual hint: Bốn dòng đánh số.
 
 ---
@@ -120,32 +119,8 @@ last_synced: 2026-12-25
 
 ---
 
-### DIAGRAM · The solution layer
-- Slide: 6 (`map-extension`)
-- Kicker: Your Lesson 5 map, one layer deeper
-- Title: The *solution* layer
-- On-slide:
-  - Goal and Opportunities are done
-  - Now add Solutions under each one
-  - Every opportunity keeps its insight IDs
-  - Goal or Problem
-  - Opportunity
-  - IN-01 · IN-02
-  - Solution
-  - Solution
-  - Solution
-- Speaker notes:
-  - Map này chúng ta **đã có từ Lesson 5**. Hôm nay chỉ thêm layer Solution ở dưới cùng.
-  - Đọc từ trên xuống: **Goal hoặc Problem, rồi Opportunity, rồi Solution**. Ô nét đứt là insight ID của opportunity đó, ở đây là IN-01 và IN-02.
-  - Ví dụ Delivery App: opportunity về time slot có IN-01 và IN-02, nhưng **chưa có solution nào**.
-  - Trước khi thêm, **opportunity nào chưa có insight ID thì sửa trước**. Dựng solution lên đó là đang đoán.
-  - Cấu trúc này là **Opportunity Solution Tree** của Torres.
-- 🎨 Visual hint: Sơ đồ hoặc bảng.
-
----
-
 ### STATEMENT · Every friction point is a possible opportunity
-- Slide: 7 (`friction-statement`)
+- Slide: 6 (`friction-statement`)
 - Kicker: Where opportunities come from
 - Title: Every friction point\nis a *possible opportunity*
 - On-slide:
@@ -160,36 +135,54 @@ last_synced: 2026-12-25
 
 ---
 
-### DEFINITION · What is “How might we”?
+### DIAGRAM · The solution layer
+- Slide: 7 (`map-extension`)
+- Kicker: One layer deeper
+- Title: The *solution* layer
+- On-slide:
+  - Goal and Opportunities are done
+  - Now add Solutions under each one
+  - Every opportunity keeps its insight IDs
+  - Goal or Problem
+  - Opportunity
+  - IN-01 · IN-02
+  - Solution
+  - Solution
+  - Solution
+- Speaker notes:
+  - Map này chúng ta **đã có từ Lesson trước đó**
+  - Hôm nay chỉ thêm layer Solution ở dưới cùng.
+  - Solution là giải pháp được break nhỏ ra từ nhánh cơ hội
+  - Ví dụ: `[to confirm]`
+- 🎨 Visual hint: Sơ đồ hoặc bảng.
+
+---
+
+### DEFINITION · A solution answers an opportunity
 - Slide: 8 (`hmw-what`)
 - Kicker: Definition
-- Title: What is\n*“How might we”?*
+- Title: A solution *answers an opportunity*
 - On-slide:
-  - WHAT
-  - A problem rewritten as a question.
-  - Starts from an insight
-  - Names the outcome you want
-  - No solution inside it
-  - WHY
-  - It keeps ideas on the real problem.
-  - Stops pet solutions
-  - Broad: room for many ideas
-  - AI makes ideas cheap, so aim first
-  - WHEN
-  - After discovery, before ideating.
-  - Team agrees the top findings
-  - Write and pick them together
-  - No insight yet? Research first
+  - Opportunity
+  - What the user needs
+  - I need to get to work without getting wet
+  - Solution
+  - Ways to meet that need
+  - Buy a raincoat to keep on the bike
+  - Get a rain alert before leaving
+  - Book a car on rainy days
 - Speaker notes:
-  - Trước khi nghĩ solution, chúng ta **viết lại problem thành câu hỏi "How might we"**.
-  1. **WHAT**: câu hỏi mở, nói rõ outcome, **chưa nói cách làm**.
-  - Delivery App (bản nháp): "How might we show the slot is final before they commit?". Viết "làm sao thêm banner cut-off" thì **solution đã nằm sẵn trong câu hỏi**.
-  2. **WHY**: giữ cả team bám vào problem, bớt chuyện mang solution yêu thích ra bàn. Câu hỏi rộng quá thì lại lạc.
-  - AI cho ra cả trăm idea rất nhanh, nên **câu hỏi lệch thì cả trăm idea đều lệch**. Đây là nhận định của khoá.
-  3. **WHEN**: cuối discovery, khi **team đã đồng ý các finding chính**.
-  - Mỗi idea trả lời câu hỏi là một solution, nằm dưới **đúng một opportunity** trên map.
-  - Nguồn: Nielsen Norman Group (Maria Rosala, 2021). HMW có từ Procter & Gamble thập niên 1970, sau đó IDEO dùng rộng rãi.
-- 🎨 Visual hint: Ba cột What, Why, When; icon line-art góc phải.
+  - Hai khái niệm này rất dễ nhầm: **opportunity là nhu cầu của user, solution là cách đáp ứng nhu cầu đó**.
+  - Ví dụ trên slide: **đi xe máy đi làm gặp trời mưa**.
+  1. **Opportunity**: "Tôi cần đến chỗ làm mà không bị ướt."
+  2. **Solution**: việc cụ thể, làm được ngay. Mua áo mưa để sẵn trên xe, nhận báo mưa trước khi ra khỏi nhà, hoặc đặt xe hơi vào ngày mưa. **Một nhu cầu, nhiều solution**.
+  - Cách phân biệt nhanh: **opportunity nói user cần gì, solution nói làm gì**. Đọc lên mà hai câu giống nhau thì solution còn quá chung.
+  - Lỗi hay gặp: viết "Tôi cần áo mưa" ở tầng opportunity. Áo mưa đã là **solution**, nên chúng ta sẽ không nghĩ tới app báo mưa hay đặt xe.
+  - Trong sản phẩm cũng vậy, Delivery App (bản nháp): khách cần biết cut-off lúc chọn slot. Banner, tooltip và tin nhắn nhắc là **ba solution** cho nhu cầu đó.
+  - AI cho ra cả trăm idea rất nhanh, nên câu hỏi lệch thì cả trăm idea đều lệch. Đây là nhận định của khoá.
+  - Chuyển sang slide sau: để nghĩ ra nhiều solution, chúng ta viết nhu cầu thành câu hỏi **How might we**. Ví dụ: "How might we keep riders dry on the way?" Câu hỏi nói rõ outcome và **chưa nói cách làm**.
+  - Nguồn về How might we: Nielsen Norman Group (Maria Rosala, 2021).
+- 🎨 Visual hint: Hai khung cạnh nhau, Opportunity nền trắng, Solution nền đen.
 
 ---
 
@@ -199,8 +192,10 @@ last_synced: 2026-12-25
 - Title: Which notes *hide a solution?*
 - On-slide:
   - Ảnh: Sticky notes with How might we questions, grouped by theme, with voting dots
-  - Grouped by theme, then voted on with dots
+  - Use How might we after you pick an opportunity, before you brainstorm
+  - Grouped by theme, then voted on
 - Speaker notes:
+  - **Khi nào dùng How might we:** sau khi đã chọn một opportunity, ngay trước khi brainstorm. Câu hỏi mở đường cho **nhiều solution**. Cách làm đã rõ rồi thì có thể bỏ qua.
   - Đây là **board HMW thật** từ workshop Urban Farming: giúp nông trại trong thành phố bán cho người mua gần đó. Case này khác Delivery App.
   - Các câu được **group theo theme**, ví dụ "mua sắm tiện hơn", "giá dễ chấp nhận". Chấm tròn là **vote** để chọn theme làm trước.
   - Có sticky note **đã là solution**, như "Pop-Up Markets". Gặp vậy thì hỏi nó đang trả lời need nào, rồi viết lại thành câu hỏi.
@@ -230,7 +225,7 @@ last_synced: 2026-12-25
 - Kicker: How to add a solution
 - Title: Your ideas first, *then the prompt*
 - On-slide:
-  - Pick the emptiest branch
+  - Pick the branch
   - Fewest solutions, or where you feel stuck
   - Write your own solutions first
   - At least three, then build on a classmate's idea
