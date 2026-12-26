@@ -2,11 +2,11 @@
 title: "Explore Ideas"
 lesson_file: "explore-ideas-lesson.md"
 level: ""
-slide_count: 72
+slide_count: 91
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/4w6AdUVyfeuq8A3RJeMV18"
-last_synced: 2026-12-24
+last_synced: 2026-12-25
 ---
 
 ## Session metadata
@@ -18,8 +18,8 @@ last_synced: 2026-12-24
 | Stage | Develop |
 | Prior session | Lesson 6: Insight Hub |
 | Next session | Lesson 8: Visual Direction |
-| Running example | project Delivery App hư cấu: IN-01 rơi vào bước chọn khung giờ giao, IN-02 rơi vào bước huỷ hoặc sửa đơn; opportunity "khách mới gặp khó khi muốn đổi hoặc huỷ đơn vì không thấy cut-off"; ví dụ thật lấy từ Travel Buddy (flow narrative, process map) và Urban Farming (flow, map, sketch làm tay) |
-| Chia giờ `[to confirm]` | ice breaker 6, mở lại map 8, solution 6, activity 8, AI sinh solution 10, user flow 12, process map 10, concept sketching 17, hỏi đáp và close 10, cộng ba recap cuối mục (tổng khoảng 93, cần cắt 3). Con số này tính trước khi deck thêm slide, cần tính lại |
+| Running example | một người đi xe máy đi làm vào ngày mưa: opportunity "Tôi cần đến chỗ làm mà không bị ướt", ba solution (áo mưa, thông báo trời mưa, xin làm ở nhà), cả lớp đi tiếp với thông báo trời mưa qua user flow, flow narrative, process map và sketch; ví dụ thật lấy từ Travel Buddy (flow narrative, process map) và Urban Farming (solution map, process map, sketch làm tay) |
+| Chia giờ `[to confirm]` | ice breaker 15, nghỉ 5, sketch storm 5; phần thêm solution làm ở nhà. Tổng ước tính khoảng 80 trên 90 phút, tính từ notes ngày 2026-12-25 với 120 từ mỗi phút, chưa cộng slide "What this flow leaves out", chưa chạy thử với lớp |
 
 ---
 
@@ -34,181 +34,174 @@ last_synced: 2026-12-24
   - Go from one opportunity to a concept sketch you can defend
   - Ảnh: Product brief, user goals and a hand-drawn user flow diagram on a whiteboard
 - Speaker notes:
-  - Chào cả nhóm, đây là **Lesson 7: Explore Ideas**.
-  - Hôm nay chúng ta đi **từ opportunity đến concept sketch**. AI hỗ trợ, còn hướng đi là chúng ta quyết.
-  - Chúng ta **dùng lại map của Lesson 5**: persona, journey map và các opportunity đã có insight ID.
-  - Moodboard, visual direction và key screens **để dành cho Lesson 8**.
 - 🎨 Visual hint: Chữ bên trái, một ảnh bên phải.
 
 ---
 
+### MILESTONE · What can this line become?
+- Slide: 2 (`ice-breaker`)
+- Kicker: Ice breaker
+- Title: What can this line become?
+- On-slide:
+  - Hình: One curved line that rises, dips and rises again
+  - Copy the line on paper, finish the drawing, then hold it up to the camera.
+  - The line is one opportunity.
+- Speaker notes:
+  - Chào cả lớp. Hôm nay chưa mở bài vội, chúng ta **vẽ trước đã**. Trò này dài **15 phút**. Bạn lấy giúp một tờ giấy và một cây bút.
+  - **3 phút**: bạn chép nét cong này ra giấy, rồi **vẽ tiếp thành bất cứ thứ gì** bạn thích. Vẽ xấu cũng được.
+  - **3 phút**: cả lớp **cùng giơ hình lên camera**. Mời hai, ba bạn kể về hình của bạn.
+  1. Kể xong rồi mới bấm: ai cũng bắt đầu từ cùng một nét. **Nét cong này giống như một opportunity.**
+  - Còn người đang vẽ thì **chưa mở slide sau**, vì slide sau là hình của AI.
+- 🎨 Visual hint: Một nét cong lớn ở giữa, một câu bên dưới.
+
+---
+
+### IMAGE · AI’s four drawings
+- Slide: 3 (`ice-breaker-ai`)
+- Title: AI’s four drawings
+- On-slide:
+  - Each drawing is a solution.
+  - Hình: Roller coaster, drawn from the same line
+  - Roller coaster
+  - Hình: Boat at sea, drawn from the same line
+  - Boat at sea
+  - Hình: Snake, drawn from the same line
+  - Snake
+  - Hình: House on a hill, drawn from the same line
+  - House on a hill
+- Speaker notes:
+  - Đây là bốn hình **AI vẽ thật**, cũng từ nét màu vàng lúc nãy. Hình của bạn có giống hình nào không? Nếu giống thì đó thường là ý **nhiều người nghĩ tới đầu tiên**.
+  1. **Mỗi hình vẽ giống như một solution.** Một nét có nhiều cách vẽ, một opportunity cũng có nhiều solution.
+  - **3 phút** tới đây, cả lớp nhìn hết hình của mọi người và của AI: tất cả đang có chung điểm gì? Gần như ai cũng **để nguyên chiều tờ giấy**, dù không ai bắt vậy. Đó là một **assumption**.
+  - **3 phút**: bạn xoay tờ giấy, chép lại nét đó và vẽ một hình mới.
+  - **3 phút**: cả lớp giơ hình lần nữa, xem lần này có lạ hơn không.
+  - **Điều cần nhớ:** Tự nghĩ trước, xem AI, tìm assumption chung, rồi nghĩ khác đi.
+- 🎨 Visual hint: Bốn hình cạnh nhau; nét gốc được tô màu trong từng hình.
+
+---
+
 ### AGENDA · Today’s agenda
-- Slide: 2 (`agenda`)
-- Kicker: Each part feeds the next
+- Slide: 4 (`agenda`)
+- Kicker: One rainy commute, four questions
 - Title: Today’s\n*agenda*
 - On-slide:
   - 01
   - From opportunity to solution
-  - Write your own solutions, then let AI stretch them
+  - What could we do?
   - 02
-  - User flow and process map
-  - Check one table, then draw both diagrams from it
+  - Facilitate a workshop with AI
+  - Which one do we pick?
   - 03
+  - User flow and process map
+  - How does it work, step by step?
+  - 04
   - Concept sketching
-  - Put one moment from the flow on paper
+  - What does the key moment look like?
 - Speaker notes:
-  - Ba phần đi theo đúng thứ tự làm việc thật: **output của phần trước là input của phần sau**.
-  1. **From opportunity to solution**: phần dài nhất, có activity. Chúng ta tự nghĩ trước rồi mới hỏi AI.
-  2. **User flow and process map**: một cái cho một user, một cái cho cả hệ thống phía sau. Cả hai vẽ từ flow narrative.
-  3. **Concept sketching**: vẽ từ một moment trong flow.
-  - Cuối buổi là **Q&A và homework**.
-- 🎨 Visual hint: Ba dòng đánh số.
-
----
-
-### MILESTONE · Ice Breaker
-- Slide: 3 (`ice-breaker`)
-- Title: Ice Breaker
-- On-slide:
-  - Tell us about a time you had a solution in mind before you understood the problem.
-- Speaker notes:
-  - Cả lớp cùng làm, **4 phút**. Mỗi người nói tên và một câu, khoảng 25 giây.
-  - Kể một lần bạn **có solution trong đầu ngay từ phút đầu**, trước khi hiểu rõ problem. Sau đó solution đó ra sao?
-  - Ghi câu trả lời vào **hai cột**: "solution vẫn đúng" và "solution phải bỏ".
-  - Solution đến sớm là chuyện **ai cũng gặp, không có gì xấu**. Nhưng không nhận ra nó thì chúng ta dễ bám vào nó mà quên kiểm chứng.
-  - **Giữ lại bảng này.** Lát nữa nói chuyện hỏi AI trước hay sau, chúng ta quay lại đây.
-- 🎨 Visual hint: Line-art căn giữa, một câu hỏi; nền tím đậm, chữ trắng.
+  - Chúng ta vừa làm đúng những gì sẽ học hôm nay, chỉ là làm bằng bút chì. Giờ đổi nét cong thành một chuyện quen hơn: **một người đi xe máy đi làm vào ngày mưa**. Cả buổi chúng ta đi theo người này, qua bốn câu hỏi.
+  1. **Có thể làm gì?** Từ một opportunity, nghĩ ra nhiều solution.
+  2. **Chọn cái nào?** Lúc này cả nhóm cùng nghĩ, và có AI trong phòng.
+  3. **Nó chạy từng step ra sao?** Chúng ta vẽ user flow và process map.
+  4. **Lúc quan trọng nhất trông thế nào?** Chúng ta vẽ ra giấy.
+  - Trả lời xong câu này thì mới hỏi được câu sau. Vậy bắt đầu từ câu đầu tiên.
+- 🎨 Visual hint: Bốn dòng đánh số, mỗi dòng một câu hỏi.
 
 ---
 
 ### SECTION DIVIDER · From opportunity to solution
-- Slide: 4 (`divider-01`)
-- Kicker: You think first, AI expands after.
+- Slide: 5 (`divider-01`)
 - Title: From opportunity\n*to solution*
 - On-slide:
   - 01
+  - You think first, AI expands after.
 - Speaker notes:
-  - Phần một: **từ opportunity đến solution**. Chúng ta mở lại map của Lesson 5 và thêm một layer ở dưới.
-  - Cách làm của cả phần: **nghĩ trước, rồi nhờ AI mở rộng**.
-  - Bốn việc theo thứ tự: **mở lại map, phân biệt opportunity với solution, làm activity**, rồi xem cách nhờ AI mở rộng ý.
-  - **Câu hỏi cho lớp:** Opportunity khác solution ở đâu, theo bạn?
+  - Câu đầu tiên: **người đi xe máy đó có thể làm gì?**
+  - Phần này đi đúng thứ tự của trò vẽ nét cong: **bạn nghĩ trước, rồi mới nhờ AI mở rộng**.
+  - Trước hết phải biết người đó cần gì đã. Chúng ta mở lại opportunity map của Lesson 5.
 - 🎨 Visual hint: Nền vàng, số phần lớn.
 
 ---
 
 ### DIAGRAM · The solution layer
-- Slide: 5 (`map-extension`)
-- Kicker: Your Lesson 5 map, one layer deeper
+- Slide: 6 (`map-extension`)
+- Kicker: One layer deeper
 - Title: The *solution* layer
 - On-slide:
   - Goal and Opportunities are done
   - Now add Solutions under each one
   - Every opportunity keeps its insight IDs
   - Goal or Problem
+  - Arrive at work ready to start
   - Opportunity
-  - IN-01 · IN-02
+  - I need to get to work without getting wet
+  - Opportunity
+  - I need to avoid getting stuck in traffic
   - Solution
+  - Buy a raincoat
   - Solution
+  - Get a rain alert
   - Solution
+  - Check traffic
+  - Solution
+  - Leave earlier
 - Speaker notes:
-  - Map này chúng ta **đã có từ Lesson 5**. Hôm nay chỉ thêm layer Solution ở dưới cùng.
-  - Đọc từ trên xuống: **Goal hoặc Problem, rồi Opportunity, rồi Solution**. Ô nét đứt là insight ID của opportunity đó, ở đây là IN-01 và IN-02.
-  - Ví dụ Delivery App: opportunity về time slot có IN-01 và IN-02, nhưng **chưa có solution nào**.
-  - Trước khi thêm, **opportunity nào chưa có insight ID thì sửa trước**. Dựng solution lên đó là đang đoán.
-  - Cấu trúc này là **Opportunity Solution Tree** của Torres.
-  - **Câu hỏi cho lớp:** Opportunity nào trong map của bạn chưa có insight ID?
+  - Map này chúng ta **đã có từ Lesson trước đó**.
+  - Hôm nay chúng ta chỉ thêm layer Solution ở dưới cùng.
+  - **Solution**: việc hoặc improvement cụ thể, làm được ngay.
+  - **Một Opportunity thường có nhiều solution**.
+  - Đọc map từ trên xuống: **Goal hoặc Problem, rồi Opportunity, rồi Solution**. \
+  - Ví dụ: **đi xe máy đi làm mỗi sáng**.
+  1. **Goal**: đến chỗ làm và sẵn sàng bắt đầu ngày mới. Viết thành **Problem** cũng được: "Sáng nào tới nơi cũng ướt hoặc trễ."
+  2. **Opportunity**: user cần gì để đạt goal đó? "Tôi cần đến chỗ làm mà không bị ướt" và "Tôi cần tránh kẹt xe."
+  3. **Solution**: làm gì để đáp ứng từng nhu cầu?
+  1. Sợ ướt thì mua áo mưa hoặc coi dự báo thời tiết.
+  2. Sợ kẹt xe thì xem tình hình giao thông hoặc đi sớm hơn.
+  - "Áo mưa **không giúp gì cho chuyện kẹt xe**. Vì vậy mỗi solution nằm dưới đúng opportunity của nó."
 - 🎨 Visual hint: Sơ đồ hoặc bảng.
 
 ---
 
-### STATEMENT · Every friction point is a possible opportunity
-- Slide: 6 (`friction-statement`)
-- Kicker: Where opportunities come from
-- Title: Every friction point\nis a *possible opportunity*
+### IMAGE · Find the thin branch
+- Slide: 7 (`solution-map-example`)
+- Kicker: Real solution map, Urban Farming
+- Title: Find the *thin branch*
 - On-slide:
-  - Tie each one to a real step in the flow. If no step fits, look again at the flow or the opportunity.
+  - Ảnh: One opportunity splits into two sub opportunities, each with its own solutions
+  - One opportunity, several solutions · Open another map
 - Speaker notes:
-  - Mỗi friction point là một **opportunity tiềm năng**, và nên gắn với **một step thật trong flow**.
-  - **Bốn kiểu friction** hay gặp: user bị vướng, handoff bị đứt, step tốn nhiều thời gian, step không cho kết quả rõ ràng.
-  - Ví dụ Delivery App: một friction ở step **chọn time slot** (IN-01), một ở step **huỷ hoặc sửa đơn** (IN-02).
-  - Opportunity không gắn được với step nào thì có hai khả năng: **flow chưa đủ chi tiết**, hoặc **opportunity yếu hơn chúng ta nghĩ**.
-  - Step nào chạy tốt, không ai phàn nàn thì **không cần thêm opportunity**.
-- 🎨 Visual hint: Statement, nền đen, chữ trắng.
+  - Ví dụ vừa rồi là chuyện đi làm. Còn map thật thì trông như thế này. Đây là **một branch** trong opportunity map của Urban Farming, dự án giúp nông trại trong thành phố bán hàng cho người ở gần.
+  - Chúng ta đọc từ trái sang phải. Một opportunity tách thành hai ý nhỏ, mỗi ý có solution riêng. Ngôi sao là vote.
+  - Bạn nhìn vào ý "tăng điểm bán": **mới có một solution**. Branch mỏng như vậy là chỗ nên nghĩ thêm trước.
+  - Dưới hình có link mở thêm map của **Travel Buddy**, một sản phẩm du lịch. Ai muốn xem thêm thì mở sau buổi học nhé.
+  - Tìm được branch mỏng rồi thì **nghĩ thêm bằng cách nào**?
+- 🎨 Visual hint: Một hình lớn.
 
 ---
 
-### DEFINITION · What is “How might we”?
-- Slide: 7 (`hmw-what`)
-- Kicker: Definition
-- Title: What is\n*“How might we”?*
-- On-slide:
-  - WHAT
-  - A problem rewritten as a question.
-  - Starts from an insight
-  - Names the outcome you want
-  - No solution inside it
-  - WHY
-  - It keeps ideas on the real problem.
-  - Stops pet solutions
-  - Broad: room for many ideas
-  - AI makes ideas cheap, so aim first
-  - WHEN
-  - After discovery, before ideating.
-  - Team agrees the top findings
-  - Write and pick them together
-  - No insight yet? Research first
-- Speaker notes:
-  - Trước khi nghĩ solution, chúng ta **viết lại problem thành câu hỏi "How might we"**.
-  1. **WHAT**: câu hỏi mở, nói rõ outcome, **chưa nói cách làm**.
-  - Delivery App (bản nháp): "How might we show the slot is final before they commit?". Viết "làm sao thêm banner cut-off" thì **solution đã nằm sẵn trong câu hỏi**.
-  2. **WHY**: giữ cả team bám vào problem, bớt chuyện mang solution yêu thích ra bàn. Câu hỏi rộng quá thì lại lạc.
-  - AI cho ra cả trăm idea rất nhanh, nên **câu hỏi lệch thì cả trăm idea đều lệch**. Đây là nhận định của khoá.
-  3. **WHEN**: cuối discovery, khi **team đã đồng ý các finding chính**.
-  - Mỗi idea trả lời câu hỏi là một solution, nằm dưới **đúng một opportunity** trên map.
-  - Nguồn: Nielsen Norman Group (Maria Rosala, 2021). HMW có từ Procter & Gamble thập niên 1970, sau đó IDEO dùng rộng rãi.
-  - **Câu hỏi cho lớp:** Problem bạn đang làm viết thành câu "How might we" thì nghe thế nào?
-- 🎨 Visual hint: Ba cột What, Why, When; icon line-art góc phải.
-
----
-
-### IMAGE · Which notes hide a solution?
-- Slide: 8 (`hmw-example`)
+### IMAGE · When to use HMW
+- Slide: 8 (`hmw-example`) · **đang ẩn trên deck**
 - Kicker: Real HMW board, Urban Farming
-- Title: Which notes *hide a solution?*
+- Title: When to *use HMW*
 - On-slide:
   - Ảnh: Sticky notes with How might we questions, grouped by theme, with voting dots
-  - Grouped by theme, then voted on with dots
+  - Use How might we after you pick an opportunity, before you brainstorm
+  - Grouped by theme, then voted on
 - Speaker notes:
-  - Đây là **board HMW thật** từ workshop Urban Farming: giúp nông trại trong thành phố bán cho người mua gần đó. Case này khác Delivery App.
-  - Các câu được **group theo theme**, ví dụ "mua sắm tiện hơn", "giá dễ chấp nhận". Chấm tròn là **vote** để chọn theme làm trước.
-  - Có sticky note **đã là solution**, như "Pop-Up Markets". Gặp vậy thì hỏi nó đang trả lời need nào, rồi viết lại thành câu hỏi.
+  - **Vậy How might we dùng lúc nào?** Khi bạn đã chọn được một opportunity và sắp brainstorm. Hỏi như vậy để có **nhiều solution**, chứ không dừng ở một cách. Còn nếu cách làm đã rõ rồi thì bỏ qua cũng được.
+  - Đây là **board HMW thật** của workshop Urban Farming. Họ muốn giúp nông trại trong thành phố bán hàng cho người ở gần. Case này khác Delivery App.
+  - Họ **group các câu theo theme**, ví dụ "mua sắm tiện hơn" hay "giá dễ chấp nhận". Chấm tròn là **vote** để chọn theme làm trước.
+  - Nhìn kỹ thì có tờ **đã là solution rồi**, như "Pop-Up Markets". Gặp tờ như vậy, bạn hỏi nó đang trả lời need nào, rồi viết lại thành câu hỏi.
   - **Câu hỏi cho lớp:** Trên board này, câu nào đã cài sẵn solution bên trong?
 - 🎨 Visual hint: Một hình lớn.
 
 ---
 
-### IMAGE · Which branch needs more?
-- Slide: 9 (`solution-map-example`)
-- Kicker: Real solution map, Urban Farming
-- Title: Which branch *needs more?*
-- On-slide:
-  - Ảnh: One opportunity splits into two sub opportunities, each with its own solutions
-  - One opportunity, several solutions · Open another map (vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/opportunity-mapping-diagram/opportunity-map.html)
-- Speaker notes:
-  - Đây là **một branch** trong opportunity map của Urban Farming: một opportunity tách thành hai ý nhỏ, mỗi ý có solution riêng. Ngôi sao là vote.
-  - Đọc từ trái sang phải. Ý "tăng điểm bán" **mới có một solution**, branch này còn mỏng.
-  - Link dưới hình mở thêm map của **Travel Buddy**, một sản phẩm du lịch: outcome, opportunity, rồi solution.
-  - **Câu hỏi cho lớp:** Branch nào trong hình cần thêm solution trước khi chọn?
-- 🎨 Visual hint: Một hình lớn.
-
----
-
-### STEPS · Your ideas first, then the prompt
-- Slide: 10 (`add-process`)
+### STEPS · Ideas first, then prompt
+- Slide: 9 (`add-process`)
 - Kicker: How to add a solution
-- Title: Your ideas first, *then the prompt*
+- Title: Ideas first, *then prompt*
 - On-slide:
-  - Pick the emptiest branch
+  - Pick the branch
   - Fewest solutions, or where you feel stuck
   - Write your own solutions first
   - At least three, before you open AI
@@ -216,144 +209,55 @@ last_synced: 2026-12-24
   - Attach your map and fill in the [brackets]
   - Reread the whole tree
   - See which branches are still empty
-  - Ảnh: A chat box with a prompt that attaches the map and asks for solutions that go against a shared assumption
+  - map.md
   - No map file? Paste only the branch you chose, with its IDs.
-- Prompt (trên slide là ảnh khung chat):
+- Prompt (trên slide là khung chat):
   - Here is my map [paste the markdown, one ID per line] and my solutions for [opportunity ID] [paste].
   - What assumption do my solutions share? Then give me 3 solutions that go against that assumption.
+  - If two solutions work the same way, keep one and replace the other with a different mechanism. Show what you replaced.
   - Each solution must name the opportunity ID it answers. If it does not fit any ID, mark it hypothesis.
-- Ví dụ: có (bản nháp, Delivery App: AI chỉ ra các solution đều giả định khách sẽ nhìn thấy màn đổi khung giờ; ý đi ngược giả định là nhắn tin nhắc khách trước khi quán nhận đơn)
 - Câu hỏi hay gặp:
   - Không nghĩ ra đủ ba solution thì sao? Viết được bao nhiêu thì viết, ghi lại điều bạn chưa biết, và vẫn chưa hỏi AI sớm hơn.
-  - Solution của AI hay hơn của mình thì sao? Vẫn giữ, ghi là từ AI, và kiểm tra nó dẫn về opportunity nào.
+  - Solution của AI hay hơn của bạn thì sao? Vẫn giữ, ghi là từ AI, và kiểm tra nó dẫn về opportunity nào.
 - Speaker notes:
-  - Đây là cách làm của activity. **Prompt chỉ dùng ở step 3**, sau khi bạn đã có solution của mình.
-  1. **Chọn branch** ít solution nhất, hoặc branch bạn thấy vướng nhất.
-  2. **Tự viết ít nhất ba solution**, chưa hỏi AI.
-  3. **Paste prompt** kèm map.
-  4. **Đọc lại cả tree**: branch nào dày, branch nào còn trống.
-  - Kiểm tra output: ba ý có thật sự **đi ngược assumption** không? Ý nào không có ID thì ghi là **hypothesis**.
-  - Solution của AI hay hơn thì **cứ giữ**, ghi "từ AI" và xem nó trả lời opportunity nào.
-  - Delivery App (bản nháp): AI chỉ ra các solution đều có assumption là khách sẽ mở screen đổi time slot. Ý đi ngược lại là **nhắn tin nhắc khách trước khi quán nhận đơn**.
-  - **Câu hỏi cho lớp:** Bạn nào có branch còn trống, gõ vào chat được không?
+  - Có bốn step, và cũng là thứ tự của trò vẽ nét cong. Trong lớp chúng ta làm thử với chuyện ngày mưa, còn project của bạn thì **để dành cho homework**.
+  1. **Chọn một branch.** Ở đây là "Tôi cần đến chỗ làm mà không bị ướt".
+  2. **Tự viết ít nhất ba solution**, giống lúc bạn vẽ hình đầu tiên, chưa xem hình của AI. Ví dụ mua áo mưa, nhận thông báo trời mưa, đi xe buýt.
+  3. **Paste prompt** kèm map của bạn. Prompt hỏi AI: mấy solution này có chung assumption nào? Ở đây, cái nào cũng ngầm hiểu là **hôm đó bạn vẫn phải ra đường**. Đi ngược lại thì có ý **xin làm ở nhà hôm mưa to**. Đây chính là lúc chúng ta xoay tờ giấy.
+  4. **Đọc lại cả tree**, xem branch nào còn trống.
+  - Lúc làm homework, nhớ xem ba ý của AI có thật sự **đi ngược assumption** không. Ý nào không có ID thì ghi là **hypothesis**.
+  - Trong prompt có dặn AI là nếu hai solution giống cách làm thì **giữ một cái, thay cái còn lại**. Bạn nhớ xem nó đã thay cái nào.
+  - Lỡ solution của AI hay hơn thì **cứ giữ**, ghi "từ AI" và xem nó trả lời opportunity nào.
+  - Vậy là có thêm ý rồi. Nhưng **ý nào cũng nghe ổn** thì sao?
 - 🎨 Visual hint: Các bước đánh số; hiện dần theo click.
 
 ---
 
-### MILESTONE · Add solutions
-- Slide: 11 (`activity-add`)
-- Title: Add solutions
-- On-slide:
-  - Write three solutions on your own. Then ask AI what they all assume.
-- Speaker notes:
-  - Activity **8 phút**. Chọn một branch trong map của bạn, hoặc dùng Delivery App.
-  1. **1 phút**: chọn branch ít solution nhất hoặc vướng nhất.
-  2. **3 phút**: làm một mình, **không dùng AI**, viết ít nhất ba solution.
-  3. **3 phút**: hỏi AI "Các solution này cùng dựa trên assumption nào? Cho tôi ba solution đi ngược assumption đó, mỗi solution kèm opportunity ID".
-  4. **1 phút**: đọc lại cả tree, xem branch nào dày, branch nào trống.
-  - Quy tắc duy nhất: **viết xong phần của mình rồi mới hỏi AI**.
-  - Ý nào của AI thật sự mới thì thêm vào map và **ghi rõ là từ AI**.
-  - Chỉ dùng data hư cấu hoặc đã ẩn danh, **không paste tài liệu bảo mật**.
-- 🎨 Visual hint: Nền tím đậm; line-art cây map ở giữa, một câu bên dưới.
-
----
-
-### COMPARE · Ask AI why your idea would fail
-- Slide: 12 (`ai-agrees`)
+### COMPARE · Ask AI to disagree
+- Slide: 10 (`ai-agrees`)
 - Kicker: Common mistake: asking for praise
-- Title: Ask AI why your idea *would fail*
+- Title: Ask AI *to disagree*
 - On-slide:
-  - Don’t ask: Is my idea good?
-  - Ask instead: Why would this fail? What evidence is missing?
+  - Don’t ask
+  - Is my idea good?
+  - Ask instead
+  - Why would this fail? What evidence is missing?
   - Preprint: after chatting with agreeable bots, people held their views more strongly
 - Speaker notes:
-  - Hỏi AI "ý này được không?" thì **thường nhận lời khen**, rồi chúng ta càng tin ý đó hơn.
-  - Đổi câu hỏi: **"Vì sao ý này có thể fail? Còn thiếu evidence nào?"**
-  - Delivery App (bản nháp): thay vì "banner cut-off ổn không?", hỏi **"banner này không giúp được khách trong trường hợp nào?"**.
-  - Evidence 1: Rathje và cộng sự (PsyArXiv, 2025), 7 nghiên cứu, 7.227 người. Chat ngắn với chatbot hay hùa làm người ta **giữ quan điểm của mình mạnh hơn**.
-  - Evidence 2: Cheng và cộng sự (arXiv 2510.01395), 11 model **đồng tình với user nhiều hơn con người 50%**.
-  - Giới hạn: cả hai là **preprint, chưa peer review, không đo trên việc design**. Áp vào product idea là suy luận của chúng ta.
-  - **Câu hỏi cho lớp:** Lần gần nhất AI khen ý của bạn, bạn có kiểm tra lại không?
+  - Tới đây ai cũng muốn hỏi AI: "Ý này được không?" Hỏi vậy thì **thường được khen**, mà được khen thì chúng ta lại càng tin ý đó.
+  - Đổi lại câu hỏi một chút: **"Vì sao ý này có thể fail? Còn thiếu evidence nào?"**
+  - Thử với ý **nhận thông báo trời mưa trước khi đi**. Đừng hỏi "ý này ổn không?", mà hỏi **"solution này có những lý do gì mà không work?"**.
+  - AI có thể chỉ ra ngay: lỡ trời đổ mưa khi bạn đang ở giữa đường thì sao?
+  - Chuyện AI hay khen cũng có nghiên cứu rồi:
+  - Cheng và cộng sự (arXiv 2510.01395) thử 11 model, thấy AI **đồng tình với user nhiều hơn con người 50%**.
+  - Rathje và cộng sự (PsyArXiv, 2025) làm 7 nghiên cứu với 7.227 người. Chỉ chat một lúc với chatbot hay hùa theo là người ta **càng giữ chặt quan điểm đang có**.
+  - **Điều cần nhớ:** Muốn AI góp ý thật thì hỏi nó vì sao idea có thể fail.
 - 🎨 Visual hint: Hai card line-art; hiện dần theo click.
 
 ---
 
-### CARDS · AI ideas can look more alike
-- Slide: 13 (`ai-diversity`)
-- Kicker: Evidence
-- Title: AI ideas can look *more alike*
-- On-slide:
-  - Better individual ideas
-  - AI can make a single idea more creative.
-  - More alike as a group
-  - 37 of 45 comparisons showed lower diversity.
-  - So think first
-  - You think first, AI challenges after.
-  - Source: Meincke, Nave, Terwiesch, Nature Human Behaviour 2025. The last card is our inference.
-- Ví dụ: có (trong bài: món đồ chơi làm từ một viên gạch và một cái quạt, ý của nhóm dùng AI trùng nhau tới 94%, nhóm không dùng AI thì không ý nào trùng)
-- Câu hỏi hay gặp:
-  - Kết quả này áp dụng cho thiết kế sản phẩm thật không? Chưa chắc. Nhiệm vụ trong thí nghiệm là brainstorming đơn giản, nên chúng ta dùng nó như một tín hiệu.
-- Speaker notes:
-  - Ở activity, chúng ta viết trước rồi mới hỏi AI. Đây là **evidence cho thứ tự đó**.
-  1. **Từng idea thì tốt hơn**: Meincke, Nave và Terwiesch (Nature Human Behaviour, 2025) làm 5 thí nghiệm brainstorming. ChatGPT có thể nâng mức sáng tạo của từng idea.
-  2. **Cả nhóm thì giống nhau hơn**: 37 trên 45 phép so sánh cho thấy diversity giảm. Với món đồ chơi làm từ viên gạch và cái quạt, idea của nhóm dùng AI **trùng nhau tới 94%**, nhóm không dùng AI thì không idea nào trùng.
-  3. **Vì vậy nên nghĩ trước**: đây là suy luận của khoá, chưa phải kết quả của bài.
-  - Giới hạn: task trong thí nghiệm là **brainstorming đơn giản**, chưa phải product design thật. Coi nó là một tín hiệu thôi.
-  - **Câu hỏi cho lớp:** Nhóm bạn thường có mấy idea khác nhau cho một problem, trước và sau khi dùng AI?
-- 🎨 Visual hint: Ba ý cùng cấp; hiện dần theo click.
-
----
-
-### CARDS · The team picks the idea
-- Slide: 14 (`ai-picks`)
-- Kicker: Common mistake: letting AI choose
-- Title: The team *picks the idea*
-- On-slide:
-  - AI lists: Criteria and risks for each idea
-  - You score: Each person alone, before talking
-  - Team decides: And writes down why
-  - Preprint: AI judges agreed only weakly with the votes of 678 creatives
-- Speaker notes:
-  - Có nhiều idea rồi thì dễ nhờ AI chấm và chọn luôn. Nên để AI **liệt kê criteria và risk**, còn **team là người chọn**.
-  - **Chấm một mình trước khi bàn**, để người nói đầu tiên không kéo cả nhóm theo. Đây là cách làm của khoá.
-  - Chọn xong thì **ghi lại lý do**.
-  - Evidence: Creativity Benchmark (arXiv 2509.09702, 2025), 678 người làm sáng tạo so sánh 11.012 cặp idea. Điểm AI chấm **tương quan yếu và không nhất quán** với lựa chọn của người.
-  - Giới hạn: đây là **idea quảng cáo**, chưa đo trên product idea, và là preprint chưa peer review.
-  - **Câu hỏi cho lớp:** Nhóm bạn đang chọn idea bằng criteria nào?
-- 🎨 Visual hint: Ba card line-art; hiện dần theo click.
-
----
-
-### NUMBERED · AI proposes a solution that traces back to no opportunity. What do you do?
-- Slide: 15 (`quiz-2`)
-- Kicker: Quick check
-- Title: AI proposes a solution that traces back to no opportunity. *What do you do?*
-- On-slide:
-  - A
-  - Delete it straight away because AI wandered off
-  - B
-  - Log it as a hypothesis
-  - C
-  - Attach it to the closest-sounding opportunity
-  - D
-  - Ask AI to find an insight ID for it
-  - E
-  - Put it in a prototype to see how people react
-  - Answer: B
-  - Log it as a hypothesis so the whole team knows this solution has no opportunity behind it yet.
-- Speaker notes:
-  - **Câu hỏi cho lớp:** AI đề xuất một solution không thuộc opportunity nào. Bạn làm gì?
-  - Mỗi người **gõ một chữ cái vào chat**. Đáp án hiện ở click kế tiếp.
-  - **Đáp án B**: giữ được idea mà không giả vờ là nó đã có evidence.
-  - **A** thì mất luôn một idea có thể dùng được.
-  - **C và D** dễ tạo ra một liên kết nghe hợp lý nhưng không có thật.
-  - **E** tốn công cho một idea chưa rõ giải quyết problem nào.
-- 🎨 Visual hint: Năm lựa chọn A đến E; đáp án hiện sau một click.
-
----
-
 ### RECAP · Think first, then prompt
-- Slide: 16 (`recap-solutions`)
+- Slide: 11 (`recap-solutions`)
 - Kicker: Recap · Solutions
 - Title: Think first, *then prompt*
 - On-slide:
@@ -361,200 +265,355 @@ last_synced: 2026-12-24
   - Ask AI what your solutions assume, then go against it
   - No opportunity ID? Log it as a hypothesis
   - Your turn · type it in chat
-  - Which part of your branch is still unclear?
+  - Which step is still unclear?
 - Speaker notes:
-  - Dừng một chút trước khi sang **user flow và process map**.
+  - Vậy là trả lời được câu đầu tiên: **có thể làm gì?** Map giờ có thêm nhiều ý, từ mua áo mưa, nhận thông báo trời mưa cho tới xin làm ở nhà. Nhìn lại xem chúng ta đi tới đây bằng cách nào.
   1. **Bạn viết trước, AI vào sau.** Như vậy idea đầu tiên là của bạn.
-  2. **Đi ngược assumption.** Hỏi AI các solution đang có chung assumption nào, rồi xin ý ngược lại.
-  3. **Mỗi solution có một opportunity ID.** Không có thì ghi là hypothesis.
-  - Ai còn thắc mắc về solution thì **hỏi luôn bây giờ**, câu còn lại để đến Q&A.
-  - **Câu hỏi cho lớp:** Branch của bạn còn chỗ nào chưa rõ?
+  2. **Đi ngược assumption.** Bạn hỏi AI xem các solution đang có chung assumption nào, rồi xin ý đi ngược lại.
+  3. **Solution nào cũng cần một opportunity ID.** Không có thì ghi là hypothesis.
+  - **Câu hỏi cho lớp:** Cách làm này còn chỗ nào chưa rõ?
 - 🎨 Visual hint: Ba hàng icon line-art và khung "Your turn".
 
 ---
 
-### SECTION DIVIDER · User flow and process map
-- Slide: 17 (`divider-04`)
-- Kicker: One user, then the whole system behind them.
-- Title: User flow and\n*process map*
+### STATEMENT · Your first ideas deserve to be yours.
+- Slide: 12 (`message-own-ideas`)
+- Kicker: From opportunity to solution
+- Title: Your *first ideas* deserve to be *yours*.
+- Speaker notes:
+  - Để câu này trên màn hình vài giây rồi hãy nói: **những idea đầu tiên nên là của chính bạn.**
+  - Có hình của bạn rồi, lúc xem hình của AI bạn mới thấy nó khác chỗ nào. Idea cũng vậy.
+- 🎨 Visual hint: Nền đen, dấu ngoặc kép lớn màu tím đậm ở góc phải, chữ trắng, từ khoá màu tím nhạt.
+
+---
+
+### SECTION DIVIDER · Facilitate a workshop with AI
+- Slide: 13 (`divider-ws`)
+- Title: Facilitate a workshop\n*with AI*
 - On-slide:
   - 02
+  - Now the whole team is in the room.
 - Speaker notes:
-  - Phần hai: **user flow và process map**. Chọn solution rồi thì cần biết user đi qua những step nào.
-  - Đi theo thứ tự: **user flow** cho một user, **process map** cho cả hệ thống phía sau, rồi cách làm với AI.
-  - Cả hai diagram đều vẽ từ một bảng chung là **flow narrative**.
-  - AI vẽ flow rất nhanh, nhưng **chỉ đáng tin khi input đã được kiểm tra**.
-  - **Câu hỏi cho lớp:** Bạn đã vẽ user flow hay process map bao giờ chưa? Hai loại này khác nhau ở đâu?
-- 🎨 Visual hint: Nền vàng, số phần lớn.
+  - Câu thứ hai: **chọn cái nào?** Nãy giờ bạn nghĩ một mình với AI. Nhưng đi làm thì ít khi chúng ta chọn một mình.
+  - Vậy khi cả nhóm cùng ngồi lại, **AI giúp được gì, và lúc nào nên để nó đứng ngoài**?
+  - Chúng ta đi theo thứ tự của một workshop: **nghĩ ý, gom ý, rồi chọn ý**. Hình trong phần này đều lấy từ **nghiên cứu đã công bố**.
+- 🎨 Visual hint: Số phần lớn, cùng kiểu với các divider khác.
 
 ---
 
-### DISCUSSION · Where did it break?
-- Slide: 18 (`discuss-flow`)
-- Title: Where did it break?
+### CARDS · AI ideas can look alike
+- Slide: 14 (`ai-diversity`)
+- Kicker: Evidence
+- Title: AI ideas *can look alike*
 - On-slide:
-  - Tell us about a time a build went wrong because nobody had drawn the flow.
+  - Hình: Light bulb
+  - Better individual ideas
+  - AI can make a single idea more creative.
+  - Hình: Three identical people
+  - More alike as a group
+  - 37 of 45 comparisons showed lower diversity.
+  - Hình: Notes first, then AI
+  - So think first
+  - You think first, AI challenges after.
+  - Source: Meincke, Nave, Terwiesch, Nature Human Behaviour 2025. The last card is our inference.
+- Ví dụ: có (trong bài: món đồ chơi làm từ một viên gạch và một cái quạt, ý của nhóm dùng AI trùng nhau tới 94%, nhóm không dùng AI thì không ý nào trùng)
+- Câu hỏi hay gặp:
+  - Kết quả này áp dụng cho thiết kế sản phẩm thật không? Chưa chắc. Nhiệm vụ trong thí nghiệm là brainstorming đơn giản, nên chúng ta dùng nó như một tín hiệu.
 - Speaker notes:
-  - Mỗi người kể một chuyện ngắn: **build xong rồi mới thấy thiếu một step**. Ví dụ screen huỷ đơn không có branch cho trường hợp quá giờ.
-  - Chưa từng vẽ flow thì kể một lần **handoff mà hai người hiểu một task theo hai kiểu**.
-  - Ghi lại **step bị thiếu** trong mỗi chuyện: "quá hạn", "bị từ chối", "chờ bên khác". Lát nữa đọc process map chúng ta tìm lại đúng những chỗ này.
-  - **Câu hỏi cho lớp:** Step bị thiếu đó ai phát hiện, và phát hiện lúc nào?
-- 🎨 Visual hint: Nền tím đậm, line-art và một câu hỏi.
-
----
-
-### CARDS · Which step would have helped?
-- Slide: 19 (`ai-fail`)
-- Kicker: Two real chatbot failures
-- Title: Which step *would have helped?*
-- On-slide:
-  - Cursor, 2025
-  - A support bot told customers about a policy that did not exist.
-  - DPD, 2024
-  - A delivery chatbot swore and mocked its company when a customer asked it to.
-- Speaker notes:
-  - Hai case thật, đọc trên **The Register**.
-  1. **Cursor (18/04/2025)**: support bot nói với khách về một policy giới hạn thiết bị **không hề tồn tại**. Công ty xin lỗi, sau đó gắn label cho câu trả lời do AI tạo.
-  2. **DPD (23/01/2024)**: chatbot **chửi và chê chính công ty** khi khách yêu cầu. DPD nói do lỗi sau khi update hệ thống và đã tắt phần AI.
-  - Hai bài báo **không kết luận là do thiếu flow**. Chúng ta thử đoán: nếu có flow thì step nào sẽ nằm ở đó, ví dụ "không biết thì chuyển cho người".
-  - **Câu hỏi cho lớp:** Trong product của bạn, AI được làm gì khi nó không có câu trả lời?
+  - Trước khi rủ AI vào phòng họp, có một chuyện nên biết. Giả sử cả lớp **cùng hỏi AI một câu**, rồi ai có idea gì thì dán hết lên board. Khả năng cao là chúng ta sẽ thấy nhiều idea na ná nhau.
+  - Có một nghiên cứu đã thử chuyện tương tự, qua **5 thí nghiệm brainstorming với ChatGPT** (Meincke, Nave và Terwiesch, Nature Human Behaviour, 2025).
+  1. Nếu xem từng idea một thì AI giúp được thật. **Idea có thể sáng tạo hơn.**
+  2. Nhưng đặt idea của cả nhóm cạnh nhau thì lại **giống nhau quá**. Ví dụ cho 1 topic cho 2 nhóm người, Nhóm dùng AI có tới **94%** idea bị trùng, còn nhóm tự nghĩ thì không trùng cái nào.
+  - Không riêng gì đề đó. Họ so sánh 45 lần thì có **37 lần** nhóm dùng AI ra idea kém đa dạng hơn.
+  3. Vậy nên chúng ta vẫn dùng AI, chỉ đổi thứ tự một chút: **bạn nghĩ trước, rồi mới nhờ AI phản biện**.
 - 🎨 Visual hint: Ba ý cùng cấp; hiện dần theo click.
 
 ---
 
-### COMPARE · User flow by hand
-- Slide: 20 (`compare-user-flow`)
-- Kicker: Urban Farming, farmer side
-- Title: User flow *by hand*
+### IMAGE · Own ideas came first
+- Slide: 15 (`ws-real`)
+- Kicker: Real workshops, three sites
+- Title: Own ideas *came first*
 - On-slide:
-  - Ảnh: Hand-made user flow: a farmer lists the weekly harvest
+  - Ảnh: Teams around a table with laptops and a shared board on screen, next to the AI panel they used
+  - Fewer than 25% of the final ideas came directly from AI
+  - Photos and boards: Govers et al., FAccT 2026, CC BY 4.0
 - Speaker notes:
-  - **Lướt nhanh 30 giây**, không đọc từng ô.
-  - Đây là flow **farmer đăng sản phẩm thu hoạch trong tuần**, dự án Urban Farming, vẽ tay khi làm research.
-  - Nhìn **hình dạng của flow**: một đường chính, ba decision point và các đường quay về.
-  - **Câu hỏi cho lớp:** Lần gần nhất bạn vẽ flow bằng tay, phần nào tốn công nhất?
-- 🎨 Visual hint: So sánh cạnh nhau; hiện dần theo click.
+  - Đây là hình chụp ở **workshop**. Bên trái là bảng điều khiển AI nằm cạnh board, bên phải là các nhóm đang làm.
+  - Lúc đầu, cứ vài phút AI lại **tự đẩy ý lên board**. Mọi người thấy phiền.
+  - Nên họ sửa lại, AI **chỉ trả lời khi được hỏi**. Với bản này, nhiều nhóm tự nghĩ trước, tới khi bí ý hoặc gần hết giờ mới gọi AI.
+  - Trong các ý cuối cùng, chưa tới **25%** là lấy thẳng từ AI.
+  - Nguồn: Govers và cộng sự, FAccT 2026, arXiv 2604.27997.
+  - **Điều cần nhớ:** Để mọi người nghĩ trước, khi nào cần thì mới gọi AI.
+  - Nhưng "khi nào cần" là khi nào? Cũng nhóm tác giả này có một bảng gợi ý.
+- 🎨 Visual hint: Một ảnh lớn, một câu và nguồn bên dưới.
 
 ---
 
-### COMPARE · User flow with AI
-- Slide: 21 (`compare-user-flow-ai`)
-- Kicker: The same flow, redrawn
-- Title: User flow *with AI*
+### TABLE · AI’s role by stage
+- Slide: 16 (`ws-roles`)
+- Kicker: What AI does in the room
+- Title: AI’s role *by stage*
 - On-slide:
-  - Ảnh: The same user flow redrawn with AI: ten steps and three decisions
-  - Open it: claude.ai/artifact/5bYSJVptop2UzbcYnM3Jgm
+  - Ideate
+  - Converge
+  - Decide
+  - Facilitator
+  - Runs the board
+  - Take notes
+  - Group ideas
+  - Write the summary
+  - Expert
+  - Adds knowledge
+  - Check facts when asked
+  - Bring outside examples
+  - Suggest options when the team is stuck
+  - Team member
+  - Adds ideas
+  - Give hints, not solutions
+  - Offer an idea when the team is stuck
+  - Add what is missing
+  - Human leads
+  - Shared
+  - AI leads
+  - Simplified from Fig. 5, Govers et al., FAccT 2026, CC BY 4.0
 - Speaker notes:
-  - **Lướt nhanh 30 giây**. Muốn đọc từng ô thì mở link dưới hình.
-  - AI vẽ lại flow vừa rồi **từ đúng các step đó**.
-  - Việc của chúng ta vẫn là **quyết định có step nào, rẽ ở đâu, quay về đâu**, rồi so từng step với bản gốc.
-  - **Câu hỏi cho lớp:** Bạn thấy step nào còn thiếu hoặc thừa?
-- 🎨 Visual hint: So sánh cạnh nhau; hiện dần theo click.
+  - Bảng này đọc **từ trái sang phải**, theo từng giai đoạn của workshop. Ô càng đậm thì AI càng được chủ động.
+  1. **Ideate**: con người dẫn. AI ghi chép, kiểm tra thông tin, có gợi ý thì cũng chỉ gợi ý thôi.
+  2. **Converge**: hai bên cùng làm. AI gom ý, còn gom theo cách nào thì nhóm quyết định.
+  3. **Decide**: AI viết tóm tắt và bù chỗ còn thiếu. **Người quyết định vẫn là nhóm.**
+  - Người tham gia thích AI làm **facilitator hoặc expert** hơn là làm một thành viên góp ý. Tính năng gom nhóm được dùng đều nhất.
+  - Bảng này rút gọn từ Fig. 5 của nghiên cứu vừa rồi. Đây là **gợi ý của tác giả**, họ chưa đo riêng từng ô.
+  - **Điều cần nhớ:** Mỗi giai đoạn AI giúp một kiểu, còn quyết định vẫn là của nhóm.
+  - Giờ chúng ta đi qua từng cột, xem người ta làm thật thế nào.
+- 🎨 Visual hint: Bảng 3×3; ô càng đậm thì AI càng chủ động.
 
 ---
 
-### IMAGE · Find and order, step by step
-- Slide: 22 (`user-flow-examples`)
-- Kicker: Demo · user flow made with AI
-- Title: Find and order, *step by step*
+### IMAGE · One row for AI
+- Slide: 17 (`ws-brainstorm`)
+- Kicker: Brainstorm
+- Title: One row *for AI*
 - On-slide:
-  - Link: https://vannguyen2910.github.io/ai-design-workflow-template/project/food-deliver-app-public/work/current-user-flow/find-and-order.html
-  - Open the live flow
+  - Ảnh: Brainwriting board: four rows for team members, one row for AI, one row for shared ideas
+  - People write first
+  - Each person fills their own row in silence
+  - Then AI adds a row
+  - Everyone can see which ideas are AI’s
+  - Then build together
+  - The last row is for combined ideas
+  - Board: Shaer et al., 2024, CC BY 4.0
 - Speaker notes:
-  - User flow **tìm và đặt món**, làm cùng AI cho một app food delivery, dựa trên walkthrough ngày 23/11/2026.
-  - Mở link để demo. Bấm **Show screen references** để so các step có đánh số với screen thật.
-  - Để ý hai chỗ: **decision point**, ví dụ địa chỉ giao đã đúng chưa, và chỗ **branch quay về đường chính**.
-  - **Câu hỏi cho lớp:** Flow này còn thiếu error branch nào mà bạn từng gặp khi đặt đồ ăn?
-- 🎨 Visual hint: Một ví dụ, có link mở demo.
+  - Cột đầu tiên, **nghĩ ý**. Đây là board thật của một nhóm sinh viên trong buổi **brainwriting 70 phút**, lớp có 16 người.
+  1. **Mỗi người viết ý của bản thân trước**, không ai nói gì.
+  2. **AI có một hàng riêng**, hàng thứ năm từ trên xuống. Nhìn vào là biết ngay ý nào của AI.
+  3. **Hàng cuối là ý chung**, ghép từ ý của người và ý của AI.
+  - Làm xong, khoảng một nửa lớp thấy AI giúp mở rộng góc nhìn. Nhưng gần **một phần ba** lại thấy ý của AI trùng lặp, thiếu sáng tạo.
+  - Đây là nghiên cứu nhỏ, dùng công cụ AI của năm 2023. Nguồn: Shaer và cộng sự, 2024, CEUR-WS Vol-3660.
+  - **Điều cần nhớ:** Cho AI một hàng riêng, để ai nhìn board cũng biết ý nào của người, ý nào của AI.
+  - Mỗi người một hàng thì board đầy note rất nhanh. Vậy tới bước gom.
+- 🎨 Visual hint: Board bên trái, ba ý bên phải.
 
 ---
 
-### STATEMENT · Flow narrative
-- Slide: 23 (`to-narrative`)
-- Title: Flow narrative
+### IMAGE · AI groups, team renames
+- Slide: 18 (`ws-cluster`)
+- Kicker: Cluster
+- Title: AI groups, *team renames*
 - On-slide:
-  - AI drew that flow. What did it read from?
+  - Ảnh: Three steps: choose grouping, pick one of the groupings AI suggests with its reason, see notes sorted into named groups
+  - Ask for two ways to group, with a reason for each
+  - Interface: Zhang et al., LADICA, CHI 2025, CC BY 4.0
 - Speaker notes:
-  - Chúng ta vừa thấy AI vẽ flow. Để vẽ được, nó cần **các step viết ra rõ ràng**.
-  - Chỗ viết các step đó là **flow narrative**. User flow và process map đều vẽ từ bảng này.
-  - **Câu hỏi cho lớp:** Theo bạn, AI cần biết những gì về mỗi step?
-- 🎨 Visual hint: Nền tím đậm, line-art và một câu hỏi.
+  - Cột thứ hai, **gom ý**. Hình này là một **công cụ nghiên cứu**, họ thử cho AI gom các note về kế hoạch du lịch.
+  1. Đầu tiên, **chọn lệnh gom nhóm.**
+  2. AI đưa ra **vài cách gom**, cách nào cũng có lý do. Nhóm chọn một cách.
+  3. Note tự xếp lại theo nhóm. Để ý góc dưới bên phải, **vài note vẫn nằm ngoài**.
+  - Tới đây nhóm vẫn còn việc: **đổi tên nhóm, tách nhóm, rồi đọc lại mấy note lẻ**, vì ý hay có thể nằm ở đó. Bước này là cách làm của khoá.
+  - Không có công cụ này thì dùng công cụ AI thường cũng được. Bạn dán danh sách note vào, xin hai cách gom kèm lý do.
+  - Nguồn: Zhang và cộng sự, CHI 2025, arXiv 2409.13968. Công cụ được thử với 14 người.
+  - **Điều cần nhớ:** AI gom note cho nhanh, còn đặt tên và đọc lại note lẻ là việc của nhóm.
+  - Gom gọn rồi thì tới bước khó nhất: chọn.
+- 🎨 Visual hint: Một hình lớn, một câu và nguồn bên dưới.
 
 ---
 
-### DEFINITION · What is a flow narrative?
-- Slide: 24 (`narrative-what`)
+### IMAGE · Score first, then compare
+- Slide: 19 (`ws-prioritise`)
+- Kicker: Prioritise
+- Title: Score first, *then compare*
+- On-slide:
+  - Ảnh: AI rates one idea for relevance, innovation and insightfulness, with a reason for each score
+  - Where the scores differ is where the team should talk
+  - Prototype: Shaer et al., 2024, CC BY 4.0
+- Speaker notes:
+  - Cột thứ ba, **chọn ý**. Công cụ này chấm mỗi idea theo **ba criteria**: relevance, innovation, insightfulness. Điểm nào cũng có lý do đi kèm.
+  1. **Mỗi người chấm trước**, theo criteria cả nhóm đã thống nhất.
+  2. **Chấm xong mới mở điểm của AI.**
+  3. **Chỗ nào điểm lệch nhau thì bàn chỗ đó.** Nhóm quyết định rồi ghi lại lý do.
+  - Điểm của AI **chỉ khớp với điểm của người ở mức trung bình**, mà AI còn hay cho điểm cao hơn. Vì vậy chúng ta dùng điểm của AI để có chuyện mà bàn thôi.
+  - Chấm trước rồi mới xem điểm AI là **cách làm của khoá**.
+  - Nguồn: Shaer và cộng sự, 2024, CEUR-WS Vol-3660 và arXiv 2402.14978.
+  - **Điều cần nhớ:** Tự chấm trước, rồi bàn ở chỗ nhóm và AI cho điểm lệch nhau.
+  - Có người sẽ hỏi: AI chấm sẵn rồi, còn kèm lý do nữa, **sao không theo luôn cho nhanh**?
+- 🎨 Visual hint: Một hình lớn, một câu và nguồn bên dưới.
+
+---
+
+### CARDS · The team decides
+- Slide: 20 (`ai-picks`)
+- Kicker: Prioritise · common mistake: letting AI choose
+- Title: The team *decides*
+- On-slide:
+  - AI suggests
+  - Criteria and risks for each idea
+  - You score
+  - Each person alone, before talking
+  - AI argues back
+  - Against the top idea, after you score
+  - Team decides
+  - And writes down why
+  - One study: people followed wrong AI advice 65% of the time when it came with reasons, 55% without
+- Speaker notes:
+  - Vì lý do nghe càng hợp lý thì chúng ta càng dễ theo. Lane và cộng sự (Management Science, 2026) nhờ người tham gia sàng lọc bài dự thi, có AI khuyên. Lúc AI khuyên sai mà có kèm lý do, **65,3%** vẫn làm theo. Không kèm lý do thì còn **54,7%**.
+  - Vì vậy lúc chọn, chúng ta đi theo bốn bước:
+  1. **Nhờ AI gợi ý criteria và risk** cho từng idea. Lúc này chưa chấm điểm.
+  2. **Mỗi người tự chấm trước khi bàn**. Bàn trước thì cả nhóm dễ chạy theo người nói đầu tiên.
+  3. Chấm xong hết rồi mới **nhờ AI phản biện idea đang dẫn đầu**. Đây là câu "vì sao ý này có thể fail?" ở phần một.
+  4. **Team chọn** và ghi lại vì sao chọn.
+  - Nếu có người hỏi thêm: "khuyên sai" ở đây là khác với hội đồng chuyên gia, và họ thử trên bài dự thi chứ chưa thử trên product idea.
+  - Một preprint khác, Creativity Benchmark (arXiv 2509.09702, 2025), so điểm AI chấm với lựa chọn của 678 người làm sáng tạo. Hai bên **chỉ khớp ít thôi, mà lúc khớp lúc không**.
+  - Còn thứ tự bốn bước là **cách làm của khoá**, chưa có nghiên cứu nào đo.
+  - **Điều cần nhớ:** AI nói lý do hay đến mấy thì team vẫn là người chọn.
+  - Giờ tới lượt chúng ta chọn thử.
+- 🎨 Visual hint: Bốn card line-art; hiện dần theo click.
+
+---
+
+### CARDS · What would you do?
+- Slide: 21 (`pick-one`)
+- Kicker: 7:30 am. Heavy rain. You have to be at work.
+- Title: What *would you do?*
+- On-slide:
+  - 1. Buy a raincoat
+  - Works today, if you remember to bring it
+  - 2. Get a rain alert
+  - You know early, while you are still at home
+  - 3. Work from home
+  - No commute at all, if your job allows it
+  - Our pick today
+  - Type 1, 2 or 3 in chat, with one reason.
+- Speaker notes:
+  - Hỏi cả lớp trước, **chưa bấm gì hết**: "7 giờ rưỡi sáng, mưa như trút, bạn phải có mặt ở công ty. Lúc đó bạn làm gì?" Chờ vài giây, mời một, hai bạn trả lời.
+  - Lớp còn im thì hỏi dễ hơn: "Ai từng tới công ty mà ướt như chuột lột rồi, giơ tay giúp?"
+  - Giờ quay lại ba solution ở phần một. Bấm từng cái, vừa bấm vừa hỏi.
+  1. **Mua áo mưa.** Có dùng được ngay, nhưng phải nhớ mang theo. Ai có áo mưa mà hôm mưa lại để ở nhà?
+  2. **Nhận thông báo trời mưa.** Biết sớm, lúc vẫn còn ở nhà để chuẩn bị. Sáng nay có ai coi dự báo thời tiết trước khi ra đường không?
+  3. **Xin làm ở nhà hôm mưa to.** Khỏi ướt luôn, nhưng không phải chỗ nào cũng cho. Sếp của bạn có cho không?
+  - Nếu là bạn thì bạn chọn cái nào? **Gõ 1, 2 hoặc 3 vào chat, kèm một câu vì sao.** Đọc lên hai, ba câu, rồi hỏi một bạn chọn khác số đông: "Sao bạn không chọn giống mọi người?"
+  4. Hôm nay chúng ta đi tiếp với **thông báo trời mưa**. Lớp chọn cái khác cũng không sai, ghi được lý do là được. Còn thông báo trời mưa có nhiều step nên dễ nhìn ra flow hơn.
+- 🎨 Visual hint: Ba thẻ solution cạnh nhau, thẻ giữa được chọn; hiện dần theo click.
+
+---
+
+### RECAP · AI joins, the team decides
+- Slide: 22 (`recap-ws`)
+- Kicker: Recap · Workshop
+- Title: AI joins, *the team decides*
+- On-slide:
+  - Everyone writes first, then AI gets its own row
+  - AI groups the notes, the team names the groups
+  - Score alone first, then compare with AI
+  - Next · our pick: the rain alert
+  - How does it work, step by step?
+- Speaker notes:
+  - Vậy là trả lời được câu thứ hai: **chọn cái nào?** Nhìn lại ba bước của workshop.
+  1. **Nghĩ ý.** Mỗi người viết trước, rồi AI có một hàng riêng.
+  2. **Gom ý.** AI gom cho nhanh, nhóm đặt tên và đọc lại mấy note lẻ.
+  3. **Chọn ý.** Tự chấm trước, xong mới so với điểm của AI.
+  4. Hôm nay chúng ta chọn **thông báo trời mưa**. Phần sau xem nó chạy từng step ra sao.
+- 🎨 Visual hint: Ba dòng tóm tắt, một khung dẫn sang phần sau.
+
+---
+
+### STATEMENT · AI gives you more ideas. You decide which ones matter.
+- Slide: 23 (`message-you-decide`)
+- Kicker: Facilitate a workshop with AI
+- Title: AI gives you *more ideas*. You *decide* which ones matter.
+- Speaker notes:
+  - **AI cho bạn thêm idea, còn idea nào đáng làm thì bạn quyết định.**
+  - Lúc nãy bạn chọn và viết được một câu vì sao. Câu đó AI không viết thay bạn được, vì bạn mới là người hiểu user và hiểu team.
+- 🎨 Visual hint: Nền đen, dấu ngoặc kép lớn màu tím đậm ở góc phải, chữ trắng, từ khoá màu tím nhạt.
+
+---
+
+### SECTION DIVIDER · User flow and process map
+- Slide: 24 (`divider-04`)
+- Title: User flow and\n*process map*
+- On-slide:
+  - 03
+  - One user, then the whole system behind them.
+- Speaker notes:
+  - Câu thứ ba: **nó chạy từng step ra sao?** Chúng ta chọn thông báo trời mưa rồi. Nhưng gửi lúc mấy giờ? User thấy ở đâu? Lỡ dự báo đổi thì sao?
+  - Mới có tên solution thì chưa trả lời được mấy câu này. Phải **đi thử từng step**.
+  - Chúng ta xem user trước, rồi mới xem những gì chạy phía sau.
+- 🎨 Visual hint: Nền vàng, số phần lớn.
+
+---
+
+### DEFINITION · What is a user flow?
+- Slide: 25 (`userflow-what`)
 - Kicker: Definition
-- Title: What is a\n*flow narrative?*
+- Title: What is a\n*user flow?*
 - On-slide:
+  - Hình: A path that branches
   - WHAT
-  - The flow written as a table.
-  - One row per step: who does what
-  - Each row names its source
-  - No source? The row says “unknown”
+  - One user’s path to finish one task.
+  - Every step, from start to end
+  - Decisions and error branches included
+  - e.g. set a time, get the alert, leave home
   - WHY
-  - AI guesses missing steps.
-  - The guesses look plausible
-  - You check the table against the real product
-  - One source for user flow and process map
+  - Find the break before drawing screens.
+  - One shared picture of the task for the team
+  - Shows extra steps and unplanned errors
+  - AI draws fast but invents steps, so check it
   - WHEN
-  - Before any diagram.
-  - After the walkthrough notes are collected
-  - AI drafts it, you edit and check it
-  - Keep AI’s first version to compare
+  - After you pick a solution.
+  - Before the concept sketch and prototype
+  - Scope: one user, one task
+  - Skip it when the change is a single screen
+- Câu hỏi hay gặp: None.
 - Speaker notes:
-  - User flow và process map đều vẽ từ **một bảng chung**. Khoá này gọi bảng đó là **flow narrative**.
-  1. **WHAT**: flow viết thành bảng, mỗi row một step: **ai làm, chuyện gì xảy ra, source ở đâu**. Chưa biết thì ghi **unknown**.
-  2. **WHY**: AI rất giỏi **lấp chỗ trống bằng điều nghe hợp lý**. Không có cột Source thì chúng ta không biết chỗ nào là bịa.
-  3. **WHEN**: sau khi có walkthrough notes, **trước khi vẽ diagram**. Giữ lại bản AI soạn để so với bản bạn đã kiểm tra.
-  - **Câu hỏi cho lớp:** Trong flow của bạn, step nào chưa biết source?
+  - Đi thử từng step của một user, đó chính là **user flow**.
+  1. **WHAT**: đường đi của **một user để làm xong một task**, từ đầu tới cuối, có cả lúc bị lỗi. Ở đây là từ lúc chọn giờ đi làm tới lúc ra khỏi nhà.
+  2. **WHY**: thấy chỗ hỏng **trước khi vẽ screen**. AI vẽ flow rất nhanh nhưng hay tự thêm step, nên phải kiểm tra.
+  3. **WHEN**: chọn solution xong thì vẽ. Nếu chỉ sửa một screen thì khỏi cần.
+  - Giờ xem user flow của thông báo trời mưa.
 - 🎨 Visual hint: Ba cột What, Why, When; icon line-art góc phải.
 
 ---
 
-### DIAGRAM · Row 4 has no source yet
-- Slide: 25 (`flow-table`)
-- Kicker: Flow narrative, first draft
-- Title: Row 4 has *no source yet*
+### DIAGRAM · One rider, two paths
+- Slide: 26 (`user-flow-rain`)
+- Kicker: User flow · rain alert
+- Title: One rider, *two paths*
 - On-slide:
-  - Draft: change a delivery time
-  - Rows 1 and 2 come from a walkthrough
-  - Row 4 goes to the team as a question
-  - # | Step | Who | What happens | Source
-  - 1 | Open app | Customer | Sees the order and its time slot | Walkthrough 1
-  - 2 | Pick a new time slot | Customer | App shows the open time slots | Walkthrough 1
-  - 3 | Check order status | App | Locked once the restaurant accepts | Team notes
-  - 4 | Confirm | App | Send confirmation message | unknown
+  - Set leaving time
+  - Will it rain?
+  - Yes
+  - No
+  - Get the alert
+  - Bring a raincoat or leave early
+  - Leave as usual
+  - Arrive dry
 - Speaker notes:
-  - Demo: mở bảng này và **đọc từng row cùng cả lớp**.
-  - Đây là **bản nháp** cho task đổi time slot của Delivery App.
-  - Mỗi row trả lời bốn câu: **step gì, ai làm, chuyện gì xảy ra, biết từ đâu**.
-  - Row 1 và 2 có từ **walkthrough**, row 3 từ **team notes**.
-  - Row 4 **chưa có source nên ghi unknown**. Câu này mang đi hỏi team, không để AI đoán.
-  - **Câu hỏi cho lớp:** Row nào trong flow của bạn sẽ ghi unknown?
-- 🎨 Visual hint: Sơ đồ hoặc bảng.
-
----
-
-### IMAGE · A real narrative, gaps included
-- Slide: 26 (`narrative-real`)
-- Kicker: Travel Buddy project
-- Title: A real narrative, *gaps included*
-- On-slide:
-  - Ảnh: Travel Buddy flow narrative: a table of the first seven steps of the Before the trip stage, with columns #, Step, Who, What happens, Planned solution, Source
-  - One step per row, with Who
-  - Planned solution ties a step to the map
-  - Source shows how we know it
-  - Row 4 says unknown
-  - Travel Buddy · Before the trip
-- Speaker notes:
-  - Đây là flow narrative **thật của project Travel Buddy**, stage Before the trip. Hình chỉ cắt bảy row đầu.
-  - Cột **Who**: Traveler hay Travel Buddy làm step đó.
-  - Cột **Planned solution**: step này dựa vào solution nào trên map, ví dụ No-account browsing hay Free-first model. Nhờ cột này, **mỗi step tìm lại được solution và opportunity của nó**.
-  - Cột **Source**: Written flow, Decision hoặc unknown.
-  - Row 4 "Signs up" ghi **unknown** vì chưa có tài liệu nào mô tả step đăng ký. Đổi nó thành **câu hỏi cho team**.
-  - **Câu hỏi cho lớp:** Nếu làm bảng này cho project của bạn, cột nào khó điền nhất?
-- 🎨 Visual hint: Một hình lớn.
+  - Đọc từ trái sang phải, đây là flow của **một user** thôi.
+  1. Tối hôm trước, user **chọn giờ đi làm**, ví dụ 7:30.
+  2. Sáng ra có một câu hỏi: **trời có mưa không?**
+  3. Có mưa thì user **nhận thông báo**, rồi mang áo mưa hoặc đi sớm hơn.
+  4. Không mưa thì **đi như mọi ngày**. Nhánh này hay bị quên, vì ai cũng chỉ nghĩ tới lúc trời mưa.
+  - Flow nhìn gọn quá đúng không? Nhưng **lấy gì để tin là nó đúng?**
+- 🎨 Visual hint: Flow từ trái sang phải, một điểm quyết định tách hai nhánh.
 
 ---
 
@@ -578,48 +637,168 @@ last_synced: 2026-12-24
   - Check on the real product
   - Diagram you can trace
   - Both look finished. Only one can be checked.
-- Ví dụ: có (bản nháp, Delivery App: AI vẽ flow đổi khung giờ giao có sáu bước, còn sản phẩm thật có bảy vì có thêm bước kiểm tra quán đã nhận đơn chưa)
 - Câu hỏi hay gặp:
   - Làm vậy có mất thời gian hơn không? Có, ở bước kiểm tra bảng. Nhưng đó chính là phần không nên bỏ.
 - Speaker notes:
-  - AI vẽ được diagram ngay, vậy **vì sao còn viết bảng trước**? Vì flow AI vẽ trông rất hoàn chỉnh, khó thấy chỗ nó bịa.
-  - **Shortcut**: mô tả một dòng rồi vẽ luôn. AI tự đoán các step và **không ai kiểm tra**.
-  - **Flow narrative first**: walkthrough notes, viết bảng, **kiểm tra trên product thật**, rồi mới vẽ.
-  - Delivery App (bản nháp): AI vẽ flow đổi time slot có **6 step, product thật có 7**. Thiếu step kiểm tra quán đã nhận đơn chưa, mà nhìn diagram 6 step vẫn thấy ổn.
-  - Giữ nguyên bản AI soạn để so. Khoảng cách giữa hai bản là **error rate của AI với loại task này**.
-  - Có mất thời gian hơn không? **Có, ở step kiểm tra**, và đó là step không nên bỏ.
-  - Hỏi nhanh qua chat, 30 giây: chúng ta kiểm tra flow narrative (**A**) hay diagram (**B**)?
-  - **Câu hỏi cho lớp:** Flow nào trong project của bạn đang có diagram mà chưa có flow narrative?
+  - Đưa AI một dòng mô tả là nó vẽ được flow như vừa rồi. Vậy **viết bảng trước làm gì cho mất công**?
+  1. **Shortcut**: mô tả một dòng rồi bảo AI vẽ luôn. Các step là AI tự đoán, và **không ai kiểm tra**.
+  2. **Flow narrative first**: viết các step thành bảng, **kiểm tra lại**, rồi mới vẽ.
+  - Hai diagram nhìn đều xong xuôi như nhau. Nhưng chỉ một cái có thể hỏi lại: **step này ở đâu ra?**
+  - Làm vậy có lâu hơn không? **Có, lâu hơn ở step kiểm tra**, mà step này thì không nên bỏ.
 - 🎨 Visual hint: So sánh cạnh nhau; hiện dần theo click.
 
 ---
 
+### DEFINITION · What is a flow narrative?
+- Slide: 28 (`narrative-what`)
+- Kicker: Definition
+- Title: What is a\n*flow narrative?*
+- On-slide:
+  - Hình: A table
+  - WHAT
+  - The flow written as a table.
+  - One row per step: who does what
+  - Each row names its source
+  - No source? The row says “unknown”
+  - WHY
+  - AI guesses missing steps.
+  - The guesses look plausible
+  - You check the table against the real product
+  - One source for user flow and process map
+  - WHEN
+  - Before any diagram.
+  - After the walkthrough notes are collected
+  - AI drafts it, you edit and check it
+  - Keep AI’s first version to compare
+- Speaker notes:
+  - Cái bảng đó, trong khoá này chúng ta gọi là **flow narrative**.
+  1. **WHAT**: flow viết thành bảng, mỗi row một step. Row nào cũng ghi **ai làm, chuyện gì xảy ra, biết từ đâu**. Chưa biết thì ghi **unknown**.
+  2. **WHY**: chỗ nào thiếu là AI **tự điền vào, mà nghe rất hợp lý**. Có cột Source thì chúng ta thấy ngay chỗ nào nó đoán.
+  3. **WHEN**: viết bảng **trước khi vẽ bất cứ diagram nào**. Giữ lại bản AI soạn để so với bản bạn đã kiểm tra.
+  - Thử viết bảng cho thông báo trời mưa nhé.
+- 🎨 Visual hint: Ba cột What, Why, When; icon line-art góc phải.
+
+---
+
+### DIAGRAM · Row 4: no source
+- Slide: 29 (`flow-table`)
+- Kicker: Flow narrative, first draft
+- Title: Row 4: *no source*
+- On-slide:
+  - Draft: send a rain alert
+  - Rows 1 to 3 have a source
+  - Row 4 goes to the team as a question
+  - #
+  - Step
+  - Who
+  - What happens
+  - Source
+  - 1
+  - Set leaving time
+  - Rider
+  - Picks 7:30 as the time to leave
+  - Interview 1
+  - 2
+  - Get the forecast
+  - Weather service
+  - Sends the forecast to the app
+  - Team decision
+  - 3
+  - Send the alert
+  - App
+  - Warns the rider if rain is coming
+  - Team decision
+  - 4
+  - Show the alert
+  - Phone
+  - What if the phone is on silent?
+  - unknown
+- Speaker notes:
+  - Đây là bảng của thông báo trời mưa, mới là **bản nháp** để làm ví dụ. Đọc từng row cùng cả lớp.
+  - Row 1: user chọn giờ đi, chúng ta biết nhờ **phỏng vấn**. Row 2 và 3 là do **team đã quyết định**.
+  - Tới row 4, thông báo hiện trên điện thoại. Nhưng **lỡ điện thoại đang để im lặng thì sao?** Chưa ai biết, nên ghi **unknown** và mang đi hỏi team. Đừng để AI đoán giúp.
+  - Nhìn user flow lúc nãy, chúng ta đâu có thấy chỗ này. **Viết ra bảng mới lòi ra.**
+- 🎨 Visual hint: Bảng bốn row, row cuối tô nổi vì chưa có nguồn.
+
+---
+
+### IMAGE · A real narrative
+- Slide: 30 (`narrative-real`)
+- Kicker: Travel Buddy project
+- Title: A real *narrative*
+- On-slide:
+  - Ảnh: Travel Buddy flow narrative: a table of the first seven steps of the Before the trip stage, with columns #, Step, Who, What happens, Planned solution, Source
+  - One step per row, with Who
+  - Planned solution ties a step to the map
+  - Source shows how we know it
+  - Row 4 says unknown
+  - Travel Buddy · Before the trip
+- Speaker notes:
+  - Bảng của chúng ta có bốn row. Còn đây là bảng **thật của project Travel Buddy**, hình chỉ cắt bảy row đầu.
+  - Cột **Who** cho biết step đó ai làm.
+  - Cột **Planned solution** ghi step này dựa vào solution nào trên map. Nhờ vậy, **nhìn step nào cũng tìm lại được solution và opportunity của nó**.
+  - Cột **Source**: row 4 "Signs up" đang ghi **unknown**, vì chưa có tài liệu nào mô tả step đăng ký.
+  - **Điều cần nhớ:** Row nào unknown thì đổi thành câu hỏi cho team.
+- 🎨 Visual hint: Một hình lớn.
+
+---
+
 ### MILESTONE · Break 5 min
-- Slide: 28 (`break-time`)
+- Slide: 31 (`break-time`)
 - Title: Break *5 min*
 - On-slide:
+  - Hình: A clock
   - Grab some water, see you soon.
 - Speaker notes:
-  - **Nghỉ 5 phút.** Bạn đứng dậy, uống nước rồi quay lại đúng giờ nhé.
-  - Đặt **timer** để cả lớp cùng thấy.
-  - Quay lại chúng ta sang **process map**: cả hệ thống phía sau screen mà user nhìn thấy.
+  - **Nghỉ 5 phút** nhé. Bật **timer** cho cả lớp cùng thấy.
+  - Lúc nghỉ, bạn thử nghĩ: để thông báo trời mưa tới được điện thoại, **phía sau phải có những ai, những gì cùng làm việc?**
 - 🎨 Visual hint: Line-art đồng hồ, căn giữa; nền vàng.
 
 ---
 
+### DIAGRAM · What this flow leaves out
+- Slide: 32 (`flow-gaps`)
+- Kicker: User flow · rain alert
+- Title: What this flow *leaves out*
+- On-slide:
+  - What the rider sees
+  - Set leaving time
+  - Get the alert
+  - Leave home dry
+  - What happens behind it
+  - Who checks the weather, and when?
+  - Who sends the alert if the forecast is late?
+  - What if the phone is on silent?
+  - AI
+  - May fill the blanks with a guess that sounds right
+  - Team
+  - Cannot see who owns each step
+- Speaker notes:
+  - Chúng ta nhìn lại user flow lúc nãy. Đọc thấy ổn: chọn giờ, nhận thông báo, ra khỏi nhà không bị ướt. Giờ trả lời câu hỏi trước giờ nghỉ: **phía sau có những ai, những gì cùng làm việc?**
+  1. **Ai đi hỏi thời tiết, và hỏi lúc mấy giờ?** Flow không ghi.
+  2. **Dự báo tới trễ thì ai gửi thông báo?** Cũng không ghi.
+  3. **Điện thoại để im lặng thì sao?** Đây là row unknown trong bảng lúc nãy.
+  4. Đưa flow này cho AI thì chỗ trống nào nó cũng **dễ tự đoán, mà đoán nghe rất hợp lý**. Còn team nhìn vào thì **không biết step nào của ai**, nên cũng không thấy đang thiếu chỗ nào.
+  - Có nghiên cứu thử giao việc sửa code mà cố tình bỏ bớt thông tin. AI được phép hỏi lại, vậy mà một model vẫn **không hỏi trong 44% trường hợp**. Nguồn: Ambig-SWE, arXiv 2502.13069.
+  - **Điều cần nhớ:** Chỗ nào chúng ta để trống, AI sẽ dễ đoán giúp. Vậy phải ghi ra ai làm và ai chuyển cho ai.
+- 🎨 Visual hint: User flow ở trên, ba câu hỏi nằm dưới ba step, hai khung AI và Team; hiện dần theo click.
+
+---
+
 ### DEFINITION · What is a process map?
-- Slide: 29 (`processmap-what`)
+- Slide: 33 (`processmap-what`)
 - Kicker: Definition
 - Title: What is a\n*process map?*
 - On-slide:
+  - Hình: Lanes with a path crossing between them
   - WHAT
   - A user flow plus the lanes behind it.
   - Same task, one lane per actor
   - Marks handoffs and waits
-  - e.g. Customer, App, Restaurant, Driver
+  - e.g. Rider, App, Weather service, Phone
   - WHY
   - Friction often hides behind the screen.
-  - Users only see a slow app
+  - Users only see a late alert
   - The cause is often a handoff or a wait
   - AI can’t see your back stage: cite sources
   - WHEN
@@ -628,197 +807,130 @@ last_synced: 2026-12-24
   - More than one actor is involved
   - Skip it when there is only one actor
 - Speaker notes:
-  - Khi friction **nằm ngoài screen** thì user flow không đủ.
-  1. **WHAT**: zoom out từ user flow của cùng task, **mỗi actor một lane**. Delivery App (bản nháp) có Customer, App, Restaurant, Driver.
-  2. **WHY**: user chỉ thấy app chậm, còn nguyên nhân thường là **handoff hoặc chờ**. AI không biết back stage thật, nên mỗi step cần source.
-  3. **WHEN**: sau user flow, khi có **hơn một actor**. Chỉ một actor thì user flow là đủ.
-  - **Câu hỏi cho lớp:** Ở task của bạn, step nào đang chờ một bên mà user không thấy?
+  - Vậy phía sau có những gì? User chỉ thấy một dòng thông báo. Nhưng phải có app, có bên dự báo thời tiết, có cả cái điện thoại nữa.
+  1. **WHAT**: process map vẫn là task đó, nhưng **mỗi bên có một lane**.
+  2. **WHY**: user chỉ thấy thông báo tới trễ. Nguyên nhân thường nằm ở **handoff hoặc lúc chờ**, nhìn screen không thấy được.
+  3. **WHEN**: vẽ user flow xong mà thấy có **hơn một actor** thì vẽ tiếp process map. Chỉ có một actor thì dừng ở user flow.
 - 🎨 Visual hint: Ba cột What, Why, When; icon line-art góc phải.
 
 ---
 
-### COMPARE · Process map by hand
-- Slide: 30 (`compare-process-map`)
-- Kicker: Urban Farming, two lanes
-- Title: Process map *by hand*
+### DIAGRAM · Find handoffs and waits
+- Slide: 34 (`processmap-read`)
+- Kicker: How to read a process map
+- Title: Find handoffs *and waits*
 - On-slide:
-  - Process map with Figma
+  - Rider
+  - App
+  - Weather service
+  - Phone
+  - Set leaving time
+  - Ask for forecast
+  - Waiting: forecast
+  - Send the alert
+  - See the alert
+  - Unknown: on silent?
+- Speaker notes:
+  - Viết tiếp bảng lúc nãy cho đủ step rồi vẽ ra, chúng ta có process map này. Mỗi actor một lane.
+  1. User **chọn giờ đi**, app đi hỏi dự báo. Mỗi lần mũi tên nhảy sang lane khác là một **handoff**.
+  2. Ô nét đứt có màu nền là **waiting**: app phải chờ bên thời tiết trả lời. Chờ lâu quá thì user ra khỏi nhà rồi thông báo mới tới.
+  3. Ô nét đứt nền trắng là **unknown**: điện thoại để im lặng thì user có thấy không?
+  - Cứ nhìn vào hai chỗ này trước: **handoff và waiting**.
+- 🎨 Visual hint: Bốn lane; ô nét đứt có nền là waiting, ô nét đứt nền trắng là unknown.
+
+---
+
+### COMPARE · Process map with Figma
+- Slide: 35 (`compare-process-map`)
+- Kicker: Urban Farming, two lanes
+- Title: Process map *with Figma*
+- On-slide:
   - Ảnh: Hand-made process map with a farmer lane and a consumer lane
 - Speaker notes:
-  - **Lướt nhanh 30 giây**, không đọc từng ô.
-  - Process map của Urban Farming, **hai lane: farmer và consumer**. Bản làm tay ghi đủ từng step, từng branch.
-  - Để ý chỗ **handoff**: việc của farmer chuyển sang người mua.
-  - **Câu hỏi cho lớp:** Trong team bạn, ai là người vẽ và giữ process map?
+  - **Lướt nhanh 30 giây** thôi, không đọc từng ô.
+  - Đây là process map của Urban Farming, có **hai lane: farmer và consumer**. Bản này làm tay, step nào, branch nào cũng ghi đủ.
+  - Chỉ cho lớp chỗ **handoff**: tới đây việc chuyển từ farmer sang người mua.
 - 🎨 Visual hint: So sánh cạnh nhau; hiện dần theo click.
 
 ---
 
-### COMPARE · What did the overview leave out?
-- Slide: 31 (`compare-process-map-ai`)
-- Kicker: The same map, grouped by stage with AI
-- Title: What did the overview *leave out?*
-- On-slide:
-  - Ảnh: AI-assisted overview of the same map by stage, farmer and consumer lanes
-  - Open it: claude.ai/artifact/7cwQp2xtcUwL5Ji7VrXSLv
-- Speaker notes:
-  - **Lướt nhanh 30 giây**, không đọc từng ô.
-  - Bản này AI **gộp theo stage** nên ít ô hơn nhiều. Dùng để nhìn overview, không thay bản chi tiết.
-  - Nhờ AI vẽ lại thì kiểm tra xem nó có **gộp mất branch quan trọng** không. Ở đây branch đổi ngày lấy hàng và không nhận được hàng **đã bị lược**.
-  - **Câu hỏi cho lớp:** Khi trình bày cho team, bạn cần bản chi tiết hay bản overview?
-- 🎨 Visual hint: So sánh cạnh nhau; hiện dần theo click.
-
----
-
-### DIAGRAM · Look for handoffs and waits
-- Slide: 32 (`processmap-read`)
-- Kicker: How to read a process map
-- Title: Look for *handoffs and waits*
-- On-slide:
-  - Customer
-  - App
-  - Restaurant
-  - Driver
-  - Change time slot
-  - Check order status
-  - Waiting: accept?
-  - Update status
-  - See the result
-  - Unknown: new driver?
-- Speaker notes:
-  - Process map, còn gọi là **service blueprint**, cho task đổi time slot của Delivery App (bản nháp). Có bốn lane: Customer, App, Restaurant, Driver.
-  - Đọc **từ trái sang phải**, tìm bốn dấu hiệu:
-  1. **Lane**: ai hoặc cái gì hành động ở step đó.
-  2. **Handoff**: mỗi lần đường đi sang lane khác.
-  3. **Waiting**: ô nét đứt có màu nền. Khách đợi mà không thấy gì mới. AI tự vẽ thì **hay bỏ mất step này**.
-  4. **Unknown**: ô nét đứt nền trắng. Đổi time slot thì có đổi driver không? Chưa biết thì **hỏi team**.
-  - **Friction hay nằm ở handoff và waiting.** User chỉ thấy app chậm, nên nhìn screen thôi không ra nguyên nhân.
-  - Map này mới vẽ happy path. Hỏi lớp thêm hai branch: **quán không kịp thì giữ slot cũ, quán đã nhận đơn thì không cho đổi**.
-  - **Câu hỏi cho lớp:** Trong task của bạn, lane nào đang để trống?
-- 🎨 Visual hint: Sơ đồ hoặc bảng.
-
----
-
-### STEPS · Write the file, AI draws the map
-- Slide: 33 (`processmap-input`)
-- Kicker: How to build a process map
-- Title: Write the file, *AI draws the map*
-- On-slide:
-  - Write the steps as rows
-  - A markdown file, one row per step
-  - Check Who and Source
-  - Write “unknown” where nobody can say
-  - Ask AI to draw the map
-  - Who becomes a lane
-  - Fix the file, redraw
-  - Never edit the HTML by hand
-  - Ảnh: Travel Buddy process map markdown file: the How to read it section, then the Before the trip table with columns #, Step, Who, What happens, Planned solution, Source; the Signs up step has Source set to unknown
-  - The input file, Travel Buddy project
-- Speaker notes:
-  - Cách làm ra process map từ **một file markdown**, bốn step. Hình bên phải là phần đầu của file, project Travel Buddy.
-  1. **Viết mỗi step thành một row**, theo thứ tự xảy ra.
-  2. **Kiểm tra hai cột Who và Source.** Who là actor làm step đó. Source chưa ai biết thì ghi unknown. Planned solution có dấu gạch ngang nghĩa là không cần.
-  3. **Đưa file cho AI vẽ map HTML.** Who thành lane, Planned solution thành dòng nhỏ dưới step, unknown thành ô cam.
-  4. **Muốn đổi map thì sửa file rồi vẽ lại**, không sửa HTML.
-  - **Câu hỏi cho lớp:** Row nào trong flow của bạn sẽ có Source là unknown?
-- 🎨 Visual hint: Các bước đánh số; hiện dần theo click.
-
----
-
-### IMAGE · Same rows, now with lanes
-- Slide: 34 (`narrative-to-map`)
+### IMAGE · Same rows, with lanes
+- Slide: 36 (`narrative-to-map`)
 - Kicker: Travel Buddy process map
-- Title: Same rows, *now with lanes*
+- Title: Same rows, *with lanes*
 - On-slide:
   - Ảnh: Travel Buddy process map as HTML, with four lanes: Traveler, Travel Buddy, Local, Companion or Contact; the Signs up step is shaded orange with the label no source yet
 - Speaker notes:
-  - Process map **thật của Travel Buddy**, do một agent vẽ từ chính flow narrative chúng ta đã xem. Hình chỉ cắt phần đầu của stage Before the trip.
-  - So bảng với map: **Who** thành lane, **What happens** thành label, **Planned solution** thành dòng nhỏ dưới step.
-  - Row unknown thành **ô cam "no source yet"**, ở đây là step Signs up.
-  - Điều cần kiểm tra: **mỗi step trên map phải có một row trong bảng**. Step nào bảng không có là AI thêm vào, cần hỏi lại.
-  - Mũi tên băng qua lane là **handoff**.
-  - **Câu hỏi cho lớp:** Nếu một row đổi người làm, lane nào trên map sẽ đổi?
+  - Từ bảng sang map thì ai vẽ? AI vẽ được. Đây là process map **thật của Travel Buddy**, một agent vẽ từ chính cái bảng chúng ta xem trước giờ nghỉ.
+  - **Who** thành lane, **What happens** thành label. Row nào unknown thì thành **ô cam "no source yet"**, ở đây là step Signs up.
+  - **Điều cần nhớ:** Step nào trên map cũng phải có một row trong bảng.
+  - Giờ chúng ta làm thử tại chỗ.
 - 🎨 Visual hint: Một hình lớn.
 
 ---
 
-### STEPS · Draw a map from the table
-- Slide: 35 (`demo-map`)
-- Kicker: Live demo
-- Title: Draw a map *from the table*
+### COMPARE · Process map with AI
+- Slide: 37 (`compare-process-map-ai`)
+- Kicker: The same map, grouped by stage with AI
+- Title: Process map *with AI*
 - On-slide:
-  - Open the narrative: Look at the Who and Source columns
-  - Paste the prompt: One lane per actor, no extra steps
-  - Check the map: Every box needs a row in the table
+  - Ảnh: AI-assisted overview of the same map by stage, farmer and consumer lanes
+  - Open it: claude.ai/artifact/7cwQp2xtcUwL5Ji7VrXSLv
+- Speaker notes:
+  - Cũng **lướt nhanh 30 giây**, không đọc từng ô.
+  - Vẫn map đó nhưng AI **gộp lại theo stage**, nên ít ô hơn nhiều. Bản này để xem overview thôi, cần chi tiết thì quay về bản kia.
+  - Nhờ AI vẽ lại thì nhớ xem nó có **gộp mất branch quan trọng** không. Ở đây nó **bỏ mất** branch đổi ngày lấy hàng và branch không nhận được hàng.
+- 🎨 Visual hint: So sánh cạnh nhau; hiện dần theo click.
+
+---
+
+### STEPS · From table to map
+- Slide: 38 (`demo-map`)
+- Kicker: Live demo
+- Title: From table *to map*
+- On-slide:
+  - Open the narrative
+  - Look at the Who and Source columns
+  - Paste the prompt
+  - One lane per actor, no extra steps
+  - Check the map
+  - Every box needs a row in the table
   - Then change one row and redraw. Never edit the HTML.
 - Speaker notes:
-  - Chuẩn bị trước: file flow narrative đổi time slot (bản nháp) và **một phiên agent mới**.
+  - Trước buổi dạy, chuẩn bị file **rain-alert-narrative.md** và **một phiên agent mới**.
   1. **Mở file narrative**, chỉ cho cả lớp cột Who và cột Source.
   2. **Paste prompt kèm file**: Draw this flow narrative as a process map in one HTML file. One lane per value in Who. One box per row, no extra steps. Shade rows whose Source is unknown.
   3. **So map với bảng**: ô nào không có row tương ứng là AI thêm vào.
-  4. **Sửa một row rồi vẽ lại**, ví dụ thêm branch quán từ chối. Không sửa HTML.
-  - Plan B: agent chạy lâu hoặc lỗi thì **quay lại map Travel Buddy** để so.
-  - **Câu hỏi cho lớp:** Trên map vừa vẽ, ô nào bạn muốn hỏi lại team?
+  4. **Sửa một row rồi vẽ lại**, ví dụ thêm nhánh trời không mưa thì không gửi thông báo. Không sửa HTML.
+  - Lỡ agent chạy lâu hoặc lỗi thì **quay lại map Travel Buddy** để nói tiếp.
 - 🎨 Visual hint: Ba card line-art; hiện dần theo click.
 
 ---
 
-### CARDS · Walk every branch before you trust it
-- Slide: 36 (`check-diagram`)
+### CARDS · Walk every branch
+- Slide: 39 (`check-diagram`)
 - Kicker: Common mistake
-- Title: Walk every branch *before you trust it*
+- Title: Walk *every branch*
 - On-slide:
   - Every decision has two paths
   - Failure paths exist
   - Every step exists in the real product
-  - Every actor is named
+  - Every arrow goes to the right step
   - A tidy diagram can still miss steps.
 - Speaker notes:
-  - Diagram AI vẽ thường gọn và đều, **nhìn qua tưởng đã đủ**. Đi thử từng branch rồi hãy tin.
-  - Bốn dòng trên slide là **checklist của khoá**: decision đủ hai path, có failure path, step có thật, actor có tên.
-  - Delivery App (bản nháp): đi branch **"quán đã nhận đơn"**. Diagram chỉ vẽ lúc đổi time slot thành công thì còn thiếu.
-  - Evidence: Drakopoulos và cộng sự (Computation, 2026) thử 5 tool vẽ BPMN từ text. Lỗi hay gặp là **thiếu step, logic không nhất quán, sai quy tắc**.
-  - Giới hạn: nghiên cứu **chỉ dùng một quy trình** là đổi bằng lái, nên chưa nói được cho mọi quy trình.
-  - **Câu hỏi cho lớp:** Flow của bạn có branch nào chưa ai đi thử?
+  - AI vẽ gọn và đều, **nhìn qua cứ tưởng đủ rồi**. Bạn đi thử từng branch theo bốn dòng này rồi hãy tin.
+  - Thử với thông báo trời mưa: dự báo nói không mưa, mà **ra giữa đường lại mưa** thì sao? Đây là câu AI hỏi chúng ta ở phần một. Diagram chưa có nhánh này thì còn thiếu.
+  - Chuyện này có thật. Lúc nhờ AI vẽ lại process map của Urban Farming, nó **bỏ mất hai branch**: đổi ngày lấy hàng và không nhận được hàng.
+  - Drakopoulos và cộng sự (Computation, 2026) thử 5 tool vẽ quy trình từ text, trên một quy trình đổi bằng lái, cũng thấy **thiếu step và logic không nhất quán**.
+  - **Điều cần nhớ:** Diagram gọn chưa chắc đã đúng, cứ đi thử từng branch đã.
 - 🎨 Visual hint: Checklist bên trái, sơ đồ line-art bên phải.
 
 ---
 
-### STEPS · You and AI take turns
-- Slide: 37 (`ai-workflow-example`)
-- Kicker: Workflow with AI
-- Title: You and AI *take turns*
-- On-slide:
-  - 1 · You
-  - Point to the project files
-  - Final versions only
-  - 2 · AI
-  - Drafts the flow narrative
-  - A markdown table
-  - 3 · You
-  - Edit and check it
-  - Against the real product
-  - 4 · AI
-  - Draws the diagram
-  - An agent makes the HTML
-  - Flow changed? Edit the narrative, redraw
-  - The flow narrative is the source of truth. The diagram is just one way to look at it.
-- Speaker notes:
-  - Đây là cả workflow với AI, bốn step, **chúng ta và AI thay phiên nhau**.
-  1. **Bạn** chỉ AI vào các file đã final: map, opportunities, file về solution đã chọn.
-  2. **AI** soạn flow narrative thành file markdown.
-  3. **Bạn** sửa và kiểm tra với product thật. Đây là **step quan trọng nhất**, bỏ nó thì workflow thành shortcut lúc nãy.
-  4. **AI**, một agent chuyên vẽ, biến bản đã sửa thành diagram HTML.
-  - **Flow narrative là source of truth**, diagram là một cách nhìn vào nó.
-  - Flow đổi thì **sửa narrative rồi cho vẽ lại**. Đó là mũi tên nét đứt trên slide.
-  - **Câu hỏi cho lớp:** Trong bốn step này, step nào bạn sẽ không giao cho AI?
-- 🎨 Visual hint: Các bước đánh số; hiện dần theo click.
-
----
-
-### STEPS · From walkthrough notes to diagram
-- Slide: 38 (`table-to-diagram`)
+### STEPS · From notes to diagram
+- Slide: 40 (`table-to-diagram`)
 - Kicker: How to, for your homework
-- Title: From walkthrough notes *to diagram*
+- Title: From notes *to diagram*
 - On-slide:
   - Collect your walkthrough notes
   - One note per step, from the real product
@@ -828,88 +940,82 @@ last_synced: 2026-12-24
   - AI writes the table. Save its version separately
   - Check the table, then draw
   - Every step on the diagram needs a row
-  - Ảnh: A chat box with a prompt that turns walkthrough notes into a flow narrative table
+  - notes.md
   - No agent to draw the diagram? Keep the table. A table is already a view you can use.
-- Prompt (trên slide là ảnh khung chat):
+- Prompt (trên slide là khung chat):
   - Here are my walkthrough notes [paste], one note per step.
-  - Write a flow narrative as a table with the columns: #, Step, Who, What happens, Planned solution, Source.
+  - Write a flow narrative as a table with the columns: #, Step, Who, What happens, Next step, Planned solution, Source.
+  - At a decision, write one row per outcome, each with its own Next step.
   - Use only my notes. If a step has no source, write unknown in Source and add a question for the team. Do not invent steps.
-- Ví dụ: có (bản nháp, Delivery App: bảng đổi khung giờ giao, mỗi hàng gồm bước, người làm, điều xảy ra và nguồn ghi chú)
 - Câu hỏi hay gặp:
   - Ba gate là gì? Bảng khớp sản phẩm thật, fix bảo vệ được, và diagram khớp bảng.
 - Speaker notes:
-  - Gom workflow lại thành bốn step để bạn làm ở nhà. **Prompt chỉ dùng cho step viết bảng.**
-  1. **Gom walkthrough notes.**
-  2. **Đi lại product thật**, chỗ nào không thấy được thì đánh dấu.
-  3. **Paste prompt**: AI soạn bảng từ notes của bạn. Giữ bản AI viết riêng với bản bạn đã kiểm tra.
-  4. **Kiểm tra bảng rồi mới vẽ diagram.**
-  - Ba gate: **bảng khớp product thật, fix bảo vệ được, diagram khớp bảng**. Gate nào không đạt thì quay lại step trước.
+  - Đây là toàn bộ cách làm, gom lại thành bốn step để bạn làm ở nhà.
+  1. **Gom walkthrough notes** lại, mỗi note một step.
+  2. **Đi lại product thật** một lần nữa, chỗ nào không thấy được thì đánh dấu. Solution còn mới, chưa có product thì bạn hỏi team.
+  3. **Paste prompt** để AI soạn bảng. Giữ bản AI viết riêng với bản bạn đã kiểm tra.
+  4. **Kiểm tra bảng xong rồi mới vẽ diagram.**
   - Workflow này là **bản nháp, chưa chạy với lớp thật** [to confirm].
-  - **Câu hỏi cho lớp:** Step nào trong flow của bạn cần hỏi thêm team ở back stage?
 - 🎨 Visual hint: Các bước đánh số; hiện dần theo click.
 
 ---
 
-### RECAP · The narrative is the source
-- Slide: 39 (`recap-flow`)
+### RECAP · Narrative is the source
+- Slide: 41 (`recap-flow`)
 - Kicker: Recap · Flow
-- Title: The narrative is *the source*
+- Title: Narrative is *the source*
 - On-slide:
   - Edit the narrative, then redraw every view
   - Check the table before you draw
   - No source? Turn it into a question for the team
   - Your turn · type it in chat
-  - Which row in your flow has Source unknown?
+  - Which step of the rain alert are we still unsure about?
 - Speaker notes:
-  - Dừng một chút trước khi sang **concept sketching**.
-  1. **Một source, nhiều view.** Flow narrative là data, user flow và process map là view. Muốn đổi thì sửa narrative rồi vẽ lại.
-  2. **Bảng trước, diagram sau.** Kiểm tra bảng với product thật rồi mới nhờ agent vẽ.
-  3. **Chưa có source thì thành câu hỏi cho team**, không để AI đoán.
-  - Ai còn thắc mắc về flow thì **hỏi luôn bây giờ**, câu còn lại để đến Q&A.
-  - **Câu hỏi cho lớp:** Row nào trong flow của bạn có Source là unknown?
+  - Vậy là trả lời được câu thứ ba: **nó chạy từng step ra sao?**
+  1. **Muốn đổi gì thì sửa narrative**, rồi vẽ lại user flow và process map.
+  2. **Kiểm tra bảng trước, vẽ sau.**
+  3. **Chưa có source thì mang đi hỏi team.** Như chuyện điện thoại để im lặng.
+  - **Câu hỏi cho lớp:** Thông báo trời mưa còn step nào chúng ta chưa biết chắc?
 - 🎨 Visual hint: Ba hàng icon line-art và khung "Your turn".
 
 ---
 
+### STATEMENT · Walk the flow yourself before you trust the diagram.
+- Slide: 42 (`message-walk-flow`)
+- Kicker: User flow and process map
+- Title: *Walk* the flow yourself before you *trust* the diagram.
+- Speaker notes:
+  - **Tự đi hết flow rồi hãy tin diagram.**
+  - Cứ làm thử như user thật, bạn sẽ thấy những chỗ mà diagram không vẽ.
+- 🎨 Visual hint: Nền đen, dấu ngoặc kép lớn màu tím đậm ở góc phải, chữ trắng, từ khoá màu tím nhạt.
+
+---
+
 ### SECTION DIVIDER · Concept sketching
-- Slide: 40 (`divider-03`)
-- Kicker: One idea, drawn roughly, readable by someone else in 30 seconds.
+- Slide: 43 (`divider-03`)
 - Title: Concept\n*sketching*
 - On-slide:
-  - 03
+  - 04
+  - One idea, drawn roughly, readable by someone else in 30 seconds.
 - Speaker notes:
-  - Phần ba: **concept sketching**. Chọn một moment trong flow và đưa nó ra giấy.
-  - **Solution** là hướng trả lời một opportunity. **Concept** là một bản phác cụ thể của hướng đó. Một solution có thể có vài concept để so sánh.
-  - Tiêu chuẩn của một concept sketch: **một idea, vẽ thô, người khác đọc được trong 30 giây**.
-  - Phần này là **demo, không có activity**. Bạn tự sketch ở homework.
-  - **Câu hỏi cho lớp:** Theo bạn, concept sketch khác wireframe ở đâu?
+  - Câu cuối cùng: **lúc quan trọng nhất trông thế nào?**
+  - Trong cả flow, có một lúc quyết định user có bị ướt hay không: **lúc nhận được thông báo, khi còn ở nhà**.
+  - Chúng ta vẽ đúng lúc đó ra giấy. **Chỉ một idea, vẽ thô thôi, và người khác đọc được trong 30 giây.**
 - 🎨 Visual hint: Nền vàng, số phần lớn.
 
 ---
 
-### DISCUSSION · Sketch stories
-- Slide: 41 (`discuss-sketch`)
-- Title: Sketch stories
-- On-slide:
-  - When did a rough sketch change what your team was talking about?
-- Speaker notes:
-  - **Một hoặc hai người kể là đủ.** Trước khi có hình, team đang tranh luận chuyện gì? Có hình rồi thì chuyển sang chuyện gì?
-  - Chưa có chuyện nào thì kể một lần **cả nhóm hiểu nhầm nhau vì chỉ nói bằng lời**.
-  - Sau đây chúng ta xem cách vẽ một concept sketch **đủ rõ để người khác, và cả AI, đọc được**.
-- 🎨 Visual hint: Nền tím đậm, line-art và một câu hỏi.
-
----
-
 ### DEFINITION · What is concept sketching?
-- Slide: 42 (`sketch-what`)
+- Slide: 44 (`sketch-what`)
 - Kicker: Definition
 - Title: What is\n*concept sketching?*
 - On-slide:
+  - Hình: A hand sketching a drawing
   - WHAT
   - A rough drawing of one idea.
   - One key moment, not a set of screens
   - Labels, intent notes, “This works because…”
-  - e.g. a slot picker with a cut-off chip
+  - Stick figures and boxes are enough
   - WHY
   - The idea leaves your head.
   - Everyone looks at the same thing
@@ -921,40 +1027,70 @@ last_synced: 2026-12-24
   - Before any mockup or prototype
   - Skip it when only details are left
 - Speaker notes:
-  - Có solution và flow rồi, giờ **đưa một moment ra giấy** để người khác đọc được.
-  1. **WHAT**: bản phác thô của một idea, có **label, intent note và câu "This works because..."**. Người que và ô vuông là đủ.
-  2. **WHY**: idea trong đầu mỗi người một khác, ra giấy thì **cả nhóm nhìn cùng một thứ**. Mockup AI trông như đã final, còn sketch thô thì **ai cũng dám sửa**.
-  3. **WHEN**: sau khi chọn solution, bắt đầu từ một moment trong flow. Chỉ còn chỉnh chi tiết thì bỏ qua.
-  - **Câu hỏi cho lớp:** Idea nào của bạn đang chỉ nằm trong đầu?
+  - Mỗi người ở đây đang tưởng tượng cái thông báo đó một kiểu. **Vẽ ra thì mọi người mới nhìn chung một thứ.**
+  1. **WHAT**: bản phác thô của một idea, có **label, intent note và câu "This works because..."**. Vẽ người que với ô vuông là đủ.
+  2. **WHY**: mockup AI trông như làm xong rồi nên ai cũng ngại đụng vào, còn sketch thô thì **ai cũng dám sửa**.
+  3. **WHEN**: chọn solution xong thì vẽ, bắt đầu từ **một moment trong flow**.
+  - Chưa cần xem ví dụ vội, chúng ta vẽ luôn.
 - 🎨 Visual hint: Ba cột What, Why, When; icon line-art góc phải.
 
 ---
 
+### MILESTONE · Sketch storm
+- Slide: 45 (`sketch-storm`)
+- Title: Sketch storm
+- On-slide:
+  - Hình: One sheet of paper split into four frames, each with a different rough drawing
+  - Draw the moment the rider learns it will rain. Four frames, a different idea in each. No AI yet.
+- Speaker notes:
+  - Activity này **5 phút**, bạn lấy lại giấy và bút lúc nãy. **Chưa mở AI nhé.**
+  - Cả lớp vẽ cùng một moment: **user còn ở nhà, sắp đi làm, và trời sắp mưa**. Họ biết tin bằng cách nào?
+  1. **4 phút**: chia tờ giấy thành bốn ô, mỗi ô khoảng một phút. **Mỗi ô là một idea khác**. Hai ô gần giống nhau thì nhớ trò xoay tờ giấy, đổi hẳn hướng khác đi.
+  2. **1 phút**: chọn một ô, ghi label rồi chụp gửi vào chat.
+  - **Đợi lớp vẽ xong rồi mới mở slide sau**, vì xem ví dụ trước thì dễ vẽ theo.
+- 🎨 Visual hint: Line-art bốn ô ở giữa, một câu bên dưới.
+
+---
+
+### COMPARE · Sketches, by hand
+- Slide: 46 (`compare-sketch`)
+- Kicker: Example: Crazy 8s, Urban Farming workshop
+- Title: Sketches, *by hand*
+- On-slide:
+  - Ảnh: Hand-drawn Crazy 8s sketches from the Urban Farming workshop
+- Speaker notes:
+  - Hình của lớp thô lắm đúng không? Vậy là đúng rồi. Đây là **Crazy 8s làm tay** trong workshop thật của Urban Farming, cũng nhiều idea, nét thô, không ai lo đẹp xấu.
+- 🎨 Visual hint: So sánh cạnh nhau; hiện dần theo click.
+
+---
+
 ### IMAGE · Rough on purpose
-- Slide: 43 (`concept-sketch-example`)
-- Kicker: Real concept sketch, Urban Farming
+- Slide: 47 (`concept-sketch-example`)
+- Kicker: Real storyboard, Urban Farming
 - Title: Rough *on purpose*
 - On-slide:
-  - Ảnh: Concept sketch of a seasonal food pack across a few rough screens
-  - One idea across a few key moments
+  - Ảnh: Storyboard of a seasonal food pack across a few rough screens
+  - A storyboard: one idea, a few key moments in order
 - Speaker notes:
-  - Concept **"The Seasonal Pack"** từ workshop Urban Farming: khách đặt trước túi rau theo mùa và xem được nông trại trồng ra nó.
-  - Bản này vẽ **vài moment theo thứ tự**, vì concept cần cho thấy đường đi giữa chúng. Khi tự vẽ, bạn **bắt đầu từ một moment** trước.
-  - Để ý ô còn trống và nét kẻ thô. Người xem hiểu đây là **idea đang bàn**, nên họ dám góp ý.
-  - **Câu hỏi cho lớp:** Nếu chỉ giữ một moment để hỏi user, bạn giữ moment nào?
+  - Từ mấy ô đó, họ chọn một idea rồi vẽ tiếp thành **storyboard**: vài moment theo thứ tự. Đây là "The Seasonal Pack", khách đặt trước một túi rau theo mùa.
+  - Còn mấy ô trống, còn nét kẻ thô, nên ai xem cũng hiểu là **idea đang bàn** và dám góp ý.
+  - Tới đây chắc có người muốn hỏi: AI vẽ đẹp hơn nhiều, **sao không nhờ AI vẽ luôn?**
 - 🎨 Visual hint: Một hình lớn.
 
 ---
 
 ### CARDS · Why still sketch?
-- Slide: 44 (`sketch-why-ai`)
+- Slide: 48 (`sketch-why-ai`)
 - Kicker: Sketching with AI
 - Title: Why still *sketch?*
 - On-slide:
+  - Hình: Anchor
   - Easy to anchor on AI's image
-  - 60 people: with AI images, fewer and less diverse ideas.
+  - 60 people: with AI images, sketches stayed closer to the example.
+  - Hình: A finished screen, locked
   - Polished images are hard to edit
   - 55 students: fast, but little control.
+  - Hình: Sketching pen
   - Rough sketches stay open
   - Quick and rough, so anyone dares to edit it.
   - Preliminary evidence. Sources are in the notes.
@@ -962,41 +1098,20 @@ last_synced: 2026-12-24
 - Câu hỏi hay gặp:
   - Vậy sketch tay có luôn tốt hơn AI không? Không. Ở bước chọn hướng chúng ta cần thứ còn mở và dễ bỏ, nên sketch đi trước, AI dựng sau; đây là suy luận của chương trình.
 - Speaker notes:
-  - AI dựng mockup trong vài giây, **vậy vì sao còn sketch?** Có ba lý do.
-  1. **Dễ anchor vào hình của AI**: Wadinambiarachchi và cộng sự (CHI 2024, 60 người). Nhóm dùng AI tạo ảnh bám vào ví dụ đầu nhiều hơn, **ít idea hơn, kém đa dạng và kém gốc hơn**. Đây là một thí nghiệm với một dạng task, và các nghiên cứu khác chưa thống nhất.
-  2. **Hình polished khó sửa**: khảo sát 55 sinh viên design (Zhang, Ranscombe, Coutts, DRS 2026). AI render nhanh, ra nhiều hướng, nhưng **ít control và khó iterate**. Đây là khảo sát tự báo cáo, sample nhỏ.
-  3. **Sketch thô còn mở**: Buxton mô tả sketch là nhanh, nhiều, mơ hồ, ít chi tiết. Chúng ta trích qua một bài review về model sketching (2023), chưa đọc sách gốc [to confirm].
-  - Suy luận của khoá: lúc chọn hướng cần thứ **dễ sửa và dễ bỏ**, nên sketch trước, AI dựng sau.
-  - **Câu hỏi cho lớp:** Lần gần nhất AI cho bạn một mockup đẹp, bạn có còn nghĩ ra hướng khác không?
+  - Có ba lý do để vẫn tự vẽ trước.
+  1. **Xem hình của AI rồi thì dễ bị bám theo.** Wadinambiarachchi và cộng sự (CHI 2024) thử với 60 người. Nhóm dùng AI tạo ảnh **vẽ giống ví dụ ban đầu nhiều hơn**.
+  2. **Hình đẹp quá thì khó sửa.** Zhang, Ranscombe và Coutts (DRS 2026) khảo sát 55 sinh viên design. Các bạn nói AI render nhanh, nhưng **khó điều khiển**.
+  3. **Sketch thô thì còn để ngỏ.** Buxton mô tả sketch là nhanh, nhiều, mơ hồ, ít chi tiết. Chúng ta trích qua một bài review (2023), chưa đọc sách gốc [to confirm].
+  - Mới là evidence ban đầu thôi, nhưng cả ba cùng chỉ một hướng.
+  - **Điều cần nhớ:** Hình càng đẹp càng ngại sửa, nên lúc chọn hướng cứ vẽ thô thôi.
 - 🎨 Visual hint: Ba ý cùng cấp; hiện dần theo click.
 
 ---
 
-### COMPARE · Sketch vs wireframe
-- Slide: 45 (`thinking-tool`)
-- Kicker: Know the difference
-- Title: Sketch vs *wireframe*
-- On-slide:
-  - Sketch: still asking
-  - Ảnh: Hand drawn sketch of one screen with notes on why each part is there
-  - Wireframe: already deciding
-  - Ảnh: Detailed wireframe of a trip plan screen
-- Speaker notes:
-  - Hai thứ này hay bị lẫn. **Sketch là để nghĩ, wireframe là lúc đã bắt đầu quyết định.**
-  - Hai hình lấy từ hai product khác nhau, nên **chỉ so mức độ chi tiết**.
-  - Bên trái có **ô, label và lý do**. Bên phải đã có **content, thứ tự, state và navigation**.
-  - Vẽ kỹ từng screen như bên phải là **đã sang wireframe**.
-  - Sketch đẹp quá thì **người xem tưởng đã final** và ngại góp ý.
-  - Một idea có nhiều flow thì **chia thành vài sketch**. Sketch chưa rõ thì **thêm label, đừng thêm chi tiết**.
-  - **Câu hỏi cho lớp:** Bản đang làm của bạn giống hình bên trái hay bên phải hơn?
-- 🎨 Visual hint: Hai hình cạnh nhau.
-
----
-
-### STEPS · Sketch it in four steps
-- Slide: 46 (`sketch-how`)
+### STEPS · Sketch in four steps
+- Slide: 49 (`sketch-how`)
 - Kicker: How to sketch a concept
-- Title: Sketch it *in four steps*
+- Title: Sketch in *four steps*
 - On-slide:
   - Pick the idea and the moment
   - One idea, one moment from the flow
@@ -1012,58 +1127,23 @@ last_synced: 2026-12-24
   - Here is my concept sketch [attach] with labels and my line: This works because [paste].
   - Read it as a stranger. Tell me what you think it is, what each part does, and which label is missing or unclear.
   - Do not redesign it. Do not add features. Ask me up to 3 questions.
-- Ví dụ: có (bản nháp, Delivery App: vẽ màn chọn khung giờ giao có một chip "Khoá trước 15 phút", rationale: "This works because khách thấy cut-off ngay lúc đang quyết định")
 - Câu hỏi hay gặp:
   - Không biết vẽ thì sao? Hình người que và các ô vuông là đủ. Thứ cần có là nhãn.
   - Rationale có chữ "nếu" hoặc "giả sử" thì sao? Mỗi chữ đó là một giả định đang bị giấu. Hãy ghi giả định đó ra riêng.
 - Speaker notes:
-  - Bốn step để sketch một concept. **AI chỉ đọc ở step cuối**, khi sketch đã có label và rationale.
-  1. **Chọn một idea và một moment** từ flow, không vẽ cả journey.
-  2. **Vẽ và ghi label**, không làm đẹp. Người que và ô vuông là đủ.
-  3. **Nói to câu "This works because..."** rồi mới viết. Có chữ "nếu" hay "giả sử" thì đó là **assumption đang bị giấu**, ghi nó ra riêng.
-  4. **Paste prompt** để AI đọc như người lạ.
-  - AI hiểu sai chỗ nào thì thường là **thiếu label ở chỗ đó**. Không ghi được label nghĩa là chúng ta chưa nghĩ xong.
-  - Delivery App (bản nháp): screen chọn time slot có chip "Khoá trước 15 phút". Rationale: **"This works because khách thấy cut-off ngay lúc đang quyết định"**.
-  - **Câu hỏi cho lớp:** Moment nào trong project của bạn đáng vẽ trước?
+  - Giờ lấy ô bạn vừa chọn, làm cho người khác đọc được. Có bốn step, **tới step cuối AI mới vào**.
+  1. **Một idea, một moment.** Bạn chọn rồi: lúc nhận thông báo trời mưa.
+  2. **Ghi label** cho từng phần. Ví dụ "Mưa lúc 8:00", "Đi trước 7:30".
+  3. **Nói to câu "This works because..."** trước, rồi mới viết xuống. Ví dụ: "This works because user biết trời mưa lúc vẫn còn ở nhà". Lỡ nói chữ "nếu" thì **còn một assumption đang bị giấu**, ghi nó ra riêng.
+  4. **Paste prompt** để AI đọc sketch như một người lạ. Nó hiểu sai chỗ nào thì thường là **chỗ đó thiếu label**.
 - 🎨 Visual hint: Các bước đánh số; hiện dần theo click.
 
 ---
 
-### COMPARE · Sketches, by hand
-- Slide: 47 (`compare-sketch`)
-- Kicker: Crazy 8s, Urban Farming workshop
-- Title: Sketches, *by hand*
-- On-slide:
-  - Ảnh: Hand-drawn Crazy 8s sketches from the Urban Farming workshop
-- Speaker notes:
-  - **Crazy 8s làm tay** trong workshop Urban Farming: nhiều idea, nét thô, chưa cần đẹp.
-  - Crazy 8s là lúc bạn **tự nghĩ, chưa cần AI**.
-  - **Câu hỏi cho lớp:** Trong các sketch này, idea nào bạn muốn phát triển tiếp?
-- 🎨 Visual hint: So sánh cạnh nhau; hiện dần theo click.
-
----
-
-### COMPARE · AI reads a sketch
-- Slide: 48 (`compare-sketch-ai`)
-- Kicker: Built from a labelled sketch
-- Title: AI reads *a sketch*
-- On-slide:
-  - Another case: weekly box delivery
-  - Ảnh: A screen AI built from a labelled sketch
-  - Open it: claude.ai/artifact/Xk3aB6gwE8ctPZQp6LoNZz#sketch-ai
-- Speaker notes:
-  - AI dựng screen này từ **một sketch đã có label**.
-  - Đây là case **weekly box delivery**, khác Delivery App. Chúng ta xem cách làm thôi, không so với Crazy 8s vừa rồi.
-  - Đưa cho AI **sau khi đã chọn một idea và ghi label**. Nét vẽ không có label thì AI phải đoán.
-  - **Câu hỏi cho lớp:** Sketch của bạn cần label gì để AI không phải đoán?
-- 🎨 Visual hint: So sánh cạnh nhau; hiện dần theo click.
-
----
-
-### IMAGE · AI kept the order and hierarchy
-- Slide: 49 (`sketch-examples`)
+### IMAGE · From sketch to screen
+- Slide: 50 (`sketch-examples`)
 - Kicker: Another case: weekly box delivery
-- Title: AI kept *the order and hierarchy*
+- Title: From sketch *to screen*
 - On-slide:
   - The sketch
   - Ảnh: A hand-drawn sketch of the Next box screen with labels and intent notes
@@ -1072,19 +1152,327 @@ last_synced: 2026-12-24
   - Ảnh: The screen AI built from the sketch, with six placeholder items
   - One run, no manual edits
 - Speaker notes:
-  - Bên trái là sketch cho task **đổi ngày giao** của dịch vụ weekly box, khác Delivery App. Mỗi khối có label, intent và một câu "This works because...".
-  - Bên phải là screen AI dựng từ đúng ảnh đó, **chạy một lần, không sửa tay**.
-  - Thứ tự và hierarchy **giữ đúng theo note**: cut-off nổi bật, "Skip" để nhẹ.
-  - Chỗ sketch không nói thì AI để **placeholder**.
-  - **Câu hỏi cho lớp:** Nếu xoá hết note bên lề, bạn nghĩ screen này sẽ khác ở đâu?
+  - Có label rồi thì đưa cho AI được gì? Đây là một case khác, dịch vụ giao hộp hàng tuần. Bên trái là sketch cho task **đổi ngày giao**.
+  - Bên phải là screen AI dựng từ đúng ảnh đó, **chạy một lần, không sửa tay**. Thứ tự và hierarchy đúng như trong note.
+  - Chỗ nào sketch không nói thì AI để **placeholder**.
+  - **Điều cần nhớ:** Label càng rõ, AI càng ít phải đoán.
 - 🎨 Visual hint: Một hình lớn.
 
 ---
 
-### CARDS · Three questions AI asked back
-- Slide: 50 (`sketch-examples-2`)
+### COMPARE · Keep sketches readable
+- Slide: 51 (`sketch-mistakes`)
+- Kicker: Common mistakes
+- Title: Keep sketches *readable*
+- On-slide:
+  - MISTAKE
+  - FIX
+  - Blurry or dark photo
+  - Shoot flat, in good light, then crop
+  - Faint pencil, tiny writing
+  - Dark pen, big letters
+  - Boxes with no labels
+  - Name every part
+  - Many screens in one photo
+  - One moment, one photo
+  - Polishing too early
+  - Stop at boxes, labels, one reason
+  - Trusting what AI read
+  - Ask it to list every label, then compare
+- Speaker notes:
+  - Trước khi đưa sketch cho AI đọc, bạn soát lại sáu lỗi này. Slide này để **xem lại lúc vẽ ở buổi sau**, trong lớp chỉ nói ba lỗi hay gặp nhất.
+  1. **Ô không có label**: AI thấy một ô vuông trống thì nó tự đoán.
+  2. **Nhiều screen trong một ảnh**: AI dễ lẫn thứ tự. Mỗi moment chụp một ảnh.
+  3. **Tin luôn cách AI đọc**: bảo AI **liệt kê lại từng label nó thấy**, so với tờ giấy rồi mới cho build.
+- 🎨 Visual hint: Bảng hai cột; hiện dần theo click.
+
+---
+
+### RECAP · One moment, clearly labelled
+- Slide: 52 (`recap-sketch`)
+- Kicker: Recap · Sketching
+- Title: One moment, *clearly labelled*
+- On-slide:
+  - Sketch one moment, labelled, not polished
+  - Finish “This works because…” without an “if”
+  - Where AI misreads it, add a label
+  - Your turn · type it in chat
+  - Which moment in your project would you draw first?
+- Speaker notes:
+  - Vậy là trả lời xong câu cuối cùng: **lúc quan trọng nhất trông thế nào?**
+  1. **Vẽ một moment**, có label, không cần đẹp.
+  2. **Nói được "This works because..."** mà không cần chữ "nếu".
+  3. **AI hiểu sai chỗ nào thì thêm label chỗ đó.**
+  - **Câu hỏi cho lớp:** Moment nào trong project của bạn đáng vẽ trước?
+- 🎨 Visual hint: Ba hàng icon line-art và khung "Your turn".
+
+---
+
+### STATEMENT · Rough sketches keep the conversation open.
+- Slide: 53 (`message-rough-sketch`)
+- Kicker: Concept sketching
+- Title: *Rough* sketches keep the conversation *open*.
+- Speaker notes:
+  - **Sketch còn thô thì mọi người còn dám góp ý.**
+  - Bản vẽ càng giống sản phẩm thật thì người xem càng ngại nói "hay là đổi đi".
+- 🎨 Visual hint: Nền đen, dấu ngoặc kép lớn màu tím đậm ở góc phải, chữ trắng, từ khoá màu tím nhạt.
+
+---
+
+### DIAGRAM · From opportunity to sketch
+- Slide: 54 (`recap-all`)
+- Kicker: What you can do now
+- Title: From opportunity *to sketch*
+- On-slide:
+  - Opportunity
+  - IN-01
+  - IN-02
+  - Trace each need back to its insight
+  - Solutions
+  - Yours first
+  - Then AI
+  - Write your own, then ask AI to push back
+  - One direction
+  - Team scores
+  - Reason noted
+  - Choose as a team and write down why
+  - Flow narrative
+  - User flow
+  - Process map
+  - Check the table, then draw both views
+  - Concept sketch
+  - Labels
+  - One reason
+  - Show one moment that others can read
+  - At every step
+  - You think first
+  - AI expands
+  - You check
+  - You decide
+- Speaker notes:
+  - Chúng ta nhìn lại người đi xe máy ngày mưa. **Cả buổi hôm nay nằm trong một sơ đồ này.**
+  1. **Opportunity**: "Tôi cần đến chỗ làm mà không bị ướt."
+  2. **Solutions**: áo mưa, thông báo trời mưa, xin làm ở nhà. Bạn nghĩ trước, rồi AI chỉ ra assumption chung.
+  3. **One direction**: chọn thông báo trời mưa, ghi lại lý do.
+  4. **Flow narrative**: viết bảng, thấy ngay chỗ chưa biết, rồi mới vẽ user flow và process map.
+  5. **Concept sketch**: vẽ lúc user nhận được thông báo.
+  - Dòng dưới cùng thì bước nào cũng dùng: **bạn nghĩ trước, AI mở rộng, bạn kiểm tra rồi bạn quyết định**. Giống hệt trò vẽ nét cong đầu buổi.
+- 🎨 Visual hint: Năm cột từ trái sang phải, một dải xám nhạt ở dưới; hiện dần theo từng cột.
+
+---
+
+### Q&A · Q&A
+- Slide: 55 (`qa`)
+- Title: Q&A
+- On-slide:
+  - What would you like to ask?
+  - Solutions
+  - User flow and process map
+  - Concept sketching
+- Speaker notes:
+  - Dành vài phút cho **Q&A** trước khi sang homework. Nếu lớp im lặng thì dùng mấy câu dưới đây để gợi chuyện.
+  1. **Solutions**: lỡ solution của AI hay hơn của bạn thì sao? **Cứ giữ**, ghi "từ AI", rồi xem nó trả lời opportunity nào.
+  2. **User flow và process map**: khi nào mới cần process map? Khi **nhìn screen không hiểu vì sao có friction** và có hơn một actor.
+  - Flow narrative thì không bắt buộc. Nhưng nếu nhờ AI vẽ diagram thì nên có, vì đây là **chỗ giữ source**.
+  3. **Concept sketching**: không biết vẽ thì sao? **Người que với label là đủ.**
+  - **Câu hỏi cho lớp:** Phần nào hôm nay bạn thấy khó áp dụng vào project của bạn nhất?
+- 🎨 Visual hint: Trái là "Q&A", phải là ba card; nền trắng.
+
+---
+
+### PRACTICE · Your homework
+- Slide: 56 (`practice-1`)
+- Kicker: Due before Lesson 8
+- Title: Your *homework*
+- On-slide:
+  - Homework
+  - Build a solution direction
+  - Write three solutions yourself, then ask AI what they assume
+  - Pick a direction and note why
+  - Homework
+  - User flow, process map
+  - Build a user flow or process map for the chosen solution
+  - Mark "unknown" where you have no source
+- Speaker notes:
+  - Giờ thay người đi xe máy bằng **user trong project của bạn**. Deadline là trước Lesson 8, từng step đã ghi trong practice sheet.
+  1. **Build a solution direction**: tự viết ít nhất ba solution, rồi hỏi AI xem chúng có chung assumption nào. Sau đó chọn một hướng và ghi lý do.
+  2. **User flow, process map**: làm một trong hai cho solution đã chọn. Chỗ nào chưa biết thì ghi **unknown**.
+  - **Concept sketch thì chưa cần làm ở nhà**, buổi sau chúng ta vẽ trong phần practice trên lớp.
+- 🎨 Visual hint: Ba card cùng cấp, nhãn Homework.
+
+---
+
+### DIAGRAM · Next: visual direction
+- Slide: 57 (`concept-layer`)
+- Kicker: What comes next
+- Title: Next: *visual direction*
+- On-slide:
+  - Solution
+  - Answers one opportunity
+  - Sketch and concept
+  - Rough versions to compare
+  - Hình: Prototype
+  - Visual direction
+  - Moodboard and style, next session
+  - Ảnh: WRI logo
+  - WRI Product Studio
+  - Dozens of AI concepts, 5 picked, 46 raters
+  - Ảnh: Adobe logo
+  - Adobe Firefly
+  - A few sketches, then build in code
+- Speaker notes:
+  - Làm xong homework thì đi tiếp đâu? **Khoan làm prototype**. Buổi tới chúng ta làm Visual Direction.
+  1. **Solution** trả lời một opportunity trên map.
+  2. **Sketch và concept** là nhiều bản thô, để mọi người góp ý cho **idea**.
+  3. **Visual direction** là moodboard và style cho concept đã chọn.
+  4. **WRI Product Studio (2026-09)** nhờ AI vẽ hàng chục concept thô, chọn ra 5, rồi cho 46 người xếp hạng.
+  5. **Adobe Firefly**: một designer kể là chỉ sketch ít thôi, rồi build thật để thấy được timing và state.
+  - **Điều cần nhớ:** Cho mọi người xem vài concept thô trước, chọn xong rồi hãy làm đẹp.
+- 🎨 Visual hint: Sơ đồ hoặc bảng.
+
+---
+
+### STATEMENT · Tools will keep changing. Your judgment stays with you.
+- Slide: 58 (`message-judgment`)
+- Kicker: One thing to remember
+- Title: *Tools* will keep changing. Your *judgment* stays with you.
+- Speaker notes:
+  - Đọc câu này chậm thôi: **công cụ sẽ còn thay đổi, nhưng khả năng đánh giá thì ở lại với bạn.**
+  - Dừng vài giây rồi chuyển sang lời kết.
+- 🎨 Visual hint: Nền đen, dấu ngoặc kép lớn màu tím đậm ở góc phải, chữ trắng, từ khoá màu tím nhạt.
+
+---
+
+### END · Flow before screens
+- Slide: 59 (`end`)
+- Kicker: Takeaway
+- Title: Flow before screens
+- On-slide:
+  - Next session: Visual Direction
+  - UX Level Up
+- Speaker notes:
+  - **Cảm ơn cả lớp nhé.**
+  - Homework trước Lesson 8 có hai thứ: **solution và flow**. Concept sketch thì buổi sau vẽ trên lớp.
+  - Buổi sau chúng ta chữa bài, rồi chọn **visual direction bằng moodboard**.
+- 🎨 Visual hint: Nền trắng, chữ đen.
+
+---
+
+## Appendix (không nằm trong thời lượng buổi học)
+
+### SECTION DIVIDER · Appendix
+- Slide: 60 (`divider-a`)
+- Kicker: A
+- Title: Appendix
+- On-slide:
+  - Reference material, not taught in class
+- Speaker notes:
+  - Từ đây là **Appendix**, không tính vào giờ học.
+  - Mở ra khi **có người hỏi sâu hơn**, hoặc gửi kèm cho học viên sau buổi.
+- 🎨 Visual hint: Nền vàng, số phần lớn.
+
+---
+
+### MILESTONE · Now turn the paper
+- Slide: 61 (`ice-breaker-again`)
+- Kicker: Ice breaker
+- Title: Now turn the paper
+- On-slide:
+  - Hình: The same curved line, turned on its side
+  - Every drawing kept the line the same way up. Turn it and draw something new.
+- Speaker notes:
+  - Điểm chung là gần như ai cũng **để nguyên chiều của tờ giấy**. Đâu có ai bắt vậy, chúng ta tự ngầm hiểu thôi. Bạn nào đã xoay giấy từ đầu thì mời bạn đó kể trước nhé.
+  1. **3 phút**: bạn xoay tờ giấy, chép lại nét đó và vẽ một hình mới.
+  2. **2 phút**: cả lớp giơ hình lên lần nữa. Lần này hình có lạ hơn không?
+  - **1 phút** để nói vì sao chúng ta chơi trò này:
+  - **Nét cong** giống như một **opportunity**. **Mỗi hình vẽ** là một **solution**.
+  - Bạn tự vẽ trước, xem hình của AI, tìm **assumption chung**, rồi vẽ khác đi. Lát nữa nghĩ solution cũng đúng thứ tự đó.
+  - **Điều cần nhớ:** Một nét có nhiều cách vẽ, một opportunity cũng có nhiều solution.
+- 🎨 Visual hint: Tờ giấy xoay ngang, một câu bên dưới.
+
+---
+
+### DISCUSSION · Where did it break?
+- Slide: 62 (`discuss-flow`)
+- Title: Where did it break?
+- On-slide:
+  - Hình: Where did it break?
+  - Tell us about a time a build went wrong because nobody had drawn the flow.
+- Speaker notes:
+  - Mỗi người kể một chuyện ngắn: có lần nào **build xong rồi mới thấy thiếu một step** không? Ví dụ screen huỷ đơn mà không ai nghĩ tới trường hợp quá giờ.
+  - Chưa từng vẽ flow thì kể một lần **handoff mà hai người hiểu một task theo hai kiểu**.
+  - Vừa nghe vừa ghi lại **step bị thiếu**, như "quá hạn", "bị từ chối", "chờ bên khác". Lát nữa đọc process map, chúng ta sẽ gặp lại đúng mấy chỗ này.
+- 🎨 Visual hint: Nền tím đậm, line-art và một câu hỏi.
+
+---
+
+### CARDS · Two chatbot failures
+- Slide: 63 (`ai-fail`)
+- Kicker: Real cases
+- Title: Two chatbot *failures*
+- On-slide:
+  - Hình: Cursor, 2025
+  - Ảnh: Cursor logo
+  - Cursor, 2025
+  - A support bot told customers about a policy that did not exist.
+  - Hình: DPD, 2024
+  - Ảnh: DPD logo
+  - DPD, 2024
+  - A delivery chatbot swore and mocked its company when a customer asked it to.
+- Speaker notes:
+  - Đây là hai chuyện có thật, đọc được trên **The Register**.
+  1. **Cursor (18/04/2025)**: support bot trả lời khách bằng một policy giới hạn thiết bị **không hề tồn tại**. Công ty phải xin lỗi, sau đó gắn label cho câu trả lời do AI tạo.
+  2. **DPD (23/01/2024)**: khách bảo chatbot chửi, vậy là nó **chửi và chê luôn công ty của nó**. DPD nói do lỗi sau khi update hệ thống và đã tắt phần AI.
+  - Hai bài báo **không nói là do thiếu flow**. Chúng ta chỉ thử đoán thôi: nếu có vẽ flow thì nên thêm step nào? Ví dụ "không biết thì chuyển cho người".
+  - **Điều cần nhớ:** Trước khi để AI trả lời khách, vẽ rõ lúc nào phải chuyển cho người.
+- 🎨 Visual hint: Ba ý cùng cấp; hiện dần theo click.
+
+---
+
+### IMAGE · Find and order
+- Slide: 64 (`user-flow-examples`)
+- Kicker: Demo · user flow made with AI
+- Title: Find *and order*
+- On-slide:
+  - Ảnh: Food delivery user flow: find and order food
+  - Open the live flow
+- Speaker notes:
+  - Đây là user flow **tìm và đặt món** của một app food delivery, làm cùng AI, dựa trên walkthrough ngày 23/11/2026.
+  - Mở link để demo. Bấm **Show screen references** để so các step có đánh số với screen thật.
+  - Chỉ cho lớp hai chỗ: **decision point**, ví dụ địa chỉ giao đã đúng chưa, và chỗ **branch quay về đường chính**.
+- 🎨 Visual hint: Một ví dụ, có link mở demo.
+
+---
+
+### STATEMENT · Flow narrative
+- Slide: 65 (`to-narrative`)
+- Title: Flow narrative
+- On-slide:
+  - Hình: A flow of boxes turning into a table
+  - AI drew that flow. What did it read from?
+- Speaker notes:
+  - Nãy chúng ta thấy AI vẽ flow rồi. Nhưng muốn vẽ được, nó phải có **các step viết ra rõ ràng**.
+  - Chỗ viết mấy step đó gọi là **flow narrative**. User flow hay process map đều vẽ từ bảng này.
+  - **Câu hỏi cho lớp:** Theo bạn, AI cần biết những gì về mỗi step?
+- 🎨 Visual hint: Nền tím đậm, line-art và một câu hỏi.
+
+---
+
+### STATEMENT · A tidy diagram can still be wrong.
+- Slide: 66 (`message-tidy-diagram`)
+- Kicker: User flow and process map
+- Title: A *tidy* diagram can still be *wrong*.
+- Speaker notes:
+  - **Diagram gọn gàng vẫn có thể sai.**
+  - AI vẽ đều và đẹp quá, nên thiếu mất một step cũng khó nhận ra.
+- 🎨 Visual hint: Nền đen, dấu ngoặc kép lớn màu tím đậm ở góc phải, chữ trắng, từ khoá màu tím nhạt.
+
+---
+
+### CARDS · AI’s three questions
+- Slide: 67 (`sketch-examples-2`)
 - Kicker: Another case: weekly box delivery
-- Title: Three questions *AI asked back*
+- Title: AI’s three *questions*
 - On-slide:
   - After the cut-off?
   - Disable, hide, or move to the next box?
@@ -1094,170 +1482,241 @@ last_synced: 2026-12-24
   - All six, or a few with "+N"?
   - Each question is a step or a state the sketch did not show.
 - Speaker notes:
-  - Trước khi build, chúng ta bảo AI **hỏi tối đa ba câu**. Đây là ba câu nó hỏi thật với sketch vừa rồi.
-  - Câu 1 và 2 là **câu hỏi về flow**: quá cut-off thì sao, tap vào thì đi đâu. Sketch một screen không trả lời được, flow narrative thì có.
+  - Trước khi cho AI build, chúng ta dặn nó **hỏi tối đa ba câu**. Đây là ba câu nó hỏi thật với sketch vừa rồi.
+  - Câu 1 và 2 là **câu hỏi về flow**: quá cut-off thì sao, tap vào thì đi đâu. Nhìn sketch một screen thì không trả lời được, nhưng flow narrative thì có.
   - Câu 3 là **câu hỏi về content** của screen.
-  - **Câu hỏi cho lớp:** Bạn trả lời ba câu này trong một phút được không? Câu nào phải hỏi người khác?
 - 🎨 Visual hint: Ba ý cùng cấp; hiện dần theo click.
 
 ---
 
-### COMPARE · Make your sketch easy to read
-- Slide: 51 (`sketch-mistakes`)
-- Kicker: Common mistakes
-- Title: Make your sketch *easy to read*
+### MILESTONE · Add solutions
+- Slide: 68 (`activity-add`) · **đang ẩn trên deck**
+- Title: Add solutions
 - On-slide:
-  - MISTAKE → FIX
-  - Blurry or dark photo → Shoot flat, in good light, then crop
-  - Faint pencil, tiny writing → Dark pen, big letters
-  - Boxes with no labels → Name every part
-  - Many screens in one photo → One moment, one photo
-  - Polishing too early → Stop at boxes, labels, one reason
-  - Trusting what AI read → Ask it to list every label, then compare
+  - Hình: One opportunity with new solutions added under it
+  - Write three on your own. Build on one from a classmate. Then ask AI what they all assume.
 - Speaker notes:
-  - Sáu lỗi hay gặp khi **đưa sketch cho AI đọc**. Bạn tự soát trước khi nộp homework.
-  1. **Ảnh mờ hoặc tối**: vẽ giấy rồi chụp vội thì AI không đọc hết được. Đặt giấy phẳng, chụp thẳng từ trên xuống, đủ sáng, crop sát tờ giấy.
-  2. **Nét chì nhạt, chữ nhỏ**: dùng bút đậm, viết chữ to. Bạn zoom ảnh lên mà khó đọc thì AI cũng khó đọc.
-  3. **Ô không có label**: AI thấy một ô vuông và tự đoán đó là gì. Ghi tên từng phần.
-  4. **Nhiều screen trong một ảnh**: AI dễ lẫn thứ tự. Mỗi moment chụp một ảnh.
-  5. **Làm đẹp quá sớm**: dừng ở ô, label và một câu lý do.
-  6. **Tin luôn cách AI đọc**: bảo AI **liệt kê lại từng label nó thấy**, so với tờ giấy rồi mới cho build.
-  - Ảnh vẫn không đọc được thì **type mỗi label thành một dòng** rồi paste.
-  - **Câu hỏi cho lớp:** Bạn hay mắc lỗi nào nhất trong sáu lỗi này?
-- 🎨 Visual hint: Bảng hai cột; hiện dần theo click.
+  - Activity này **8 phút**. **Chọn branch xong rồi mới bấm giờ.** Bạn lấy branch ít solution nhất hoặc bí nhất trong map của bạn, chưa có thì dùng Delivery App.
+  1. **3 phút**: làm một mình, **không dùng AI**. Viết ít nhất ba solution rồi gửi vào chat.
+  2. **2 phút**: đọc list của một bạn khác, chọn một ý rồi viết thêm một solution **dựa trên ý đó**. Cách này gọi là **brainwriting**.
+  3. **2 phút**: paste prompt ở slide trước. AI chỉ ra assumption chung, rồi đưa ba solution đi ngược lại.
+  4. **1 phút**: đọc lại cả tree, xem branch nào nhiều, branch nào còn trống.
+  - Mỗi solution ghi rõ là của **bạn, của bạn cùng lớp, hay của AI**. Làm xong, bạn có một list concept và biết ý nào của ai.
+  - Chỉ có một quy tắc: **viết xong phần của bạn rồi mới hỏi AI**.
+  - Chỉ dùng data hư cấu hoặc đã ẩn danh nhé, **đừng paste tài liệu bảo mật**.
+- 🎨 Visual hint: Nền tím đậm; line-art cây map ở giữa, một câu bên dưới.
 
 ---
 
-### DIAGRAM · Next: visual direction
-- Slide: 52 (`concept-layer`)
-- Kicker: What comes next
-- Title: Next: *visual direction*
+### CHECKLIST · Before the workshop
+- Slide: 69 (`ws-checklist`)
+- Kicker: Checklist
+- Title: Before *the workshop*
 - On-slide:
-  - Solution
-  - Answers one opportunity
-  - Sketch and concept
-  - Rough versions to compare
-  - Visual direction
-  - Moodboard and style, next session
-  - WRI Product Studio
-  - Dozens of AI concepts, 5 picked, 46 raters
-  - Adobe Firefly
-  - A few sketches, then build in code
+  - 1
+  - Name the decision
+  - Write what the workshop must decide, and who decides
+  - 2
+  - Prepare one context file
+  - Users, goal and limits. Leave out personal data
+  - 3
+  - Test your prompts
+  - Try them on the same file the day before
+  - 4
+  - Warm up with the AI tool
+  - One small task, so nobody is stuck later
+  - 5
+  - Plan more time
+  - Writing prompts and reading answers takes longer
+  - Partly based on Kohler, Nielsen Norman Group, 2025
 - Speaker notes:
-  - Sau sketch và concept, **chưa sang prototype ngay**. Buổi tới là Visual Direction.
-  1. **Solution**: hướng trả lời một opportunity trên map.
-  2. **Sketch và concept**: nhiều bản thô, chưa cần design system. Người xem phản ứng với **idea**.
-  3. **Visual direction**: moodboard và style cho concept đã chọn. Prototype đến sau đó.
-  4. **WRI Product Studio (2026-09)**: dùng AI vẽ hàng chục concept thô, chọn 5, cho 46 người xếp hạng. Một concept được **11 vote "giá trị nhất" và không vote nào "ít giá trị nhất"**. Đây là project update, chưa phải nghiên cứu.
-  5. **Adobe Firefly**: một designer tự kể, sketch ít rồi build thật để thấy **timing, state, accessibility**. Đây là một team, tác giả nói chưa có playbook hoàn chỉnh.
-  - **Câu hỏi cho lớp:** Idea của bạn đang ở layer nào?
-- 🎨 Visual hint: Sơ đồ hoặc bảng.
+  - Slide này để **xem lại trước khi bạn dẫn workshop**.
+  - **Thời gian**: tác giả bài NN/g cho mọi người nghĩ ý một mình khoảng 8 đến 10 phút nếu có AI, còn không có AI thì khoảng 5 phút. Đây là **kinh nghiệm của tác giả**, chưa phải số đo.
+  - Nhóm **2 đến 4 người** có thể viết prompt chung, nhất là khi có người chưa quen AI.
+  - AI trả lời thường dài hơn một sticky note, nên bạn chuẩn bị thêm một tài liệu chung để dán vào.
+  - Mục 1 và phần dữ liệu cá nhân là cách làm của khoá.
+  - Đọc thêm: chuẩn bị workshop và dẫn workshop, có hình so sánh cừu và thỏ.
+  - **Câu hỏi cho lớp:** Mục nào trong danh sách này bạn hay bỏ qua?
+- 🎨 Visual hint: Năm dòng đánh số.
 
 ---
 
-### RECAP · One moment, clearly labelled
-- Slide: 53 (`recap-sketch`)
-- Kicker: Recap · Sketching
-- Title: One moment, *clearly labelled*
-- On-slide:
-  - Sketch one moment, labelled, not polished
-  - Finish “This works because…” without an “if”
-  - Where AI misreads it, add a label
-  - Your turn · type it in chat
-  - Which moment are you still unsure about?
-- Speaker notes:
-  - Dừng một chút trước khi sang **homework**.
-  1. **Sketch để nghĩ.** Một moment, có label, không làm đẹp.
-  2. **"This works because..."** là một lý do không kèm điều kiện. Có chữ "nếu" hay "giả sử" thì đó là **assumption đang bị giấu**.
-  3. **AI đọc như người lạ.** Chỗ AI hiểu sai thường là thiếu label, nên sửa label.
-  - Ai còn thắc mắc về sketch thì **hỏi luôn bây giờ**, câu còn lại để đến Q&A.
-  - **Câu hỏi cho lớp:** Moment nào bạn còn chưa chắc?
-- 🎨 Visual hint: Ba hàng icon line-art và khung "Your turn".
-
----
-
-### Q&A · Q&A
-- Slide: 54 (`qa`)
-- Kicker: What would you like to ask?
-- Title: Q&A
-- On-slide:
-  - Solutions
-  - User flow and process map
-  - Concept sketching
-- Speaker notes:
-  - Dành vài phút cho **Q&A** trước khi sang homework. Lớp im lặng thì dùng các câu gợi ý dưới đây.
-  1. **Solutions**: solution của AI hay hơn của bạn thì sao? **Vẫn giữ**, ghi "từ AI", và xem nó trả lời opportunity nào.
-  2. **User flow và process map**: khi nào cần process map? Khi **screen không giải thích được friction** và có hơn một actor.
-  - Flow narrative không bắt buộc, nhưng khi nhờ AI vẽ diagram thì đây là **chỗ giữ source**.
-  3. **Concept sketching**: không biết vẽ thì sketch thế nào? **Người que và label là đủ.**
-  - **Câu hỏi cho lớp:** Phần nào hôm nay bạn thấy khó áp dụng vào project của mình nhất?
-- 🎨 Visual hint: Trái là "Q&A", phải là ba card; nền trắng.
-
----
-
-### PRACTICE · Your homework
-- Slide: 55 (`practice-1`)
-- Kicker: Due before Lesson 8
-- Title: Your *homework*
-- On-slide:
-  - Homework
-  - Build a solution direction
-  - Add solutions to each opportunity
-  - Pick a direction and note why
-  - Homework
-  - User flow, process map
-  - Build a user flow or process map for the chosen solution
-  - Mark "unknown" where you have no source
-  - Homework
-  - Concept sketch
-  - Sketch 2 solutions on paper, from one moment in the flow
-  - Bring them to Lesson 8
-- Speaker notes:
-  - Homework làm trên **project của bạn**, **deadline trước Lesson 8**. Chi tiết từng step có trong practice sheet.
-  1. **Build a solution direction**: thêm solution dưới mỗi opportunity, chọn hướng và ghi lý do.
-  2. **User flow, process map**: làm một trong hai cho solution đã chọn. Chỗ chưa biết ghi **unknown**.
-  3. **Concept sketch**: vẽ **2 solution trên giấy**, từ một moment trong flow. Mang đến Lesson 8, đầu buổi chúng ta chữa bài này.
-  - Nhớ thứ tự: **bạn nghĩ solution trước, AI mở rộng sau**. Flow narrative kiểm tra xong rồi AI mới vẽ diagram.
-  - **Câu hỏi cho lớp:** Bạn lo step nào nhất, và cần gì để bắt đầu?
-- 🎨 Visual hint: Ba card cùng cấp, nhãn Homework.
-
----
-
-### END · Flow before screens
-- Slide: 56 (`end`)
-- Kicker: Takeaway
-- Title: Flow before screens
-- On-slide:
-  - Next session: Visual Direction
-  - UX Level Up
-- Speaker notes:
-  - **Cảm ơn cả lớp.**
-  - Homework trước Lesson 8: **solution, flow và hai concept sketch**.
-  - Lesson 8 chúng ta chữa bài, rồi chọn **visual direction bằng moodboard**.
-- 🎨 Visual hint: Nền trắng, chữ đen.
-
----
-
-## Appendix (không nằm trong thời lượng buổi học)
-
-### SECTION DIVIDER · Appendix
-- Slide: 57 (`divider-a`)
-- Kicker: Reference material, not taught in class
-- Title: Appendix
+### NUMBERED · AI proposes a solution that traces back to no opportunity. What do you do?
+- Slide: 70 (`quiz-2`)
+- Kicker: Quick check
+- Title: AI proposes a solution that traces back to no opportunity. *What do you do?*
 - On-slide:
   - A
+  - Delete it straight away because AI wandered off
+  - B
+  - Log it as a hypothesis
+  - C
+  - Attach it to the closest-sounding opportunity
+  - D
+  - Ask AI to find an insight ID for it
+  - E
+  - Put it in a prototype to see how people react
+  - Answer: B
+  - Log it as a hypothesis so the whole team knows this solution has no opportunity behind it yet.
 - Speaker notes:
-  - Từ đây là **Appendix**, không tính vào thời lượng buổi học.
-  - Dùng khi **có người hỏi sâu hơn**, hoặc gửi kèm cho học viên sau buổi.
-- 🎨 Visual hint: Nền vàng, số phần lớn.
+  - **Câu hỏi cho lớp:** AI đề xuất một solution không thuộc opportunity nào. Bạn làm gì?
+  - Mỗi người **gõ một chữ cái vào chat** nhé. Click thêm một lần thì đáp án hiện ra.
+  - **Đáp án là B**: vẫn giữ được idea, mà cả team đều biết là nó chưa có evidence.
+  - Chọn **A** thì mất luôn một idea, biết đâu sau này dùng được.
+  - Chọn **C hoặc D** thì dễ gắn đại vào một opportunity, nghe hợp lý nhưng không có thật.
+  - Chọn **E** thì tốn công cho một idea chưa rõ giải quyết problem nào.
+- 🎨 Visual hint: Năm lựa chọn A đến E; đáp án hiện sau một click.
+
+---
+
+### COMPARE · User flow by hand
+- Slide: 71 (`compare-user-flow`)
+- Kicker: Urban Farming, farmer side
+- Title: User flow *by hand*
+- On-slide:
+  - Ảnh: Hand-made user flow: a farmer lists the weekly harvest
+- Speaker notes:
+  - **Lướt nhanh 30 giây** thôi, không đọc từng ô.
+  - Đây là flow **farmer đăng sản phẩm thu hoạch trong tuần** của dự án Urban Farming, vẽ tay khi làm research.
+  - Chỉ cần nhìn **hình dạng của flow**: có một đường chính, ba decision point và các đường quay về.
+  - **Câu hỏi cho lớp:** Lần gần nhất bạn vẽ flow bằng tay, phần nào tốn công nhất?
+- 🎨 Visual hint: So sánh cạnh nhau; hiện dần theo click.
+
+---
+
+### COMPARE · User flow with AI
+- Slide: 72 (`compare-user-flow-ai`)
+- Kicker: The same flow, redrawn
+- Title: User flow *with AI*
+- On-slide:
+  - Ảnh: The same user flow redrawn with AI: ten steps and three decisions
+  - Open it: claude.ai/artifact/5bYSJVptop2UzbcYnM3Jgm
+- Speaker notes:
+  - Cũng **lướt nhanh 30 giây**. Muốn đọc từng ô thì mở link dưới hình.
+  - Vẫn flow vừa rồi, AI vẽ lại **từ đúng các step đó**.
+  - Còn **có step nào, rẽ ở đâu, quay về đâu** thì vẫn là chúng ta quyết định, rồi so từng step với bản gốc.
+  - **Câu hỏi cho lớp:** Bạn thấy step nào còn thiếu hoặc thừa?
+- 🎨 Visual hint: So sánh cạnh nhau; hiện dần theo click.
+
+---
+
+### STEPS · From file to map
+- Slide: 73 (`processmap-input`)
+- Kicker: How to build a process map
+- Title: From file *to map*
+- On-slide:
+  - Write the steps as rows
+  - A markdown file, one row per step
+  - Check Who and Source
+  - Write “unknown” where nobody can say
+  - Ask AI to draw the map
+  - Who becomes a lane
+  - Fix the file, redraw
+  - Never edit the HTML by hand
+  - Ảnh: Travel Buddy process map markdown file: the How to read it section, then the Before the trip table with columns #, Step, Who, What happens, Planned solution, Source; the Signs up step has Source set to unknown
+  - The input file, Travel Buddy project
+- Speaker notes:
+  - Muốn có process map thì bắt đầu từ **một file markdown**, làm bốn step. Hình bên phải là phần đầu của file, lấy từ project Travel Buddy.
+  1. **Viết mỗi step thành một row**, theo thứ tự xảy ra.
+  2. **Kiểm tra hai cột Who và Source.** Who là actor làm step đó. Source mà chưa ai biết thì ghi unknown. Còn Planned solution có dấu gạch ngang nghĩa là không cần.
+  3. **Đưa file cho AI vẽ map HTML.** Who thành lane, Planned solution thành dòng nhỏ dưới step, unknown thành ô cam.
+  4. **Muốn đổi map thì sửa file rồi vẽ lại**, đừng sửa HTML.
+  - **Câu hỏi cho lớp:** Row nào trong flow của bạn sẽ có Source là unknown?
+- 🎨 Visual hint: Các bước đánh số; hiện dần theo click.
+
+---
+
+### STEPS · Take turns with AI
+- Slide: 74 (`ai-workflow-example`)
+- Kicker: Workflow with AI
+- Title: Take turns *with AI*
+- On-slide:
+  - 1 · You
+  - Point to the project files
+  - Final versions only
+  - 2 · AI
+  - Drafts the flow narrative
+  - A markdown table
+  - 3 · You
+  - Edit and check it
+  - Against the real product
+  - 4 · AI
+  - Draws the diagram
+  - An agent makes the HTML
+  - Hình: Back from the diagram to your edit
+  - Flow changed? Edit the narrative, redraw
+  - The flow narrative is the source of truth. The diagram is just one way to look at it.
+- Speaker notes:
+  - Đây là cả workflow với AI. Có bốn step, **chúng ta và AI thay phiên nhau làm**.
+  1. **Bạn** chỉ cho AI các file đã final: map, opportunities, file về solution đã chọn.
+  2. **AI** soạn flow narrative thành file markdown.
+  3. **Bạn** sửa và so với product thật. Đây là **step quan trọng nhất**. Bỏ step này thì AI sẽ vẽ từ một bảng chưa ai kiểm tra.
+  4. **AI**, ở đây là một agent chuyên vẽ, biến bản đã sửa thành diagram HTML.
+  - **Flow narrative là source of truth**, còn diagram là một cách để xem nó.
+  - Flow có đổi thì **sửa narrative rồi cho vẽ lại**. Đó là mũi tên nét đứt trên slide.
+  - **Câu hỏi cho lớp:** Trong bốn step này, step nào bạn sẽ không giao cho AI?
+- 🎨 Visual hint: Các bước đánh số; hiện dần theo click.
+
+---
+
+### DISCUSSION · Sketch stories
+- Slide: 75 (`discuss-sketch`)
+- Title: Sketch stories
+- On-slide:
+  - Hình: When a sketch changed things
+  - When did a rough sketch change what your team was talking about?
+- Speaker notes:
+  - **Một hoặc hai người kể là đủ.** Lúc chưa có hình, team đang tranh luận chuyện gì? Có hình rồi thì mọi người chuyển sang nói chuyện gì?
+  - Chưa có chuyện nào thì kể một lần **cả nhóm hiểu nhầm nhau vì chỉ nói bằng lời**.
+  - Kể xong, chúng ta xem cách vẽ một concept sketch **đủ rõ để người khác, và cả AI, đọc được**.
+- 🎨 Visual hint: Nền tím đậm, line-art và một câu hỏi.
+
+---
+
+### COMPARE · Sketch vs wireframe
+- Slide: 76 (`thinking-tool`)
+- Kicker: Know the difference
+- Title: Sketch vs *wireframe*
+- On-slide:
+  - Sketch: still asking
+  - Wireframe: already deciding
+  - Ảnh: Hand drawn sketch of one screen with notes on why each part is there
+  - Ảnh: Detailed wireframe of a trip plan screen
+- Speaker notes:
+  - Hai thứ này hay bị lẫn. **Sketch là lúc còn đang nghĩ, còn wireframe là lúc đã bắt đầu quyết định.**
+  - Hai hình này lấy từ hai product khác nhau, nên **chỉ so mức độ chi tiết** thôi.
+  - Bên trái có **ô, label và lý do**. Bên phải thì đã có **content, thứ tự, state và navigation**.
+  - Nếu bạn ngồi vẽ kỹ từng screen như bên phải thì **đã sang wireframe rồi**.
+  - Sketch mà đẹp quá thì **người xem tưởng đã final** và ngại góp ý.
+  - Một idea có nhiều flow thì **chia thành vài sketch**. Sketch chưa rõ thì **thêm label, đừng thêm chi tiết**.
+  - **Câu hỏi cho lớp:** Bản đang làm của bạn giống hình bên trái hay bên phải hơn?
+- 🎨 Visual hint: Hai hình cạnh nhau.
+
+---
+
+### COMPARE · AI reads a sketch
+- Slide: 77 (`compare-sketch-ai`)
+- Kicker: Built from a labelled sketch
+- Title: AI reads *a sketch*
+- On-slide:
+  - Another case: weekly box delivery
+  - Ảnh: A screen AI built from a labelled sketch
+  - Open it: claude.ai/artifact/Xk3aB6gwE8ctPZQp6LoNZz#sketch-ai
+- Speaker notes:
+  - Screen này là AI dựng từ **một sketch đã có label**.
+  - Đây là case **weekly box delivery**, khác Delivery App. Chúng ta chỉ xem cách làm thôi, không so với Crazy 8s của Urban Farming.
+  - Bạn **chọn xong một idea và ghi label rồi** hãy đưa cho AI. Không có label thì nó phải đoán.
+  - **Câu hỏi cho lớp:** Sketch của bạn cần label gì để AI không phải đoán?
+- 🎨 Visual hint: So sánh cạnh nhau; hiện dần theo click.
 
 ---
 
 ### DEFINITION · What is a solution?
-- Slide: 58 (`solution-what`)
+- Slide: 78 (`solution-what`)
 - Kicker: Definition
 - Title: What is a\n*solution?*
 - On-slide:
+  - Hình: Light bulb
   - WHAT
   - One way to answer one opportunity.
   - Always sits under an opportunity on the map
@@ -1273,80 +1732,46 @@ last_synced: 2026-12-24
   - The opportunity traces back to insight IDs
   - Unclear opportunity? Fix that first
   - e.g. “Can’t see the cut-off has passed”
-- Ví dụ: có (Delivery App: opportunity cut-off khung giờ giao; solution là banner, tooltip hoặc tin nhắn nhắc)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Opportunity nói về need của user. **Solution là một cách trả lời need đó.**
-  1. **WHAT**: một cách trả lời cho **một opportunity cụ thể** trên map. Delivery App (bản nháp): banner cut-off, tooltip chọn ngày, hay tin nhắn nhắc.
-  2. **WHY**: team hay **chọn luôn idea đầu tiên**. Đặt solution dưới opportunity thì thấy branch nào còn trống. AI cho idea rất nhanh, nên phải kiểm tra nó trả lời opportunity nào.
-  3. **WHEN**: khi opportunity **đã có insight ID**, trước khi sketch. Opportunity chưa rõ thì sửa opportunity trước.
+  - Opportunity nói user cần gì. **Solution là một cách để đáp ứng điều đó.**
+  1. **WHAT**: một cách trả lời cho **một opportunity cụ thể** trên map. Ví dụ Delivery App (bản nháp): banner cut-off, tooltip chọn ngày, hay tin nhắn nhắc.
+  2. **WHY**: team hay **chọn luôn idea đầu tiên**. Đặt solution dưới opportunity thì mới thấy branch nào còn trống. AI cho idea rất nhanh, nên phải xem idea đó trả lời opportunity nào.
+  3. **WHEN**: khi opportunity **đã có insight ID**, và trước khi sketch. Opportunity còn chưa rõ thì sửa opportunity trước đã.
   - **Câu hỏi cho lớp:** Opportunity nào trong map của bạn đang có ít solution nhất?
 - 🎨 Visual hint: Ba cột What, Why, When; icon line-art góc phải.
 
 ---
 
-### COMPARE · Ask AI after your own ideas
-- Slide: 59 (`ask-order`)
+### COMPARE · When to ask AI
+- Slide: 79 (`ask-order`)
 - Kicker: Compare
-- Title: Ask AI *after your own ideas*
+- Title: When to *ask AI*
 - On-slide:
   - Ask before
   - AI's answer becomes idea one
   - Ask after
   - AI challenges your idea
   - AI's first answer can narrow your ideas
-- Ví dụ: có (bản nháp, Delivery App: hỏi AI trước thì cả lớp đều ra "banner cut-off"; viết trước thì có thêm ý "chốt khung giờ sau khi xem menu")
 - Câu hỏi hay gặp:
   - Con số cụ thể của nghiên cứu là gì? Xem nguồn [2] trong lesson. Kết luận là ý tưởng kém đa dạng; cỡ mẫu nằm trong nguồn.
 - Speaker notes:
-  - Quay lại bảng ice breaker: **solution nào chúng ta đã nghĩ ra trước khi hiểu problem?**
-  - **Hỏi AI trước**: câu trả lời của AI thành idea số một, cả nhóm dễ bám theo.
-  - **Hỏi AI sau**: bạn đã có idea của mình, AI challenge và mở rộng nó.
-  - Delivery App (bản nháp): hỏi AI trước thì cả lớp đều ra "banner cut-off". Viết trước thì có thêm idea **"chọn time slot sau khi xem menu"**.
-  - Evidence: một nghiên cứu về brainstorm với AI chat tool thấy **idea của nhóm dùng AI kém đa dạng hơn**. Đây là kết luận của một nguồn, đọc lại trước khi dạy [to confirm]. Số liệu ở nguồn [2] trong lesson, khi nói **không nêu sample size**.
-  - Chuyện bám theo idea số một là **suy luận của khoá**. Khi nói, tách rõ phần này với evidence.
-  - Hỏi nhanh qua chat, 30 giây: hỏi AI trước (**A**) hay sau khi viết idea của mình (**B**)?
+  - Nhớ lúc ice breaker không? Ai cũng tự vẽ trước, rồi mới xem hình của AI. **Nghĩ solution cũng theo thứ tự đó.**
+  - **Hỏi AI trước** thì câu trả lời của AI thành idea số một, cả nhóm dễ bám theo.
+  - **Hỏi AI sau** thì bạn đã có idea của bạn rồi, AI vào để challenge và mở rộng thêm.
+  - Ví dụ Delivery App (bản nháp): hỏi AI trước thì cả lớp đều ra "banner cut-off". Tự viết trước thì có thêm idea **"chọn time slot sau khi xem menu"**.
+  - Có một nghiên cứu về brainstorm với AI chat tool thấy **idea của nhóm dùng AI kém đa dạng hơn**. Đây là kết luận của một nguồn, đọc lại trước khi dạy [to confirm]. Số liệu ở nguồn [2] trong lesson, khi nói **không nêu sample size**.
+  - Còn chuyện bám theo idea số một là **suy luận của khoá**. Khi nói nhớ tách phần này ra khỏi evidence.
+  - Hỏi nhanh qua chat, 30 giây: hỏi AI trước (**A**) hay viết idea xong rồi mới hỏi (**B**)?
   - **Câu hỏi cho lớp:** Solution đầu tiên bạn nghĩ ra cho project là gì, và bạn hỏi AI trước hay sau?
 - 🎨 Visual hint: So sánh cạnh nhau; hiện dần theo click.
 
 ---
 
-### DEFINITION · What is a user flow?
-- Slide: 60 (`userflow-what`)
-- Kicker: Definition
-- Title: What is a\n*user flow?*
-- On-slide:
-  - WHAT
-  - One user’s path to finish one task.
-  - Every step, from start to end
-  - Decisions and error branches included
-  - e.g. change a delivery time, to confirmation
-  - WHY
-  - Find the break before drawing screens.
-  - One shared picture of the task for the team
-  - Shows extra steps and unplanned errors
-  - AI draws fast but invents steps, so check it
-  - WHEN
-  - After you pick a solution.
-  - Before the concept sketch and prototype
-  - Scope: one user, one task
-  - Skip it when the change is a single screen
-- Ví dụ: có (Delivery App: task "đổi khung giờ giao của đơn đã đặt", từ lúc mở app đến lúc nhận xác nhận)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Chọn solution rồi thì cần biết **user đi qua những step nào**.
-  1. **WHAT**: đường đi của **một user để xong một task**, có cả error branch. Delivery App (bản nháp): đổi time slot của đơn đã đặt, từ lúc mở app đến khi nhận confirmation.
-  2. **WHY**: mỗi người hiểu task một kiểu. Flow cho cả team **thấy chỗ đứt trước khi vẽ screen**. AI vẽ flow nhanh và trông đủ, nên khó thấy step bịa.
-  3. **WHEN**: sau khi chọn solution, **trước sketch và prototype**. Thay đổi chỉ nằm trong một screen thì không cần.
-  - **Câu hỏi cho lớp:** Task nào trong project của bạn chưa ai vẽ từ đầu đến cuối?
-- 🎨 Visual hint: Ba cột What, Why, When; icon line-art góc phải.
-
----
-
-### DIAGRAM · Read a flow with eight shapes
-- Slide: 61 (`flow-shapes`)
+### DIAGRAM · Eight flow shapes
+- Slide: 80 (`flow-shapes`)
 - Kicker: Building blocks
-- Title: Read a flow with *eight shapes*
+- Title: Eight *flow shapes*
 - On-slide:
   - Pill
   - Start and end
@@ -1365,26 +1790,26 @@ last_synced: 2026-12-24
   - Note
   - Extra context
 - Speaker notes:
-  - Tám shape để đọc và vẽ **cả user flow lẫn process map**. Năm shape đầu dùng chung cho cả hai.
-  - **Pill**: start và end, ví dụ "Khách mở app".
+  - Biết tám shape này là đọc và vẽ được **cả user flow lẫn process map**. Năm shape đầu dùng chung cho cả hai.
+  - **Pill**: chỗ bắt đầu và kết thúc, ví dụ "Khách mở app".
   - **Rectangle**: một screen hoặc một action.
   - **Diamond**: decision, ví dụ "Còn trước cut-off?". Mỗi branch ghi Yes hoặc No.
   - **Arrow**: hướng đi của flow. **Note**: context thêm, ví dụ chỗ friction.
-  - Ba shape nền xám **chỉ có ở process map**:
+  - Ba shape nền xám thì **chỉ có ở process map**:
   - **Swimlane**: mỗi lane một actor, như Customer, App, Restaurant, Driver.
-  - **Parallelogram**: step tự động của hệ thống, như khoá slot hoặc gửi email.
-  - **Handoff arrow**: mũi tên băng qua lane, chỗ công việc đổi người làm.
-  - Hai điều cần nhớ: **diamond thiếu branch là flow chưa xong**, và **friction hay nằm ở handoff**.
+  - **Parallelogram**: step hệ thống tự làm, như khoá slot hoặc gửi email.
+  - **Handoff arrow**: mũi tên băng qua lane, chỗ công việc chuyển sang người khác.
+  - Bạn nhớ giúp hai điều: **diamond thiếu branch là flow chưa xong**, và **friction hay nằm ở handoff**.
   - Ví dụ Delivery App ở đây là bản nháp.
   - **Câu hỏi cho lớp:** Flow của bạn có diamond nào mới ghi một branch không?
 - 🎨 Visual hint: Sơ đồ hoặc bảng.
 
 ---
 
-### DIAGRAM · When stuck, pass to a person
-- Slide: 62 (`ai-agent-flow`)
+### DIAGRAM · Pass to a person
+- Slide: 81 (`ai-agent-flow`)
 - Kicker: Example: an order support agent
-- Title: When stuck, *pass to a person*
+- Title: Pass to *a person*
 - On-slide:
   - Check who is asking
   - Get the order
@@ -1394,70 +1819,79 @@ last_synced: 2026-12-24
   - Separate trigger: status change sends a message
   - Source: Arbisoft, updated 14 December 2026. A services company blog, not a delivery company.
 - Speaker notes:
-  - Flow của một **agent tra cứu đơn hàng**, vẽ lại theo bài hướng dẫn của Arbisoft.
+  - Đây là flow của một **agent tra cứu đơn hàng**, vẽ lại theo bài hướng dẫn của Arbisoft.
   1. **Bốn step chính**: xác thực khách, lấy đơn, lấy tracking event, rồi **chỉ trả lời dựa trên kết quả tool trả về**.
-  2. **Hai branch nét đứt**: không xử lý được thì chuyển cho người, và status đổi thì tự gửi tin.
-  3. **Nhìn lại case Cursor**: "chỉ trả lời dựa trên kết quả tool" và "chuyển cho người" là **hai chỗ giúp hạn chế AI bịa**.
-  - Giới hạn: đây là **blog của một công ty dịch vụ**, không phải số liệu từ một công ty giao hàng.
+  2. **Hai branch nét đứt**: việc nào không xử lý được thì chuyển cho người, còn status đổi thì tự gửi tin.
+  3. **Nhớ case Cursor không?** "Chỉ trả lời dựa trên kết quả tool" và "chuyển cho người" là **hai chỗ giúp hạn chế AI bịa**.
+  - Bài này là **blog của một công ty dịch vụ**, không phải số liệu từ một công ty giao hàng.
   - **Câu hỏi cho lớp:** Flow AI trong product của bạn có branch chuyển cho người chưa?
 - 🎨 Visual hint: Sơ đồ hoặc bảng.
 
 ---
 
-### DIAGRAM · Edit one file, redraw both views
-- Slide: 63 (`one-source`)
+### DIAGRAM · One file, two views
+- Slide: 82 (`one-source`)
 - Kicker: Rule
-- Title: Edit one file, *redraw both views*
+- Title: One file, *two views*
 - On-slide:
   - Flow narrative
   - The only file you edit. One row per step.
+  - Hình: The narrative is drawn into two views
   - Agent draws
   - User flow
   - HTML, one user’s path
   - Process map
   - HTML, every lane
+  - Hình: Changes go back to the narrative
   - Want a change? Edit the narrative, then redraw.
   - Agent rule: never edit the HTML by hand.
 - Speaker notes:
-  - Vì sao có mũi tên nét đứt quay về flow narrative?
+  - Bạn có thấy mũi tên nét đứt quay về flow narrative không? Nó có lý do cả.
   1. **Flow narrative** là file duy nhất chúng ta sửa.
-  2. **Hai view**: agent vẽ user flow và process map từ cùng một file. Muốn đổi cách hiển thị, ví dụ thứ tự lane, thì **đổi yêu cầu cho agent**, narrative giữ nguyên.
-  3. **Đường quay về**: muốn đổi nội dung thì **sửa một row rồi vẽ lại**, cả hai view cùng đổi theo.
-  4. **Rule cho agent**: không sửa HTML bằng tay. Lần vẽ sau sẽ **mất chỗ sửa đó**, và diagram lệch với narrative.
-  - Ghi rule này vào **chỉ dẫn chung của project** ngay từ đầu.
+  2. **Hai view**: agent vẽ user flow và process map từ cùng một file. Chỉ muốn đổi cách hiển thị, ví dụ thứ tự lane, thì **đổi yêu cầu cho agent**, narrative giữ nguyên.
+  3. **Đường quay về**: muốn đổi nội dung thì **sửa một row rồi vẽ lại**, cả hai view sẽ đổi theo.
+  4. **Rule cho agent**: không sửa HTML bằng tay. Nếu sửa tay thì lần vẽ sau sẽ **mất chỗ sửa đó**, và diagram lệch với narrative.
+  - Bạn ghi rule này vào **chỉ dẫn chung của project** ngay từ đầu nhé.
   - **Câu hỏi cho lớp:** Bạn đang sửa thẳng trên diagram ở chỗ nào?
 - 🎨 Visual hint: Sơ đồ hoặc bảng.
 
 ---
 
-### COMPARE · Draw where you already work
-- Slide: 64 (`ai-tools-try`)
+### COMPARE · Draw where you work
+- Slide: 83 (`ai-tools-try`)
 - Kicker: Flow tools
-- Title: Draw where *you already work*
+- Title: Draw where *you work*
 - On-slide:
-  - HTML in your hub: AI builds the flow as a page that lives next to your research.
-  - FigJam through MCP: Connect AI to FigJam and it draws right on the board you already know.
+  - Hình: An HTML page in the hub
+  - HTML in your hub
+  - AI builds the flow as a page that lives next to your research.
+  - Hình: AI drawing on a shared board
+  - FigJam through MCP
+  - Connect AI to FigJam and it draws right on the board you already know.
   - Either way, check the flow against the real product.
 - Speaker notes:
-  - Không cần thêm tool bên ngoài để vẽ flow. Có hai cách **làm ngay ở chỗ đang làm việc**.
+  - Muốn vẽ flow thì không cần thêm tool nào khác. Có hai cách **làm ngay ở chỗ bạn đang làm việc**.
   1. **HTML trong hub**: nhờ AI dựng flow thành trang HTML, để cạnh research. Cả team mở một chỗ là thấy.
-  2. **FigJam qua MCP**: team quen FigJam thì connect AI qua MCP, AI **vẽ thẳng trên board**. Thử connect trước buổi dạy [to confirm].
-  - Cách nào thì **flow narrative vẫn là bản gốc**. Sửa tay trên board thì nhớ update lại narrative.
+  2. **FigJam qua MCP**: team quen FigJam thì connect AI qua MCP, để nó **vẽ thẳng trên board**. Thử connect trước buổi dạy [to confirm].
+  - Dùng cách nào thì **flow narrative vẫn là bản gốc**. Lỡ sửa tay trên board thì nhớ update lại narrative.
   - **Câu hỏi cho lớp:** Team bạn đang xem và góp ý flow ở đâu?
 - 🎨 Visual hint: Hai card line-art; hiện dần theo click.
 
 ---
 
-### CARDS · AI needs your labels and intent
-- Slide: 65 (`sketch-ai-reads`)
+### CARDS · Add labels and intent
+- Slide: 84 (`sketch-ai-reads`)
 - Kicker: Giving a sketch to AI
-- Title: AI needs your\n*labels and intent*
+- Title: Add labels *and intent*
 - On-slide:
   - Preliminary evidence.
+  - Hình: A rough sketch with a question mark
   - Models struggle with rough sketches
   - Sketch2Code tested 10. The best still misread them.
+  - Hình: A chat where AI asks a question back
   - UX experts prefer AI that asks back
   - They chose clarifying questions over waiting for feedback.
+  - Hình: A sketch with labels and intent notes
   - A sketch needs labels and intent notes
   - So add labels and intent, and tell AI to ask first.
 - Ví dụ: Không cần.
@@ -1465,9 +1899,9 @@ last_synced: 2026-12-24
   - Cách đưa sketch cho AI cụ thể là gì? Chưa chốt, đang chờ quyết định của người dạy `[to confirm]`.
 - Speaker notes:
   - **Đưa sketch cho AI thì chuyện gì xảy ra?** Có ba ý.
-  1. **Model khó đọc sketch thô**: Sketch2Code (Li, Zhang, Yang, 2024) là benchmark cho 10 model biến sketch thành web page. **Model mạnh nhất vẫn đọc chưa chính xác.** Đây là preprint, chưa peer review.
-  2. **UX expert thích AI hỏi lại**: cũng trong bài đó, họ ưa model **chủ động hỏi câu làm rõ** hơn là ngồi chờ feedback.
-  3. **Suy luận của khoá**: ghi label, intent note và câu "This works because..." thì **AI bớt phải đoán**. Rồi bảo AI hỏi lại chỗ chưa rõ trước khi build.
+  1. **Model khó đọc sketch thô.** Sketch2Code (Li, Zhang, Yang, 2024) là benchmark thử 10 model biến sketch thành web page. **Model mạnh nhất vẫn đọc chưa chính xác.** Đây là preprint, chưa peer review.
+  2. **UX expert thích AI hỏi lại.** Cũng trong bài đó, họ thích model **chủ động hỏi cho rõ** hơn là model ngồi chờ feedback.
+  3. **Từ đó khoá này rút ra:** ghi label, intent note và câu "This works because..." thì **AI bớt phải đoán**. Rồi bảo AI hỏi lại chỗ chưa rõ trước khi build.
   - Cách đưa sketch cho AI trong khoá này sẽ **bổ sung sau**.
   - **Câu hỏi cho lớp:** Sketch của bạn có chỗ nào mà người lạ nhìn vào sẽ phải đoán?
 - 🎨 Visual hint: Ba ý cùng cấp; hiện dần theo click.
@@ -1475,24 +1909,28 @@ last_synced: 2026-12-24
 ---
 
 ### CARDS · How one team sketches
-- Slide: 66 (`adobe-case`)
+- Slide: 85 (`adobe-case`)
+- Kicker: Sketch a few key screens
 - Title: How one team sketches
 - On-slide:
-  - Sketch a few key screens
+  - Hình: A few hand drawn screens
   - 20 minutes to an hour.
+  - Hình: A built page with feedback
   - Build and ask for feedback
   - Team of 5, 2 features live in 8 working days.
+  - Hình: A screen with timing and motion
   - Shows what mockups can't
   - Timing, motion, states.
+  - Hình: Adobe logo
 - Ví dụ: có (bài tự thuật của một designer trong team Adobe Firefly, Adobe Design; chưa phải nghiên cứu độc lập)
 - Câu hỏi hay gặp:
   - Sao dùng logo Adobe? Đây là case có thật từ một công ty; người dạy chịu trách nhiệm về việc dùng logo.
 - Speaker notes:
-  - AI build rất nhanh, vậy **một team thật dùng sketch thế nào?** Đây là bài tự kể của một designer ở Adobe Firefly, chưa phải nghiên cứu độc lập.
-  1. **Sketch vài key screen**: khoảng 20 phút đến một giờ, phần còn lại build trực tiếp.
-  2. **Build và xin feedback liên tục**: một product manager, ba engineer, một designer làm ngay trong codebase thật. **Hai feature lên production trong 8 ngày làm việc.**
-  3. **Thấy được thứ mockup tĩnh không cho thấy**: timing, motion, phản hồi và state. Họ cũng thấy **cộng tác với engineer tăng lên**.
-  - Tác giả nói nền tảng nghề không đổi: **empathy, phán đoán, taste và craft**. Họ còn câu hỏi mở về nhịp làm việc, và khi nào process truyền thống vẫn tốt hơn.
+  - AI build nhanh như vậy thì **một team thật còn sketch không?** Đây là bài một designer ở Adobe Firefly tự kể, chưa phải nghiên cứu độc lập.
+  1. **Họ sketch vài key screen** thôi, khoảng 20 phút đến một giờ. Phần còn lại build trực tiếp.
+  2. **Vừa build vừa xin feedback.** Team có một product manager, ba engineer, một designer, làm ngay trong codebase thật. **Hai feature lên production trong 8 ngày làm việc.**
+  3. **Làm vậy thì thấy được những thứ mockup tĩnh không có**: timing, motion, phản hồi và state. Họ cũng thấy **cộng tác với engineer tăng lên**.
+  - Theo tác giả, nền tảng nghề không đổi: **empathy, phán đoán, taste và craft**. Họ vẫn chưa trả lời được chuyện nhịp làm việc, và khi nào thì process truyền thống vẫn tốt hơn.
   - Phần build prototype nằm ở **Lesson 9 và 10**.
   - **Câu hỏi cho lớp:** Nếu AI build được phần còn lại, sketch của bạn cần có những gì?
 - 🎨 Visual hint: Ba ý cùng cấp; hiện dần theo click.
@@ -1500,29 +1938,36 @@ last_synced: 2026-12-24
 ---
 
 ### COMPARE · Common mistakes with AI
-- Slide: 67 (`ai-mistakes`)
+- Slide: 86 (`ai-mistakes`)
 - Kicker: Check yourself
 - Title: Common mistakes *with AI*
 - On-slide:
-  - MISTAKE → FIX
-  - First answer becomes the idea → Write yours first
-  - “Is it good?” → “Why would it fail?”
-  - AI picks the winner → The team picks
-  - A neat diagram looks done → Walk every branch
-  - Trusting a confident answer → Check it against your evidence
-  - Ideating alone with AI → Bring ideas to the team
+  - MISTAKE
+  - FIX
+  - First answer becomes the idea
+  - Write yours first
+  - “Is it good?”
+  - “Why would it fail?”
+  - AI picks the winner
+  - The team picks
+  - A neat diagram looks done
+  - Walk every branch
+  - Trusting a confident answer
+  - Check it against your evidence
+  - Ideating alone with AI
+  - Bring ideas to the team
 - Speaker notes:
-  - Sáu lỗi gom lại để bạn **tự soát trước khi làm homework**. Ba lỗi đầu và lỗi diagram đã nói trong buổi.
-  - **Lỗi 5, tin câu trả lời nghe chắc chắn**: khảo sát 319 người đi làm (Lee và cộng sự, CHI 2025), tin AI nhiều đi cùng ít critical thinking hơn. Đây là tự khai và là **tương quan, chưa phải nguyên nhân**.
-  - **Lỗi 6, ideate một mình với AI**: NN/g gọi là "Isolated Ideation" (Tanner Kohler, 2025), team ít gắn bó với kết quả. Đây là **bài ý kiến**, không phải nghiên cứu.
-  - Mời lớp **kể lỗi của mình**, mọi người học được nhiều hơn là nghe danh sách.
+  - Đây là sáu lỗi gom lại để bạn **tự soát trước khi làm homework**. Ba lỗi đầu và lỗi diagram thì chúng ta nói trong buổi rồi.
+  - **Lỗi 5 là thấy AI trả lời chắc nịch thì tin luôn.** Lee và cộng sự (CHI 2025) khảo sát 319 người đi làm, thấy ai tin AI nhiều thì cũng ít critical thinking hơn. Đây là họ tự khai, và mới là **tương quan, chưa phải nguyên nhân**.
+  - **Lỗi 6 là ideate một mình với AI.** NN/g gọi là "Isolated Ideation" (Tanner Kohler, 2025). Làm vậy thì team ít gắn bó với kết quả. Đây là **bài ý kiến**, không phải nghiên cứu.
+  - Mời lớp **kể lỗi của từng người**, nghe chuyện thật nhớ lâu hơn nghe danh sách.
   - **Câu hỏi cho lớp:** Bạn đã mắc lỗi nào trong sáu lỗi này? Kể một lần được không?
 - 🎨 Visual hint: Bảng hai cột; hiện dần theo click.
 
 ---
 
 ### CARDS · Develop
-- Slide: 68 (`ai-develop`)
+- Slide: 87 (`ai-develop`)
 - Kicker: AI Capabilities
 - Title: Develop
 - On-slide:
@@ -1535,22 +1980,22 @@ last_synced: 2026-12-24
   - Find off-system styles
   - First-pass heuristic evaluation
 - Speaker notes:
-  - AI làm được gì ở giai đoạn **Develop**, và **chúng ta kiểm tra gì** ở mỗi việc.
-  - **Wireframe**: chọn phương án, chỉnh lại hierarchy và flow.
+  - Ở giai đoạn **Develop** thì AI làm được gì, và mỗi việc đó **chúng ta phải kiểm tra gì**?
+  - **Wireframe**: bạn chọn phương án, rồi chỉnh lại hierarchy và flow.
   - **UI hi-fi**: xem có bám design system không, đủ state và edge case chưa.
-  - **Prototype**: thử interaction và tìm path bị đứt.
-  - **Copy**: kiểm tra tone, độ chính xác và yếu tố pháp lý.
-  - **Dọn file, rà design system**: AI lập report, chúng ta quyết định sửa gì.
-  - **Heuristic evaluation**: AI có false positive và yếu khi xét nhiều screen, nên **xác nhận từng finding**.
-  - Việc nào ra càng nhiều output thì **càng cần gate**.
-  - Lưu ý khi nói: phần lớn là **ước tính từ catalogue task**, chưa phải số đo trên designer Việt Nam. Đừng trình bày như số liệu đã kiểm chứng.
+  - **Prototype**: bấm thử interaction và tìm path bị đứt.
+  - **Copy**: đọc lại tone, độ chính xác và yếu tố pháp lý.
+  - **Dọn file, rà design system**: AI lập report, còn sửa gì thì chúng ta quyết định.
+  - **Heuristic evaluation**: AI có false positive và yếu khi xét nhiều screen, nên **finding nào cũng phải xác nhận lại**.
+  - Việc nào AI làm ra càng nhiều thì **càng cần gate**.
+  - Khi nói nhớ là phần lớn ở đây **ước tính từ catalogue task**, chưa phải số đo trên designer Việt Nam. Đừng trình bày như số liệu đã kiểm chứng.
   - **Câu hỏi cho lớp:** Trong danh sách này, việc nào bạn đang để AI làm mà chưa có step kiểm tra?
 - 🎨 Visual hint: Ba ý cùng cấp; hiện dần theo click.
 
 ---
 
 ### CARDS · Make AI cite your map
-- Slide: 69 (`ai-reads-map`)
+- Slide: 88 (`ai-reads-map`)
 - Kicker: Method
 - Title: Make AI *cite your map*
 - On-slide:
@@ -1568,36 +2013,36 @@ last_synced: 2026-12-24
   - Cut-off reminder 24 hours before
   - No ID
   - First-box discount: mark as hypothesis
-- Ví dụ: có (bản nháp, Delivery App: AI đề xuất "nhắc cut-off 24 giờ trước" kèm ID opportunity về cut-off. AI đề xuất "giảm giá hộp đầu" không có ID nào, nên ghi là hypothesis, và IN-04 cho thấy giá không phải lý do chính)
 - Câu hỏi hay gặp:
   - AI trích ID sai thì sao? Mở opportunity đó và đối chiếu. Một ID có thật chưa chắc đã đúng ý.
 - Speaker notes:
-  - Chỉ dùng khi có người hỏi **cách đưa map cho AI**. Rule của Lesson 5 vẫn áp dụng: **không có ID thì chưa đưa vào map**.
-  - Cách làm: mỗi dòng trong map có ID, và yêu cầu AI **ghi opportunity ID cho mỗi solution**.
-  - Ví dụ (bản nháp, Delivery App): đưa **OPP-01**, "khách mới khó đổi hoặc tạm dừng vì không thấy cut-off", evidence là IN-01 và IN-02.
-  - AI đề xuất "nhắc cut-off 24 giờ trước" kèm OPP-01, nên **đưa vào map**.
-  - AI đề xuất "giảm giá hộp đầu" không có ID, nên **ghi là hypothesis**. IN-04 cho thấy giá không phải lý do chính.
-  - Kiểm tra: **đếm số solution đã giữ và đã loại**. Thấy ID thì mở opportunity đó ra so, vì ID có thật chưa chắc đã đúng ý.
-  - Một số nghiên cứu mô tả agent đọc tài liệu qua retrieval hoặc MCP. Nhắc như một hướng đi, **chưa phải process đã thử** [to confirm].
+  - Chỉ mở slide này khi có người hỏi **cách đưa map cho AI**. Rule của Lesson 5 vẫn như cũ: **không có ID thì chưa đưa vào map**.
+  - Cách làm là dòng nào trong map cũng có ID, rồi yêu cầu AI **ghi opportunity ID cho mỗi solution**.
+  - Ví dụ (bản nháp, Delivery App): chúng ta đưa **OPP-01**, "khách mới khó đổi hoặc tạm dừng vì không thấy cut-off", evidence là IN-01 và IN-02.
+  - AI đề xuất "nhắc cut-off 24 giờ trước" kèm OPP-01, vậy thì **đưa vào map**.
+  - AI đề xuất "giảm giá hộp đầu" mà không có ID, vậy thì **ghi là hypothesis**. IN-04 cho thấy giá không phải lý do chính.
+  - Xong thì **đếm lại đã giữ và đã loại bao nhiêu solution**. Thấy có ID thì cũng mở opportunity đó ra so, vì ID có thật chưa chắc đã đúng ý.
+  - Một số nghiên cứu mô tả agent đọc tài liệu qua retrieval hoặc MCP. Chỉ nhắc như một hướng đi, **chưa phải process đã thử** [to confirm].
   - **Câu hỏi cho lớp:** Map của bạn đã đủ ID để đưa cho AI chưa?
 - 🎨 Visual hint: Ba ý cùng cấp; hiện dần theo click.
 
 ---
 
 ### MILESTONE · Quick check
-- Slide: 70 (`quiz-opener-end`)
+- Slide: 89 (`quiz-opener-end`)
 - Title: Quick check
-- On-slide: chỉ có tiêu đề.
+- On-slide:
+  - Hình: Two people talking: one speech bubble with a spark, one with a tangled line
 - Speaker notes:
-  - Dừng một chút xem chúng ta **còn nhớ gì** từ phần vừa học.
-  - **Không chấm điểm**, chọn sai cũng không sao.
-  - Mỗi người **gõ đáp án vào chat**. Cả slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
+  - Dừng một chút, xem chúng ta **còn nhớ gì** từ phần vừa học.
+  - **Không chấm điểm** đâu, chọn sai cũng không sao.
+  - Mỗi người **gõ đáp án vào chat** nhé. Cả slide này và câu hỏi kế tiếp mất khoảng 2 đến 3 phút.
 - 🎨 Visual hint: Line-art căn giữa; nền tím đậm, chữ trắng.
 
 ---
 
 ### NUMBERED · Why think of your own ideas first and only then ask AI?
-- Slide: 71 (`quiz-1`)
+- Slide: 90 (`quiz-1`)
 - Kicker: Quick check
 - Title: Why think of your own ideas first *and only then ask AI?*
 - On-slide:
@@ -1615,34 +2060,37 @@ last_synced: 2026-12-24
   - AI's first answer easily becomes idea number one, and the whole group is more likely to think alike.
 - Speaker notes:
   - **Câu hỏi cho lớp:** Vì sao nên tự nghĩ idea trước rồi mới hỏi AI?
-  - Có **hơn một đáp án đúng**, mỗi người gõ các chữ cái vào chat. Đáp án hiện ở click kế tiếp.
-  - **Đáp án C và D**: đó là hai lý do để nghĩ trước.
-  - **A và B sai**: AI có thể nâng mức sáng tạo của từng idea.
-  - **E sai**: có idea của mình rồi, chúng ta vẫn hỏi AI để mở rộng và challenge.
+  - Câu này có **hơn một đáp án đúng**, bạn gõ các chữ cái vào chat nhé. Click thêm một lần thì đáp án hiện ra.
+  - **Đáp án là C và D**, cũng là hai lý do để nghĩ trước.
+  - **A và B sai**, vì AI có thể giúp từng idea sáng tạo hơn.
+  - **E cũng sai**. Có idea của bạn rồi thì vẫn hỏi AI, để nó mở rộng và challenge.
 - 🎨 Visual hint: Năm lựa chọn A đến E; đáp án hiện sau một click.
 
 ---
 
-### CARDS · Three times to hold off on AI
-- Slide: 72 (`ai-explore-limits`)
+### CARDS · When to hold off
+- Slide: 91 (`ai-explore-limits`)
 - Kicker: Before you open AI
-- Title: Three times *to hold off on AI*
+- Title: When to *hold off*
 - On-slide:
+  - Hình: Blank page
   - No ideas of your own yet
-  - You cling to AI's first idea.
+  - People stuck closer to the example they were shown.
+  - Hình: Three identical circles and one different shape
   - Need ideas unlike the crowd's
   - thoughtbot trial: fast but shallow ideas.
+  - Hình: Dumbbell
   - Need to keep your skills
   - 22 product people worry about losing skills.
   - Bring in AI once you have your own ideas.
 - Ví dụ: Không cần. Ba tình huống đã có nguồn riêng.
 - Câu hỏi hay gặp:
-  - Vậy có nên tránh AI ở giai đoạn Explore không? Không. Dùng AI sau khi đã có ý của mình.
+  - Vậy có nên tránh AI ở giai đoạn Explore không? Không. Dùng AI sau khi đã có ý của bạn.
 - Speaker notes:
-  - Ba lúc nên **cân nhắc trước khi mở AI** ở giai đoạn Explore.
-  1. **Chưa có idea của mình**: thí nghiệm CHI 2024 ở phần sketch cho thấy nhóm dùng AI tạo ảnh bám vào ví dụ đầu nhiều hơn. Có idea trước thì **có cái để so**.
-  2. **Cần idea khác số đông**: thoughtbot thử trong design sprint (ChatGPT cùng DALL·E, 2024), thấy **AI nhanh nhưng idea nông**, sketch tay sâu hơn. Đây là thử nghiệm của một người với tool đã cũ, nên chỉ coi là ví dụ.
-  3. **Cần giữ skill của mình**: phỏng vấn 22 người làm product về vibe coding, họ **lo mất skill** và không rõ ai own kết quả khi quá phụ thuộc AI.
-  - Chúng ta vẫn dùng AI, **sau khi đã có idea của mình**, ở những việc nó làm tốt: mở rộng, phản biện, viết lại.
+  - Ở giai đoạn Explore, có ba lúc bạn nên **khoan mở AI**.
+  1. **Khi bạn chưa có idea nào.** Thí nghiệm CHI 2024 ở phần sketch cho thấy nhóm dùng AI tạo ảnh bám vào ví dụ đầu nhiều hơn. Có idea trước thì **có cái để so**.
+  2. **Khi bạn cần idea khác số đông.** thoughtbot thử trong design sprint (ChatGPT cùng DALL·E, 2024), thấy **AI nhanh nhưng idea nông**, sketch tay sâu hơn. Đây là một người thử với tool đã cũ, nên chỉ coi là ví dụ thôi.
+  3. **Khi bạn muốn giữ skill.** Phỏng vấn 22 người làm product về vibe coding, họ **lo mất skill**, và khi quá phụ thuộc AI thì không rõ ai own kết quả.
+  - Chúng ta vẫn dùng AI, nhưng **sau khi đã có idea của bạn**, và ở những việc nó làm tốt: mở rộng, phản biện, viết lại.
   - **Câu hỏi cho lớp:** Trong ba tình huống này, bạn hay rơi vào tình huống nào nhất?
 - 🎨 Visual hint: Ba ý cùng cấp; hiện dần theo click.
