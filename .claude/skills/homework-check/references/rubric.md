@@ -125,3 +125,11 @@ Không cộng thành một con số. Báo bảng điểm của các tiêu chí �
 - **Đạt:** không tiêu chí nào ở mức 1, phần lớn ở mức 3 trở lên.
 - **Cần sửa rồi nộp lại:** có tiêu chí mức 1 ở A, C, D hoặc J.
 - **Đạt có điều kiện:** các trường hợp còn lại, kèm việc cần sửa.
+
+## Đối chiếu research report với cấu trúc trong lesson
+
+Khi bài có research report, thêm vào Ghi chú cho mentor một bảng đối chiếu với 6 phần trong lesson (Summary, Objectives và methodology, Insight list, Detailed findings và evidence, Recommendations, Limitations) và chỉ mục quote cuối file. Mỗi dòng ghi Có hoặc Chưa, kèm một nhận xét ngắn. Phần còn ghi placeholder (ví dụ "To be written by the builder") thì tính là Chưa.
+
+| Phần | Có | Nhận xét |
+|---|---|---|
+| <tên phần> | Có hoặc Chưa | <một câu> |
