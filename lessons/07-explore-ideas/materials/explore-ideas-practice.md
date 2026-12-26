@@ -14,14 +14,15 @@ lesson_file: "explore-ideas-lesson.md"
 ## Bạn sẽ có gì
 
 - Opportunity map đã có solution
-- User flow hoặc process map cho hướng đã chọn
+- Flow narrative (một bảng) cho solution đã chọn
+- User flow hoặc process map vẽ từ bảng đó
 
 Làm ở nhà, nộp trước 20:00 thứ 7. Đầu Lesson 8 cả lớp chữa bài, rồi vẽ concept sketch ngay trên lớp từ solution và flow bạn mang tới, nên phần sketch chưa cần làm ở nhà.
 
 | Phần | Làm ở đâu |
 |---|---|
 | 1. Dựng hướng giải pháp | Homework (trước Lesson 8) |
-| 2. User flow, process map | Homework (trước Lesson 8) |
+| 2. Flow narrative, rồi một diagram | Homework (trước Lesson 8) |
 
 ## Trước khi bắt đầu
 
@@ -54,10 +55,27 @@ If two solutions work the same way, keep one and replace the other with a differ
 Each solution must name the opportunity ID it answers. If it does not fit any ID, mark it hypothesis.
 ```
 
-### 2. User flow, process map (Homework)
+### 2. Flow narrative, rồi một diagram (Homework)
 
-- Dựng user flow hoặc process map theo solution đã chọn.
-- Chỗ chưa có nguồn thì ghi "unknown".
+Viết bảng trước, vẽ sau. Diagram chỉ vẽ lại những gì đã có trong bảng.
+
+1. Gom walkthrough notes cho solution đã chọn, mỗi note một step. Solution còn mới, chưa có product để đi thử, thì tự viết các step bạn hình dung và ghi "unknown" ở Source.
+2. Paste prompt bên dưới kèm notes để AI soạn bảng. Giữ bản AI viết riêng với bản bạn đã kiểm tra.
+3. Đọc lại từng row. Chỗ nào chưa có source thì ghi "unknown" và thêm một câu hỏi cho team.
+4. Vẽ **một trong hai** từ bảng đã kiểm tra: user flow nếu bạn cần nhìn các screen, process map nếu có nhiều người hoặc nhiều system cùng tham gia.
+5. Đi thử từng branch trên diagram. Thấy thiếu step thì sửa bảng trước, rồi vẽ lại.
+
+```text
+Here are my walkthrough notes [paste], one note per step.
+
+Write a flow narrative as a table with the columns: #, Step, Who, What happens, Next step, Planned solution, Source.
+
+At a decision, write one row per outcome, each with its own Next step.
+
+Use only my notes. If a step has no source, write unknown in Source and add a question for the team. Do not invent steps.
+```
+
+Không có công cụ AI vẽ được diagram thì nộp bảng cũng được.
 
 ## Ví dụ tham khảo
 
@@ -73,11 +91,12 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, một phần dữ li�
 
 - [ ] Mỗi solution dẫn về opportunity hoặc ghi hypothesis.
 - [ ] Bạn viết solution của mình trước khi hỏi AI.
-- [ ] User flow hoặc process map khớp với solution đã chọn.
-- [ ] Bước nào chưa có nguồn đều đã ghi "unknown".
+- [ ] Flow narrative viết cho đúng solution đã chọn, mỗi step một row.
+- [ ] Step nào chưa có source đều đã ghi "unknown".
+- [ ] Mỗi step trên diagram đều có row trong bảng.
 
 ## Troubleshooting
 
 - **Chưa có opportunity map:** làm thử với [project Delivery App](../../../assets/starter-files/course-case/case-card.md).
 - **Bí ý tưởng:** nhờ AI chỉ ra assumption chung của các solution, rồi đề xuất hướng đi ngược lại.
-- **Không làm hết được:** làm solution và user flow cho một hướng trước.
+- **Không làm hết được:** làm solution và flow narrative cho một hướng trước, diagram vẽ sau.
