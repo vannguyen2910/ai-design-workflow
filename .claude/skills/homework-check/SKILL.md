@@ -76,6 +76,10 @@ Repo suy từ link: `https://<owner>.github.io/<repo>/` là `<owner>/<repo>`. M�
 
 Phần học viên đọc không xưng hô (xem `references/setup-review.md`, mục “Giọng feedback”).
 
+Mục “Giọng feedback” áp cho mọi loại bài, kể cả bài chấm bằng rubric: không xưng hô, concrete nhưng generic (không dẫn ID, mã quote hay số mục cụ thể ở phần học viên đọc), thuật ngữ business, product, design giữ tiếng Anh, và bài có AI soạn thì phải có human in charge.
+
+Thư mục `private/` bị gitignore nên chỉ có ở checkout chính, không có trong worktree. Đọc và ghi report ở checkout chính.
+
 Report của từng bạn nằm ở `course/classes/<batch>/private/homework/<NN>-<tên>.md`. Chạy `git check-ignore` trên file trước khi ghi xong, vì repo public và bài của học viên không được commit.
 
 Mỗi học viên một file duy nhất, không tạo file thứ hai cho cùng một lần chấm. Phần học viên đọc nằm trên, phần của mentor nằm dưới vạch ngang:
@@ -85,13 +89,13 @@ Mỗi học viên một file duy nhất, không tạo file thứ hai cho cùng m
 
 **Sửa trước:** <một việc quan trọng nhất>
 
-## Cần sửa
+## What needs to improve
 ### 1. <tiêu đề ngắn>
 <thấy gì, vì sao quan trọng, làm gì: tối đa 3 câu>
 
 ![<mô tả>](screens/<file>.png)
 
-## Làm tốt
+## What went well
 ### 1. <tiêu đề ngắn>
 <một, hai câu>
 
@@ -106,16 +110,16 @@ Mỗi học viên một file duy nhất, không tạo file thứ hai cho cùng m
 ### Không kiểm tra được
 ```
 
-- “Cần sửa” tối đa ba việc, “Làm tốt” hai điểm, “Hub” tối đa bốn ý. Mentor muốn thêm thì thêm.
+- “What needs to improve” tối đa ba việc, “What went well” tối đa ba điểm, “Hub” tối đa bốn ý. Mentor muốn thêm thì thêm.
 - Bài không có hub thì bỏ mục “Hub”.
 - Câu nào mentor đã viết hoặc đã chốt thì giữ nguyên văn khi sửa report.
 
 ### Ảnh minh hoạ
 
-Report nào cũng đính ảnh, không chờ mentor nhắc. Ưu tiên ảnh cho mọi ý “Cần sửa”.
+Report nào cũng đính ảnh, không chờ mentor nhắc. Ưu tiên ảnh cho mọi ý “What needs to improve”; ý “What went well” có ảnh phù hợp thì đính luôn.
 
 - Lưu ở `course/classes/<batch>/private/homework/screens/<số>-<tên>-<tot|sua>-<nội dung>.png`, kiểm `git check-ignore`.
-- Chụp bằng Chrome headless (`--headless --screenshot`), cắt bằng `sips -c <cao> <rộng> --cropOffset <y> <x>`. Trang GitHub dùng chế độ Preview để dòng dài không bị cắt.
+- Chụp bằng Chrome headless (`--headless --screenshot`), cắt bằng `sips -c <cao> <rộng> --cropOffset <y> <x>`. Trang GitHub dùng chế độ Preview để dòng dài không bị cắt. Mục nằm sâu trong trang dài: chụp cả trang bằng `--window-size=1400,12000`, xem lại từng đoạn để tìm toạ độ rồi cắt.
 - Chụp trang công khai, không đăng nhập. Cắt bỏ tên tài khoản, avatar và thanh điều hướng của GitHub.
 - Mở từng ảnh ra xem trước khi chèn. Chữ phải đọc được và đúng với ý feedback.
 - Ảnh đặt ngay dưới ý đầu tiên dùng nó, ý sau ghi "Xem ảnh ở ý <số>". Ý không có ảnh phù hợp thì không chèn ảnh khác thế vào.
