@@ -12,7 +12,7 @@ draft: true
 previous-session: "Insights, Persona & Opportunity"
 next-session: "Explore Ideas"
 ---
-Buổi này đầu giờ chữa bài về nhà của [Lesson 5](../../05-research-you-can-trust/materials/research-you-can-trust-lesson.md). Sau đó bạn học cách lưu insight vào insight hub (mục 1) và bốn câu hỏi về giới hạn của AI trong research (mục 2), rồi dựng hub của mình trên lớp ([bài practice](insight-hub-practice.md)).
+Buổi này đầu giờ chữa bài về nhà của [Lesson 5](../../05-research-you-can-trust/materials/research-you-can-trust-lesson.md). Sau đó bạn dựng persona, journey map và opportunity map trên lớp từ chính insight của mình ([bài practice](insight-hub-practice.md)), rồi học cách lưu insight vào insight hub (mục 1). Mục 2 là bốn câu hỏi về giới hạn của AI trong research, để bạn đọc thêm. Bạn dựng hub của mình ở nhà.
 
 ## Nội dung buổi học
 
@@ -21,8 +21,9 @@ Buổi này đầu giờ chữa bài về nhà của [Lesson 5](../../05-researc
 
 ## Sau buổi học, bạn có thể
 
-1. Dựng một insight hub cho cả team từ các insight đã kiểm tra và opportunity đã xếp hạng, có tìm và lọc, và tìm trong hub trước khi hỏi lại
-2. Quyết định khi nào dùng và khi nào bỏ AI cho một bộ dữ liệu
+1. Dựng persona, journey map và opportunity map từ insight của mình, mỗi dòng dẫn về insight ID
+2. Dựng một insight hub cho cả team từ các insight đã kiểm tra và opportunity trong map, có tìm và lọc, và tìm trong hub trước khi hỏi lại
+3. Quyết định khi nào dùng và khi nào bỏ AI cho một bộ dữ liệu
 
 ---
 
@@ -57,12 +58,12 @@ Sau đó script dựng một trang từ các card để cả team lọc theo lo�
 - Cập nhật khi có evidence mới thay vì thêm bản trùng.
 - Có người chăm sóc hub (với người làm một mình, chính là bạn).
 
-**Insight hub ở practice.** Trên lớp bạn dựng một hub cho cả team theo hai bước:
+**Insight hub ở practice.** Ở nhà bạn dựng một hub cho cả team theo hai bước:
 
 1. **Make insights ready to use:** mỗi insight đã qua Challenge thành một card có ID, nguồn kèm mã quote, mức mạnh và tag. Lưu một checkpoint trước khi AI chạy.
-2. **Build Insight Hub:** AI chạy theo bộ rule và ghi log, dòng nào AI dừng lại thì bạn quyết. Trang hub có ô tìm theo ID và từ khoá, bộ lọc theo loại card, tag, mức mạnh evidence, và liên kết giữa các card. Thêm opportunity và gắn với insight của nó (thêm persona và journey map nếu muốn), rồi tự kiểm bằng cách tìm một insight theo ID, theo từ khoá và theo bộ lọc.
+2. **Build Insight Hub:** AI chạy theo bộ rule và ghi log, dòng nào AI dừng lại thì bạn quyết. Trang hub có ô tìm theo ID và từ khoá, bộ lọc theo loại card, tag, mức mạnh evidence, và liên kết giữa các card. Thêm opportunity từ map làm trên lớp và gắn với insight của nó (thêm persona và journey map nếu muốn), rồi tự kiểm bằng cách tìm một insight theo ID, theo từ khoá và theo bộ lọc.
 
-Về nhà bạn thêm các insight còn lại và nhờ một người khác tìm một insight mà không hướng dẫn.
+Dựng xong, bạn nhờ một người khác tìm một insight mà không hướng dẫn họ.
 
 Công cụ nào cũng được (Notion, Obsidian, Figma, thư mục md), miễn là mỗi insight một card có ID, có rule rõ cho gộp, thêm mới và dừng, và có một trang cả team lọc được. Đây là cách làm của khoá, chưa có nguồn ngoài so sánh với cách khác.
 

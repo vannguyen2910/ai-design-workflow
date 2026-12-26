@@ -2,11 +2,11 @@
 title: "Insight Hub"
 lesson_file: "insight-hub-lesson.md"
 level: ""
-slide_count: 18
+slide_count: 17
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/1Wy4E1oBRUytK8DYL7b1h9"
-last_synced: 2026-12-21
+last_synced: 2026-12-26
 ---
 
 ## Session metadata
@@ -47,45 +47,12 @@ last_synced: 2026-12-21
 - Title: After Lesson 5\n*we have*
 - On-slide:
   - 01 Checked insights: each quote traced back to a quote ID
-  - 02 Persona and journey map: every line points to an insight ID
-  - 03 Opportunities and a design challenge: ranked, with what Product agreed to
+  - 02 Research report: every claim points to an insight ID
+  - 03 How to build three maps: persona, journey map, opportunity map
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Ở Lesson 5 chúng ta đi từ transcript sạch đến insight đã kiểm tra, rồi dựng persona, journey map, opportunity và design challenge. Hôm nay chúng ta lưu những thứ đó lại cho cả team.
-  - 1. Insight đã kiểm tra
-    - Quote nào cũng truy được về mã quote trong transcript.
-  - 2. Persona và journey map
-    - Dòng nào cũng dẫn về một insight ID.
-  - 3. Opportunity và design challenge
-    - Đã xếp hạng, và có ghi Product đã đồng ý chưa.
-
-  > bạn đã có insight thật từ bài về nhà chưa?
+- Speaker notes: (không có)
 - 🎨 Visual hint: ROWS. Ba dòng đánh số, hiện theo click.
-
----
-
-### NUMBERED · Homework review
-- Kicker: Homework review
-- Title: Review,\n*then improve*
-- On-slide:
-  - Where we work: Your synthesis and maps from Lesson 5
-  - 01 Look at insights and maps: persona, journey map, opportunity map
-  - 02 Comment on another map: which line has no insight ID?
-  - 03 Note what you will change: fix it before it goes into the hub
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Đầu giờ chúng ta chữa bài về nhà. Chúng ta xem insight cùng persona, journey map, opportunity bạn làm sau Lesson 5.
-  - 1. Look at insights and maps
-    - Bạn mở synthesis, persona, journey map và opportunity map của mình.
-  - 2. Comment on another map
-    - Chúng ta xem một vài bài đã nộp và góp ý cho nhau. Chỗ nên soi trước là dòng không dẫn về insight ID nào.
-  - 3. Note what you will change
-    - Bạn sửa trước khi đưa vào hub, vì hub chỉ nhận insight đã kiểm tra.
-
-  > dòng nào trong bài của bạn khó tìm lại nguồn nhất?
-- 🎨 Visual hint: ROWS. Ba dòng đánh số, khung "Where we work" bên trái.
 
 ---
 
@@ -117,8 +84,7 @@ last_synced: 2026-12-21
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Trước khi nói về insight hub, chúng ta xem mỗi team đang lưu insight ở đâu.
-  - Câu hỏi: team bạn để insight đã kiểm tra ở đâu, và người khác tìm lại bằng cách nào? Gõ vào chat hoặc bật mic.
+  - Trước khi nói về insight hub, trong công ty của chúng ta, mỗi team đang lưu insight ở đâu.
   - Câu trả lời hay gặp:
     - Trong báo cáo research, ai nhớ tên file thì tìm được.
     - Trong tài liệu hoặc công cụ ghi chú của từng người.
@@ -140,7 +106,8 @@ last_synced: 2026-12-21
 - Ví dụ: có (Delivery App)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Chúng ta vừa có một file insight đã qua Challenge. Câu hỏi tiếp theo: file đó đi đâu sau buổi học này?
+  - Chúng ta vừa có một file insight đã qua Challenge.
+  - Câu hỏi tiếp theo: file đó đi đâu sau buổi học này?
   - 1. Hôm nay
     - Insight đã qua Challenge, nằm trong một file có source ID. Mọi thứ còn rõ trong đầu.
   - 2. Sáu tháng sau
@@ -354,17 +321,18 @@ last_synced: 2026-12-21
 - Title: Build your *insight hub*
 - On-slide:
   - Card 1, Homework · Step 1: Make insights ready to use. One card per checked insight
-  - Card 2, Homework · Step 2: Build Insight Hub. AI follows your rule and logs each insight; a page your team can search and filter by themselves
+  - Card 2, Homework · Step 2: Build Insight Hub. AI follows your rule and logs each insight; a page your team can search and filter by themselves; ask someone else to find one insight
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Phần cuối buổi là thực hành.
-  - 1. Trên lớp
-    - Bạn làm một mình trong khoảng 30 phút, gồm hai bước. Cuối buổi vài bạn demo cho cả lớp.
-    - Bước 1, make insights ready to use: mỗi insight đã qua Challenge là một card có ID, nguồn kèm mã quote, mức mạnh và tag. Lưu một checkpoint trước khi AI chạy.
-    - Bước 2, build Insight Hub: cho AI chạy theo bộ rule và ghi log, dòng nào AI dừng lại thì bạn quyết. Sau đó dựng trang tìm và lọc được, gắn opportunity với insight, rồi tự kiểm.
-  - 2. Ở nhà
-    - Bạn thêm các insight còn lại, rồi nhờ một người khác tìm một insight mà không hướng dẫn họ. Họ tìm không ra thì sửa tên, tag hoặc bộ lọc.
+  - Bài về nhà là dựng insight hub từ các insight của bạn, gồm hai bước.
+  - 1. Make insights ready to use
+    - Mỗi insight đã qua Challenge là một card có ID, nguồn kèm mã quote, mức mạnh và tag.
+    - Bạn lưu một checkpoint trước khi cho AI chạy, để có gì sai thì quay lại được.
+  - 2. Build Insight Hub
+    - Bạn cho AI chạy theo bộ rule và ghi log. Dòng nào AI dừng lại thì bạn quyết.
+    - Sau đó bạn dựng một trang tìm và lọc được, rồi gắn opportunity trong map hôm nay với insight của nó.
+    - Làm xong, bạn nhờ một người khác tìm một insight mà không hướng dẫn họ. Nếu họ tìm không ra thì sửa tên, tag hoặc bộ lọc.
 
   > ai trong team sẽ là người đầu tiên bạn nhờ tìm thử?
 - 🎨 Visual hint: TWO CARDS. Hai card ngang nhau, mỗi card một icon line-art, tag Homework dạng viền, Step 1 và Step 2.
@@ -387,7 +355,7 @@ last_synced: 2026-12-21
   - 2. AI in research
     - Nếu lớp im lặng, chúng ta gợi: công ty chưa cho phép công cụ nào, bạn xử lý sao? Bạn chưa đưa dữ liệu vào, và hỏi người chịu trách nhiệm trước.
 
-  > trước khi hoàn thiện hub ở nhà, bạn còn muốn hỏi điều gì?
+  > trước khi dựng hub ở nhà, bạn còn muốn hỏi điều gì?
 - 🎨 Visual hint: TWO COLUMNS. Nửa tím Q&A, hai chủ đề bên phải.
 
 ---
@@ -401,8 +369,8 @@ last_synced: 2026-12-21
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Cảm ơn cả lớp.
-  - Bạn hoàn thiện hub ở nhà trước Lesson 7.
-  - Lesson 7 chúng ta bắt đầu từ opportunity trong hub để tìm ý tưởng.
+  - Bạn dựng hub ở nhà trước Lesson 7.
+  - Lesson 7 chúng ta bắt đầu từ opportunity map vừa dựng hôm nay để tìm ý tưởng.
 - 🎨 Visual hint: Nền tím, một câu lớn.
 
 ---
@@ -426,6 +394,57 @@ last_synced: 2026-12-21
 ---
 
 ## Không có trong deck hiện tại
+
+---
+
+### NUMBERED · Homework review
+- Status: Không có trong deck hiện tại, giữ ở đây để dùng lại.
+- Kicker: Homework review
+- Title: Review,\n*then improve*
+- On-slide:
+  - Where we work: Your insight files and research report
+  - 01 Look at insights and reports: insight files, then the report
+  - 02 Comment on another report: which claim has no insight ID?
+  - 03 Note what you will change: fix it before we build the maps
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đầu giờ chúng ta chữa bài về nhà. Bài gồm các file insight và research report bạn làm sau Lesson 5.
+  - 1. Look at insights and reports
+    - Bạn mở các file insight và research report của mình.
+  - 2. Comment on another report
+    - Chúng ta xem một vài bài đã nộp và góp ý cho nhau. Chỗ nên xem trước là ý nào trong report chưa ghi insight ID.
+  - 3. Note what you will change
+    - Bạn sửa ngay những chỗ sai, vì lát nữa ba map sẽ dựng từ chính các insight này.
+
+  > ý nào trong report của bạn khó tìm lại nguồn nhất?
+- 🎨 Visual hint: ROWS. Ba dòng đánh số, khung "Where we work" bên trái.
+
+---
+
+### PRACTICE · From insights to maps
+- Status: Không có trong deck hiện tại, giữ ở đây để dùng lại. Các bước làm nằm trong file practice.
+- Kicker: Practice
+- Title: From insights *to maps*
+- On-slide:
+  - Card 1, In class: Persona. Built from your checked insights; No insight yet? Write “assumption”
+  - Card 2, In class: Journey map. Steps, feelings and pain points; Each line points to an insight ID
+  - Card 3, In class: Opportunity map. User needs, not features; We start Lesson 7 from this map
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Giờ bạn cùng AI dựng ba map từ insight và research report vừa chữa. Bạn làm lần lượt, vì map sau dùng lại map trước.
+  - 1. Persona
+    - AI soạn nháp từ insight của bạn. Dòng nào chưa có insight thì bạn ghi “assumption”, đừng để AI tự điền cho đủ.
+  - 2. Journey map
+    - Bạn đi theo từng bước của người dùng, ghi họ làm gì, cảm thấy thế nào và vướng ở đâu. Mỗi dòng ghi kèm insight ID.
+  - 3. Opportunity map
+    - Opportunity là khó khăn hoặc nhu cầu của người dùng. Nếu một dòng nghe giống tên tính năng thì bạn viết lại.
+    - Nếu không kịp làm cả ba, bạn ưu tiên opportunity map, vì Lesson 7 bắt đầu từ map này.
+  - Cuối phần này, vài bạn chia sẻ map của mình cho cả lớp.
+
+  > trong map của bạn, ô nào đang phải ghi “assumption”?
+- 🎨 Visual hint: THREE CARDS. Mỗi card một icon line-art, tag In class dạng viền.
 
 ---
 

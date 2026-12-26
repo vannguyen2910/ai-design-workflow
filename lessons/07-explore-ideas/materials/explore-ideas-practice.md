@@ -55,7 +55,7 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, một phần dữ li�
 
 | Bạn đang cần | Xem |
 |---|---|
-| Opportunity và solution | [Opportunity map](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/opportunity-mapping/opportunity-map.html), [solution pool](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/original-docs/07_Solution_Pool.md) |
+| Opportunity và solution | [Opportunity map](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/opportunity-mapping-diagram/opportunity-map.html), [solution pool](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/original-docs/07_Solution_Pool.md) |
 | User flow | [User flow của Travel Buddy](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/original-docs/08_E2E_User_Flow.md) |
 | Process map | [Trang process map](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/process-map-diagram/process-map.html), [bài làm mẫu](../../../docs/research/examples/user-flow-process-map/README.md) |
 

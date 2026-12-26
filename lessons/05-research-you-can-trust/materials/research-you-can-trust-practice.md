@@ -59,7 +59,7 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, một phần dữ li�
 | Synthesis | [Interview synthesis](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/user-voice-synthesis.md) |
 | Persona | [Persona của Travel Buddy](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/personas.md) |
 | Journey map | [Trang journey map](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/journey-map-diagram/journey-map.html) |
-| Opportunity map | [Trang opportunity map](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/opportunity-mapping/opportunity-map.html) |
+| Opportunity map | [Trang opportunity map](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/opportunity-mapping-diagram/opportunity-map.html) |
 | Kiểm quote và truy vết bằng chương trình | [Kiểm quote](../../../assets/starter-files/course-case/check-synthesis-instruction.md), [kiểm truy vết](../../../assets/starter-files/course-case/check-trace-instruction.md) |
 | Skill | [User voice synthesis skill](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/skills/user-voice-synthesis/SKILL.md) |
 
