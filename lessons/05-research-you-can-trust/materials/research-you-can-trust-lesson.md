@@ -166,7 +166,7 @@ Mỗi quote trong insight AI trả lại được kiểm tra hai lớp (xem [sou
 
 Một nghiên cứu về mô hình ngôn ngữ trên phỏng vấn ở Kenya thấy việc chọn nội dung dẫn từ phỏng vấn "thấp và không đều", và lỗi bịa kéo dài từ đổi một từ, cắt cụt, đến ghép các đoạn làm đổi nghĩa. Tìm đúng mã quote bắt được nguồn bịa nhưng không bắt được ý bị diễn đạt lại bằng lời khác. Lớp bảo vệ cho trường hợp này là dòng "nguồn này không cho biết điều gì" ở bước Insight (1.3).
 
-**Đọc bảng thông tin của insight.** Trước khi tin câu insight, đọc Confidence, Strength, Rank reason và Evidence source đi kèm. Trên slide có ví dụ từ project demo Travel Buddy: Impact High nhưng Confidence và Strength là Medium, vì mẫu nhỏ (khảo sát 13 người và một người phỏng vấn) và lệch về người trẻ ở châu Á. Ảnh hưởng lớn không đồng nghĩa với bằng chứng mạnh.
+**Đọc bảng thông tin của insight.** Trước khi tin câu insight, đọc Confidence, Strength, Rank reason và Evidence source đi kèm. Trên slide có một insight mẫu: Impact High nhưng Confidence và Strength là Medium, vì mẫu nhỏ và lệch về một nhóm người dùng. Ảnh hưởng lớn không đồng nghĩa với bằng chứng mạnh.
 
 ### 1.5 Do you still read the research?
 
@@ -215,7 +215,7 @@ Sau một đợt phỏng vấn, việc cuối cùng là giao một **research re
 5. **Recommendations:** chỗ người dùng đau nhất (xếp theo dữ liệu hiện có), opportunity nên cân nhắc (viết thành nhu cầu, chưa phải tính năng), và điều cần research thêm trước khi quyết.
 6. **Limitations:** điều dữ liệu này không kết luận được.
 
-Trên slide có ví dụ trang synthesis của project demo Travel Buddy: đầu trang có Supports (các insight trong hub làm căn cứ), Key takeaways và giới hạn, cùng bảng Insight list nối từng ID sang card trong hub.
+Trên slide có ví dụ trang synthesis của một project mẫu. Bạn không cần hiểu project, chỉ cần nhìn cấu trúc: đầu trang có Supports (các insight trong hub làm căn cứ), Key takeaways và giới hạn, cùng bảng Insight list nối từng ID sang card trong hub.
 
 Cuối file là **chỉ mục quote**: mỗi mã quote nằm ở transcript nào, lượt nào, và ở theme và insight nào.
 
@@ -259,7 +259,7 @@ Không cách dùng nào là best practice đã kiểm chứng. Nhiều nguồn l
 
 Ví dụ: người phỏng vấn số 1 chạm vào khung giờ đầu tiên hiện ra (I-02); người số 2 nghĩ có thể đổi khung giờ sau như các app khác (I-10). Hai người khác nhau nhưng hành vi giống nhau: khách mới ở đơn đầu tiên, chọn khung giờ nhanh và tưởng đổi được sau.
 
-**Hai ví dụ trên slide.** Ví dụ thứ nhất là hai persona Explorer và Connector của project Travel Buddy, để bạn thấy cấu trúc: Bio, Goals, Frustration, Motivation, Expectation, Personality, Hobbies. Ví dụ thứ hai là persona "The Documenter" do AI dựng từ bộ insight của project đó, nơi mỗi dòng đều phải truy được về một insight ID. Cả hai là hình minh hoạ, không phải persona dựng từ insight của project mẫu. Câu hỏi để cả lớp đọc cùng: dòng nào chúng ta không tin được nếu không thấy insight phía sau?
+**Ví dụ trên slide.** Slide có hai persona của một project mẫu, để bạn thấy cấu trúc: Bio, Goals, Frustration, Motivation, Expectation, Personality, Hobbies. Trước đây persona hay được làm trong Figma hoặc PowerPoint để share, và chưa chắc lấy từ research. Khi AI dựng persona từ bộ insight, mỗi dòng đều phải truy được về một insight ID. Đây là hình minh hoạ, không phải persona dựng từ insight của project mẫu trong khoá. Câu hỏi để cả lớp đọc cùng: dòng nào chúng ta không tin được nếu không thấy insight phía sau?
 
 ### 2.1 cách dùng AI 1: Soát nguồn từng dòng
 
@@ -299,7 +299,7 @@ Bạn có thể dùng một skill tải từ internet (hoặc skill `customer-jo
 
 **Cấu trúc.** Một journey map có năm hàng: stage (bạn liệt kê trước), actions (người dùng làm gì), cảm xúc (đường nối các giai đoạn, điểm thấp nhất là chỗ đau chính), pain (đặt đúng ở bước gây ra nó) và insight ID (hàng chương trình thêm vào).
 
-**Ví dụ làm theo cách truyền thống.** Trên slide có hai journey map thật: map của người mua rau từ nông trại đô thị (năm giai đoạn từ Awareness đến Retention, đường cảm xúc thấp nhất ở Consideration vì giá cao hơn siêu thị) và map của một project Go1 (giai đoạn, hành động của khách, quy trình nội bộ, suy nghĩ và cảm xúc, hàng cuối là research và dữ liệu). Cách này vẽ tay hoặc dựng bảng trên Figma hay Miro, mất nhiều giờ và ô nào cũng dễ bị điền theo suy đoán. Cả hai là hình minh hoạ, không phải dữ liệu của project mẫu. Theo NN/g, một journey map thường có năm thành phần: actor, scenario và expectations, journey phases, actions, mindsets và emotions, opportunities; mỗi map chỉ theo một persona trong một tình huống.
+**Ví dụ làm theo cách truyền thống.** Trên slide có hai journey map thật: một map phía consumer (năm giai đoạn từ Awareness đến Retention, đường cảm xúc thấp nhất ở Consideration, nhìn vào đó là biết người dùng vướng ở bước nào) và map của một project Go1 (giai đoạn, hành động của khách, quy trình nội bộ, suy nghĩ và cảm xúc, hàng cuối là research và dữ liệu). Cách này vẽ tay hoặc dựng bảng trên Figma hay Miro, mất nhiều giờ và ô nào cũng dễ bị điền theo suy đoán. Cả hai là hình minh hoạ, không phải dữ liệu của project mẫu. Theo NN/g, một journey map thường có năm thành phần: actor, scenario và expectations, journey phases, actions, mindsets và emotions, opportunities; mỗi map chỉ theo một persona trong một tình huống.
 
 **Journey map có evidence.** Ở Delivery App, mỗi giai đoạn nêu rõ căn cứ của nó:
 
@@ -369,13 +369,13 @@ Theo NN/g, user need statement còn được gọi là problem statement hoặc 
 - "Add a popup reminding people of the slot": là giải pháp, chốt sớm thì team không xét hướng khác.
 - "New customers need to know what they can still change after paying, so they don't pay for an order they can't use": có người (khách mới), nhu cầu (biết còn đổi được gì) và lý do (khỏi trả tiền cho một đơn không dùng được). Câu này dựa trên IN-01 và IN-02.
 
-**Ví dụ Travel Buddy.** "Travellers use multiple apps per trip because no single place brings together discovery, trustworthy peer context and planning." Câu này có người (người đi du lịch), chuyện đang kẹt (mỗi chuyến phải dùng 8 đến 10 app) và lý do (chưa có chỗ nào gộp khám phá, ngữ cảnh đáng tin từ người đi trước và lập kế hoạch). Nó được rút gọn từ tài liệu Explore requirements của project demo.
+**Ví dụ một problem statement đã chọn.** "Travellers use multiple apps per trip because no single place brings together discovery, trustworthy peer context and planning." Bạn không cần hiểu project này, chỉ cần tách câu ra ba phần: ai đang gặp, họ gặp chuyện gì, và vì sao. Câu này được rút ra từ nhiều insight.
 
-**Ví dụ làm theo cách truyền thống.** Sau synthesis, team viết rất nhiều bản nháp problem statement lên sticky note (project urban farming, bên consumer và bên farmer), rồi mỗi bên chốt một câu. Câu của consumer có "ai" và "cần gì", không chứa giải pháp, nhưng thiếu phần "vì sao họ cần" (thay bằng ba rào cản gộp trong một câu) và không có insight ID. Đây là hình minh hoạ, không phải dữ liệu của project mẫu.
+**Ví dụ làm theo cách truyền thống.** Sau synthesis, team viết rất nhiều bản nháp problem statement lên sticky note (một project có hai nhóm người dùng), rồi mỗi nhóm chốt một câu. Câu trên slide có "ai" và "cần gì", không chứa giải pháp, nhưng thiếu phần "vì sao họ cần" (thay bằng ba rào cản gộp trong một câu) và không có insight ID. Đây là hình minh hoạ, không phải dữ liệu của project mẫu.
 
-**Problem statement gắn với evidence.** Trong problem-brief.md của Travel Buddy, bốn problem statement được viết từ survey và interview, giữ ở dạng bản nháp để team chọn. Mỗi dòng có bốn cột: Problem, Problem statement, Evidence và Not covered yet. Ba câu đầu có cả survey và interview. Câu cuối ghi là thin (survey và một interview) và hiệu ứng chưa được đo. Cột Evidence giúp team thấy câu nào đứng vững hơn khi chọn.
+**Problem statement gắn với evidence.** Trong một file problem-brief.md mẫu, bốn problem statement được viết từ survey và interview, giữ ở dạng bản nháp để team chọn. Mỗi dòng có bốn cột: Problem, Problem statement, Evidence và Not covered yet. Ba câu đầu có cả survey và interview. Câu cuối ghi là thin (survey và một interview) và hiệu ứng chưa được đo. Cột Evidence giúp team thấy câu nào đứng vững hơn khi chọn.
 
-**Nhiều problem statement, chọn một.** Một product không chỉ có một problem statement. Insight chỉ ra nhiều vấn đề khác nhau, nên team viết nhiều câu rồi chọn câu nào đáng giải quyết trước. Chỉ câu được chọn làm gốc của một opportunity map. Các câu còn lại giữ lại, ghi lý do chưa chọn, để xem lại khi evidence đổi. Ví dụ Travel Buddy: I1 chỉ ra việc phải dùng 8 đến 10 tool mỗi chuyến, I2 chỉ ra tip địa phương khó tin, I5 chỉ ra những rào cản trước khi thử. Ba vấn đề này đều có evidence, nhưng không làm cùng lúc được. Câu hỏi cho lớp: nếu project của bạn có ba problem statement, bạn chọn câu nào làm trước, và dựa vào đâu?
+**Nhiều problem statement, chọn một.** Một product không chỉ có một problem statement. Insight chỉ ra nhiều vấn đề khác nhau, nên team viết nhiều câu rồi chọn câu nào đáng giải quyết trước. Chỉ câu được chọn làm gốc của một opportunity map. Các câu còn lại giữ lại, ghi lý do chưa chọn, để xem lại khi evidence đổi. Ví dụ ba insight chỉ ra ba vấn đề khác nhau, vấn đề nào cũng có evidence, nhưng team không làm cùng lúc được. Câu hỏi cho lớp: nếu project của bạn có ba problem statement, bạn chọn câu nào làm trước, và dựa vào đâu?
 
 **Từ problem đến opportunity.** Problem statement cho một góc nhìn, chưa cho biết có những cách nào để giải. Opportunity map tách vấn đề đó thành nhiều nhu cầu, mỗi nhu cầu truy về một insight, để team so sánh rồi mới chọn. Ví dụ chung: vấn đề "người dùng bỏ giữa chừng khi thanh toán" tách thành biết tổng tiền từ trước, tin rằng thanh toán an toàn, sửa lại giỏ hàng dễ dàng; ba nhu cầu này dẫn tới ba hướng thiết kế khác nhau.
 
@@ -401,7 +401,7 @@ Torres định nghĩa opportunity là một nhu cầu, pain point hoặc mong mu
 
 **Xếp opportunity.** Một opportunity chỉ một người gặp nhưng khiến họ bỏ dở task vẫn quan trọng hơn một khó chịu nhỏ nhiều người nhắc. Opportunity được xếp theo severity (hậu quả), context (hoàn cảnh xảy ra) và reach (bao nhiêu người, thuộc nhóm nào), không theo số lần nhắc, và đi kèm một câu nêu mẫu không cho biết điều gì.
 
-**Demo.** Trang opportunity-mapping của Travel Buddy dựng cùng một bộ opportunity thành HTML: https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/index.html#/opportunity-mapping. Gốc là outcome "visitors who press Save sign up" (mục tiêu 25% trở lên chưa được xác nhận), bên dưới là năm opportunity xếp hạng, opportunity 1 được đánh dấu test first.
+**Demo.** Trang opportunity-mapping của project mẫu dựng cùng một bộ opportunity thành HTML: https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/index.html#/opportunity-mapping. Bạn chỉ cần nhìn cấu trúc: gốc là một outcome (con số mục tiêu chưa được xác nhận), bên dưới là năm opportunity xếp hạng, opportunity 1 được đánh dấu test first.
 
 **Quy trình làm việc với opportunity.** AI soạn nháp từ insight, bạn chỉnh sửa, rồi AI đối chiếu từng ô với evidence và bạn mở mã quote để xác nhận. Khi bản nháp đã chỉnh xong, lưu thành file markdown và đặt vào `hub/artifacts/` (`type: opportunity`).
 
