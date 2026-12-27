@@ -62,14 +62,14 @@ Keep every insight ID visible.
 **Bước 1. Make insights ready to use**
 
 - Chọn các insight đã qua Challenge. Insight chưa qua thì để ngoài.
-- Mỗi insight là một card có ID, nguồn kèm mã quote, mức mạnh, tag và dòng "nguồn này không cho biết".
+- Mỗi insight là một file có ID, nguồn kèm mã quote, mức mạnh, tag và dòng "nguồn này không cho biết".
 - Lưu một checkpoint trước khi AI chạy.
 
 **Bước 2. Build Insight Hub**
 
-- Sửa bộ rule mẫu cho hợp team: giống card cũ thì gộp nguồn, insight mới thì thêm card, mâu thuẫn hoặc không chắc thì dừng và báo bạn. Gộp là gộp nguồn, không gộp lời và không xoá ý kiến trái chiều.
+- Sửa bộ rule mẫu cho hợp team: giống insight cũ thì gộp nguồn, chưa có thì thêm insight mới, mâu thuẫn hoặc không chắc thì dừng và báo bạn. Gộp là gộp nguồn, không gộp lời và không xoá ý kiến trái chiều.
 - Cho AI chạy theo rule và ghi log mỗi insight một dòng. Dòng nào AI dừng lại thì bạn quyết.
-- Dựng trang có ô tìm theo ID và từ khoá, bộ lọc theo loại card, tag, mức mạnh, và liên kết giữa các card. Thêm opportunity từ map làm trên lớp và gắn với insight của nó.
+- Dựng trang có ô tìm theo ID và từ khoá, bộ lọc theo loại, tag, mức mạnh, và liên kết giữa các mục. Thêm opportunity từ map làm trên lớp và gắn với insight của nó.
 - Tự kiểm: tìm cùng một insight theo ID, theo từ khoá và theo bộ lọc.
 - Nhờ một người khác tìm một insight mà không hướng dẫn họ. Họ tìm không ra thì sửa tên, tag hoặc bộ lọc.
 
@@ -90,13 +90,13 @@ Dùng, đổi hoặc bỏ. Travel Buddy là project mẫu, một phần dữ li�
 
 - [ ] Mỗi dòng trong ba map dẫn về insight ID, hoặc ghi "assumption".
 - [ ] Người trong team tự tìm được insight trên hub.
-- [ ] Mỗi card dẫn về insight ID và mã quote.
+- [ ] Mỗi insight có ID và dẫn về được mã quote.
 - [ ] Log có một dòng cho mỗi insight, và mọi dòng AI dừng lại đều do bạn quyết.
-- [ ] Ý kiến trái chiều vẫn còn trên card, không bị gộp mất.
+- [ ] Ý kiến trái chiều vẫn còn trên insight, không bị gộp mất.
 
 ## Troubleshooting
 
-- **AI bịa source ID hoặc quote:** bỏ card đó khỏi hub, đừng sửa cho khớp.
+- **AI bịa source ID hoặc quote:** bỏ insight đó khỏi hub, đừng sửa cho khớp.
 - **AI gộp lời hai insight:** hoàn tác về checkpoint và nhắc lại dòng "không gộp lời" trong rule.
 - **AI tự điền thông tin vào ô trống của template:** bỏ ô đó đi, hoặc ghi "assumption".
 - **Hết giờ trước khi xong ba map:** làm xong opportunity map trước, hai map còn lại làm tiếp ở nhà.
