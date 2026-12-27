@@ -31,20 +31,15 @@ Buổi này đầu giờ chữa bài về nhà của [Lesson 5](../../05-researc
 
 Insight hub là thư mục `insights/` trong One shared brain của project, nên bạn không cần thêm một công cụ riêng. Tuỳ công ty, nơi này còn được gọi là research repository hay research hub.
 
+Thử trả lời trước khi đọc tiếp: các insight file bạn làm ở [Practice Lesson 5](../../05-research-you-can-trust/materials/research-you-can-trust-practice.md) đang nằm ở đâu, và một đồng nghiệp tìm một cái bằng cách nào? Ở bài về nhà, chính các file này thành card trong hub.
+
 | | |
 |---|---|
-| **What** | Nơi lưu các insight đã kiểm tra, mỗi insight có ID, evidence, ngày và tag. Ví dụ một card trong app giao đồ ăn: khách không tìm thấy hạn chót để huỷ đơn |
+| **What** | Nơi lưu các insight đã kiểm tra, mỗi insight có ID, evidence, ngày và tag. Ví dụ một card ghi là người dùng bỏ ngang lúc đăng ký vì form hỏi quá nhiều |
 | **Why** | Tránh làm lại research cho cùng một câu hỏi, giữ được insight khi team có người nghỉ hay chuyển dự án, và thấy phần nào còn thiếu trước khi research tiếp |
-| **When** | Đóng góp sau khi insight đã qua kiểm tra; tìm trong hub trước khi lên kế hoạch research mới, ví dụ tìm “cancel order” trước khi đi phỏng vấn tiếp; thêm nguồn vào card cũ khi research mới củng cố insight đó |
+| **When** | Khi team muốn có một thư viện insight làm nền tảng cho research; đóng góp insight đã qua kiểm tra và thêm nguồn vào card cũ; tìm trong hub trước khi lên kế hoạch research mới, ví dụ tìm “sign-up” trước khi đi phỏng vấn tiếp |
 | **How with AI** | AI giúp tìm entry liên quan, gợi ý tag, và thêm hoặc gộp card theo rule bạn viết. Chỉ được trích entry có ID |
 | **AI không làm** | Đưa insight chưa qua Challenge vào hub, hoặc tự quyết khi insight mâu thuẫn |
-
-**Nhiều đợt research, một hub.** Dự án thật ít khi chỉ có một đợt research. Bạn phỏng vấn đợt một, chạy survey, rồi phỏng vấn thêm đợt nữa. Để chứa hết vào một hub mà vẫn biết câu nào đến từ đâu:
-
-1. **Mỗi đợt một folder:** mỗi đợt có một mã riêng (R1, R2, R3…), dữ liệu gốc của đợt nào nằm yên trong folder của đợt đó. Mã đợt đứng trước mã quote. Ví dụ `R3-I02#11` là đợt 3, người thứ hai, lượt nói 11.
-2. **Đợt nào cũng dùng cùng một bộ rule:** gộp nguồn vào card cũ, thêm card mới, hoặc dừng lại hỏi bạn (xem phần “Dựng hub theo rule”).
-3. **Một card, nhiều nguồn:** ví dụ minh hoạ, card “khách không tìm thấy hạn chót để huỷ đơn” có nguồn `R1-I01#04` (interview), `R2-S18` (survey) và `R3-I02#11` (interview). Nhìn vào là thấy insight được nhắc lại ở nhiều nơi.
-4. **Hook:** một việc luôn chạy khi có một việc khác xảy ra. Ở đây, cứ xong một đợt research thì bạn chạy rule trên folder của đợt đó. Insight vào hub rồi thì đợt đó mới coi là xong.
 
 **Ví dụ trên lớp.** Có bốn ảnh. Hai ảnh đầu là cách làm truyền thống, hai ảnh sau lấy từ hub của project demo Travel Buddy. Bạn không cần hiểu project trong ảnh, chỉ cần nhìn cách sắp xếp.
 
@@ -66,6 +61,13 @@ Insight hub là thư mục `insights/` trong One shared brain của project, nê
 3. **Mâu thuẫn hoặc không chắc:** dừng và báo bạn. Ví dụ một card ghi giá không phải lý do chính khách rời đi, còn insight mới lại nói ngược. Decision và thứ hạng do bạn quyết, AI không tự đặt decision thành accepted.
 
 Sau đó script dựng một trang từ các card để cả team lọc theo loại, tag và mức mạnh. Trước mỗi lần chạy, lưu một checkpoint (commit hoặc copy folder) và cho AI ghi log card nào được thêm hay gộp, để hoàn tác được. Workflow `add-insights` của workspace duyệt từng dòng trước khi tạo card. Dùng rule như trên thì ít duyệt hơn, nên hãy thử trên một folder nhỏ trước.
+
+**Nhiều đợt research, một hub.** Dự án thật ít khi chỉ có một đợt research. Bạn phỏng vấn đợt một, chạy survey, rồi phỏng vấn thêm đợt nữa. Để chứa hết vào một hub mà vẫn biết câu nào đến từ đâu:
+
+1. **Mỗi đợt một folder:** mỗi đợt có một mã riêng (R1, R2, R3…), dữ liệu gốc của đợt nào nằm yên trong folder của đợt đó. Mã đợt đứng trước mã quote. Ví dụ `R3-I02#11` là đợt 3, người thứ hai, lượt nói 11.
+2. **Đợt nào cũng dùng cùng một bộ rule:** gộp nguồn vào card cũ, thêm card mới, hoặc dừng lại hỏi bạn (phần “Dựng hub theo rule” ở trên).
+3. **Một card, nhiều nguồn:** ví dụ minh hoạ, card “người dùng bỏ ngang lúc đăng ký vì form hỏi quá nhiều” có nguồn `R1-I01#04` (interview), `R2-S18` (survey) và `R3-I02#11` (interview). Nhìn vào là thấy insight được nhắc lại ở nhiều nơi.
+4. **Hook:** một việc luôn chạy khi có một việc khác xảy ra. Ở đây, cứ xong một đợt research thì bạn chạy rule trên folder của đợt đó. Insight vào hub rồi thì đợt đó mới coi là xong.
 
 **Thói quen** (xem [insight-hub-loop.html](../assets/insight-hub-loop.html)):
 
