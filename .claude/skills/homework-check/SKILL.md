@@ -179,5 +179,6 @@ Soạn khi mentor yêu cầu, lưu ở `course/classes/<batch>/private/homework/
 - “What went well”, “What needs to improve”, “What else”: gạch đầu dòng về điểm nhiều bài cùng có, không ghi tên. Xưng “chúng ta”.
 - “Cách hay”: ý riêng của từng bài, giải thích ngắn để người chưa biết thuật ngữ cũng hiểu. Mỗi học viên một ý nếu có bằng chứng, không viết cho đủ.
 - Không đưa điểm Đạt, Chưa đạt vào playback.
+- Thuật ngữ giữ tiếng Anh như trong report (insight, evidence strength, participant, transcript, Methodology, human in charge, recommendation, opportunity…). Tiếng Việt chỉ để nối câu. Áp cho cả thẻ dán board.
 - Mentor cần thẻ dán board: mỗi thẻ một khối ```` ```text ````, gồm tiêu đề, một dòng làm gì, một dòng lợi ích.
 - Nhắc mentor hỏi học viên trước khi chiếu tên. Không chiếu report riêng.
