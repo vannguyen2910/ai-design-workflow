@@ -50,8 +50,12 @@ Insight hub là thư mục `insights/` trong One shared brain của project, nê
 
 - **Research hub trên Dovetail** (credit: Winnie @ Go1): mỗi card là một câu khách nói nguyên văn, kèm người nói và ngày. Mỗi cột là một điều khách muốn làm, nên feedback được xếp theo need chứ không theo tính năng. Cột nhiều card nhất cho biết khách nhắc tới chuyện gì nhiều nhất, chưa nói được vấn đề nặng đến đâu.
 - **Bảng Insights trong mẫu UX Research Hub của Notion:** mỗi insight là một dòng có confidence, ngày, impact, severity và study nguồn. Mọi ô đều do người nhập tay, không có gì kiểm tra insight có quote đỡ phía sau.
-- **[Trang Insights của hub](../assets/insight-hub-list.png):** tìm theo ID hoặc tên, xem theo Cards, Tree hay Matrix, và lọc theo severity.
-- **[Trang một insight](../assets/insight-hub-insight-page.png):** có thông tin để lọc và xếp hạng, điều đã học được, điều chưa biết, và bảng Sources ghi mã nguồn kèm câu trích nguyên văn.
+- **Trang Insights của hub:** tìm theo ID hoặc tên, xem theo Cards, Tree hay Matrix, và lọc theo severity.
+- **Trang một insight:** có thông tin để lọc và xếp hạng, điều đã học được, điều chưa biết, và bảng Sources ghi mã nguồn kèm câu trích nguyên văn.
+
+![Trang Insights của hub Travel Buddy: ô tìm theo ID hoặc tên, ba kiểu xem Cards, Tree, Matrix, các tab lọc theo severity và một hàng card insight](../assets/insight-hub-list.png)
+
+![Trang một insight của hub Travel Buddy: bảng thông tin bên trái, phần Insight và bảng Sources bên phải](../assets/insight-hub-insight-page.png)
 
 **Phát hiện.** Atomic research được đề xuất năm 2018 sau khi một team làm lại nghiên cứu vì không tìm được câu trả lời cũ. NN/g ghi nhận chỉ một tỷ lệ nhỏ tổ chức có vai trò riêng quản lý repository. Nguồn về atomic research chủ yếu là blog của agency và vendor.
 
