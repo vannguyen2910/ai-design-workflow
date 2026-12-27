@@ -29,17 +29,29 @@ Buổi này đầu giờ chữa bài về nhà của [Lesson 5](../../05-researc
 
 ## 1. Insight hub
 
-Insight hub là một phần của One shared brain của project (thư mục `insights/`), không phải một công cụ repository riêng.
+Insight hub là thư mục `insights/` trong One shared brain của project, nên bạn không cần thêm một công cụ riêng. Tuỳ công ty, nơi này còn được gọi là research repository hay research hub.
 
 | | |
 |---|---|
-| **What** | Nơi lưu các insight đã kiểm tra, mỗi insight có ID, evidence, ngày và tag |
-| **Why** | Tránh làm lại research cho cùng một câu hỏi, giữ insight khi người thay đổi, và nối insight với các quyết định về sau |
-| **When** | Đóng góp sau khi insight đã qua kiểm tra; tìm trong hub trước khi lên kế hoạch research mới |
+| **What** | Nơi lưu các insight đã kiểm tra, mỗi insight có ID, evidence, ngày và tag. Ví dụ một card trong app giao đồ ăn: khách không tìm thấy hạn chót để huỷ đơn |
+| **Why** | Tránh làm lại research cho cùng một câu hỏi, giữ được insight khi team có người nghỉ hay chuyển dự án, và thấy phần nào còn thiếu trước khi research tiếp |
+| **When** | Đóng góp sau khi insight đã qua kiểm tra; tìm trong hub trước khi lên kế hoạch research mới, ví dụ tìm “cancel order” trước khi đi phỏng vấn tiếp; thêm nguồn vào card cũ khi research mới củng cố insight đó |
 | **How with AI** | AI giúp tìm entry liên quan, gợi ý tag, và thêm hoặc gộp card theo rule bạn viết. Chỉ được trích entry có ID |
 | **AI không làm** | Đưa insight chưa qua Challenge vào hub, hoặc tự quyết khi insight mâu thuẫn |
 
-**Ví dụ trên lớp.** Có năm ảnh. Hai ảnh đầu là cách làm truyền thống. Ảnh đầu là bảng gom feedback của khách theo điều khách muốn làm, mỗi card giữ người nói, câu nguyên văn và ngày (credit: Winnie @ Go1, Research Hub in Dovetail). Ảnh thứ hai là bảng Insights trong mẫu UX Research Hub của Notion: mỗi insight là một dòng có confidence, ngày, impact, severity và study nguồn, nhưng mọi ô đều do người nhập tay, không có gì kiểm tra insight có quote đỡ phía sau. Ba ảnh sau lấy từ hub của project demo Travel Buddy: trang Insights liệt kê card theo loại và tìm được theo ID, trang một insight có bảng Sources với câu trích nguyên văn, và trang một finding cho thấy các đường đi từ opportunity qua hypothesis và evidence.
+**Nhiều đợt research, một hub.** Dự án thật ít khi chỉ có một đợt research. Bạn phỏng vấn đợt một, chạy survey, rồi phỏng vấn thêm đợt nữa. Để chứa hết vào một hub mà vẫn biết câu nào đến từ đâu:
+
+1. **Mỗi đợt một folder:** mỗi đợt có một mã riêng (R1, R2, R3…), dữ liệu gốc của đợt nào nằm yên trong folder của đợt đó. Mã đợt đứng trước mã quote. Ví dụ `R3-I02#11` là đợt 3, người thứ hai, lượt nói 11.
+2. **Đợt nào cũng dùng cùng một bộ rule:** gộp nguồn vào card cũ, thêm card mới, hoặc dừng lại hỏi bạn (xem phần “Dựng hub theo rule”).
+3. **Một card, nhiều nguồn:** ví dụ minh hoạ, card “khách không tìm thấy hạn chót để huỷ đơn” có nguồn `R1-I01#04` (interview), `R2-S18` (survey) và `R3-I02#11` (interview). Nhìn vào là thấy insight được nhắc lại ở nhiều nơi.
+4. **Hook:** một việc luôn chạy khi có một việc khác xảy ra. Ở đây, cứ xong một đợt research thì bạn chạy rule trên folder của đợt đó. Insight vào hub rồi thì đợt đó mới coi là xong.
+
+**Ví dụ trên lớp.** Có bốn ảnh. Hai ảnh đầu là cách làm truyền thống, hai ảnh sau lấy từ hub của project demo Travel Buddy.
+
+- **Research hub trên Dovetail** (credit: Winnie @ Go1): mỗi card là một câu khách nói nguyên văn, kèm người nói và ngày. Mỗi cột là một điều khách muốn làm, nên feedback được xếp theo need chứ không theo tính năng.
+- **Bảng Insights trong mẫu UX Research Hub của Notion:** mỗi insight là một dòng có confidence, ngày, impact, severity và study nguồn. Mọi ô đều do người nhập tay, không có gì kiểm tra insight có quote đỡ phía sau.
+- **[Trang Insights của hub](../assets/insight-hub-list.png):** tìm theo ID hoặc tên, xem theo Cards, Tree hay Matrix, và lọc theo severity.
+- **[Trang một insight](../assets/insight-hub-insight-page.png):** có thông tin để lọc và xếp hạng, điều đã học được, điều chưa biết, và bảng Sources ghi mã nguồn kèm câu trích nguyên văn.
 
 **Phát hiện.** Atomic research được đề xuất năm 2018 sau khi một team làm lại nghiên cứu vì không tìm được câu trả lời cũ. NN/g ghi nhận chỉ một tỷ lệ nhỏ tổ chức có vai trò riêng quản lý repository. Nguồn về atomic research chủ yếu là blog của agency và vendor.
 
@@ -47,15 +59,15 @@ Insight hub là một phần của One shared brain của project (thư mục `i
 
 1. **Giống một card cũ:** gộp nguồn mới vào card đó. Gộp là gộp nguồn, không gộp lời và không xoá ý kiến trái chiều.
 2. **Insight mới:** thêm một card mới.
-3. **Mâu thuẫn hoặc không chắc:** dừng và báo bạn. Decision và thứ hạng do bạn quyết, AI không tự đặt decision thành accepted.
+3. **Mâu thuẫn hoặc không chắc:** dừng và báo bạn. Ví dụ một card ghi giá không phải lý do chính khách rời đi, còn insight mới lại nói ngược. Decision và thứ hạng do bạn quyết, AI không tự đặt decision thành accepted.
 
 Sau đó script dựng một trang từ các card để cả team lọc theo loại, tag và mức mạnh. Trước mỗi lần chạy, lưu một checkpoint (commit hoặc copy folder) và cho AI ghi log card nào được thêm hay gộp, để hoàn tác được. Workflow `add-insights` của workspace duyệt từng dòng trước khi tạo card. Dùng rule như trên thì ít duyệt hơn, nên hãy thử trên một folder nhỏ trước.
 
 **Thói quen** (xem [insight-hub-loop.html](../assets/insight-hub-loop.html)):
 
 - Đóng góp mỗi insight đã kiểm tra thành một entry gồm insight ID, mã quote dẫn về, ngày, độ mạnh evidence, tag và người phụ trách.
-- Tìm trước khi hỏi.
-- Cập nhật khi có evidence mới thay vì thêm bản trùng.
+- Có câu hỏi mới thì tìm trong hub trước. Hub có câu trả lời rồi thì dùng lại, mới có một phần thì chỉ research thêm phần còn thiếu.
+- Có evidence mới thì thêm nguồn vào card cũ, không tạo bản trùng.
 - Có người chăm sóc hub (với người làm một mình, chính là bạn).
 
 **Insight hub ở practice.** Ở nhà bạn dựng một hub cho cả team theo hai bước:
