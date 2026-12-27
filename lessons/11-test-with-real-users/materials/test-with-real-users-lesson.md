@@ -123,7 +123,7 @@ Ba điều giúp bạn chọn điểm:
 
 AI có thể đề xuất severity, nhưng bạn chốt điểm cuối, vì AI không biết hậu quả với người dùng và business của bạn. Ghi kèm một dòng lý do (ví dụ "3, vì khách bỏ dở task mà không biết vì sao"). Ở mục 5, severity quyết định việc dev làm.
 
-Xem severity gắn lên màn hình thật trong audit mẫu Travel Buddy: [travel-buddy-ux-audit.html](../assets/travel-buddy-ux-audit.html); màn Connect có ba finding ở mức 4, 3 và 2.
+Xem severity gắn lên màn hình thật trong một audit mẫu (bạn không cần biết sản phẩm, chỉ cần nhìn mỗi finding được chấm ra sao): [travel-buddy-ux-audit.html](../assets/travel-buddy-ux-audit.html); màn Connect có ba finding ở mức 4, 3 và 2.
 
 ### 2.5 Cách chạy một UX Audit với AI
 
@@ -164,6 +164,10 @@ Chụp từng màn rồi đưa cho AI tốn thời gian, nên có vài cách đ�
 
 Dù dùng cách nào, đầu ra vẫn là một bảng finding có ID tiêu chí và evidence như ở mục 2.5, và bạn vẫn lọc qua ba cổng. Ngoài ra còn FigJam (AI ghi finding thành sticky note qua MCP) và công cụ audit dựng từ prototype; công cụ chỉ là vỏ, điều làm audit đáng tin là cross-check finding với principle.
 
+**Trước khi đưa ảnh cho AI.** Mọi thứ trên màn hình đều có thể lọt vào cuộc chat, nên bạn che tên thật, số điện thoại, địa chỉ và thông tin thẻ trước khi upload. Đừng đưa lên design chưa công bố khi chưa được phép, và đừng giao tài khoản thật cho AI agent. Việt Nam có Luật Bảo vệ dữ liệu cá nhân, hiệu lực từ 01/01/2026; hỏi người phụ trách ở công ty bạn trước khi upload dữ liệu thật `[to confirm]`.
+
+Ảnh tĩnh chỉ cho thấy một state. Hover, focus, loading, lỗi nhập, hay người dùng thật có hiểu không thì ảnh không nói được. Chỗ nào ảnh không cho thấy, AI ghi unknown và bạn tự thử.
+
 ### 2.7 AI làm audit tốt đến đâu
 
 - Trong một nghiên cứu, một mô hình ngôn ngữ lớn đánh giá usability chỉ tìm lại khoảng 21,2% vấn đề của chuyên gia, và 24,3% kết quả là false positive.
@@ -173,6 +177,23 @@ Dù dùng cách nào, đầu ra vẫn là một bảng finding có ID tiêu chí
 Cả hai nghiên cứu cùng kết luận AI là phần bổ sung và cần người kiểm tra. Vì vậy, kết quả của một người làm cùng AI là giả thuyết cần người dùng xác nhận, chưa phải kết luận.
 
 **Chạy thử của chương trình (20/11/2026).** Chương trình chạy prompt audit một lần trên màn "Chọn thời gian giao" của Delivery App (bảy vấn đề cài sẵn), kèm `principle-checks.md`, `accessibility-rules.md` và requirement của flow. AI tìm lại cả bảy vấn đề và báo thêm năm finding ngoài đáp án: ba đúng (chữ trắng trên nút cam với tương phản khoảng 3,6:1, thứ tự heading, link trỏ đến một `id` không tồn tại), một sai (thẻ "Phổ biến", vốn hợp lệ) và một còn tranh cãi (nhóm khung giờ không có tên nhóm). AI chấm lệch severity ở ba vấn đề, trong đó chấm vấn đề không hiện cut-off thấp hơn một bậc. Đây là một lần chạy, một màn, một mô hình; không nói gì về prototype của bạn.
+
+---
+
+**Ví dụ trên slide: review app Grab.** Đây là bản review của Winnie trên app Grab tại Việt Nam (23/11/2026, 29 màn, một người đánh giá, không liên kết với Grab), nên mọi finding vẫn là hypothesis.
+
+- **Nhìn cả flow, đừng nhìn từng màn.** Một đơn hiện phí giao Free ở trang tìm kiếm, 47.000đ ở giỏ hàng, rồi 67.000đ ở checkout. Chỉ đưa AI ảnh màn checkout thì nó khó thấy vấn đề này.
+- **AI soạn, bạn chấm.** Có ba finding được hạ severity sau khi mở lại màn hình và bấm thử. Điểm AI đề xuất chỉ là điểm khởi đầu.
+
+### 2.8 So design với bản build: ai kiểm gì
+
+| Ai | Kiểm gì |
+|---|---|
+| **Tool** | Câu hỏi hẹp, chạy lần nào cũng ra kết quả như nhau: tương phản, lỗi accessibility có rule, ảnh bản build mới so với bản cũ, màu và khoảng cách không dùng token |
+| **AI** | Đọc ảnh design và ảnh build để chỉ ra chỗ nghi là lệch, liệt kê state và edge case cần thử, soát nội dung |
+| **Bạn** | Đi hết flow bằng bàn phím và screen reader, thử nội dung thật, xem dấu tiếng Việt có bị cắt hay mất không |
+
+Chương trình chưa tìm thấy nghiên cứu nào đo AI so design với build chính xác đến đâu, nên điều AI chỉ ra mới là nghi ngờ. "Không thấy bug" chỉ là lượt kiểm này chưa thấy.
 
 ---
 
@@ -362,7 +383,7 @@ flowchart LR
   AI --> Y["Bạn: mở timestamp,<br/>kiểm lại SUS, chọn recommendation"]
 ```
 
-Ví dụ từ dự án mẫu Travel Buddy: transcript và recording được đưa cho AI để tổng hợp thành một report markdown, rồi đưa lên hub cho stakeholder và team đọc. Report gom thành vài mẫu chung (ở đây hai mẫu giải thích phần lớn vấn đề), mỗi vấn đề có hành vi hoặc lời trích của participant, màn hình, severity và đề xuất sửa. Đây là dự án mẫu, không phải kết quả của prototype của bạn.
+Ví dụ từ một project mẫu: transcript và recording được đưa cho AI để tổng hợp thành một report markdown, rồi đưa lên hub cho stakeholder và team đọc. Report gom thành vài mẫu chung (ở đây hai mẫu giải thích phần lớn vấn đề), mỗi vấn đề có hành vi hoặc lời trích của participant, màn hình, severity và đề xuất sửa. Đây là dự án mẫu, không phải kết quả của prototype của bạn.
 
 Vì sao rules đòi giữ timestamp và lời nguyên văn? Năm 2023, NN/g thử các công cụ AI phân tích recording của một usability test đã được nhà nghiên cứu phân tích. Công cụ chỉ đọc transcript chứ không nhìn video; NN/g viết rằng người hay AI đều không phân tích được buổi test chỉ từ transcript. Công cụ cũng không nhận mục tiêu nghiên cứu, nên insight không xếp theo ưu tiên, và trích dẫn thường thiếu session hay timestamp. Bài là một mốc thời điểm; công cụ đã cải thiện từ đó.
 
@@ -383,6 +404,8 @@ Giới hạn: đồng nghiệp giúp thấy sớm lỗi usability nhưng chưa c
 | Tin audit của AI | Gửi danh sách AI cho developer mà chưa kiểm | Lọc qua ba cổng và đếm lỗi của AI |
 | Hỏi AI chung chung | "Audit màn này giúp mình" cho ra nhận xét không kiểm lại được | Đưa các file tiêu chí và yêu cầu finding có ID, evidence |
 | Chỉ chạy công cụ tự động rồi coi accessibility xong | Báo cáo "đạt" nhưng chưa ai bấm Tab hay nghe screen reader | Làm đủ ba lượt; ghi rõ dòng nào còn "cần người" |
+| Đếm dòng thay vì đếm vấn đề | Một bug bị ghi thành ba dòng | Gộp các dòng cùng một bug rồi mới chấm severity |
+| Chép quote của AI | Quote có thể không có trong transcript | Mở transcript, tìm đúng câu rồi mới đưa vào report |
 | Câu hỏi dẫn dắt | "Bạn có thấy nút này dễ bấm không?" | Hỏi về điều đã xảy ra, không hỏi ý kiến |
 
 ---

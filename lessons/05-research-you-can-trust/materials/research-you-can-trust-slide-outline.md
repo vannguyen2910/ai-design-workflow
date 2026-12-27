@@ -6,7 +6,7 @@ slide_count: 99
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/4AFDgey1QNAkFuXdiRGvvu"
-last_synced: 2026-12-22
+last_synced: 2026-12-27
 
 ---
 
@@ -65,8 +65,7 @@ last_synced: 2026-12-22
     - Transcript đã ẩn danh trên máy và đã được clean up.
   - 2. Bộ nguyên tắc
     - Bộ Design principles để AI đối chiếu khi làm việc và make decision
-
-  > chúng ta đã có transcript đã được clean up từ Lesson 4 chưa? Có hoặc không, gõ vào chat.
+    - Câu hỏi cho lớp (30 giây): chúng ta đã có transcript đã được clean up từ Lesson 4 chưa? Có hoặc không, gõ vào chat.
 - 🎨 Visual hint: ROWS. Tiêu đề bên trái, hai dòng bên phải, không số, đường kẻ mảnh giữa các dòng; hiện dần theo click.
 
 ---
@@ -197,7 +196,7 @@ last_synced: 2026-12-22
 - Ví dụ: Có (ảnh thật, làm tay).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là một buổi synthesis làm kiểu truyền thống trên bảng.
+  - Đây là một buổi synthesis làm kiểu truyền thống trên bảng. Bạn không cần đọc từng note, chỉ cần nhìn cách nhóm làm.
   - Cả nhóm ghi mọi điều quan sát lên sticky note
   - Bước sau là gom các note thành cụm theo chủ đề, rồi từ các cụm viết ra insight.
   - Cách này thì cả nhóm cùng nhìn và cùng bàn, nhưng rất tốn công khi dữ liệu nhiều.
@@ -208,7 +207,7 @@ last_synced: 2026-12-22
 
 ### STEPS · How to group themes
 - Kicker: Using AI · Synthesis
-- Title: How to *group themes*
+- Title: How to group themes
 - On-slide:
   - 1. Point to the transcripts
   - Already in the hub folder, plus the research question, no team hypothesis
@@ -216,6 +215,7 @@ last_synced: 2026-12-22
   - Exact quotes, each with its code
   - 3. Open the quotes
   - Check every quote behind your top themes
+  - Read the clean transcripts in the hub. Our research question is below. Use only what participants said. Group their quotes into themes. For each theme: a short name, then every quote in it, word for word, with its code. Never rewrite, shorten or invent a quote. Put quotes that fit no theme under “unclassified”.
 - Ví dụ: Có (prompt mẫu).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -242,11 +242,11 @@ last_synced: 2026-12-22
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - 1. Bốn theme
-    - AI chỉ có transcript và research question, nên nó đặt tên theme theo điều participant nói: khung giờ giao, huỷ hoặc đổi đơn, thời gian chờ, giá và phí giao.
+    - AI chỉ có transcript và research question, nên nó đặt tên theme theo điều participant nói. Bạn không cần nhớ tên từng theme, chỉ cần nhìn cách AI gom.
   - 2. Quote nằm hai nơi
-    - Một quote của P2 có hai ý: chờ lâu và so với giá. AI để cả quote ở theme chờ, rồi lặp lại phần nói về giá ở theme giá. Khi phân vân, nhân đôi note là cách làm của affinity mapping.
+    - Có một quote của P2 nói hai ý trong cùng một câu. AI để cả quote ở theme thứ nhất, rồi lặp lại phần còn lại ở theme thứ hai. Khi phân vân, nhân đôi note là cách làm của affinity mapping.
   - 3. Cột “Not in any theme yet”
-    - Bốn quote AI không xếp vào đâu: hai quote chỉ là bối cảnh, một lời khen từ một người, một quote nói không chắc đơn đã vào. Cột này cho thấy điều AI bỏ qua, không chỉ điều nó chọn.
+    - Bốn quote AI không xếp vào đâu: hai quote chỉ là bối cảnh, một lời khen từ một người, và một quote đứng lẻ một mình. Cột này cho thấy điều AI bỏ qua, không chỉ điều nó chọn.
   - 4. Đây mới là bản đầu
     - Chúng ta chưa sửa gì. Bước validate kiểm từng nhóm: có từ hai người không, là pattern hay chỉ là nhãn chủ đề. Bảng chi tiết nằm ở phần Appendix.
     - Lưu ý: AI thường group theo mặt chữ, hoặc lặp lại đúng cách dùng từ của người nói. Judgement về cách group là việc của chúng ta: group the problem, group the behavior, group the need... Mỗi cách group cho ra một bộ theme khác nhau.
@@ -349,21 +349,22 @@ last_synced: 2026-12-22
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - WHAT
-    - Insight statement là một **câu ngắn về một cái finding của một nhóm người dùng cần gì và vì sao, chưa nói tới giải pháp.**
-    - Format: [user] needs [need] so that [goal].
-    - Theme chỉ cho biết người dùng nói về chuyện gì, **insight statement nói thêm họ cần gì.**
+  - Insight statement là một **câu ngắn về một cái finding của một nhóm người dùng cần gì và vì sao, chưa nói tới giải pháp.**
+  - Format: [user] needs [need] so that [goal].
+  - Theme chỉ cho biết người dùng nói về chuyện gì, **insight statement nói thêm họ cần gì.**
   - WHY
-    - Trong research, **giá trị của một finding nằm ở chỗ truy ngược được về dữ liệu gốc**. Insight statement giữ được điều đó.
-    - Mỗi ô kiểm được với quote, ô nào thiếu quote thì thấy ngay, trước khi team ra quyết định dựa trên nó.
+  - Trong research, **giá trị của một finding nằm ở chỗ truy ngược được về dữ liệu gốc**. Insight statement giữ được điều đó.
+  - Mỗi ô kiểm được với quote, ô nào thiếu quote thì thấy ngay, trước khi team ra quyết định dựa trên nó.
   - WHEN
-    - Khi theme còn quá chung để chúng ta có thể take action
-    - Khi cần một statement để cả team cùng bàn, hoặc so sánh insight giữa các lần nghiên cứu.
-    - Không nên skip.
-    - **Không có ai ngồi rảnh mà đi đọc từng transcript và coi trích dẫn**
-    - Insight statement cũng là chỗ cuối cùng kiểm được từng fingdinds với quote.
-    - Bỏ bước này thì thiếu quote cũng không ai thấy, và team dễ làm theo một cách hiểu mà không ai kiểm lại.
+  - Khi theme còn quá chung để chúng ta có thể take action
+  - Khi cần một statement để cả team cùng bàn, hoặc so sánh insight giữa các lần nghiên cứu.
 
   > Có khi nào mng skip qua cái bước Insight Statement này không?
+
+  - Không nên skip.
+  - **Không có ai ngồi rảnh mà đi đọc từng transcript và coi trích dẫn**
+  - Insight statement cũng là chỗ cuối cùng kiểm được từng fingdinds với quote.
+  - Bỏ bước này thì thiếu quote cũng không ai thấy, và team dễ làm theo một cách hiểu mà không ai kiểm lại.
 - 🎨 Visual hint: DIAGRAM. Tiêu đề trái, icon khung viền phải; ba cột What / Why / When, mỗi cột một câu chính và ba dòng, hiện lần lượt theo click.
 
 ---
@@ -381,14 +382,14 @@ last_synced: 2026-12-22
 - Ví dụ: Có (Delivery App).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Khi màn bạn nhờ AI draft cho mình các Insight Statement từ quote và theme trước đó
+  - Khi màn bạn nhờ AI soạn nháp cho mình các Insight Statement từ quote và theme trước đó
   - AI sẽ coi nhưng quote trong cùng 1 theme để viết AI statement
   - 1. Quote của P1
     - P1 nói không tìm thấy chỗ huỷ, phải nhắn hỗ trợ.
   - 2. Quote của P2
     - P2 muốn biết hạn chót trước khi bị tính tiền.
   - 3. Statement AI viết
-    - “A new customer who has just changed their plan needs to know how to cancel or change an order, and the cut-off for doing so, so they aren't charged for an order they no longer want.” Số người nói và mức mạnh ghi riêng, không nằm trong câu.
+    - AI ghép hai quote thành một câu, đủ ba phần: ai, cần gì, để làm gì. Số người nói và mức mạnh ghi riêng, không nằm trong câu.
     - 🟠 Common mistake: không check lại source thì AI dễ bịa thêm, hoặc fill the gap bằng thông tin không chính xác.
     - Vì vậy mỗi câu trong insight phải trỏ được về một quote để có thể validate được
 - 🎨 Visual hint: DIAGRAM. Hai khối: theme với hai quote và chip, mũi tên, statement với chữ "khách mới" tô tím.
@@ -423,14 +424,16 @@ last_synced: 2026-12-22
   - Bốn cách xử lý:
   - Phải biết được how many people nói về vấn đề đó
   - Add a follow-up session: interview đã xong thì không sửa lại được source, nhưng chúng ta vẫn bổ sung được.
-      - hẹn lại vài người đã phỏng vấn, hoặc phỏng vấn thêm vài người, chỉ hỏi phần còn thiếu, ví dụ giá.
-      - dùng câu hỏi “kể lần gần nhất”, “vì sao”, “sau đó thì sao” để lấy hành vi và lý do. AI không bù được phần data chưa hỏi
+  - hẹn lại vài người đã phỏng vấn, hoặc phỏng vấn thêm vài người, chỉ hỏi phần còn thiếu, ví dụ giá.
+  - dùng câu hỏi “kể lần gần nhất”, “vì sao”, “sau đó thì sao” để lấy hành vi và lý do. AI không bù được phần data chưa hỏi
   - Label the evidence strength:
-      - theme chỉ có một hoặc hai người thì gắn nhãn “yếu”, không viết thành insight
+  - theme chỉ có một hoặc hai người thì gắn nhãn “yếu”, không viết thành insight
   - Mark “missing data”:
-      - đánh dấu thiếu data thay vì để AI đoán, và liệt kê câu hỏi cần hỏi thêm ở session sau
+  - đánh dấu thiếu data thay vì để AI đoán, và liệt kê câu hỏi cần hỏi thêm ở session sau
   - Keep it as a hypothesis:
-      - nếu không đủ session thì giữ ở mức hypothesis và đưa vào kế hoạch interview tiếp
+  - nếu không đủ session thì giữ ở mức hypothesis và đưa vào kế hoạch interview tiếp
+  - Moved from the slide:
+  - One voice became a finding.
 - 🎨 Visual hint: DIAGRAM. Trái: thẻ "The mistake" (1 trong 8 interview nói về giá, AI vẫn viết insight); phải: bốn cách sửa đánh số; dưới: một dòng kết.
 
 ---
@@ -777,13 +780,14 @@ last_synced: 2026-12-22
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
+
+  > Lần gần nhất team bạn mở lại persona là khi nào? Bạn có thường đối chiếu các quyết định của mình với persona không?
+
   - Gợi ý trả lời:
   - thường là rất ít.
   - Nhiều team làm persona một lần cho đủ bộ hồ sơ rồi để đó, chỉ mở lại khi cần lên slide.
   - Persona chỉ có giá trị khi được dùng để kiểm quyết định: trước khi chốt một tính năng hay một đoạn copy, hỏi “nhóm nào trong persona cần cái này?”.
   - Nếu không trả lời được thì quyết định đang dựa vào cảm giác, chưa dựa vào người dùng.
-
-  > Lần gần nhất team bạn mở lại persona là khi nào? Bạn có thường đối chiếu các quyết định của mình với persona không?
 - 🎨 Visual hint: Nền tím; line-art trắng một người và một bong bóng có dấu hỏi phía trên tiêu đề, hai dòng căn giữa bên dưới.
 
 ---
@@ -873,7 +877,7 @@ last_synced: 2026-12-22
     - Label A, B, C, D là ID; trong project thật chúng ta thay bằng insight ID (IN-01, IN-02...).
   - 2. Chúng ta nói AI Gom theo hành vi
     - Trước khi gom nhóm, chúng ta chốt target user là ai: khách mới hay khách đang dùng. Hai nhóm có mục tiêu và hành vi khác nhau, trộn chung thì persona không đại diện cho ai.
-    - Trong Delivery App, target là khách mới đặt đơn đầu tiên.
+    - Ví dụ, một app mua hàng có thể chọn target là khách mới, chưa mua lần nào.
     - AI đề xuất nhóm, chúng ta kiểm tra và chọn. Nhóm theo hành vi, không theo tuổi hay nghề
     - Common mistake cũng giống như trong theming, AI hay group theo mặt chữ hơn là behavior mà chúng ta expect
   - 3. Persona
@@ -885,7 +889,7 @@ last_synced: 2026-12-22
 
 ### STEPS · How to build a persona
 - Kicker: Using AI · Persona
-- Title: How to build *a persona*
+- Title: How to build a persona
 - On-slide:
   - 1. Point to the insights
   - Already in the hub, each with an ID
@@ -895,6 +899,7 @@ last_synced: 2026-12-22
   - No insight: delete or mark unknown
   - 4. Visualise in HTML
   - Turn persona.md into a one-page persona
+  - Read the checked insights in the hub. Group them into at most three behaviour groups of new customers, not by age or job. For each group: a name, one sentence, the insight IDs. List the insights that fit no group. Save it as persona.md.
   - Saved run on the course case: 2 groups, 5 of 9 insights fit neither
 - Ví dụ: Có (prompt mẫu).
 - Câu hỏi hay gặp: None.
@@ -944,11 +949,7 @@ last_synced: 2026-12-22
   - Grab some water, see you soon
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
-- Speaker notes:
-  - [Note cho Winnie, không hiện với lớp]
-  - Nhắc lớp nghỉ đúng 5 phút: đứng dậy, uống nước, đi vệ sinh nếu cần.
-  - Đặt hẹn giờ 5 phút ngay khi chiếu slide này, và quay lại đúng giờ để giữ nhịp 90 phút của buổi.
-  - Khi quay lại, mở phần 2 bằng một câu: nửa đầu chúng ta kiểm insight, nửa sau chúng ta gom insight thành bức tranh về người dùng.
+- Speaker notes: (không có)
 - 🎨 Visual hint: TYPOGRAPHIC. Nền vàng, icon đồng hồ line-art phía trên, tiêu đề giữa, một dòng phụ.
 
 ---
@@ -1003,6 +1004,7 @@ last_synced: 2026-12-22
 ---
 
 ### DIAGRAM · Structure of a journey map
+- Status: Ẩn trên deck.
 - Kicker: Structure
 - Title: Structure of a *journey map*
 - On-slide:
@@ -1035,9 +1037,9 @@ last_synced: 2026-12-22
 - Ví dụ: Có (ảnh thật).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là journey map của người mua rau từ nông trại đô thị, đi qua năm giai đoạn: Awareness, Discovery, Consideration, Purchase, Retention.
+  - Đây là một journey map làm kiểu truyền thống, đi qua năm giai đoạn: Awareness, Discovery, Consideration, Purchase, Retention.
   - Chữ trên map rất nhỏ, bạn chưa cần đọc, chỉ cần thấy các hàng: hành động, đường cảm xúc, research insight và opportunity.
-  - Đường cảm xúc xuống thấp nhất ở Consideration, vì người mua thấy giá cao hơn siêu thị.
+  - Đường cảm xúc xuống thấp nhất ở Consideration. Nhìn vào chỗ đó là biết người dùng đang vướng ở bước nào.
   - Đây là hình minh hoạ, không phải dữ liệu của project mẫu. Tiếp theo là một journey map nữa, từ project Go1.
 - 🎨 Visual hint: IMAGE. Tiêu đề góc trên trái, ảnh dọc ở giữa.
 
@@ -1073,7 +1075,8 @@ last_synced: 2026-12-22
 - Ví dụ: Có (Delivery App).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - AI đọc tài liệu rất nhanh, nên ước lượng đường cảm xúc hiệu quả hơn chúng ta nhiều: nó đếm được có bao nhiêu insight, bao nhiêu quote và bao nhiêu lời phàn nàn về từng vấn đề.
+  - AI đọc tài liệu rất nhanh, nên ước lượng đường cảm xúc hiệu quả hơn chúng ta nhiều:
+  - nó đếm được có bao nhiêu insight, bao nhiêu quote và bao nhiêu lời phàn nàn về từng vấn đề.
   - Chúng ta vẫn phải validate: mỗi điểm trên đường cảm xúc phải dẫn về một insight hoặc một quote.
   - Điểm nào chưa có insight thì nó mới là assumption của chúng ta. Ở ví dụ này, giai đoạn thanh toán là một điểm như vậy.
 
@@ -1084,7 +1087,7 @@ last_synced: 2026-12-22
 
 ### STEPS · How to build a journey map
 - Kicker: Using AI · Journey map
-- Title: How to build *a journey map*
+- Title: How to build a journey map
 - On-slide:
   - 1. Set the scope
   - One journey, one actor, the insights
@@ -1094,6 +1097,7 @@ last_synced: 2026-12-22
   - An ID does not prove the feeling
   - 4. Visualise in HTML
   - Turn journey-map.md into a map page
+  - Read the checked insights in the hub. Draw a new customer’s first order in five stages. Each stage: action, emotion, pain, insight ID. No insight behind a cell: write “assumption”, never fill it in. Save it as journey-map.md.
   - Saved run on the course case: 4 of 15 cells came back as assumption
 - Ví dụ: Có (prompt mẫu).
 - Câu hỏi hay gặp: None.
@@ -1102,17 +1106,16 @@ last_synced: 2026-12-22
   - 1. Chốt phạm vi
     - Phần này chúng ta tự làm: chọn một journey, một actor và chốt các giai đoạn. AI làm việc này không hiệu quả.
     - Lý do: AI chỉ thấy những gì có trong dữ liệu, không biết team đang cần quyết định gì, journey bắt đầu và kết thúc ở đâu. Để AI tự chia thì nó hay đưa ra các giai đoạn chung chung, hoặc xếp theo thứ tự người được phỏng vấn kể.
-    - Ở bộ mẫu là đơn đầu tiên của khách mới, từ chọn món đến nhận hàng.
-  - 2. Draft bằng markdown
+    - Ví dụ, một journey có thể là lần mua đầu tiên của khách mới, từ lúc chọn đến lúc nhận.
+  - 2. Soạn nháp bằng markdown
     - Cho AI lưu thành một file markdown (journey-map.md) để sửa từng ô. Câu quan trọng nhất là câu cuối: ô không có insight thì ghi assumption, đừng điền cho đẹp.
   - 3. Kiểm đường cảm xúc
-    - Ô có insight ID chưa chắc đã đúng. Trong lần chạy đã lưu, bước nhận hàng bị ghi “rất tệ” từ IN-01, trong khi IN-01 chỉ nói đơn có thể đến lúc khách vắng nhà.
+    - Ô có insight ID chưa chắc đã đúng. Trong lần chạy đã lưu, AI ghi một bước là “rất tệ” và dẫn về IN-01, trong khi IN-01 chỉ nói bước đó có thể bất tiện.
     - Vì vậy mở từng insight ra đọc trước khi tin điểm cảm xúc.
     - 4 trên 15 ô là assumption. Đó cũng là danh sách câu hỏi cho buổi phỏng vấn sau.
   - 4. Visualise bằng HTML
     - Kiểm xong mới nhờ AI dựng journey-map.md thành một trang HTML. Muốn sửa nội dung thì sửa trong file markdown trước, rồi vẽ lại.
-
-  > Câu hỏi thêm (bỏ qua nếu trễ giờ): Trong journey map gần nhất của bạn, điểm cảm xúc lấy từ đâu?
+    - Câu hỏi thêm (bỏ qua nếu trễ giờ): Trong journey map gần nhất của bạn, điểm cảm xúc lấy từ đâu?
 - 🎨 Visual hint: STEPS. Ba thẻ dọc bên trái nối bằng mũi tên, hiện lần lượt; khung chat giả bên phải chứa prompt, dòng chú thích dưới khung.
 
 ---
@@ -1128,9 +1131,10 @@ last_synced: 2026-12-22
   - Đây là bước 2: AI draft journey map thành một file markdown. Phần trên là thông tin chung, phần dưới là bảng Journey.
   - Mỗi cột là một giai đoạn, mỗi hàng là một lớp thông tin. Ô nào chưa có insight thì ghi assumed, đúng như trong file.
   - Hình là phần đầu của file journey-map.md.
-  - Nguồn: Travel Buddy demo
 
   > ô nào trong file này bạn sẽ mở insight gốc ra kiểm trước?
+
+  - Nguồn: Travel Buddy demo
 - 🎨 Visual hint: IMAGE. Ảnh chụp toàn màn hình, không chữ trên slide.
 
 ---
@@ -1147,9 +1151,10 @@ last_synced: 2026-12-22
   - Hàng Source cho biết mỗi giai đoạn dựa trên survey hay interview. Giai đoạn nào chỉ có một nguồn thì chúng ta kiểm kỹ hơn.
   - Mở file này ra kiểm từng ô trước khi nhờ AI dựng thành HTML ở bước sau.
   - Cuối file journey-map.md còn mục Opportunities: năm nhu cầu mà journey này chỉ ra, mỗi nhu cầu gắn với giai đoạn xảy ra (ví dụ Decision, Service). Đây là chỗ chuyển sang bước sau: năm nhu cầu này chính là các opportunity chúng ta xếp hạng trong cây opportunity.
-  - Nguồn: Travel Buddy demo
 
   > hàng nào trong bảng này dễ bị AI viết quá dữ liệu nhất?
+
+  - Nguồn: Travel Buddy demo
 - 🎨 Visual hint: IMAGE. Ảnh chụp toàn màn hình, không chữ trên slide.
 
 ---
@@ -1182,9 +1187,10 @@ last_synced: 2026-12-22
   - Đây là bước 4: từ file journey-map.md, nhờ AI dựng thành một trang HTML. Nội dung không đổi, chỉ đổi cách nhìn.
   - Đường cảm xúc nằm trên cùng, các hàng bên dưới là action, suy nghĩ, touchpoint, pain point, opportunity và mục tiêu business. Ô nào chưa có insight vẫn ghi assumption, giống trong file markdown.
   - Muốn sửa thì sửa file markdown trước, rồi nhờ AI vẽ lại. Đừng sửa trực tiếp trên HTML.
-  - Nguồn: Travel Buddy demo
 
   > ô nào trong trang này bạn sẽ mở file markdown ra sửa trước?
+
+  - Nguồn: Travel Buddy demo
 - 🎨 Visual hint: IMAGE. Ảnh chụp toàn màn hình, không chữ trên slide.
 
 ---
@@ -1345,7 +1351,7 @@ last_synced: 2026-12-22
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - 1. Câu vấn đề
-    - Ai: người đi du lịch. Chuyện gì: mỗi chuyến phải dùng 8 đến 10 app. Vì sao: chưa có chỗ nào gộp việc khám phá, ngữ cảnh đáng tin từ người đi trước và việc lên kế hoạch.
+    - Bạn không cần hiểu project này, chỉ cần tách câu ra ba phần: ai đang gặp, họ gặp chuyện gì, và vì sao.
   - 2. Và cái statement này là được ghi ra từ rất nhiều Insight
 - 🎨 Visual hint: SPLIT. Trái: câu problem statement và hai khoảng trống; phải: icon line-art điện thoại với nhiều app rời nhau; dòng nguồn ở đáy.
 
@@ -1359,11 +1365,11 @@ last_synced: 2026-12-22
 - Ví dụ: Có (Travel Buddy problem-brief.md).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là phần Problem statements trong problem-brief.md của Travel Buddy. Bốn câu đều viết từ survey và interview, và được giữ ở dạng bản nháp để team chọn.
+  - Đây là phần Problem statements trong một file problem-brief.md mẫu. Bạn chỉ cần nhìn các cột. Bốn câu đều viết từ survey và interview, và được giữ ở dạng bản nháp để team chọn.
   - Mỗi dòng có bốn cột: Problem, Problem statement, Evidence và Not covered yet.
   - Cột Evidence cho biết câu đó dựa vào nguồn nào. Ba câu đầu có cả survey và interview.
   - Câu cuối ghi rõ là thin: chỉ có survey và một interview, và hiệu ứng chưa được đo.
-  - Cột Not covered yet nói điều dữ liệu chưa cho biết, ví dụ người không lên kế hoạch gì hoặc người chọn theo giá.
+  - Cột Not covered yet nói điều dữ liệu chưa cho biết, ví dụ một nhóm người dùng chưa được hỏi.
 - 🎨 Visual hint: IMAGE. Tiêu đề ở trên, ảnh bảng problem statement kèm evidence ở dưới.
 
 ---
@@ -1441,7 +1447,7 @@ last_synced: 2026-12-22
     - Opportunity là nhu cầu, pain point hoặc mong muốn của người dùng: trả lời câu “vấn đề gì”.
     - Solution là cách chúng ta đáp lại: trả lời câu “làm thế nào”.
     - Cách thử: nếu chỉ nghĩ ra đúng một cách làm thì đó là solution, chưa phải opportunity.
-    - Ví dụ Delivery App: “khách cần biết khung giờ giao bị lock lúc nào” là opportunity; “thêm popup cảnh báo trước khi xác nhận” là solution.
+    - Ví dụ: “khách cần biết tổng tiền trước khi trả” là opportunity; “thêm popup hiện tổng tiền” là solution.
 - 🎨 Visual hint: DIAGRAM. Nền ink; các pill viền purple: Outcome ở trên, ba Opportunity, hai Sub Opportunity, nối bằng đường kẻ; hiện theo click.
 
 ---
@@ -1455,13 +1461,12 @@ last_synced: 2026-12-22
 - Ví dụ: Có (ảnh thật).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là opportunity map làm kiểu truyền thống của project urban farming, đọc từ trái sang phải: persona, outcome, problem, opportunity, sub opportunity và solution elements.
-  - Cây có hai nhánh lớn là Urban Farmer và Consumer. Bấm một lần để phóng to nhánh Consumer.
-  - Outcome của Consumer là “Replace supermarket habit with local food shopping that feels equally convenient and trustworthy”. Ô problem chính là câu problem statement của consumer mà chúng ta đã xem.
-  - Từ problem tách ra các opportunity, ví dụ “Buy local food without changing their existing shopping routine” và “help consumers to live more sustainably”. Câu thứ hai được chia tiếp thành sub opportunity, như “make local groceries affordable”.
-  - So với định nghĩa chúng ta vừa xem: gốc vẫn là outcome hoặc problem statement, còn nhánh là nhu cầu. Tuy nhiên, “help consumers to live more sustainably” nghe giống mong muốn của team hơn là nhu cầu của người mua.
+  - Đây là một opportunity map làm kiểu truyền thống. Bạn không cần đọc nội dung từng ô, chỉ cần nhìn cấu trúc, đọc từ trái sang phải: persona, outcome, problem, opportunity, sub opportunity và solution elements.
+  - Cây có hai nhánh lớn, mỗi nhánh cho một nhóm người dùng. Bấm một lần để phóng to một nhánh.
+  - Từ problem tách ra các opportunity, có cái được chia tiếp thành sub opportunity.
+  - So với định nghĩa chúng ta vừa xem: gốc vẫn là outcome hoặc problem statement, còn nhánh là nhu cầu. Tuy nhiên, có nhánh nghe giống mong muốn của team hơn là nhu cầu của người dùng.
   - Chỗ khác rõ nhất là map này đã gắn sẵn giải pháp vào cây, ở cột solution elements. Chúng ta thì dừng ở opportunity, buổi sau mới gắn ý tưởng. Trên cây cũng không có insight ID, nên khó biết nhánh nào có evidence.
-  - Đây là hình minh hoạ, không phải dữ liệu của project mẫu. Tiếp theo chúng ta dựng cây từ insight của Delivery App.
+  - Đây là hình minh hoạ. Tiếp theo chúng ta dựng một cây từ insight.
 - 🎨 Visual hint: IMAGE. Tiêu đề góc trên trái, ảnh cây bên dưới; ảnh phóng to nhánh Consumer hiện đè lên sau một click.
 
 ---
@@ -1478,13 +1483,13 @@ last_synced: 2026-12-22
 - Ví dụ: Có (Delivery App, IN-01 đến IN-03).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Ba bước đầu gói trong một slide: chọn gốc, liệt kê nhu cầu, rồi chia nhánh. Ví dụ này do chương trình soạn từ IN-01 đến IN-03 của Delivery App, chưa review.
+  - Ba bước đầu gói trong một slide: chọn gốc, liệt kê nhu cầu, rồi chia nhánh. Ví dụ này do chương trình soạn từ ba insight mẫu, chưa review. Bạn chỉ cần nhìn cách cây tách nhánh.
   - 1. Chọn gốc
     - Gốc là một outcome, tức hành vi team muốn thấy. Chưa có outcome rõ thì dùng một problem statement đã chốt từ insight.
-    - Metric như "tăng tần suất đặt đơn 15%" không làm gốc được, vì bên dưới không có hành vi nào để đối chiếu.
+    - Một metric như “tăng doanh số 15%” không làm gốc được, vì bên dưới không có hành vi nào để đối chiếu.
     - Câu kiểm tra: gốc xảy ra thì con số kinh doanh có nhích không?
   - 2. Liệt kê nhu cầu
-    - Mỗi opportunity là một nhu cầu hoặc khó khăn của người dùng hay của business, chưa phải giải pháp. "Đưa nút huỷ lên đầu trang" viết lại thành khách cần biết còn huỷ được đến khi nào.
+    - Mỗi opportunity là một nhu cầu hoặc khó khăn của người dùng hay của business, chưa phải giải pháp. “Đưa nút Trợ giúp lên đầu trang” là giải pháp, viết lại thành “người dùng cần biết hỏi ai khi gặp lỗi”.
   - 3. Chia nhánh
     - Cái nào là một phần của cái nào thì gắn lên cha. Mỗi nhánh nhỏ dẫn về một insight ID, không có thì ghi assumption.
 
@@ -1536,7 +1541,7 @@ last_synced: 2026-12-22
 
 ### STEPS · Build the opportunity map with AI
 - Kicker: Using AI · Opportunity
-- Title: Build the map *with AI*
+- Title: Build the map with AI
 - On-slide:
   - 1. Gather your artefacts
   - Outcome, insights, your own list, etc
@@ -1546,6 +1551,7 @@ last_synced: 2026-12-22
   - No source = assumption
   - 4. Visualise in HTML
   - Render the tree as a page
+  - Read the outcome, checked insights, journey map and our opportunity list in the hub. Group the list into branches under the outcome, and suggest missing ones. Write each as a need, not a solution, with its insight ID or “assumption”. Ask before you merge or drop a line. Save it as branches.md.
   - A starting point to argue with. The team scores and chooses.
 - Ví dụ: Có (prompt mẫu).
 - Câu hỏi hay gặp: None.
@@ -1574,9 +1580,10 @@ last_synced: 2026-12-22
   - Đây là bước 2: AI draft cây opportunity thành một file markdown. Phần trên là thông tin chung, rồi đến Desired outcome.
   - Outcome ghi rõ target chưa được xác nhận và chưa có baseline. Chỗ chưa biết thì ghi thẳng ra, không điền cho đẹp.
   - Hình là phần đầu của file opportunity-mapping.md.
-  - Nguồn: Travel Buddy demo
 
   > outcome của bạn đã có baseline chưa?
+
+  - Nguồn: Travel Buddy demo
 - 🎨 Visual hint: IMAGE. Ảnh chụp toàn màn hình, không chữ trên slide.
 
 ---
@@ -1590,11 +1597,12 @@ last_synced: 2026-12-22
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Bảng Opportunities trong cùng file: năm opportunity viết như nhu cầu của người dùng, kèm affected users, evidence, impact và confidence.
-  - Nhánh nào chỉ có survey, chưa có interview, thì confidence thấp hơn. Ví dụ opportunity 4: survey only, chưa hỏi local nào.
-  - Impact và confidence ở đây là bản AI draft, chúng ta review lại.
-  - Nguồn: Travel Buddy demo
+  - Nhánh nào chỉ có survey, chưa có interview, thì confidence thấp hơn. Ví dụ opportunity 4 ghi rõ survey only.
+  - Impact và confidence ở đây là bản AI soạn nháp, chúng ta review lại.
 
   > opportunity nào trong bảng này bạn muốn kiểm lại evidence trước?
+
+  - Nguồn: Travel Buddy demo
 - 🎨 Visual hint: IMAGE. Ảnh chụp toàn màn hình, không chữ trên slide.
 
 ---
@@ -1693,6 +1701,7 @@ last_synced: 2026-12-22
 ---
 
 ### END · Takeaway
+- Status: Ẩn trên deck.
 - Kicker: Takeaway
 - Title: Evidence and contradicting views
 - On-slide:
@@ -1980,6 +1989,7 @@ last_synced: 2026-12-22
 ---
 
 ### COMPARE · Do and don't: group behaviours
+- Status: Ẩn trên deck.
 - Kicker: Using AI · Persona
 - Title: Group *behaviours*
 - On-slide:
@@ -2006,6 +2016,7 @@ last_synced: 2026-12-22
 ---
 
 ### COMPARE · Do and don't: map with a persona
+- Status: Ẩn trên deck.
 - Kicker: Using AI
 - Title: With or without *a persona*
 - On-slide:
@@ -2059,11 +2070,12 @@ last_synced: 2026-12-22
 ---
 
 ### IMAGE · A current journey from a screen recording
-- Kicker: Không có (ảnh toàn màn hình)
-- Title: Không có
+- Title: Journey hiện tại, dựng từ app đang chạy
 - On-slide:
-  - Ảnh: Current journey map of a food delivery app, built from a screen recording: five stages from deciding to order to enjoying the meal, with the assumed emotion curve lowest at finding and choosing a dish, plus rows for actions, touchpoints and what the user expects
-- Ví dụ: có (Delivery App)
+  - Hình: Current journey map of a food delivery app, built from a screen recording: five stages from deciding to order to enjoying the meal, with the assumed emotion curve lowest at finding and choosing a dish, plus rows for actions, touchpoints and what the user expects
+  - Ví dụ · Journey hiện tại, dựng từ app đang chạy trên PROD
+  - Nguồn · Winnie
+- Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Đây là một cách khác để có journey map, dùng khi chúng ta chưa có research nào: dựng journey hiện tại từ chính sản phẩm đang chạy (PROD).
@@ -2073,10 +2085,15 @@ last_synced: 2026-12-22
   - Điểm cần nhớ: bản ghi chỉ cho chúng ta thấy người dùng nhìn thấy gì và bấm gì. Cảm xúc và điều mong đợi trong hình đều ghi “assumed”, tức là giả định, vì chưa có người dùng nào nói ra. Đây đúng là nguyên tắc ô nào chưa có insight thì ghi assumption.
   - Chúng ta dùng bản này làm nền, rồi gắn insight ID từ phỏng vấn lên để biến giả định thành căn cứ.
   - Hình dày nên đọc cấu trúc, không đọc từng chữ. Hình minh hoạ, không phải dữ liệu của project mẫu trong khoá.
-  - Nguồn: Winnie. Journey hiện tại, dựng từ app đang chạy trên PROD.
 
   > ô nào trong hình này chúng ta cần một câu phỏng vấn để xác nhận trước?
+
+  - Nguồn: Winnie. Journey hiện tại, dựng từ app đang chạy trên PROD.
 - 🎨 Visual hint: REAL. Một ảnh kín màn hình, không tiêu đề; chữ trong ảnh giữ nguyên tiếng Anh, nguồn nói trong speaker notes.
+
+---
+
+<!-- Part 3 cũ, đã rời deck chính (sync 2026-12-17): -->
 
 ---
 
@@ -2444,7 +2461,7 @@ last_synced: 2026-12-22
 
 ### STEPS · How to write a design challenge
 - Kicker: Using AI · Design challenge
-- Title: How to write *a design challenge*
+- Title: How to write a design challenge
 - On-slide:
   - 1. Point to the inputs
   - Already in the hub: ranked opportunities and the business outcome
@@ -2452,6 +2469,7 @@ last_synced: 2026-12-22
   - Ask for one challenge and four checks
   - 3. Agree it
   - With Product and Business. Record agreed or pending
+  - Read the ranked opportunities and the business outcome in the hub. Write one design challenge for the top opportunity: For [user] who needs [need] (insight ID), how might we [direction], within [constraint], so that [measure]? Then check it: too broad, too narrow, hides a solution, missing a measure. Mark unconfirmed targets “assumed”.
   - A draft to argue with. Product and Business agree it.
 - Ví dụ: Có (prompt mẫu).
 - Câu hỏi hay gặp: None.
@@ -2508,7 +2526,7 @@ last_synced: 2026-12-22
 - On-slide: Không có câu phụ.
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
-- Speaker notes: None.
+- Speaker notes: (không có)
 - 🎨 Visual hint: TYPOGRAPHIC. Nền tím; line-art trắng hai người đang trò chuyện phía trên tiêu đề.
 
 ---
@@ -2561,31 +2579,6 @@ last_synced: 2026-12-22
 ## Không có trong deck hiện tại
 
 > **Không có trong deck hiện tại.** Giữ ở đây để dùng lại hoặc xoá. Đây là các slide của bản outline cũ chưa có slide tương ứng.
-
----
-
-### COMPARE · Do and don't: map with a persona
-- Kicker: Using AI
-- Title: With or without *a persona*
-- On-slide:
-  - Don't: no persona
-  - AI fills the gaps to look complete, and the map stops matching the target user.
-  - Do: one persona, one map
-  - Every cell needs an insight ID or says assumption. Here the dish-choosing cell is filled, but only on one insight (IN-05).
-- Ví dụ: có
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Cách dùng AI 3 hỏi: persona làm journey map tốt hơn hay chỉ làm nó đầy hơn? Bên trái là cách nên làm (Do), bên phải là cách không nên (Don't).
-  - Chúng ta nhờ AI dựng journey map hai lần, một lần không persona, một lần có persona. Ô nào không có insight thì ghi đúng chữ assumption.
-  - Trên bộ mẫu 10 lượt trích, hai bản gần giống nhau: bản không persona có 4 ô assumption, bản có persona có 5. Bản có persona điền thêm ô hành động ở giai đoạn chọn món và gắn IN-05, nhưng IN-05 chỉ có một note nói khách đánh giá cao số lượng nhà hàng.
-  - Ở lần chạy trước trên bộ 24 note cũ, bản có persona điền thêm quá tay. Lần này không lặp lại, nên đừng coi là kết quả chắc chắn.
-  - Lặp lại ở cả hai bản: cảm xúc “Tốt” ở bước chọn món gắn IN-05, và cảm xúc ở bước nhận hàng gắn IN-01, trong khi hai insight này không nói thẳng cảm xúc.
-  - Journey map không có persona là bad practice: map bị điền cho đủ chứ không khớp với người dùng mục tiêu. Nguyên tắc: một persona có một journey map. Hai bản ở đây chỉ để so sánh.
-  - Khi so, tìm ô chỉ có ở một bản, và ô có insight ID nhưng insight không nói điều ô ghi.
-  - Mức cơ sở: untested. Chúng ta không tìm thấy nghiên cứu đo journey map do AI dựng, chỉ có bài của practitioner nói map do AI sinh là giả thuyết. Đây là cách làm của khoá, chưa được đo.
-
-  > Câu hỏi thêm (bỏ qua nếu trễ giờ): Persona của chúng ta đang làm journey map đầy hơn hay đúng hơn?
-- 🎨 Visual hint: COMPARE. Hai cột Do (trái) và Don't (phải), icon dấu tick và dấu gạch chéo.
 
 ---
 
@@ -3548,6 +3541,8 @@ last_synced: 2026-12-22
 
 <!-- Đã rời deck chính (sync 2026-12-17): -->
 
+---
+
 ### TABLE · Cách dùng AI 1: audit the persona
 - Kicker: Using AI · Persona
 - Title: Soát nguồn *từng dòng*
@@ -3591,6 +3586,8 @@ last_synced: 2026-12-22
 ---
 
 <!-- Bản journey cũ, đã rời deck chính (sync 2026-12-17): -->
+
+---
 
 ### NUMBERED · Journey map
 - Kicker: Định nghĩa
@@ -3828,31 +3825,6 @@ last_synced: 2026-12-22
 
 ---
 
-### IMAGE · A current journey from a screen recording
-- Title: Journey hiện tại, dựng từ app đang chạy
-- On-slide:
-  - Hình: Current journey map of a food delivery app, built from a screen recording: five stages from deciding to order to enjoying the meal, with the assumed emotion curve lowest at finding and choosing a dish, plus rows for actions, touchpoints and what the user expects
-  - Ví dụ · Journey hiện tại, dựng từ app đang chạy trên PROD
-  - Nguồn · Winnie
-- Ví dụ: có (Delivery App)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Slide trước là journey map do AI dựng từ insight. Đây là một cách khác, dùng khi chúng ta chưa có research nào: dựng journey hiện tại từ chính sản phẩm đang chạy (PROD).
-  - Cách làm: quay lại một lần dùng app thật, ví dụ một lần đặt đồ ăn, rồi nhờ AI dựng journey từ bản ghi đó.
-  - Đọc từ trên xuống: năm giai đoạn từ quyết định đặt đến thưởng thức và đặt lại; đường cảm xúc thấp nhất ở bước tìm và chọn món; các hàng bên dưới là hành động, touchpoint, điều người dùng mong đợi.
-  - Ô nét đứt là chỗ có thể vỡ trải nghiệm, ví dụ gợi ý lặp lại đơn cũ.
-  - Điểm cần nhớ: bản ghi chỉ cho chúng ta thấy người dùng nhìn thấy gì và bấm gì. Cảm xúc và điều mong đợi trong hình đều ghi “assumed”, tức là assumption, vì chưa có người dùng nào nói ra. Đây đúng là nguyên tắc ô nào chưa có insight thì ghi assumption.
-  - Chúng ta dùng bản này làm nền, rồi gắn insight ID từ interview lên để biến assumption thành căn cứ.
-  - Hình dày nên đọc cấu trúc, không đọc từng chữ. Hình minh hoạ, không phải dữ liệu của project app giao đồ ăn trong khoá.
-  - Nguồn: Winnie. Journey hiện tại, dựng từ app đang chạy trên PROD.
-
-  > ô nào trong hình này chúng ta cần một câu interview để xác nhận trước?
-- 🎨 Visual hint: REAL. Một ảnh kín màn hình, không tiêu đề; chữ trong ảnh giữ nguyên tiếng Anh, nguồn nói trong speaker notes.
-
----
-
-<!-- Part 3 cũ, đã rời deck chính (sync 2026-12-17): -->
-
 ### SECTION DIVIDER · Opportunity
 - Num: 03
 - Kicker: Opportunity, design challenge and problem brief
@@ -3974,6 +3946,8 @@ last_synced: 2026-12-22
 ---
 
 <!-- Part 3 cũ (từ Root outcome đến AI helps write opportunities), đã rời deck chính (sync 2026-12-17): -->
+
+---
 
 ### COMPARE · Root outcome
 - Kicker: Opportunity map · Step 1
@@ -4299,6 +4273,8 @@ last_synced: 2026-12-22
 
 <!-- Design challenge cũ, đã rời deck chính (sync 2026-12-17): -->
 
+---
+
 ### NUMBERED · Design challenge
 - Kicker: Định nghĩa
 - Title: Design challenge\n*là gì?*
@@ -4424,5 +4400,31 @@ last_synced: 2026-12-22
 
   > brief hiện tại của team chúng ta ghi việc sẽ giải ở đâu, và ai đã đồng ý nó?
 - 🎨 Visual hint: SPLIT. Trái: file problem-brief; phải: ba thẻ giải thích.
+
+---
+
+### COMPARE · Do and don't: map with a persona
+- Status: Không có trong deck hiện tại, giữ ở đây để dùng lại.
+- Kicker: Using AI
+- Title: With or without *a persona*
+- On-slide:
+  - Don't: no persona
+  - AI fills the gaps to look complete, and the map stops matching the target user.
+  - Do: one persona, one map
+  - Every cell needs an insight ID or says assumption. Here the dish-choosing cell is filled, but only on one insight (IN-05).
+- Ví dụ: có
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Cách dùng AI 3 hỏi: persona làm journey map tốt hơn hay chỉ làm nó đầy hơn? Bên trái là cách nên làm (Do), bên phải là cách không nên (Don't).
+  - Chúng ta nhờ AI dựng journey map hai lần, một lần không persona, một lần có persona. Ô nào không có insight thì ghi đúng chữ assumption.
+  - Trên bộ mẫu 10 lượt trích, hai bản gần giống nhau: bản không persona có 4 ô assumption, bản có persona có 5. Bản có persona điền thêm ô hành động ở giai đoạn chọn món và gắn IN-05, nhưng IN-05 chỉ có một note nói khách đánh giá cao số lượng nhà hàng.
+  - Ở lần chạy trước trên bộ 24 note cũ, bản có persona điền thêm quá tay. Lần này không lặp lại, nên đừng coi là kết quả chắc chắn.
+  - Lặp lại ở cả hai bản: cảm xúc “Tốt” ở bước chọn món gắn IN-05, và cảm xúc ở bước nhận hàng gắn IN-01, trong khi hai insight này không nói thẳng cảm xúc.
+  - Journey map không có persona là bad practice: map bị điền cho đủ chứ không khớp với người dùng mục tiêu. Nguyên tắc: một persona có một journey map. Hai bản ở đây chỉ để so sánh.
+  - Khi so, tìm ô chỉ có ở một bản, và ô có insight ID nhưng insight không nói điều ô ghi.
+  - Mức cơ sở: untested. Chúng ta không tìm thấy nghiên cứu đo journey map do AI dựng, chỉ có bài của practitioner nói map do AI sinh là giả thuyết. Đây là cách làm của khoá, chưa được đo.
+
+  > Câu hỏi thêm (bỏ qua nếu trễ giờ): Persona của chúng ta đang làm journey map đầy hơn hay đúng hơn?
+- 🎨 Visual hint: COMPARE. Hai cột Do (trái) và Don't (phải), icon dấu tick và dấu gạch chéo.
 
 ---

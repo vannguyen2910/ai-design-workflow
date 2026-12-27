@@ -2,11 +2,11 @@
 title: "Audit & Test Plan"
 lesson_file: "test-with-real-users-lesson.md"
 level: ""
-slide_count: 44
+slide_count: 62
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/XnVV5JPT8DdVUhCyCKop2v"
-last_synced: 2026-12-13
+last_synced: 2026-12-27
 ---
 
 ## Session metadata
@@ -26,11 +26,15 @@ last_synced: 2026-12-13
 
 ## Slides
 
+---
+
 ### COVER
-- Year: 2026 · UX Level Up
-- Stage: Deliver
-- Title: Audit &\n*Test Plan*
-- Subtitle: Audit prototype, kiểm accessibility và chuẩn bị test với người thật
+- Kicker: 2026 · UX Level Up
+- Title: Audit & Test Plan
+- On-slide:
+  - Deliver
+  - Audit the prototype, check accessibility and prepare to test with real people
+  - Ảnh: A hand holding a sticky note that says “Run a usability test” in front of a wall of pink sticky notes
 - Ví dụ: Không cần. Slide chào và giới thiệu buổi.
 - Câu hỏi hay gặp: None.
 - Right panel photo: Ảnh bàn tay cầm sticky note "Run a usability test" (david-travis, Unsplash)
@@ -38,12 +42,15 @@ last_synced: 2026-12-13
 ---
 
 ### AGENDA
-- Kicker: Lộ trình
-- Title: Nội dung\n*buổi học*
+- Kicker: Roadmap
+- Title: Today's session
 - On-slide:
-  - 01 · UX Audit cùng AI
-  - 02 · Accessibility cùng AI
-  - 03 · Usability test với người thật
+  - 01
+  - UX Audit with AI
+  - 02
+  - Accessibility with AI
+  - 03
+  - Usability test with real people
 - Ví dụ: Không cần. Slide định hướng.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -60,9 +67,9 @@ last_synced: 2026-12-13
 ---
 
 ### MILESTONE · Ice breaker
-- Num: 5
 - Title: Ice Breaker
-- Sub: Bạn hãy kể một lần sản phẩm của bạn được vibe code với team nhưng nhận được complaint từ phía user hoặc stakeholder.
+- On-slide:
+  - Tell us about a time your team vibe coded your product and then got complaints from users or stakeholders.
 - Ví dụ: Không cần. Mỗi người kể trải nghiệm riêng.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -79,13 +86,15 @@ last_synced: 2026-12-13
 ---
 
 ### DIAGRAM · Verification bottleneck
-- Kicker: Nút thắt đã thay đổi
-- Title: Trước và sau khi có AI
+- Kicker: The bottleneck has moved
+- Title: Before and after AI
 - On-slide:
-  - Trước AI
-  - Nút thắt nằm ở khâu làm ra sản phẩm (implementation).
-  - Sau AI
-  - Làm ra sản phẩm nhanh và ít effort hơn, nhưng công việc kiểm tra (verification) vẫn tốn công sức của team nếu như chúng ta không có rules để biết cái nào là đúng hay sai.
+  - Before AI
+  - The bottleneck is in making the product (implementation).
+  - After AI
+  - Making a product is faster and takes less effort, but checking it (verification) still costs the team effort if we have no rules for what is right or wrong.
+  - Ảnh: Software before AI: the bottleneck is in implementation
+  - Ảnh: Software after AI: implementation widens, verification stays narrow
 - Ví dụ: có (AI dựng mười màn hình trong vài phút, còn kiểm tra màn nào đúng thì vẫn mất công như trước.)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -102,9 +111,16 @@ last_synced: 2026-12-13
 ---
 
 ### STATEMENT · Why UX gets skipped
-- Kicker: Thực tế
-- Title: Implement nhanh,\n*UX bị bỏ qua*
-- On-slide: Team cứ build thêm tính năng chồng lên nhau mà không nghĩ lại UX foundation.
+- Kicker: Reality
+- Title: Fast to implement, UX gets skipped
+- On-slide:
+  - + feature
+  - + feature
+  - + feature
+  - + feature
+  - + feature
+  - + feature
+  - UX foundation
 - Ví dụ: cần ví dụ: một tình huống thật của team product (đã ẩn danh) khi tính năng được chồng lên tính năng và người dùng không hài lòng
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -124,13 +140,13 @@ last_synced: 2026-12-13
 
 ### COMPARE · Audit or test
 - Kicker: Method
-- Title: Audit hay Usability test?
+- Title: Audit or usability test?
 - On-slide:
   - UX Audit
-  - Bạn và AI làm UX Audit trong vài giờ, tốn ít effort hơn để có thể chỉ ra chỗ đáng nghi.
+  - You and AI flag what looks suspicious.
   - Usability test
-  - Usability test cho người thật làm task, để biết họ có gặp vấn đề không và vì sao.
-  - Bạn audit trước, để thời gian của người dùng dành cho điều audit chưa trả lời được.
+  - Real people show which ones are real.
+  - Audit first, so users’ time goes to what the audit could not answer.
 - Ví dụ: có (bản nháp, Delivery App: audit thấy thiếu trạng thái "không còn khung giờ nào"; test cho biết khách có thực sự dừng ở đó không)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -150,10 +166,10 @@ last_synced: 2026-12-13
 ---
 
 ### SECTION DIVIDER · UX Audit with AI
-- Num: 01
-- Kicker: Chuyển phần
-- Title: UX Audit\n*cùng AI*
-- Sub: AI soạn finding bản nháp, còn bạn lọc và chấm điểm.
+- Title: UX Audit with AI
+- On-slide:
+  - 01
+  - AI drafts the findings; you filter and score them.
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -169,18 +185,18 @@ last_synced: 2026-12-13
 ---
 
 ### NUMBERED · What is a UX audit
-- Kicker: Định nghĩa
-- Title: UX Audit\n*là gì?*
+- Kicker: Definition
+- Title: UX Audit what is it?
 - On-slide:
-  - WHAT:
-    - Kiểm tra lại experience của một sản phẩm đã dựng theo bộ tiêu chí đã thiết lập.
-    - Ghi vấn đề kèm evidence và severity.
-  - WHY:
-    - Bắt sớm những trải nghiệm bị bỏ sót khi implement nhanh bởi AI
-    - Nếu thiếu bước này, chúng ta sẽ bị lose control những gì AI tạo ra. Và người dùng sẽ là người đầu tiên phát hiện lỗi.
-  - WHEN:
-    - Sau khi dựng prototype, trước usability test.
-    - Không cần khi: Thay đổi chỉ nằm ở một màn hình nhỏ hay impact tới business không cao.
+  - WHAT
+  - Re-checking the experience of a built product against an agreed set of criteria.
+  - Recording problems with evidence and severity.
+  - WHY
+  - Catch early the experiences missed during fast AI implementation
+  - Without this step, we lose control of what AI creates. And users will be the first to find the bugs.
+  - WHEN
+  - After building the prototype, before the usability test.
+  - Not needed when: the change is on one small screen only, or has little business impact.
 - Ví dụ: có (bản nháp, Delivery App: audit màn "Chọn thời gian giao" thấy nút dùng màu thô và thiếu trạng thái hết khung giờ)
 - Câu hỏi hay gặp:
   - UX Audit khác heuristic evaluation ở đâu? Heuristic evaluation là một method nằm trong audit. Audit còn xét cả accessibility, design system, state, nội dung và flow.
@@ -203,7 +219,7 @@ last_synced: 2026-12-13
 ### IMAGE · A traditional UX audit
 
 - Kicker: Ví dụ
-- Title: UX Audit *làm tay*
+- Title: UX Audit done by hand
 - On-slide:
   - Ảnh bảng UX audit làm tay trên spreadsheet: mỗi dòng là một vấn đề, kèm trang, heuristic, mức severity và số chuyên gia nhắc tới. File ảnh: assets/trad-ux-audit-table.webp
 - Ví dụ: có (xem speaker notes)
@@ -222,13 +238,19 @@ last_synced: 2026-12-13
 ---
 
 ### DIAGRAM · Criteria stack
-- Kicker: Đầu vào
-- Title: Bộ tiêu chí để audit UX
+- Kicker: Inputs
+- Title: Criteria for a UX audit
 - On-slide:
-  - 01 · Heuristics: Dùng cho mọi sản phẩm.
-  - 02 · Principles: Principle riêng của product và ràng buộc từ phía business.
-  - 03 · Accessibility: Checklist WCAG
-- Ví dụ: có (trong Delivery App, màn không có xác nhận sau khi chọn khung giờ vi phạm P1; focus không nhìn thấy vi phạm P33; khách không thấy cut-off vi phạm principle riêng của project)
+  - 01
+  - Heuristics
+  - Used for any product.
+  - 02
+  - Principles
+  - The product's own principles and business constraints.
+  - 03
+  - Accessibility
+  - Checklist WCAG
+- Ví dụ: có (một màn không xác nhận gì sau khi bấm nút vi phạm P1; focus không nhìn thấy vi phạm P33; giấu phụ phí đến bước cuối vi phạm principle riêng của sản phẩm)
 - Câu hỏi hay gặp:
   - Mỗi bộ tiêu chí là một file à? Đúng. Mỗi bộ là một file markdown, mỗi dòng có một ID để finding dẫn về.
   - Công ty mình đã có checklist riêng thì sao? Bạn đưa vào file của bộ đó và thêm ID mới, AI sẽ đọc theo đúng file.
@@ -249,15 +271,21 @@ last_synced: 2026-12-13
 ---
 
 ### DIAGRAM · Severity scale
-- Kicker: Thang điểm
-- Title: Thang severity 0 đến 4
+- Kicker: Rating scale
+- Title: Severity scale 0 to 4
 - On-slide:
-  - 0 · Không phải vấn đề
-  - 1 · Thẩm mỹ
-  - 2 · Nhỏ
-  - 3 · Lớn, cần ưu tiên sửa
-  - 4 · Nghiêm trọng, sửa trước khi phát hành: Bạn chọn điểm dựa trên tần suất, tác động và tính lặp lại.
-- Ví dụ: có (trong Delivery App, điểm 3 là thiếu trạng thái “không còn khung giờ nào”; điểm 4 là khách thanh toán rồi mới biết không đổi được khung giờ)
+  - 0
+  - Not a problem
+  - 1
+  - Cosmetic
+  - 2
+  - Minor
+  - 3
+  - Major, prioritise the fix
+  - 4
+  - Critical, fix before release
+  - You pick the score based on frequency, impact and persistence.
+- Ví dụ: có (điểm 3 là màn trống không nói người dùng nên làm gì tiếp; điểm 4 là người dùng trả tiền rồi mới thấy một điều kiện quan trọng)
 - Câu hỏi hay gặp:
   - AI có chấm severity được không? AI đề xuất được, nhưng bạn chốt điểm cuối vì AI không biết hậu quả với người dùng và business của bạn.
   - Hai finding cùng điểm thì sửa cái nào trước? Bạn sửa cái nhiều người có thể gặp hơn, hoặc cái nằm ở layer rộng hơn.
@@ -279,23 +307,33 @@ last_synced: 2026-12-13
 ---
 
 ### IMAGE · Severity on a real screen
-- Kicker: Ví dụ
-- Title: Severity *trên màn hình*
+- Kicker: Example
+- Title: Severity on screen
 - On-slide:
-  - 1 · Severity 4: Danh sách không có tìm kiếm hay bộ lọc Muốn gặp một người cụ thể phải cuộn cả danh sách
-  - 3 · Severity 3: Danh sách trộn người ở nhiều thành phố Chuyến đi Chiang Mai nhưng vẫn hiện cả người ở Hà Nội
-  - 5 · Severity 2: Huy hiệu “X% match” không giải thích nó là gì Con số từ 64% đến 95% mà không nói dựa trên điều gì
-- Ví dụ: có (dự án mẫu Travel Buddy trong workspace-template; level gốc Critical, Minor, Cosmetic quy về thang 0 đến 4)
+  - 1
+  - Severity 4
+  - The list has no search or filter
+  - To find a specific person you have to scroll the whole list
+  - 3
+  - Severity 3
+  - The list mixes people from several cities
+  - A Chiang Mai trip still shows people in Hanoi
+  - 5
+  - Severity 2
+  - The “X% match” badge does not explain what it is
+  - Numbers from 64% to 95% with no basis given
+  - Ảnh: Travel Buddy's Connect · Browse screen, with pins 1, 3 and 5
+- Ví dụ: có (một màn hình thật của project mẫu; level gốc Critical, Minor, Cosmetic quy về thang 0 đến 4)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
-  > Slide trước cho bạn thang severity. Đây là một màn hình thật của Travel Buddy, Connect, với ba finding ghim đúng chỗ nó xuất hiện. Số trong vòng tròn là mã finding.
+  > Slide trước cho bạn thang severity. Đây là một màn hình thật với ba finding ghim đúng chỗ nó xuất hiện. Bạn không cần biết sản phẩm này, chỉ cần nhìn mỗi finding được chấm điểm ra sao. Số trong vòng tròn là mã finding.
 
   > Ba finding, từ nặng đến nhẹ:
 
-  - Mức 4 (ghim 1): màn không có tìm kiếm hay bộ lọc, nên muốn gặp một người cụ thể phải cuộn cả danh sách. Nó chặn một task chính nên tần suất và tác động đều cao
-  - Mức 3 (ghim 3): danh sách trộn người ở nhiều thành phố; người ở Chiang Mai và Hà Nội cùng hiện cho một chuyến đi Chiang Mai
-  - Mức 2 (ghim 5): huy hiệu “X% match” không giải thích dựa trên điều gì. Người dùng vẫn đi tiếp được
+  - Mức 4 (ghim 1): lỗi này chặn một task chính nên tần suất và tác động đều cao
+  - Mức 3 (ghim 3): người dùng thấy kết quả không hợp với điều họ cần nên dễ chọn nhầm
+  - Mức 2 (ghim 5): một nhãn chưa rõ nghĩa, nhưng người dùng vẫn đi tiếp được
 
   > **Mỗi finding có ghim trên ảnh nên developer và PO nhìn là biết lỗi ở đâu, không cần đoán.**
 
@@ -305,15 +343,25 @@ last_synced: 2026-12-13
 ---
 
 ### PROCESS · How to run an audit with AI
-- Kicker: Cách làm
-- Title: Chạy một audit cùng AI
+- Kicker: How to
+- Title: Running an audit with AI
 - On-slide:
-  - 01 · Bạn tự rà 5 phút trước khi hỏi AI.
-  - 02 · Bạn đưa AI các màn hình, các file tiêu chí và requirement của flow.
-  - 03 · AI trả về bảng finding gồm màn, ID tiêu chí, evidence và severity đề xuất.
-  - 04 · Bạn lọc finding qua ba cổng: thấy được trên màn hình, vi phạm tiêu chí đã gán, người dùng thật có gặp.
-  - 05 · Bạn kiểm tra lại finding AI làm sai hoặc bỏ sót.
-- Ví dụ: có (trong Delivery App, bạn tự ghi ba điều; AI nhận màn HTML, principle-checks.md và accessibility-rules.md rồi trả một bảng finding; bạn đếm hai finding sai và hai điều bạn thấy mà AI bỏ sót)
+  - You
+  - 1 Look first
+  - Note what you see before AI does
+  - You to AI
+  - 2 Give inputs
+  - Screens, criteria files, requirements
+  - AI
+  - 3 Get a table
+  - Screen, criterion ID, evidence, severity
+  - You
+  - 4 Three gates
+  - On screen? Breaks a criterion? Real users hit it?
+  - You
+  - 5 Check again
+  - What AI got wrong or missed
+- Ví dụ: có (bạn tự ghi ba điều; AI nhận màn HTML, principle-checks.md và accessibility-rules.md rồi trả một bảng finding; bạn đếm hai finding sai và hai điều bạn thấy mà AI bỏ sót)
 - Câu hỏi hay gặp:
   - Ba cổng là gì? Một là finding có thấy được trên màn hình không. Hai là nó có vi phạm tiêu chí đã gán không. Ba là người dùng thật có gặp không.
   - Tại sao phải tự rà trước? Để bạn có mốc so sánh với AI và đếm được lỗi của nó.
@@ -340,13 +388,19 @@ last_synced: 2026-12-13
 ---
 
 ### IMAGE · AI audit on a live environment
-- Kicker: Ví dụ phổ biến
-- Title: Audit trên môi trường thật
+- Kicker: Common example
+- Title: Auditing on the PROD/SIT environment
 - On-slide:
-  - Dùng khi bạn có quyền vào môi trường test hoặc production.
-  - 01 · Có quyền truy cập: Bạn có quyền đăng nhập, hoặc cho AI dùng chế độ truy cập trình duyệt.
-  - 02 · Cần cách xử lý riêng: Mỗi môi trường cần workaround riêng, ví dụ tài khoản thử và quyền chỉ đọc.
-  - 03 · Danh sách có ưu tiên: AI đối chiếu với principle và trả danh sách audit kèm mức ưu tiên.
+  - Use this when you have access to the test or production environment.
+  - 01
+  - Access
+  - You have login access, or let AI use its browser access mode.
+  - 02
+  - Needs a workaround
+  - Each needs its own workaround, e.g. test accounts, read-only access.
+  - 03
+  - A prioritised list
+  - AI checks against the principles and returns an audit list with priorities.
 - Ví dụ: Không cần. Slide ví dụ về cách làm.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -365,13 +419,19 @@ last_synced: 2026-12-13
 ---
 
 ### IMAGE · AI audit from a screen recording
-- Kicker: Ví dụ phổ biến
-- Title: Audit từ video quay màn hình
+- Kicker: Common example
+- Title: Auditing from a screen recording
 - On-slide:
-  - Một cách các designer khác đang làm để khỏi phải chụp từng màn hình.
-  - 01 · Quay màn hình: Bạn quay lại lúc đi qua flow, không cần chụp từng màn.
-  - 02 · AI lấy các khung hình: AI dựa vào video để lấy ra những màn quan trọng.
-  - 03 · Đối chiếu với principle: AI so từng khung hình với principle và trả danh sách finding.
+  - A way other designers avoid capturing every screen.
+  - 01
+  - Record the screen
+  - You record the flow instead of capturing each screen.
+  - 02
+  - AI pulls the frames
+  - AI uses the video to pull out the important screens.
+  - 03
+  - Check the principles
+  - AI compares each frame with the principles and returns a findings list.
 - Ví dụ: Không cần. Slide ví dụ về cách làm.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -390,10 +450,12 @@ last_synced: 2026-12-13
 ---
 
 ### IMAGE · AI audit on FigJam
-- Kicker: Ví dụ
-- Title: AI Audit *trên FigJam*
-- On-slide: Audit trên FigJam: Figma nối công cụ AI qua MCP, AI đánh giá theo design principles
-- Ví dụ: có (dự án mẫu Travel Buddy, flow đặt ghế bãi biển)
+- Kicker: Example
+- Title: AI Audit on FigJam
+- On-slide:
+  - Audit on FigJam: Figma connects an AI tool via MCP, and AI evaluates against design principles
+  - Ảnh: Audit of a beach chair booking flow on FigJam: screens in order, each finding a sticky note with hypothesis, Importance and Evidence
+- Ví dụ: có (flow trong ảnh chỉ là mẫu, nhìn cách sắp xếp)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
@@ -401,7 +463,7 @@ last_synced: 2026-12-13
 
   > Cách làm:
 
-  - Học viên đặt các màn hình của flow lên FigJam theo đúng thứ tự, ví dụ flow đặt ghế bãi biển
+  - Học viên đặt các màn hình của flow lên FigJam theo đúng thứ tự. Flow trong ảnh chỉ là mẫu, bạn nhìn cách sắp xếp chứ không cần đọc nội dung
   - Kết nối Figma vào công cụ AI bằng MCP, để AI đọc được màn hình thật thay vì ảnh chụp
   - AI chạy đánh giá dựa trên các Design Principles và ghi mỗi finding thành một sticky note gắn cạnh màn hình
   - Khoảng 1 phút cho slide này
@@ -414,9 +476,11 @@ last_synced: 2026-12-13
 ---
 
 ### IMAGE · UX Audit tool from a prototype
-- Kicker: Ví dụ
-- Title: UX Audit tool *từ prototype*
-- On-slide: Dựng từ prototype, mỗi finding gắn với principle đã đối chiếu
+- Kicker: Example
+- Title: UX Audit tool from a prototype
+- On-slide:
+  - Built from the prototype; each finding is linked to the principle it was checked against
+  - Ảnh: UX Audit tool: the prototype's Connect · Browse screen with finding pins, and a list of 11 findings with severity and principle
 - Ví dụ: có (dự án mẫu Travel Buddy, 11 finding)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -438,32 +502,32 @@ last_synced: 2026-12-13
 ---
 
 ### IMAGE · A finding in markdown
-- Kicker: Ví dụ
-- Title: Finding trong audit report
+- Kicker: Example
+- Title: A finding in the audit report
 - On-slide:
-  - Mỗi finding có screen, tiêu chí, evidence và severity.
-  - Tiêu chí được ghi bằng ID, ví dụ P33.
-  - Điều AI không thấy được thì ghi là unknown.
-  - AI đề xuất severity, còn bạn chốt.
-  - Mã finding
+  - Each finding has a screen, criterion, evidence and severity.
+  - Criteria are recorded by ID, for example P33.
+  - What AI cannot see is marked unknown.
+  - AI proposes severity, you decide.
+  - Finding ID
   - F3
   - Screen
-  - Chọn thời gian giao
-  - Vấn đề
-  - Focus không nhìn thấy ở ô khung giờ
-  - Tiêu chí
-  - P33, focus phải nhìn thấy được
-  - Nguồn
+  - Choose delivery time
+  - Problem
+  - Focus is not visible on the time slot
+  - Criterion
+  - P33, focus must be visible
+  - Source
   - audit
   - Evidence
   - .slot:focus-within { outline: none }
   - Severity
-  - 3, vì khách dùng bàn phím không biết mình đang ở ô nào
-  - Layer cần sửa
+  - 3, because keyboard users cannot tell which slot they are on
+  - Layer to fix
   - token focus
-  - Trạng thái
-  - mở
-- Ví dụ: có (trong Delivery App, F3, màn “Chọn thời gian giao”, tiêu chí P33, evidence là ô khung giờ có outline: none, severity 3 vì khách dùng bàn phím không biết mình đang ở ô nào, layer cần sửa là token focus)
+  - Status
+  - open
+- Ví dụ: có (người dùng bàn phím không thấy mình đang ở lựa chọn nào; tiêu chí P33, evidence là đoạn code có outline: none, layer cần sửa là token focus)
 - Câu hỏi hay gặp:
   - Vì sao ghi layer ngay trong finding? Để khi làm việc với dev, bạn biết cần sửa ở token, component hay một màn riêng mà không phải đoán lại.
 - Speaker notes:
@@ -474,6 +538,7 @@ last_synced: 2026-12-13
   - Cột nguồn ghi audit, test hoặc cả hai. Mình sẽ quay lại cột này ở Lesson 12.
   - Layer cần sửa là chỗ sửa: token, component, shell, template hay một màn riêng. Mình dạy cách chọn ở Lesson 12, bây giờ bạn chỉ cần biết cột này có.
   - Evidence phải mở ra xem được: một đoạn code, một vùng trên ảnh, hoặc một timestamp.
+  - Cách đọc dòng mẫu: vấn đề là người dùng bàn phím không thấy mình đang ở lựa chọn nào, P33 là tiêu chí bị vi phạm, đoạn code là evidence, còn token focus là chỗ sửa. Màn hình cụ thể nào thì ở đây không quan trọng.
   - Template deliver-audit-report.md đã có sẵn các cột này.
   - Khoảng 2 phút cho slide này
 
@@ -482,16 +547,50 @@ last_synced: 2026-12-13
 
 ---
 
-### COMPARE · What AI audit gets right and wrong
-- Kicker: So sánh
-- Title: AI audit tốt đến đâu?
+### NUMBERED · One order, three numbers
+- Kicker: Real example · Grab
+- Title: One order, three numbers
 - On-slide:
-  - AI mạnh ở...
-  - Validate experience nhanh, cover được nhiều flow và màn hình, và soạn bản nháp evidence.
-  - AI có thể tự động chạy xuyên suốt validation để cho team control được quality tốt nhất.
-  - AI yếu ở...
-  - Dễ bỏ sót vấn đề, sinh false positive và không biết hậu quả.
-  - Một nghiên cứu: AI tìm lại khoảng 21% vấn đề của chuyên gia.
+  - 1 · Search results
+  - Delivery fee shows Free.
+  - 2 · Basket
+  - 47,000đ
+  - 3 · Checkout
+  - 67,000đ, about 42% more.
+  - Instructor's own review, Grab app in Vietnam, 23 November 2026, one evaluator. Not affiliated with Grab. The account has no GrabUnlimited.
+  - Ảnh: Search results show a Free delivery fee, with 10,000đ struck through
+  - Ảnh: A basket with one item, 47,000đ
+  - Ảnh: Checkout: subtotal 47,000đ, delivery fee 17,000, small order fee 3,000, total 67,000đ
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là một đơn thật, chỉ mua một ly matcha. Nhìn cả flow mới thấy vấn đề, nhìn từng màn thì không.
+  - Trang kết quả tìm kiếm ghi phí giao là Free. Giá Free này đi kèm biểu tượng GrabUnlimited, còn tài khoản này không phải thành viên.
+  - Giỏ hàng ghi 47,000đ. Tới checkout thì cộng thêm 17,000 phí giao và 3,000 phí đơn nhỏ.
+  - Trong bản review, hai vấn đề này (UX-08 và UX-13) đều ở severity 3: không chặn ai, nhưng giá đổi ngay lúc trả tiền.
+  - Đây là review của một người, nên vẫn là hypothesis cho đến khi test với người dùng.
+
+  > Nếu chỉ đưa AI ảnh màn checkout, nó có thấy vấn đề này không?
+
+---
+
+### COMPARE · What AI audit gets right and wrong
+- Kicker: Comparison
+- Title: How good is an AI audit?
+- On-slide:
+  - 21%
+  - of the experts’ problems found again by AI
+  - Study 1
+  - 24.3% of its raw findings were false alarms.
+  - Study 2, preprint
+  - AI
+  - Five experts combined
+  - 73–77%
+  - 57–63%
+  - Problems found. AI’s list also held many non-issues.
+  - Different set-ups: do not compare the two studies.
+  - Strong: speed, coverage, drafting evidence
+  - Weak: misses problems, cannot judge consequences
 - Ví dụ: có (chạy thử của chương trình, 20/11/2026, một lần, một màn: AI tìm lại 7 trong 7 vấn đề cài sẵn của màn “Chọn thời gian giao”, báo thêm 5 finding ngoài đáp án (3 đúng, 1 sai, 1 còn tranh cãi), và chấm lệch severity ở 3 vấn đề; requirement của flow nằm trong prompt)
 - Câu hỏi hay gặp:
   - Nghiên cứu nào cho con số 21%? Trong một nghiên cứu, một mô hình ngôn ngữ lớn đánh giá usability tìm lại khoảng 21,2% vấn đề của chuyên gia, và 24,3% kết quả là false positive. Một nghiên cứu khác tìm được 73 đến 77% nhưng kèm nhiều non-issue.
@@ -515,6 +614,214 @@ last_synced: 2026-12-13
 
 ---
 
+### NUMBERED · AI drafts findings, you set severity
+- Kicker: Real example · Grab
+- Title: AI drafts findings, you set severity
+- On-slide:
+  - Sev 3
+  - Sev 2
+  - Sev 1
+  - 3
+  - 2
+  - 3
+  - 2
+  - 2
+  - 1
+  - UX-17
+  - Expired card
+  - Help opens in a pop-up
+  - UX-28
+  - Help in several places
+  - Refund path still exists
+  - UX-27
+  - Repeated tip card
+  - Users can still skip it
+  - 30 findings
+  - 3 major
+  - 24 minor
+  - 3 cosmetic
+  - from 29 screens
+  - Instructor’s own review, Grab app in Vietnam, 23 November 2026, one evaluator. Not affiliated with Grab.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Trong bản review Grab, AI soạn finding từ ảnh chụp màn hình, còn người đánh giá quyết định từng cái.
+  - Có ba finding được hạ severity sau khi kiểm tra lại.
+  - Điểm AI đề xuất chỉ là điểm khởi đầu. Bạn mở lại màn hình rồi mới chốt.
+  - Bản này chỉ có một người đánh giá, nên danh sách chưa phải kết luận.
+  - Chi tiết ba finding:
+    - UX-17, thẻ hết hạn, từ 3 xuống 2: kiểm tra lại thì phần trợ giúp mở trong pop-up.
+    - UX-28, trợ giúp nằm rải rác nhiều chỗ, từ 3 xuống 2: vẫn có đường để yêu cầu hoàn tiền.
+    - UX-27, thẻ tip lặp lại và bị cắt chữ, từ 2 xuống 1: người dùng vẫn tip hoặc bỏ qua được.
+
+  > Finding nào của bạn sẽ đổi severity nếu bạn tự bấm thử?
+
+---
+
+### NUMBERED · AI proposes, you verify
+- Kicker: Workflow
+- Title: AI proposes, you verify
+- On-slide:
+  - You
+  - Tools
+  - AI
+  - 1
+  - You look first
+  - Note problems yourself
+  - 2
+  - Run tools
+  - Contrast, scanner, images
+  - 3
+  - Ask narrow questions
+  - One lens per pass
+  - 4
+  - Check each finding
+  - Right, wrong, duplicate?
+  - 5
+  - Set severity
+  - Unsure? Test with users
+  - Delivery App: run all five steps on the “Choose delivery time” screen.
+  - This workflow is pieced together from several sources; no study has tested it as a whole.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - AI là một người đánh giá nữa, không phải người quyết định.
+  - 1. You look first
+    - Bạn tự xem trước, để ý kiến của AI không dẫn mắt bạn.
+  - 2. Run tools
+    - Việc nào có rule rõ thì giao cho tool, vì kết quả lần nào cũng như nhau: tương phản, accessibility scanner, so ảnh giữa các bản build.
+  - 3. Ask narrow questions
+    - Mỗi lượt hỏi AI theo một góc nhìn, với tiêu chí rõ ràng.
+  - 4. Check each finding
+    - Bạn mở lại màn hình và bấm thử. Finding này đúng, sai hay trùng? Finding của AI vẫn là hypothesis cho đến khi bạn làm lại được lỗi đó.
+  - 5. Set severity
+    - Bạn chấm từ 0 đến 4. Chỗ nào chưa chắc thì đem đi test với người dùng.
+
+  > Bạn hay bỏ qua bước nào nhất?
+
+---
+
+### NUMBERED · A prompt for one critique pass
+- Kicker: Example · Delivery App
+- Title: A prompt for one critique pass
+- On-slide:
+  - Context: a customer ordering food on a phone, choosing a delivery time.
+  - Input: a screenshot of the “Choose delivery time” screen, with HTML if available.
+  - Criteria: check Nielsen's heuristics only.
+  - For each finding record: screen and location, what you see, criterion, impact, proposed severity 0–4, confidence, one fix.
+  - What the image does not show, write “cannot tell from the image”.
+  - Merge duplicates. No praise. No evidence, no report.
+  - Context
+  - Who uses it, what they are doing.
+  - Criterion
+  - Do not let AI choose what counts as good.
+  - One pass, one lens
+  - Accessibility and content run in separate passes.
+  - Evidence
+  - So you can open and check it.
+  - Sample prompt put together by the instructor, not tested.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là điểm khởi đầu, bạn sửa lại cho hợp với sản phẩm của mình.
+  - Mỗi flow thì đổi dòng context và dòng tiêu chí.
+  - Chạy thêm các lượt riêng cho accessibility, nội dung và người dùng lần đầu, rồi gộp lại.
+  - Chạy vài lượt mà không ra gì mới thì dừng.
+
+  > Dòng nào trong prompt này bạn chưa bao giờ viết khi hỏi AI?
+
+---
+
+### NUMBERED · Build vs design: who checks what
+- Kicker: Design QA
+- Title: Build vs design: who checks what
+- On-slide:
+  - Design
+  - Build
+  - 1
+  - 2
+  - 3
+  - 1
+  - Tools
+  - Faint text, wrong tokens, old vs new build
+  - 2
+  - AI
+  - Suspected shifts, missing states, odd wording
+  - 3
+  - You
+  - Tab through it, try real content, check Vietnamese diacritics
+  - “No bug found” only means this check did not see one.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Chúng ta chia việc theo loại câu hỏi.
+  - 1. Tools
+    - Tool trả lời câu hỏi hẹp, chạy lần nào cũng ra kết quả như nhau, nhưng chỉ kiểm được một phần: tương phản, lỗi accessibility có rule, ảnh bản build mới so với bản cũ, màu và khoảng cách không dùng token.
+  - 2. AI
+    - AI đọc ảnh design và ảnh build, chỉ ra chỗ nghi là lệch, liệt kê state và edge case cần thử, soát nội dung và thuật ngữ không nhất quán.
+    - Chúng ta chưa tìm thấy nghiên cứu nào đo AI so design với build chính xác đến đâu, nên điều AI chỉ ra mới là nghi ngờ.
+  - 3. You
+    - Bạn đi hết flow bằng bàn phím và screen reader, thử loading, empty, error và tên rất dài, rồi xem dấu tiếng Việt có bị cắt hay mất không.
+    - Kiểm thêm reflow ở bề ngang 320 px và chữ phóng to 200%.
+  - Ví dụ một lựa chọn có outline: none nên không thấy focus. Bấm Tab là biết ngay, còn ảnh tĩnh thì không cho thấy.
+  - Mỗi bug ghi bản build, thiết bị, các bước, kết quả mong đợi và kết quả thật.
+
+  > Bug nào bạn chỉ thấy sau khi đã release?
+
+---
+
+### NUMBERED · Before giving AI images
+- Kicker: Note
+- Title: Before giving AI images
+- On-slide:
+  - A static image shows one state
+  - Loading
+  - Input error
+  - Focus
+  - Hover
+  - Not shown: saved data, or whether users understand
+  - Mask it before you upload
+  - No personal data, unreleased designs, real accounts
+  - Use a company-approved tool, fake data and a staging environment.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Mọi thứ trên màn hình đều có thể lọt vào cuộc chat với AI.
+  - 1. A static image shows one state
+    - Ảnh tĩnh không cho thấy hover, focus và thứ tự bàn phím, loading, lỗi nhập, empty state, dữ liệu còn không sau khi tải lại, hay người dùng thật có hiểu không.
+  - 2. Mask it before you upload
+    - Che dữ liệu cá nhân trước khi chụp hoặc trước khi upload: tên thật, số điện thoại, địa chỉ, thông tin thẻ.
+    - Đừng đưa lên design chưa công bố khi chưa được phép. Đừng giao tài khoản admin hay tài khoản thanh toán thật cho AI agent.
+  - Việt Nam có Luật Bảo vệ dữ liệu cá nhân, hiệu lực từ 1 January 2026. Hỏi người phụ trách ở công ty bạn trước khi upload dữ liệu thật. [to confirm]
+  - Thao tác không hoàn tác được thì cần một người xác nhận.
+
+  > Tấm ảnh gần nhất bạn gửi AI có gì không nên gửi không?
+
+---
+
+### NUMBERED · Run the workflow on one Grab screen
+- Kicker: Activity · In class
+- Title: Run the workflow on one Grab screen
+- On-slide:
+  - 1. Note the problems you see on this screen yourself.
+  - 2. Run the sample prompt with your AI tool.
+  - 3. Label each AI finding: correct, wrong, duplicate, or cannot tell from the image.
+  - 4. Note problems you see that AI missed.
+  - 5. Set severity for the three most solid findings.
+  - Screenshot of the Grab app in Vietnam, 23 November 2026. Not affiliated with Grab.
+  - Ảnh: A shop menu screen in the Grab app: a grid of items, add buttons, a red floating button and a basket bar
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Mục tiêu là tập kiểm tra kết quả của AI, không phải tìm được nhiều bug nhất.
+  - Để học viên tự nhìn trước, rồi mới mở công cụ AI.
+  - Một gợi ý để đối chiếu (UX-09 trong bản review): nút nổi màu đỏ che mất một nút thêm món. Severity cuối cùng là 2.
+  - Hỏi thêm cả lớp: finding nào phải bấm thử trong app mới xác nhận được?
+
+  > AI sai chỗ nào mà nghe rất hợp lý?
+
+---
+
 ### MILESTONE · Quick check
 - Title: Quick check
 - On-slide: Không có câu phụ.
@@ -529,14 +836,20 @@ last_synced: 2026-12-13
 
 ### NUMBERED · Quick check 1
 - Kicker: Quick check
-- Title: AI vừa audit xong một màn hình. *Bạn nên làm gì?*
+- Title: AI has just finished auditing a screen. What should you do?
 - On-slide:
-  - A · Coi các finding là giả thuyết cần kiểm tra
-  - B · Đối chiếu từng finding với màn hình và tiêu chí
-  - C · Bỏ usability test vì AI đã tìm đủ lỗi
-  - D · Đếm cả finding AI báo sai và lỗi AI bỏ sót
-  - E · Gửi thẳng bảng finding cho dev để sửa
-  - Hiện sau một click: Đáp án A, B, D. Kết quả audit của AI là giả thuyết, còn người dùng thật mới xác nhận được.
+  - A
+  - Treat the findings as hypotheses to check
+  - B
+  - Compare each finding with the screen and the criteria
+  - C
+  - Skip the usability test because AI found enough bugs
+  - D
+  - Count both AI's wrong findings and the bugs it missed
+  - E
+  - Send the findings table straight to developers to fix
+  - Answer: A, B, D
+  - AI audit results are hypotheses; only real users can confirm them.
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -551,10 +864,10 @@ last_synced: 2026-12-13
 ---
 
 ### SECTION DIVIDER · Accessibility with AI
-- Num: 02
-- Kicker: Chuyển phần
-- Title: Accessibility\n*cùng AI*
-- Sub: Bạn sẽ có một checklist, ba lượt kiểm, và biết khi nào nên tin AI.
+- Title: Accessibility with AI
+- On-slide:
+  - 02
+  - You will have a checklist, three passes, and know when to trust AI.
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -570,17 +883,17 @@ last_synced: 2026-12-13
 ---
 
 ### NUMBERED · What is accessibility
-- Kicker: Định nghĩa
-- Title: Accessibility\n*là gì?*
+- Kicker: Definition
+- Title: Accessibility what is it?
 - On-slide:
-  - WHAT:
-    - Thiết kế để người khuyết tật và người dùng trong hoàn cảnh khó khăn vẫn dùng được sản phẩm.
-  - WHY:
-    - Có sản phẩm không bán được hoặc không ra mắt được nếu thiếu accessibility.
-    - Nếu thiếu: Người dùng bị chặn, và công ty có thể gặp rủi ro pháp lý.
-  - WHEN:
-    - Kiểm ngay từ lúc audit, đừng để đến cuối.
-    - Không cần khi: Không có trường hợp nào, chỉ có mức yêu cầu khác nhau.
+  - WHAT
+  - Designing so that people with disabilities and users in difficult situations can still use the product.
+  - WHY
+  - Some products cannot be sold or launched without accessibility.
+  - Without it: users are blocked, and the company may face legal risk.
+  - WHEN
+  - Check from the audit stage; do not leave it to the end.
+  - Not needed when: never, only the level of requirement differs.
 - Ví dụ: có (bản nháp, hư cấu, ứng dụng đặt lịch khám: người dùng chỉ dùng bàn phím không chọn được giờ khám, và phiên hết hạn sau hai phút khi họ chưa kịp điền xong)
 - Câu hỏi hay gặp:
   - Chuẩn nào áp dụng? WCAG 2.2 AA là mức nên nhắm. Ở nhiều nơi luật hiện yêu cầu WCAG 2.1 AA, và mức 2.2 đã bao gồm mức đó. Bạn nên kiểm lại với bản gốc và với bộ phận pháp lý của công ty.
@@ -602,9 +915,13 @@ last_synced: 2026-12-13
 ---
 
 ### STATEMENT · AI-built sites and accessibility
-- Kicker: Cảnh báo
-- Title: Trang AI dựng\n*vẫn fail accessibility*
-- On-slide: Nghiên cứu do vendor tài trợ cho thấy cả 15 trang do AI dựng đều trượt WCAG Level A
+- Kicker: Warning
+- Title: AI-built screens still fail accessibility
+- On-slide:
+  - 15 of 15
+  - pages failed WCAG Level A
+  - Vendor-sponsored study, small sample. Read it as a warning, not a measure.
+  - Ảnh: Logo AudioEye
 - Ví dụ: có (VentureBeat, 30/09/2026, bài do AudioEye tài trợ; năm công cụ, mỗi công cụ ba trang; không công bố prompt hay phương pháp)
 - Câu hỏi hay gặp:
   - Con số này có tổng quát được không? Không. Mẫu rất nhỏ, do vendor tài trợ, và bài không nêu prompt hay cách đếm. Chỉ nên dùng như một cảnh báo, chưa phải thước đo.
@@ -624,18 +941,36 @@ last_synced: 2026-12-13
 ---
 
 ### DIAGRAM · Accessibility checklist
-- Kicker: Cách đọc
-- Title: Checklist accessibility cơ bản cho AI
+- Kicker: How to read
+- Title: Basic accessibility checklist for AI
 - On-slide:
-  - P30 · Chữ có tương phản tối thiểu 4.5:1 với nền?: Tool, AI
-  - P32 · Mọi thao tác làm được bằng bàn phím, và focus không bị kẹt?: Người
-  - P33 · Focus state luôn nhìn thấy được?: AI, Người
-  - P34 · Vùng chạm của nút và link tối thiểu 24 x 24 px?: Tool, AI
-  - P35 · Mỗi ô nhập có label hiển thị và tên cho screen reader?: Tool, AI
-  - P36 · Thông báo lỗi nói rõ lỗi gì, ở đâu và cách sửa?: AI, Người
-  - P37 · Ý nghĩa có chỉ nằm ở màu không?: AI, Người
-  - Đưa file này (accessibility-rules.md.) cho AI như là standard cùng prototype, AI có thể run evaluate cho mình
-- Ví dụ: có (trong Delivery App, P30 tương phản chữ do Tool và AI kiểm; P32 bàn phím do Người kiểm; P33 focus nhìn thấy do AI và Người kiểm)
+  - ID
+  - LOOK
+  - WHAT TO CHECK
+  - WHO CAN CHECK
+  - P30
+  - Does text have at least 4.5:1 contrast with the background?
+  - Tool, AI
+  - P32
+  - Can everything be done by keyboard, with no focus trap?
+  - Person
+  - P33
+  - Is the focus state always visible?
+  - AI, Person
+  - P34
+  - Are button and link touch targets at least 24 x 24 px?
+  - Tool, AI
+  - P35
+  - Does each input have a visible label and a screen reader name?
+  - Tool, AI
+  - P36
+  - Do error messages say what is wrong, where, and how to fix it?
+  - AI, Person
+  - P37
+  - Is meaning carried by colour alone?
+  - AI, Person
+  - Give this file (accessibility-rules.md) to AI as the standard along with the prototype, and AI can run the evaluation for us
+- Ví dụ: có (P30 tương phản chữ do Tool và AI kiểm; P32 bàn phím do Người kiểm; P33 focus nhìn thấy do AI và Người kiểm)
 - Câu hỏi hay gặp:
   - Checklist có bao nhiêu dòng? Bản mẫu có 17 dòng từ P30 đến P46, soạn từ WCAG 2.2. Công ty bạn có thể thêm quy tắc riêng từ P47.
   - Dòng nào cũng đo được à? Không. Với những dòng ghi “Người”, AI chỉ trả lời “cần người”.
@@ -658,13 +993,19 @@ last_synced: 2026-12-13
 ---
 
 ### PROCESS · Three passes
-- Kicker: Cách làm
-- Title: Kiểm accessibility cùng AI
+- Kicker: How to
+- Title: Checking accessibility with AI
 - On-slide:
-  - 01 · Công cụ tự động: Chạy trên HTML của prototype.
-  - 02 · AI theo checklist: Đưa AI prototype/PROD và file checklist; AI trả pass, fail, unknown hoặc cần người cho từng dòng.
-  - 03 · Bạn kiểm tra: Kiểm lại các fail và tự làm các dòng cần người, bằng bàn phím và screen reader.
-- Ví dụ: có (trong Delivery App, lượt 1 báo thiếu label ở ô ghi chú; lượt 2 AI trả P33 fail vì CSS có outline: none, P34 fail vì nút khung giờ cao 32 px, P32 cần người; ở lượt 3 bạn bấm Tab, xác nhận P33 và thấy focus nhảy ra khỏi màn)
+  - 01
+  - Automated tools
+  - Run on the prototype's HTML.
+  - 02
+  - AI with the checklist
+  - Give AI the prototype/PROD and the checklist file; AI returns pass, fail, unknown or needs a person for each line.
+  - 03
+  - You check
+  - Re-check the fails and do the lines that need a person yourself, with keyboard and screen reader.
+- Ví dụ: có (lượt 1 báo một ô nhập thiếu label; lượt 2 AI trả P33 fail vì CSS có outline: none, P34 fail vì một nút quá nhỏ, P32 cần người; ở lượt 3 bạn bấm Tab, xác nhận P33 và thấy focus nhảy ra khỏi màn)
 - Câu hỏi hay gặp:
   - Lượt 1 đã đủ chưa? Chưa, vì công cụ tự động chỉ phát hiện một phần vấn đề. Một nghiên cứu của vendor Deque thấy khoảng 57% theo số lượng, còn REI viết là khoảng 30% đến 50%.
   - Bỏ lượt 3 được không? Với sản phẩm healthcare hay finance thì không. Lượt 3 là lượt duy nhất cho thấy người dùng bàn phím và screen reader gặp gì.
@@ -687,15 +1028,21 @@ last_synced: 2026-12-13
 ---
 
 ### COMPARE · GOV.UK and REI
-- Kicker: Ví dụ
-- Title: Audit accessibility\n*ở tổ chức lớn*
+- Kicker: Example
+- Title: Accessibility audits at large organisations
 - On-slide:
-  - GOV.UK
-  - Audit trước public beta, gồm công cụ tự động, kiểm thủ công và công nghệ hỗ trợ.
-  - GOV.UK đề cập rằng không nên chỉ dựa vào công cụ tự động.
-  - REI:
-    - axe-core chạy trong CI và chặn code không đạt trước khi lên production.
-    - REI viết rằng tự động chỉ là một phần: khoảng 30%, và 30 đến 50% ở đoạn kết.
+  - Automated tools
+  - +
+  - Manual checks
+  - +
+  - Assistive tech
+  - All three, before public beta. Automated tools alone are not enough.
+  - REI
+  - code
+  - axe-core in CI
+  - production
+  - Failing code is blocked. REI says automation covers only part: about 30%, or 30 to 50%.
+  - Ảnh: Logo GOV.UK
 - Ví dụ: có (GOV.UK Service Manual, trang testing cập nhật 10/2024; bài REI Engineering, 10/2023; REI tự báo cáo hơn 90% ứng dụng dùng bộ test)
 - Câu hỏi hay gặp:
   - Hai công ty này có dùng AI không? Hai nguồn này không nhắc đến AI. Đây là cách kiểm accessibility mà AI cần đi cùng.
@@ -717,13 +1064,25 @@ last_synced: 2026-12-13
 ---
 
 ### COMPARE · A company checklist as a model file
-- Kicker: Ví dụ thật · GitHub
-- Title: Checklist thành\n*file cho AI*
+- Kicker: Real example · GitHub
+- Title: Checklist as a file for AI
 - On-slide:
-  - 01 · GitHub Accessibility có hướng dẫn viết custom instructions cho công cụ AI coding, ở cấp tổ chức, repo hoặc cá nhân.
-  - 02 · Tiêu chí viết bằng MUST, MUST NOT, SHOULD, ví dụ một checklist cho WCAG 1.3.1.
-  - 03 · Checklist mở rộng WCAG cho coding agent và code review, kèm quy tắc của design system.
-  - 04 · Nên viết ngắn và dán thẳng nội dung, không dán link hay cả bộ WCAG.
+  - WCAG
+  - Design system
+  - Rules the team already has
+  - Example rules, reworded
+  - MUST
+  - tie each error message to its input
+  - MUST NOT
+  - give role presentation to semantic elements
+  - MUST NOT
+  - use a deprecated button
+  - Short. Paste the rule, not a link.
+  - Coding agent
+  - writes with the rules
+  - Code review
+  - checks the same rules
+  - It can sit at organisation, repo or personal level.
 - Ví dụ: có (GitHub Accessibility, trang custom instructions (accessibility.github.com, mục documentation/guide/copilot-instructions); hướng dẫn cho tổ chức được ghi là GA từ 2/4/2026)
 - Câu hỏi hay gặp:
   - Công ty mình chưa có checklist thì sao? Bạn dùng bản mẫu 17 dòng trong template làm mức nền, rồi thêm quy tắc riêng từ P47.
@@ -746,10 +1105,10 @@ last_synced: 2026-12-13
 ---
 
 ### SECTION DIVIDER · Usability test with real users
-- Num: 03
-- Kicker: Chuyển phần
-- Title: Usability\n*test*
-- Sub: Bạn test với người dùng thật, và AI giúp bạn synthesis.
+- Title: Usability test
+- On-slide:
+  - 03
+  - You test with real users, and AI helps you synthesise.
 - Ví dụ: Không cần. Slide chuyển phần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -766,24 +1125,24 @@ last_synced: 2026-12-13
 ---
 
 ### NUMBERED · What is a usability test
-- Kicker: Định nghĩa
-- Title: Usability test\n*là gì?*
+- Kicker: Definition
+- Title: Usability test what is it?
 - On-slide:
-  - WHAT:
-    - Một người thật làm task thật trên prototype, bạn quan sát và hỏi user cách mà họ thao tác trên sản phẩm.
-    - Mục tiêu của buổi test là hiểu thực tế của người dùng, chứ không để họ xác nhận ý tưởng của bạn
-  - WHY:
-    - Bạn thấy thiết kế hỏng ở đâu và vì sao.
-    - Nếu thiếu: Bạn chỉ biết điều mình nghĩ, chứ không biết điều người dùng làm.
-  - WHEN:
-    - Sau audit và sau khi sửa các lỗi hiển nhiên.
-    - Không cần khi: Bạn chỉ cần so hai bản trên lượng lớn người dùng (dùng A/B test).
-- Ví dụ: có (trong Delivery App, nhờ một người hay đặt đồ ăn giao tận nơi thử đặt một đơn lúc 19:00 và quan sát họ dừng ở đâu)
+  - WHAT
+  - A real person does a real task on the prototype; you watch and ask how they use the product.
+  - The goal of a test is to understand users' reality, not to have them confirm your idea
+  - WHY
+  - You see where the design breaks and why.
+  - Without it: you only know what you think, not what users do.
+  - WHEN
+  - After the audit and after fixing the obvious errors.
+  - Not needed when: you only need to compare two versions across many users (use an A/B test).
+- Ví dụ: có (nhờ một người hay mua hàng online thử mua một món trên prototype và quan sát họ dừng ở đâu)
 - Câu hỏi hay gặp:
   - Moderated và unmoderated khác nhau ở đâu? Với moderated, bạn ngồi cùng và hỏi ngay. Với unmoderated, người dùng tự làm và không có bạn bên cạnh.
 - Speaker notes:
 
-  > Một bạn nhờ một người hay đặt đồ ăn thử đặt đơn trên prototype. Người đó dừng năm giây trước nút Thanh toán. Năm giây đó chính là dữ liệu.
+  > Bạn thử hình dung một người đang mua hàng trên prototype của bạn. Họ dừng năm giây trước nút Thanh toán. Năm giây đó chính là dữ liệu.
 
   - Buổi này dạy moderated test: bạn ngồi cùng hoặc gọi video với từng participant.
   - Mục tiêu của buổi test là hiểu thực tế của người dùng, chứ không để họ xác nhận ý tưởng của bạn.
@@ -798,13 +1157,19 @@ last_synced: 2026-12-13
 ---
 
 ### FORMULA · Goal to metric
-- Kicker: Công thức
-- Title: Từ goal đến metric
+- Kicker: Formula
+- Title: From goal to metric
 - On-slide:
-  - 01 · Goal: Điều bạn muốn người dùng làm được.
-  - 02 · Signal: Hành vi bạn quan sát được cho thấy goal đã đạt.
-  - 03 · Metric: Cách bạn đo signal đó.
-- Ví dụ: có (trong Delivery App, goal là khách mới đặt xong đơn đầu và biết khung giờ đã chốt hay còn đổi được; signal là khách dừng đọc cut-off rồi thanh toán không hỏi lại; metric là task success, time on task, số lỗi)
+  - 01
+  - Goal
+  - What you want users to be able to do.
+  - 02
+  - Signal
+  - Behaviour you can observe that shows the goal is met.
+  - 03
+  - Metric
+  - How you measure that signal.
+- Ví dụ: có (với app nào có bước đăng ký, goal là người mới tự đăng ký được; signal là họ đi tới bước cuối mà không cần hỏi; metric là task success, time on task, số lỗi)
 - Câu hỏi hay gặp:
   - HEART là gì? Đây là khung của Google gồm Happiness, Engagement, Adoption, Retention, Task success. Trong test ngắn trên prototype, bạn chủ yếu dùng Task success và Happiness.
 - Speaker notes:
@@ -825,10 +1190,18 @@ last_synced: 2026-12-13
 ---
 
 ### STATEMENT · Small samples
-- Kicker: Giới hạn
-- Title: Mẫu nhỏ, chỉ là\n*tín hiệu*
-- On-slide: Với mẫu nhỏ, bạn chỉ nên dùng SUS và task success để so sánh trước và sau khi sửa.
-- Ví dụ: có (trong Delivery App, 4 trên 5 người hoàn thành task chọn khung giờ; điều đáng học là vì sao một người kẹt, chứ không phải con số 80%)
+- Kicker: Limits
+- Title: Small samples are only signals
+- On-slide:
+  - If 4 of 5 finish
+  - 80% of users will
+  - It shows why one got stuck, not how many will.
+  - Good use
+  - Compare SUS and task success before and after a fix.
+  - Before
+  - After
+  - fix
+- Ví dụ: có (4 trên 5 người hoàn thành task; điều đáng học là vì sao một người kẹt, chứ không phải con số 80%)
 - Câu hỏi hay gặp:
   - SUS là gì? Đây là bảng mười câu hỏi cho điểm từ 0 đến 100. Điểm 68 thường được dùng làm mức tham chiếu trung bình.
   - Bao nhiêu người là đủ? Với một nhóm người dùng, ba đến năm người thường đủ để thấy phần lớn vấn đề lớn.
@@ -849,15 +1222,25 @@ last_synced: 2026-12-13
 ---
 
 ### PROCESS · Recruit and prepare
-- Kicker: Cách làm
-- Title: Chuẩn bị và chạy buổi test
+- Kicker: How to
+- Title: Preparing and running the test
 - On-slide:
-  - 01 · Chọn 3 đến 5 người đúng nhóm người dùng, và hỏi hai câu lọc trước khi mời.
-  - 02 · Dùng AI viết test plan và script.
-  - 03 · Nói rõ với participant có ghi hình hay không và xin họ đồng ý.
-  - 04 · Đưa task rồi im lặng quan sát, và khuyến khích họ nói to suy nghĩ.
-  - 05 · Cuối buổi, bạn cho làm SUS và hỏi một hai câu hỏi mở để lấy feedback tổng quát.
-- Ví dụ: có (trong Delivery App, hai câu lọc là “bạn đã đặt đồ ăn giao tận nơi trong tháng qua chưa” và “bạn thường đặt bằng app nào”; khi người dùng hỏi “chỗ này bấm gì?”, bạn hỏi lại “bạn nghĩ nó sẽ làm gì?”)
+  - Before
+  - 1 Pick 3 to 5
+  - Right user group, two screening questions
+  - Before
+  - 2 Draft the plan
+  - AI drafts the test plan and script
+  - At the start
+  - 3 Ask consent
+  - Say whether you are recording
+  - During
+  - 4 Watch quietly
+  - Give the task, let them think aloud
+  - At the end
+  - 5 Wrap up
+  - SUS, then one or two open questions
+- Ví dụ: có (với app mua sắm, hai câu lọc có thể là “trong tháng qua bạn có mua gì online không” và “bạn thường dùng app nào”; khi người dùng hỏi “chỗ này bấm gì?”, bạn hỏi lại “bạn nghĩ nó sẽ làm gì?”)
 - Câu hỏi hay gặp:
   - Chỉ có bạn bè để mời thì sao? Bạn vẫn test được, nhưng nên ghi rõ đó là giới hạn của mẫu, vì người quen thường khen cho dễ chịu.
   - Người từ chối ghi hình thì sao? Bạn ghi chú tay.
@@ -880,19 +1263,19 @@ last_synced: 2026-12-13
 ---
 
 ### COMPARE · Leading or neutral
-- Kicker: So sánh
-- Title: Dẫn dắt hay trung lập?
+- Kicker: Comparison
+- Title: Leading or neutral?
 - On-slide:
-  - Tránh
-  - Dẫn dắt
-  - Gợi sẵn câu trả lời mong muốn
-  - “Bạn có thấy nút này dễ bấm không?”
-  - Nên dùng
-  - Trung lập
-  - Để người dùng tự kể điều đã xảy ra
-  - “Lúc nãy bạn dừng ở màn này, bạn đang nghĩ gì?”
-  - Task không nói trước cách làm.
-- Ví dụ: có (trong Delivery App, task “Bạn muốn nhận đơn lúc 19:00, hãy thử làm”, không viết “bấm vào ô chọn khung giờ”)
+  - Avoid
+  - Leading
+  - Suggests the answer you want
+  - “Did you find this button easy to tap?”
+  - Use
+  - Neutral
+  - Lets users tell what happened
+  - “You paused on this screen just now. What were you thinking?”
+  - Tasks do not say how to do them.
+- Ví dụ: có (task viết là “Bạn muốn đổi mật khẩu, hãy thử làm”, không viết “mở Cài đặt rồi bấm Bảo mật”)
 - Câu hỏi hay gặp:
   - AI viết script dẫn dắt thì sửa thế nào? Bạn cắt ít nhất một nửa số câu và viết lại các câu dẫn dắt, vì AI hay lặp ý.
 - Speaker notes:
@@ -914,9 +1297,13 @@ last_synced: 2026-12-13
 
 ### STATEMENT · AI is not the user
 - Kicker: Anti AI Pattern
-- Title: AI không\n*đóng vai người dùng*
-- On-slide: Người dùng mô phỏng luôn làm được task, nên che mất đúng chỗ bạn cần thấy.
-- Ví dụ: có (trong Delivery App, một “người dùng” do AI mô phỏng luôn chọn đúng khung giờ và khen màn hình, trong khi hai người thật dừng lại vì không thấy cut-off)
+- Title: AI does not play the user
+- On-slide:
+  - Simulated user
+  - always finishes
+  - Real user
+  - stops: “where is the cut-off?”
+- Ví dụ: có (một “người dùng” do AI mô phỏng luôn làm xong và khen màn hình, trong khi người thật dừng lại vì không tìm thấy thứ họ cần. Trên slide, người dùng thật đang tìm cut-off, tức là lúc cuối cùng còn đổi được đơn)
 - Câu hỏi hay gặp:
   - Dùng AI mô phỏng để thử script trước được không? Được, nhưng chỉ để thử câu chữ. Bạn không dùng kết quả đó để kết luận về người dùng.
 - Speaker notes:
@@ -937,14 +1324,28 @@ last_synced: 2026-12-13
 
 ### PROCESS · Transcript rules
 - Kicker: Use case
-- Title: AI Rules để clean up transcript
+- Title: AI Rules to clean up transcripts
 - On-slide:
-  - 01 · Chắc chắn AI ẩn danh người dùng bằng participant code trước khi synthesis.
-  - 02 · Giữ nguyên văn lời participant, không diễn giải.
-  - 03 · Giữ timestamp và người nói cho mỗi lượt.
-  - 04 · Chỗ nghe không rõ thì ghi “không rõ”, đừng tự bịa ra các insight hay recommendation.
-  - 05 · Không thêm ý, không gộp hay bỏ lượt nói.
-- Ví dụ: có (trong Delivery App, participant nói “chỗ này em tưởng giao liền” thì transcript giữ đúng câu đó kèm 08:15 và nhãn P2, không đổi thành “người dùng không hiểu cut-off”)
+  - Raw recording · illustration
+  - [name] thought it would be delivered right away here, so [noise] the time…
+  - Clean transcript · illustration
+  - 08:15
+  - P2
+  - “I thought it would be delivered right away here.”
+  - 08:21
+  - P2
+  - “So I [unclear] the time.”
+  - Code
+  - not names
+  - Verbatim
+  - no paraphrase
+  - Time, speaker
+  - on every turn
+  - Say “unclear”
+  - never invent
+  - Keep turns
+  - no merge, no drop
+- Ví dụ: có (participant nói “chỗ này em tưởng giao liền” thì transcript giữ đúng câu đó kèm 08:15 và nhãn P2, không đổi thành “người dùng không hiểu màn hình”)
 - Câu hỏi hay gặp:
   - Participant từ chối ghi hình thì sao? Bạn ghi chú tay, rồi gõ lại theo cùng rules.
 - Speaker notes:
@@ -967,10 +1368,12 @@ last_synced: 2026-12-13
 ---
 
 ### IMAGE · Usability report from AI
-- Kicker: Ví dụ thật · Travel Buddy
-- Title: Report test do AI tổng hợp
-- On-slide: AI tổng hợp transcript và recording thành report markdown, rồi đưa lên hub
-- Ví dụ: có (dự án mẫu Travel Buddy: report do AI tổng hợp từ transcript và recording của các buổi test, hiển thị trên hub)
+- Kicker: Real example · Travel Buddy
+- Title: A test report synthesised by AI
+- On-slide:
+  - AI synthesises transcripts and recordings into a markdown report, then it goes on the hub
+  - Ảnh: Travel Buddy's Work page on the hub, the What needs to improve section: two common patterns explain most problems, with a table of observed problem, participant quote, screen, severity and proposed fix
+- Ví dụ: có (report của một project mẫu, do AI tổng hợp từ transcript và recording của các buổi test, hiển thị trên hub)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
 
@@ -984,7 +1387,7 @@ last_synced: 2026-12-13
   - Mỗi vấn đề có hành vi hoặc lời trích của participant, màn hình, severity và đề xuất sửa.
   - Vì report là markdown, bạn sửa được, AI đọc lại được, và hub hiển thị được.
 
-  > Đây là dự án mẫu Travel Buddy, không phải kết quả của prototype của bạn. Bạn vẫn mở timestamp và recording để kiểm lại các finding quan trọng, như ở các slide trước.
+  > Đây là một project mẫu, không phải kết quả của prototype của bạn. Bạn không cần đọc từng vấn đề, chỉ cần nhìn report được sắp xếp ra sao. Bạn vẫn mở timestamp và recording để kiểm lại các finding quan trọng, như ở các slide trước.
 
   > Nếu report test của bạn nằm trên hub, stakeholder sẽ đọc phần nào đầu tiên?
 - 🎨 Visual hint: IMAGE. Ảnh chụp report usability test trên hub, khung bo góc 22 px, một dòng caption bên dưới.
@@ -992,13 +1395,20 @@ last_synced: 2026-12-13
 ---
 
 ### NUMBERED · A test analysed by AI
-- Kicker: Ví dụ thật · NN/g
-- Title: AI đọc recording cần mục tiêu
+- Kicker: Example · NN/g
+- Title: AI reading recordings needs goals
 - On-slide:
-  - NN/g thử công cụ AI phân tích recording của một buổi usability test (2023) và thấy ba chỗ yếu.
-  - 01 · Chỉ đọc transcript: Công cụ không nhìn video, nên thiếu những thao tác người dùng không nói ra.
-  - 02 · Không nhận mục tiêu: Insight không được xếp ưu tiên theo điều bạn cần biết.
-  - 03 · Thiếu nguồn: Trích dẫn và đề xuất không ghi session và timestamp.
+  - NN/g tried an AI tool that analyses a usability test recording (2023) and found three weaknesses.
+  - 01
+  - Reads transcript only
+  - It ignores the video, so unspoken actions are missed.
+  - 02
+  - Takes no goals
+  - Insights are not prioritised by what you need to know.
+  - 03
+  - Missing sources
+  - Quotes and recommendations have no session or timestamp.
+  - Ảnh: Logo Nielsen Norman Group (NN/g)
 - Ví dụ: có (bài của Nielsen Norman Group, 07/2023; công cụ chưa được nêu tên; trang bài ghi công cụ đã cải thiện từ đó)
 - Câu hỏi hay gặp:
   - Bài đã 2023, còn đúng không? Đây chỉ là một mốc thời điểm. Chương trình dùng nó để giải thích lý do của các rule, chứ không để đánh giá công cụ hiện tại.
@@ -1020,13 +1430,19 @@ last_synced: 2026-12-13
 ---
 
 ### NUMBERED · Build your own test tool
-- Kicker: Ví dụ thật · Ngân hàng
-- Title: Tự dựng tool để test nhanh
+- Kicker: Real example · Bank
+- Title: Building your own tool to test quickly
 - On-slide:
-  - Một Senior Product Designer ở một ngân hàng dùng AI dựng tool test chạy trên mobile.
-  - 01 · Vướng ở đâu: Set up trên nền tảng ngoài tốn công, thiếu feature và khó tuỳ chỉnh.
-  - 02 · Cách làm: Tự dựng tool concept test và A/B test, rồi đến từng bàn để test.
-  - 03 · Giới hạn: Người test là đồng nghiệp, chưa ghi data và chưa đo tốc độ.
+  - A Senior Product Designer at a bank used AI to build a test tool that runs on mobile.
+  - 01
+  - The pain
+  - Outside platforms take setup, lack features, resist changes.
+  - 02
+  - How to
+  - Build a concept and A/B test tool, then test desk to desk.
+  - 03
+  - Limits
+  - Testers are colleagues; no data logged, speed not measured.
 - Ví dụ: có (trường hợp thật do một designer kể lại, đã ẩn tên người và công ty; designer chưa xác nhận lại bản ghi `[to confirm]`)
 - Câu hỏi hay gặp:
   - Có nên bỏ hẳn nền tảng bên ngoài không? Ví dụ này chưa trả lời được. Tool tự dựng hợp với test nhanh; khi cần tuyển đúng nhóm người dùng hoặc lưu data, bạn cân nhắc lại.
@@ -1046,11 +1462,46 @@ last_synced: 2026-12-13
 
 ---
 
+### NUMBERED · Four common mistakes when trusting AI
+- Kicker: Note
+- Title: Four common mistakes when trusting AI
+- On-slide:
+  - Counting rows, not problems
+  - Three rows, one bug. Merge before rating.
+  - Guessing from a static image
+  - Mark it unknown, then try it yourself.
+  - It runs, so it is accessible
+  - Working flow, faint text. Run all three passes.
+  - Copying AI’s quotes
+  - The quote may not exist. Find the exact words.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Bốn lỗi này dễ lọt vì output của AI nhìn đã gọn gàng sẵn.
+  - 1. Counting rows, not problems
+    - Một bug bị ghi nhiều lần. Bạn gộp các dòng cùng một bug rồi mới chấm severity.
+  - 2. Guessing from a static image
+    - Ảnh tĩnh chỉ cho thấy một state, không có loading hay lỗi nhập. Chỗ nào ảnh không cho thấy thì ghi unknown, rồi tự thử.
+  - 3. It runs, so it is accessible
+    - Prototype chạy đúng flow chưa nói gì về accessibility, kể cả khi prompt có yêu cầu. Chữ vẫn có thể mờ, nút vẫn có thể không có tên. Bạn chạy đủ ba lượt.
+  - 4. Copying AI’s quotes
+    - Quote có thể không có trong transcript. Bạn mở transcript, tìm đúng câu đó rồi mới đưa vào report.
+
+  > Bạn từng gặp lỗi nào trong bốn lỗi này?
+
+---
+
 ### STATEMENT · Contribution, not measurement
-- Kicker: Lưu ý
-- Title: Tín hiệu,\n*chưa phải kết quả*
-- On-slide: Prototype đã test cho bạn tín hiệu về trải nghiệm, chưa chứng minh được tỷ lệ đặt đơn thứ hai tăng
-- Ví dụ: có (trong Delivery App, 4 trên 5 người đặt được đơn; tỷ lệ đặt đơn thứ hai trong 30 ngày chỉ đo được sau launch)
+- Kicker: Note
+- Title: Signals, not yet results
+- On-slide:
+  - Tested prototype
+  - Signals about the experience
+  - Launch
+  - Business result
+  - Needs real data
+  - Not proven yet: that the second-order rate goes up.
+- Ví dụ: có (4 trên 5 người làm xong task; còn khách có quay lại mua tiếp hay không, tức second-order rate trên slide, chỉ đo được sau launch)
 - Câu hỏi hay gặp:
   - Khi nào đo được business outcome? Sau launch, bằng dữ liệu thật. Việc này nằm ngoài phạm vi khoá học.
 - Speaker notes:
@@ -1082,14 +1533,20 @@ last_synced: 2026-12-13
 
 ### NUMBERED · Quick check 2
 - Kicker: Quick check
-- Title: Vì sao không để AI đóng vai người dùng *khi test?*
+- Title: Why not let AI play the user in testing?
 - On-slide:
-  - A · AI không đọc được prototype
-  - B · Người dùng mô phỏng thiên về câu trả lời dễ nghe
-  - C · Hành vi bị lý tưởng hoá nên che mất chỗ người thật vấp
-  - D · AI không giúp được gì trong usability test
-  - E · Người dùng mô phỏng hay fail task nên làm lệch kết quả
-  - Hiện sau một click: Đáp án B, C. Người dùng mô phỏng thường làm được mọi task, nên che mất chỗ bạn cần thấy.
+  - A
+  - AI cannot read the prototype
+  - B
+  - Simulated users lean towards pleasant answers
+  - C
+  - Idealised behaviour hides where real people stumble
+  - D
+  - AI is no help at all in usability testing
+  - E
+  - Simulated users often fail tasks, which skews results
+  - Answer: B, C
+  - Simulated users usually complete every task, which hides what you need to see.
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -1105,47 +1562,59 @@ last_synced: 2026-12-13
 ---
 
 ### Q&A
+- Kicker: You want to ask about
 - Title: Q&A
-- On-slide: audit, accessibility, test, khoá học
+- On-slide:
+  - Today's content
+  - Career direction
+  - The course
 
 ---
 
 ### PRACTICE · Audit, then plan the test
 - Kicker: Practice
-- Title: Audit, then plan the test
+- Title: Audit first, then plan the test
 - On-slide:
-  - Card 1, Audit prototype (Homework):
-    - Audit prototype với các principles
-    - Chạy checklist accessibility cùng AI
-  - Card 2, Plan the test (Homework):
-    - Viết Goals, Signals, Metrics và task
-    - Hẹn 3 đến 5 người test
+  - Homework
+  - Audit prototype
+  - Audit the prototype against the principles
+  - Run the accessibility checklist with AI
+  - Homework
+  - Write the test plan
+  - Write Goals, Signals, Metrics and tasks
+  - Book 3 to 5 testers
 - Speaker notes:
   - Làm ở nhà, mang đến Lesson 12; đầu buổi đó chúng ta chữa bài này
 
 ---
 
 ### END
-- Title: Audit trước,\n*rồi hỏi người thật*
-- On-slide: Next session: Test, Report & Wrap-up
+- Kicker: Takeaway
+- Title: Audit first, then ask real people
+- On-slide:
+  - Next session: Test, Report & Wrap-up
+
+---
 
 ## Appendix. Slides moved out of the teaching flow
 
 *Chiếu khi học viên hỏi. Các slide này không nằm trong luồng dạy chính.*
 
+---
+
 ### DIAGRAM · Six layers of an audit (state, content, flow)
-- Kicker: Phạm vi · 2/2
-- Title: Sáu layer của *UX audit*
+- Kicker: Scope · 2/2
+- Title: The six layers of a UX audit
 - On-slide:
   - State
-  - Các trạng thái ngoài trạng thái lý tưởng: rỗng, đang tải, lỗi.
-  - Đã có trạng thái rỗng, đang tải và lỗi chưa?
+  - States beyond the ideal one: empty, loading, error.
+  - Are there empty, loading and error states yet?
   - Content
-  - Chữ trên giao diện: nhãn, thông báo, hướng dẫn.
-  - Nhãn có nhất quán với content voice không?
+  - Words on the interface: labels, messages, instructions.
+  - Are labels consistent with the content voice?
   - Flow
-  - Chuỗi bước người dùng đi qua để hoàn thành một mục tiêu.
-  - Có khớp yêu cầu và flow đã chọn không?
+  - The chain of steps a user goes through to complete a goal.
+  - Does it match the requirements and the chosen flow?
 - Ví dụ: có (trong Delivery App: thiếu trạng thái “không còn khung giờ nào” là layer state; “Đơn hàng” chỗ này nhưng “Order” chỗ kia là layer content; thiếu xác nhận sau khi chọn khung giờ là layer flow.)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -1164,21 +1633,21 @@ last_synced: 2026-12-13
 ---
 
 ### DIAGRAM · Six layers of an audit
-- Kicker: Phạm vi
-- Title: Sáu layer của một audit
+- Kicker: Scope
+- Title: The six layers of an audit
 - On-slide:
   - Heuristic
-  - xem màn hình có vi phạm heuristic nào không
+  - Does it break a heuristic?
   - Accessibility
-  - kiểm bằng checklist riêng ở phần 02
+  - Contrast, focus, touch targets
   - Design system
-  - xem màn hình có dùng đúng token và component không
+  - Right tokens and components?
   - State
-  - xem đã có đủ trạng thái rỗng, đang tải và lỗi chưa
-  - Nội dung
-  - xem nhãn có nhất quán với content voice không
+  - Empty, loading, error
+  - Content
+  - One voice, one label
   - Flow
-  - xem màn hình có khớp requirement và flow đã chọn không
+  - Matches the chosen flow?
 - Ví dụ: có (trong Delivery App, mỗi layer cho ra một finding, như thiếu bước xác nhận sau khi chọn khung giờ, vùng chạm dưới 44 px, hoặc chỗ này ghi “Đơn hàng” còn chỗ kia ghi “Order”)
 - Câu hỏi hay gặp:
   - Phải audit đủ sáu layer không? Không. Bạn chọn layer phù hợp với flow, và ghi rõ layer nào chưa rà.
@@ -1201,22 +1670,24 @@ last_synced: 2026-12-13
 ---
 
 ### NUMBERED · Metrics in a real test plan
-- Kicker: Ví dụ
-- Title: Metric trong *test plan*
+- Kicker: Example
+- Title: Metrics in the test plan
 - On-slide:
   - Task success
   - 80%
-  - Hoàn thành không cần trợ giúp
-  - Dưới 60% là ưu tiên thiết kế lại luồng đó
-  - Time on task
+  - Finished without help
+  - Target 80%. Below 60%, redesign first.
+  - Time on task · illustration
   - 2×
-  - Không đặt mục tiêu
-  - So sánh tương đối, gắn cờ khi cao hơn hai lần median
-  - SUS:
-    - 68
-    - Trên trung bình
-    - Đo sức khoẻ chung, không phải ngưỡng đạt
-    - Baseline: chưa có. Mục tiêu do team đặt, chưa được PO xác nhận (dự án chưa có PO thật).
+  - No target set
+  - Flag anyone above twice the median.
+  - SUS
+  - 68
+  - 0
+  - 100
+  - Above average
+  - A health check, not a pass mark.
+  - Baseline: none. Target set by the team, not yet confirmed by a PO (the project has no real PO).
 - Ví dụ: có (dự án mẫu Travel Buddy)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -1237,22 +1708,26 @@ last_synced: 2026-12-13
 ---
 
 ### NUMBERED · A test run by AI
-- Kicker: Ví dụ thật · Travel Buddy
-- Title: Vòng test do *AI đóng vai*
+- Kicker: Real example · Travel Buddy
+- Title: A test round with AI role-play
 - On-slide:
-  - SEQ:
-    - 4,6
-    - Trên thang 7
-    - Mục tiêu 5,5 trở lên, còn một task bị chặn hoàn toàn (SEQ 1)
-  - SUS:
-    - 69,2
-    - Trên thang 100
-    - Ba persona do AI đóng vai chấm 80, 62,5 và 65, còn một lượt tốt kéo điểm lên
-    - Kết luận
-    - 0
-    - Người thật
-    - Chỉ là giả thuyết cần kiểm chứng, vì chưa qua gate “người thật đã test”
-    - Nguồn: test report của dự án mẫu Travel Buddy, được ghi là simulated.
+  - SEQ, out of 7
+  - 4.6
+  - target 5.5
+  - 1
+  - 7
+  - Below the target
+  - One task was completely blocked (SEQ 1).
+  - SUS, out of 100
+  - 69.2
+  - 0
+  - 100
+  - One good run lifts it
+  - AI personas scored 80, 62.5 and 65.
+  - Verdict
+  - 0 real people
+  - Only hypotheses until real people test it.
+  - Source: test report of the Travel Buddy sample project, recorded as simulated.
 - Ví dụ: có (test report simulated của dự án mẫu Travel Buddy)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
@@ -1273,13 +1748,20 @@ last_synced: 2026-12-13
 ---
 
 ### NUMBERED · A tool that reads code
-- Kicker: Ví dụ
-- Title: Uber dùng AI sinh\nspec accessibility
+- Kicker: Example
+- Title: Using AI to generate accessibility specs
 - On-slide:
-  - 01 · Uber xây hệ thống uSpec: agent đọc component trong Figma rồi sinh spec
-  - 02 · Một lần chạy sinh spec screen reader cho iOS, Android và Web trong dưới hai phút
-  - 03 · Hệ thống chạy cục bộ, nối Figma với công cụ AI coding qua MCP
-  - 04 · Bài viết không mô tả bước người kiểm tra spec do AI sinh ra
+  - Component in Figma
+  - read by the agent
+  - uSpec agent
+  - runs locally, over MCP
+  - iOS
+  - screen reader spec
+  - Android
+  - screen reader spec
+  - Web
+  - screen reader spec
+  - All three in under two minutes, says the article. It does not describe a step where a person checks the specs.
 - Ví dụ: có (blog Uber, 11/03/2026; design system có hàng trăm component trên bảy nền tảng; bài viết không nêu tỷ lệ lỗi hay số spec đã tạo)
 - Câu hỏi hay gặp:
   - Đây có phải là audit không? Không. Đây là sinh spec ở lúc thiết kế, để người dựng biết cần gán gì cho screen reader. Việc kiểm tra vẫn là việc của người.
@@ -1300,13 +1782,16 @@ last_synced: 2026-12-13
 ---
 
 ### NUMBERED · A scan-and-fix loop
-- Kicker: Ví dụ thật · Deque
-- Title: Vòng quét, sửa,\nquét lại
+- Kicker: Real example · Deque
+- Title: A scan, fix, rescan loop
 - On-slide:
-  - 01 · Deque cho công cụ AI coding chạy axe và nhận gợi ý sửa ngay trong editor
-  - 02 · Quy trình là quét, sửa theo gợi ý, rồi quét lại
-  - 03 · Deque tự báo cáo giảm 20 đến 40% giờ sửa
-  - 04 · Trang này không nêu mẫu, thời gian hay baseline
+  - Scan
+  - Fix
+  - Rescan
+  - AI coding tools run axe and get fix suggestions in the editor
+  - 20–40%
+  - fewer hours spent on fixes, by Deque’s own report
+  - No sample, time period or baseline given
 - Ví dụ: có (trang Deque về Axe MCP Server; bài “Vibe fixing”, 16/09/2025; cả hai đều là nội dung của vendor)
 - Câu hỏi hay gặp:
   - Con số 40% đáng tin không? Đây là số vendor tự báo cáo, không có mẫu hay baseline. Chỉ dùng nó để thấy cách người ta đang làm, chưa phải bằng chứng về hiệu quả.
@@ -1325,10 +1810,11 @@ last_synced: 2026-12-13
 ---
 
 ### MILESTONE · Audit hunt
-- Num: 5
+- Status: Ẩn trên deck.
 - Kicker: Activity
 - Title: Audit Hunt
-- Sub: Tìm và chấm điểm các vấn đề trên một màn Delivery App.
+- On-slide:
+  - Find and score the problems on one Delivery App screen.
 - Ví dụ: có (trong Delivery App, màn “Chọn thời gian giao” có vài vấn đề cài sẵn như thiếu state, nhãn lệch, vùng chạm nhỏ)
 - Câu hỏi hay gặp:
   - Không tìm được lỗi nào thì sao? Bạn đối chiếu theo sáu layer trong bảng, hỏi từng layer một.
@@ -1347,9 +1833,18 @@ last_synced: 2026-12-13
 ---
 
 ### IMAGE · Audit hunt screen
-- Kicker: Màn hình mẫu
-- Title: Màn hình cần audit
-- On-slide: Màn "Chọn thời gian giao" của Delivery App
+- Status: Ẩn trên deck.
+- Kicker: Sample screen
+- Title: Screen to audit
+- On-slide:
+  - The Delivery App's “Choose delivery time” screen.
+  - Order
+  - Cart
+  - Delivery
+  - Payment
+  - Choose delivery time
+  - Today
+  - Note for the driver
 - Ví dụ: có (trong Delivery App, màn chọn khung giờ giao trên điện thoại, có bảy vấn đề cài sẵn ở nhiều layer.)
 - Câu hỏi hay gặp:
   - Màn này có trạng thái rỗng hay lỗi không? Màn tĩnh chỉ cho thấy một trạng thái; điều không thấy trong ảnh thì ghi unknown.
@@ -1366,16 +1861,24 @@ last_synced: 2026-12-13
 ---
 
 ### NUMBERED · Audit hunt answers
-- Kicker: Đáp án
-- Title: Bảy vấn đề cài sẵn
+- Status: Ẩn trên deck.
+- Kicker: Answers
+- Title: Seven planted problems
 - On-slide:
-  - 1 · Không hiện cut-off · flow · severity 4
-  - 2 · Khung giờ bị khoá không có lý do · P1 · severity 3
-  - 3 · Focus không nhìn thấy · P33 · severity 3
-  - 4 · Vùng chạm nhỏ · P34 · severity 2
-  - 5 · Nhãn “Order” lệch với “Đơn hàng” · nội dung · severity 2
-  - 6 · Màu thô trên nút · design system · severity 1
-  - 7 · Placeholder quá nhạt · P30 · severity 2
+  - 1
+  - No cut-off shown · flow · severity 4
+  - 2
+  - Locked time slot with no reason · P1 · severity 3
+  - 3
+  - Focus not visible · P33 · severity 3
+  - 4
+  - Small touch target · P34 · severity 2
+  - 5
+  - “Purchase” label does not match “Order” · content · severity 2
+  - 6
+  - Raw colour on button · design system · severity 1
+  - 7
+  - Placeholder too faint · P30 · severity 2
 - Ví dụ: có (trong Delivery App, vấn đề 1 nặng nhất vì khách thanh toán xong mới biết không đổi được khung giờ)
 - Câu hỏi hay gặp:
   - Mình chấm lệch một bậc thì sao? Bình thường. Lệch hai bậc trở lên thì bạn nêu lý do.
@@ -1401,6 +1904,8 @@ last_synced: 2026-12-13
 ## Not in the built deck
 
 *Các slide này có trong outline cũ nhưng không có trong deck hiện tại. Giữ lại để tham khảo, chưa dựng.*
+
+---
 
 ### IMAGE · Audit on real screens
 - Kicker: Ví dụ

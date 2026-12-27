@@ -46,9 +46,9 @@ Insight hub là thư mục `insights/` trong One shared brain của project, nê
 3. **Một card, nhiều nguồn:** ví dụ minh hoạ, card “khách không tìm thấy hạn chót để huỷ đơn” có nguồn `R1-I01#04` (interview), `R2-S18` (survey) và `R3-I02#11` (interview). Nhìn vào là thấy insight được nhắc lại ở nhiều nơi.
 4. **Hook:** một việc luôn chạy khi có một việc khác xảy ra. Ở đây, cứ xong một đợt research thì bạn chạy rule trên folder của đợt đó. Insight vào hub rồi thì đợt đó mới coi là xong.
 
-**Ví dụ trên lớp.** Có bốn ảnh. Hai ảnh đầu là cách làm truyền thống, hai ảnh sau lấy từ hub của project demo Travel Buddy.
+**Ví dụ trên lớp.** Có bốn ảnh. Hai ảnh đầu là cách làm truyền thống, hai ảnh sau lấy từ hub của project demo Travel Buddy. Bạn không cần hiểu project trong ảnh, chỉ cần nhìn cách sắp xếp.
 
-- **Research hub trên Dovetail** (credit: Winnie @ Go1): mỗi card là một câu khách nói nguyên văn, kèm người nói và ngày. Mỗi cột là một điều khách muốn làm, nên feedback được xếp theo need chứ không theo tính năng.
+- **Research hub trên Dovetail** (credit: Winnie @ Go1): mỗi card là một câu khách nói nguyên văn, kèm người nói và ngày. Mỗi cột là một điều khách muốn làm, nên feedback được xếp theo need chứ không theo tính năng. Cột nhiều card nhất cho biết khách nhắc tới chuyện gì nhiều nhất, chưa nói được vấn đề nặng đến đâu.
 - **Bảng Insights trong mẫu UX Research Hub của Notion:** mỗi insight là một dòng có confidence, ngày, impact, severity và study nguồn. Mọi ô đều do người nhập tay, không có gì kiểm tra insight có quote đỡ phía sau.
 - **[Trang Insights của hub](../assets/insight-hub-list.png):** tìm theo ID hoặc tên, xem theo Cards, Tree hay Matrix, và lọc theo severity.
 - **[Trang một insight](../assets/insight-hub-insight-page.png):** có thông tin để lọc và xếp hạng, điều đã học được, điều chưa biết, và bảng Sources ghi mã nguồn kèm câu trích nguyên văn.

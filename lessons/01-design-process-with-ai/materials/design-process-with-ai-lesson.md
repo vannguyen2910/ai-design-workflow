@@ -53,6 +53,14 @@ Bạn đã dùng AI hằng tuần nên phần này gắn mỗi khái niệm vào
 
 Ba thuật ngữ khác được dạy đúng chỗ cần chúng: **AI coding tool** (đọc và ghi file trong project folder), **connector (MCP)** (mục 3.5) và **agent** (Lesson 2).
 
+**Vì sao chỉ làm trong chat thì chưa đủ.** Mọi thứ trong session đều chiếm chỗ trong context window, nên chat có ba giới hạn:
+
+1. **Đầy dần:** chat càng dài, chi tiết ở đầu càng dễ mờ đi hoặc bị tóm tắt lại. Dấu hiệu là AI hỏi lại điều đã nói, hoặc làm sai một yêu cầu đã dặn.
+2. **Mở chat mới là trống:** chat mới không có đoạn chat cũ. Bạn dán lại brief, rules và ghi chú, mỗi lần thường thiếu một chút.
+3. **Nằm một chỗ:** đồng đội và công cụ AI khác thường không đọc được, cũng không biết bản nào mới nhất.
+
+Thứ cần giữ thì ghi vào file, và mỗi bước chỉ đưa AI phần bước đó cần. Chat vẫn là chỗ để bàn và thử ý.
+
 ### 1.2 Worked example: one task, done twice
 
 Ví dụ dùng project mẫu hư cấu của chương trình, Delivery App: nhiều khách mới không đặt lại sau đơn đầu tiên, team nghi ngờ giá là lý do và chưa có research nào.

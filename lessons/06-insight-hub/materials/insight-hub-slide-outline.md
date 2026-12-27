@@ -18,7 +18,7 @@ last_synced: 2026-12-27
 | Stage | Define |
 | Prior session | Lesson 5: Insights, Persona & Opportunity |
 | Next session | Lesson 7: Explore Ideas |
-| Running example | project app giao đồ ăn hư cấu của chương trình; ví dụ hub lấy từ project demo Travel Buddy |
+| Running example | project app giao đồ ăn hư cấu của chương trình; ví dụ hub là ảnh chụp thật, notes chỉ nói về cấu trúc, không giải thích project trong ảnh |
 
 ---
 

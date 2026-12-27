@@ -2,11 +2,11 @@
 title: "Ingest Data & AI Principles"
 lesson_file: "ingest-data-lesson.md"
 level: ""
-slide_count: 30
+slide_count: 32
 duration: "90 min (chia thời gian [to confirm])"
 status: draft
 built_deck: "https://claude.ai/artifact/Av9UQW5vPqNd7BPg2ohNy4"
-last_synced: 2026-12-18
+last_synced: 2026-12-27
 
 ---
 
@@ -15,14 +15,15 @@ last_synced: 2026-12-18
 ---
 
 ### COVER
-- Title: Understand\n*your users*
+- Kicker: 2026 · UX Level Up
+- Title: Understand your users
 - On-slide:
-  - Stage: Discover
-  - Subtitle: Turn interviews into clean data, then set the standard AI checks against.
+  - Discover
+  - Turn interviews into clean data, then set the standard AI checks against.
+  - Ảnh: Two people sitting across a round table, one of them telling a story
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Chào lớp. Đây là Lesson 4: biến buổi phỏng vấn thành dữ liệu sạch, rồi đặt chuẩn cho AI.
+- Speaker notes: (không có)
 - 🎨 Visual hint: Cover layout, cố định, cùng ảnh bìa Lesson 3.
 
 ---
@@ -126,13 +127,13 @@ last_synced: 2026-12-18
   - 1. May change
     - AI chỉ đổi chữ đệm mà chúng ta khai báo trước, dấu câu, chữ hoa, cách tách lượt và số lượt.
   - 2. Must not change
-    - Mọi chữ khác đều giữ nguyên. Gộp hai ý, cắt bớt cho gọn hay sửa ngữ pháp của lời nói đều là đổi dữ liệu.
-    - Ví dụ, participant nói “I did not think about whether I would be at my desk”. Nếu AI “làm cho gọn” thành “I didn’t think about being at my desk” thì câu đó đã khác lời họ nói. Lesson 3 trích quote từ chính bản sạch này, nên khi đó quote không còn nguyên văn.
+    - Mọi chữ khác đều giữ nguyên.
+    - Gộp hai ý, cắt bớt cho gọn hay sửa ngữ pháp của lời nói đều là đổi dữ liệu.
+    - Ví dụ, người tham gia nói “Tôi không nghĩ là lúc đó tôi có đang ngồi ở bàn làm việc hay không”. Nếu AI “làm cho gọn” thành “Tôi không nghĩ tới việc ngồi ở bàn làm việc” thì câu đó đã khác lời họ nói. Lesson 3 trích quote từ chính bản sạch này, nên khi đó quote không còn nguyên văn.
     - Công cụ phiên âm có thể nghe nhầm tên riêng, từ chuyên ngành hoặc từ tiếng Anh xen trong câu tiếng Việt. Gặp những chỗ đó, AI không tự sửa mà đánh dấu [?]. Chúng ta nghe lại recording, sửa ở bản đã ẩn danh trước, rồi sửa đúng chỗ đó ở bản sạch.
-    - Làm sạch cũng không gắn chủ đề và không tóm tắt. Gắn chủ đề là đã bắt đầu tổng hợp, nên chúng ta để việc đó cho Lesson 5.
+    - Làm sạch cũng không có nghĩa là gắn label và summarise. Những step đó chúng ta sẽ làm ở bước Synthesis insight
   - 3. Potential skill
-    - Làm sạch lặp lại ở mọi buổi phỏng vấn, nên hợp để gói thành skill, như chúng ta đã học ở Lesson 1: làm tay vài lần, ghi lại bước nào chạy tốt, rồi viết thành một file skill.
-    - Skill này gồm danh sách chữ đệm đã khai báo, hai cột được đổi và không được đổi, và quy tắc đánh dấu [?]. Chúng ta viết một lần, lần sau chỉ gọi lại.
+    - Làm sạch lặp lại ở mọi buổi phỏng vấn, nên hợp để gói thành skill.
 
   > trong transcript của chúng ta, câu nào AI dễ muốn gọt nhất?
 - 🎨 Visual hint: TWO CARDS. Hai line-art feature card Được đổi và Không được đổi, cùng nền trắng, hình line-art đen, bullet bên dưới; một dòng potential skill dưới tiêu đề.
@@ -244,6 +245,42 @@ last_synced: 2026-12-18
 
 ---
 
+### PRACTICE · Clean your transcript
+- Kicker: Practice · In class
+- Title: Clean your *transcript*
+- On-slide:
+  - 01 · Anonymise on your machine: Swap names and personal details before AI sees the file.
+  - 02 · Clean it with AI: Follow the cleaning rules. Keep the transcript code and turn numbers.
+  - 03 · Check it against the original: Compare turn by turn. Fix what fails, then check again.
+  - Where we work: Your raw transcript and your project folder
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Bây giờ bạn làm sạch transcript của chính bạn ngay trên lớp.
+  - 1. Anonymise on your machine
+    - Bạn thay tên và thông tin cá nhân trên máy trước, ví dụ thành P1 và P2. AI chỉ được thấy bản đã ẩn danh.
+  - 2. Clean it with AI
+    - Bạn nhờ AI làm sạch theo đúng quy tắc vừa học, và giữ mã transcript cùng số lượt.
+  - 3. Check it against the original
+    - Bạn chạy chương trình kiểm tra, hoặc so từng lượt với bản đã ẩn danh. Lượt nào không đạt thì sửa rồi kiểm lại.
+    - Chưa có transcript của bạn thì dùng transcript mẫu của khoá.
+
+  > AI đã đổi chỗ nào mà đáng ra phải giữ nguyên?
+- 🎨 Visual hint: CARDS. Ba card line-art cùng cấp, số tím, tiêu đề đậm, mô tả xám; hiện theo click.
+
+---
+
+### IMAGE · Practice demo video
+- Title: (không có, video tràn slide)
+- On-slide:
+  - Video demo phủ kín slide, phát khi click, có tiếng (`../demo/practice-1-shared-repo/`)
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes: Không có trên deck.
+- 🎨 Visual hint: Video toàn màn hình.
+
+---
+
 ### SECTION DIVIDER · Principles for AI
 - Num: 02
 - Kicker: Part two
@@ -253,7 +290,7 @@ last_synced: 2026-12-18
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đến đây chúng ta đã có tài liệu, scope và transcript sạch. Bước tiếp theo ở Lesson 5 là nhờ AI phân tích chúng, còn xác định vấn đề cần giải quyết vẫn là việc của team product.
+  - Principle ở đây khác với các AI rules mà mình đã set up ở
   - Muốn kiểm tra được AI, chúng ta cần một chuẩn để đối chiếu.
   - Phần này trả lời ba câu: chuẩn đó là gì, ai viết, và viết lúc nào.
 
@@ -276,33 +313,10 @@ last_synced: 2026-12-18
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Trước khi vào principles của sản phẩm, có một điều áp dụng cho chính cách chúng ta dùng AI.
-  - AI giúp chúng ta làm được nhiều việc hơn, nhưng sản phẩm đến tay người dùng vẫn là trách nhiệm của team. Ví dụ, AI tóm tắt sai một buổi phỏng vấn và chúng ta thiết kế theo bản tóm tắt đó, thì người chịu trách nhiệm vẫn là chúng ta.
-  - Ý này lấy cảm hứng từ bài của Dan Saffer trên UX Planet về nguyên tắc dùng AI trong design. Design principles và business principles sẽ nói ngay sau, ở đây chỉ cần nhớ một dòng này.
-
-  > output nào của AI bạn từng dùng trong project mà chưa đọc lại?
+  - AI giúp chúng ta làm được nhiều việc hơn, nhưng sản phẩm đến tay người dùng vẫn là trách nhiệm của team.
+  - Ý này lấy cảm hứng từ bài của Dan Saffer trên UX Planet về nguyên tắc dùng AI trong design.
+  - Điều này chúng ta sẽ có được một kim chỉ nam cho mọi cái decision về product cả mình
 - 🎨 Visual hint: IMAGE. Ảnh thước dây phủ kín slide, chữ nằm ở khoảng trống phía trên bên trái.
-
----
-
-### COMPARE · Principles first
-- Kicker: Rules
-- Title: Principles first,\n*then use AI to keep later research consistent*
-- On-slide:
-  - Trái, Without principles: run 1 gives ten findings, nine of them “make it clearer”; run 2 gives a completely different set; no one knows which set is right
-  - Phải, With principles: every finding ties to a principle; run it again and the results are close; checking a finding takes a few dozen seconds
-- Ví dụ: có (xem speaker notes)
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Nếu chúng ta nhờ AI làm research mà chưa có principles thì chuyện gì xảy ra?
-  - 1. Without principles
-    - Thử hình dung chúng ta nhờ AI đánh giá cùng một màn hình thanh toán hai lần, nhưng không đưa principle hay tiêu chuẩn thiết kế nào.
-    - Lần đầu, AI đưa ra 10 findings, trong đó có 9 ý chỉ xoay quanh việc “làm cho rõ ràng hơn”. Lần thứ hai, kết quả lại khác hẳn. Vậy chúng ta nên tin lần nào?
-  - 2. With principles
-    - Nếu đưa file principles.md trước, AI có một bộ tiêu chuẩn nhất quán để dựa vào, nên kết quả giữa các lần chạy gần nhau hơn.
-    - Mỗi khi kiểm tra một finding, chúng ta hỏi: finding này đang vi phạm principle nào? Với feature mới thì hỏi feature đó thoả hay đi ngược các principles đã đặt.
-    - Nếu không gắn được finding với principle nào, có thể đó chỉ là nhận xét chung chung, chưa đủ cơ sở để ưu tiên. Kiểm tra từng finding cũng nhanh hơn, vài chục giây thay vì vài phút đánh giá lại từ đầu.
-    - Bộ principles này không chỉ dùng một lần. Team có thể dùng nó làm chuẩn tham chiếu cho các hoạt động research và đánh giá experience về sau.
-- 🎨 Visual hint: DIAGRAM. Hai card cùng kiểu: màn hình đưa vào AI hai lần, không có principles thì hai kết quả lệch, có principles.md thì khớp; ba ý chữ bên dưới.
 
 ---
 
@@ -317,37 +331,71 @@ last_synced: 2026-12-18
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - 1. WHAT
-    - Principle là quy tắc giúp chúng ta chọn khi mọi direction đều hợp lý, và nó chỉ đúng với sản phẩm này. “Đơn giản và dễ dùng” đúng với gần như mọi sản phẩm nên không giúp chọn gì.
-    - “Đổi ý phải dễ hơn cam kết” thì giúp, vì nó đảo ngược được quyết định “không đổi được khung giờ giao sau khi thanh toán”.
+    - Principle là quy tắc giúp chúng ta chọn khi mọi direction đều hợp lý, và nó chỉ đúng với sản phẩm này.
+    - Ví dụ như chúng ta muốn product của chúng ta “Đơn giản và dễ dùng” đúng với gần như mọi sản phẩm nên không giúp chúng ta trong việc make decision
   - 2. WHY
-    - AI và chúng ta cùng đối chiếu theo một chuẩn, thay vì dựa vào cảm giác hay kiến thức riêng của mỗi người.
+    - AI và chúng ta cùng đối chiếu theo một chuẩn mà chúng ta và team setup
+    - Thay vì dựa vào cảm giác hay kiến thức riêng của mỗi người.
   - 3. WHEN
     - Chúng ta viết trước khi AI chạy bất kỳ bước nào, rồi lưu thành file markdown để AI dựa vào.
-  - Một principle tốt có ba đặc điểm. Nó cụ thể, tức là kiểm tra được bằng một câu hỏi có hoặc không. Nó có thứ tự ưu tiên, nói rõ cái nào thắng khi có nhiều ý kiến trái chiều. Và số lượng ít: khoảng ba đến năm cái cho một case, tối đa bảy đến mười cái cho mỗi loại. Càng nhiều principles thì product và decision của chúng ta càng kém linh hoạt.
-  - Principle khác design system ở chỗ design system là thành phần và quy tắc hình thức, còn principle là cách chọn khi hai hướng đều hợp lệ.
-  - Slide tiếp theo cho thấy các loại AI principles phổ biến.
+    - Một principle tốt có ba đặc điểm:
+    - Nó cụ thể, tức là kiểm tra được bằng một câu hỏi có hoặc không.
+    - Nó có thứ tự ưu tiên, nói rõ cái nào thắng khi có nhiều ý kiến trái chiều.
+    - Và số lượng ít: khoảng ba đến năm cái cho một case, tối đa bảy đến mười cái cho mỗi loại.
+    - **Càng nhiều principles thì product và decision của chúng ta càng kém linh hoạt.**
+    - Principle khác design system ở chỗ design system là thành phần và quy tắc hình thức, còn principle là cách chọn khi hai hướng đều nghe có lý
 - 🎨 Visual hint: TYPOGRAPHIC. Ba cột What, Why, When, mỗi cột hai dòng; kicker Định nghĩa, tiêu đề có accent ở dòng 2.
+
+---
+
+### COMPARE · Principles first
+- Kicker: Rules
+- Title: Principles first,\n*then use AI to keep later research consistent*
+- On-slide:
+  - Trái, Without principles: run 1 gives ten findings, nine of them “make it clearer”; run 2 gives a completely different set; no one knows which set is right
+  - Phải, With principles: every finding ties to a principle; run it again and the results are close; checking a finding takes a few dozen seconds
+- Ví dụ: có (xem speaker notes)
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Nếu chúng ta nhờ AI làm research mà chưa có principles thì chuyện gì xảy ra?
+  - 1. Without principles
+    - Thử hình dung chúng ta nhờ AI evaluate cùng một màn hình thanh toán hai lần, nhưng không đưa principle hay tiêu chuẩn thiết kế nào.
+    - Lần đầu, AI đưa ra 10 findings, trong đó có 9 ý chỉ xoay quanh việc “làm cho rõ ràng hơn”.
+    - Lần thứ hai, kết quả lại khác hẳn. Vậy chúng ta nên tin lần nào?
+  - 2. With principles
+    - Nếu đưa file principles.md trước, AI có một bộ tiêu chuẩn nhất quán để dựa vào, nên kết quả giữa các lần chạy gần nhau hơn.
+    - Mỗi khi kiểm tra một finding, chúng ta hỏi: finding này đang vi phạm principle nào? Với feature mới thì hỏi feature đó thoả hay đi ngược các principles đã đặt.
+    - Nếu không gắn được finding với principle nào, có thể đó chỉ là nhận xét chung chung, chưa đủ cơ sở để ưu tiên. Kiểm tra từng finding cũng nhanh hơn, vài chục giây thay vì vài phút đánh giá lại từ đầu.
+    - Bộ principles này không chỉ dùng một lần. Team có thể dùng nó làm chuẩn tham chiếu cho các hoạt động research và đánh giá experience về sau.
+- 🎨 Visual hint: DIAGRAM. Hai card cùng kiểu: màn hình đưa vào AI hai lần, không có principles thì hai kết quả lệch, có principles.md thì khớp; ba ý chữ bên dưới.
 
 ---
 
 ### COMPARE · Two kinds of standard
 - Kicker: Framework
-- Title: *Standard* for AI
+- Title: Standard for AI
 - On-slide:
-  - Trái, Design principles: design rules specific to your product, written and agreed by you and your team
-  - Phải, Business principles: constraints and priorities the design must not break (mission, brand values, compliance, KPIs, guardrails)
-  - Mỗi card có hai ví dụ mẫu bằng tiếng Anh
+  - Design principles
+  - Design rules specific to your product, written and agreed by you and your team
+  - Example
+  - Be open about your actions and decisions
+  - Help me know what to expect and when
+  - Business principles
+  - Constraints and priorities the design must not break: mission, brand values, compliance, KPIs, guardrails.
+  - Example
+  - Re-use information we already have
+  - Ask for what we need, when we need it
 - Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
   - Biết principle là gì rồi, giờ đến hai loại chuẩn mà chúng ta cho AI.
   - 1. Design principles
     - Là các principle riêng của sản phẩm, do chúng ta và team viết và thống nhất.
-    - Trong đó có service principles: những gì sản phẩm hứa với người dùng về cách phục vụ họ. Hai ví dụ trên slide, “Be open about your actions and decisions” và “Help me know what to expect and when”, là hai service principle. Ở slide ví dụ sau, chúng ta sẽ thấy file service-principles.md của Travel Buddy.
+    - Trong đó có service principles: những gì sản phẩm hứa với người dùng về cách phục vụ họ. Hai ví dụ trên slide, “Be open about your actions and decisions” và “Help me know what to expect and when”, là hai service principle. Ở slide ví dụ sau, chúng ta sẽ thấy một file service-principles.md mẫu.
   - 2. Business principles
     - Là những ràng buộc và ưu tiên của business mà thiết kế không được vi phạm, như mission, brand value, compliance, KPI và guardrail.
     - Chúng ta lấy business principle từ high level business hoặc PRD, vision và mission của product.
-  - Hai loại này đôi lúc conflict với nhau, ví dụ thanh toán đơn hàng dễ hơn thì tỷ lệ huỷ đơn có thể tăng. Ở những conflict như vậy, chúng ta cho AI chỉ ra, rồi chính chúng ta kiểm tra lại.
+    - Hai loại này đôi lúc conflict với nhau, ví dụ thanh toán đơn hàng dễ hơn thì tỷ lệ huỷ đơn có thể tăng. Ở những conflict như vậy, chúng ta cho AI chỉ ra, rồi chính chúng ta kiểm tra lại.
 - 🎨 Visual hint: SCHEMATIC. Hai cột; cột trái trơn, cột phải nền ink với chữ trắng.
 
 ---
@@ -431,8 +479,10 @@ last_synced: 2026-12-18
 - Ví dụ: Có (Delivery App: "đổi ý phải dễ hơn cam kết", rút từ lượt 06 của I01, ghi assumed vì mới có một người nói).
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Nhiều team không có principle nào để lấy. Việc đầu tiên là hỏi công ty đã có gì: brand value, mission, hay principles của team khác. Có thì dùng làm đầu vào, và ghi lại chỗ nào lệch với những gì chúng ta nghe ở user interview.
-  - Chưa có gì thì chúng ta tự viết principle từ những gì đã biết, bản đầu chưa cần chắc. Các hướng dẫn đã đọc (digital.gov, Trussworks) đều đi theo thứ tự này: từ research và quyết định có sẵn, gom theme, viết 3 đến 5 principle, mỗi cái kèm một đến hai câu bằng chứng.
+  - Nhiều team không có principle nào để lấy. Việc đầu tiên là hỏi công ty đã có gì: brand value, mission, hay principles của team khác.
+  - Có thì dùng làm đầu vào, và ghi lại chỗ nào lệch với những gì chúng ta nghe ở user interview.
+  - Chưa có gì thì chúng ta tự viết principle từ những gì đã biết, bản đầu chưa cần chắc.
+  - Các hướng dẫn đã đọc (digital.gov, Trussworks) đều đi theo thứ tự này: từ research và quyết định có sẵn, gom theme, viết 3 đến 5 principle, mỗi cái kèm một đến hai câu bằng chứng.
   - 1. Research và pain point
     - Gom theme, mỗi theme thành một principle. Ví dụ Trussworks: theme “cùng một thông tin bị hỏi nhiều lần” thành principle “hỏi một lần và nhớ lại”.
     - Rủi ro: ít phỏng vấn thì theme mỏng, nên ghi mức chắc chắn.
@@ -441,10 +491,6 @@ last_synced: 2026-12-18
     - Đây là ngữ cảnh, chưa phải bằng chứng về hành vi người dùng, nên ghi assumed.
   - 3. Quyết định đã đưa ra
     - Thử principle nháp với các tranh luận gần đây: nó có giúp chốt phương án không, có mâu thuẫn với principle khác không. Chỉ HeyMarvin trong các nguồn đã đọc dùng cách này.
-  - Delivery App: chúng ta mới có scope và hai transcript, nên bản nháp “đổi ý phải dễ hơn cam kết” ghi là assumed. Sau Lesson 5, principle nào có insight đỡ thì đổi thành supported.
-  - Hai nhãn assumed và supported là cách ghi của khoá, chưa thử với lớp thật. Không có nghiên cứu đo việc rút principle theo cách này làm sản phẩm tốt hơn.
-
-  > team của bạn đã có principle hay brand value nào để làm đầu vào chưa?
 - 🎨 Visual hint: SCHEMATIC. Ba card cùng cấp viền ink, mỗi card một hình line-art nét mỏng (tài liệu và kính lúp, toà nhà và lá cờ, cái cân), số tím 01 đến 03, tiêu đề đậm, mô tả xám; hiện lần lượt theo click, câu về công ty đã có principles ở đáy hiện sau cùng.
 
 ---
@@ -493,21 +539,50 @@ last_synced: 2026-12-18
 - On-slide:
   - Trái: ảnh file business-principles.md (`../../03-discover-the-problem/assets/example-principles-business.png`)
   - Phải: ảnh file service-principles.md (`../../03-discover-the-problem/assets/example-principles-service.png`)
-- Ví dụ: có (hình)
+- Ví dụ: có (xem speaker notes)
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Đây là hai file principles của dự án mẫu Travel Buddy, mỗi file là một file markdown trong folder standards.
+  - Đây là hai file principles của một project mẫu, mỗi file là một file markdown trong folder standards. Bạn không cần hiểu project này, chỉ cần nhìn cách viết: mỗi principle một dòng, kèm một câu hỏi có hoặc không.
   - 1. Business principles
     - Bên trái là business principles: quyết định sản phẩm làm gì, thu tiền cho cái gì và từ chối cái gì.
   - 2. Service principles
-    - Bên phải là service principles: những gì sản phẩm hứa với người đi du lịch và người địa phương.
-  - Chúng ta chú ý ba điểm ở cả hai file.
-    - Mỗi principle đi kèm một câu hỏi có hoặc không, nên AI và chúng ta kiểm tra được.
-    - Bảng có thứ tự. Phần hướng dẫn trong file ghi: khi hai principle va nhau, cái nằm trên thắng, trừ khi product owner quyết khác.
-    - Hai file này còn là bản nháp đề xuất, product owner chưa đồng ý.
+    - Bên phải là service principles: những gì sản phẩm hứa với người dùng.
+    - Sau đó chúng ta sẽ có 1 rules là các decision, suggest hãy validate lúc nào cũng nên cross check với Principles để đưa ra các kết quả sát nhất
 
   > principle nào của sản phẩm bạn đang làm viết được thành câu hỏi có hoặc không?
 - 🎨 Visual hint: IMAGE. Hai ảnh chụp đặt cạnh nhau, tên file ở trên; mỗi click hiện một ảnh.
+
+---
+
+### IMAGE · Principles on the hub
+- Kicker: Example
+- Title: Principles on the hub
+- On-slide:
+  - Ảnh: Trang Standards trên hub của Travel Buddy, có năm thẻ, trong đó có Business principles và Service principles.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là trang Standards trên hub của một project mẫu.
+  - Trang này gom các chuẩn để đối chiếu: gates, principle checks, mức severity, business principles và service principles.
+  - Mỗi trang đến từ một file markdown trong folder standards. Bạn thả thêm một file .md vào folder thì hub có thêm một trang.
+  - Nhờ vậy cả team và AI cùng đọc một nguồn.
+
+---
+
+### IMAGE · A principle page on the hub
+- Kicker: Example
+- Title: A principle page on the hub
+- On-slide:
+  - Ảnh: Bảng business principles của Travel Buddy từ B1 đến B6, mỗi dòng có mức Hard limit hoặc Default và một câu hỏi có hoặc không.
+- Ví dụ: Không cần.
+- Câu hỏi hay gặp: None.
+- Speaker notes:
+  - Đây là bảng business principles mở trên hub. Trên trang có ghi rõ đây là bản nháp đề xuất, product owner chưa đồng ý.
+  - Mỗi principle có một ID, một mức và một câu hỏi có hoặc không.
+  - Hard limit thì không được vượt. Chỉ product owner đổi được giới hạn đó.
+  - Default thì đánh đổi được, nhưng phải nêu principle và lý do, rồi chờ product owner đồng ý.
+
+  > sản phẩm của bạn có điều gì nên là hard limit?
 
 ---
 
@@ -537,41 +612,6 @@ last_synced: 2026-12-18
 
 ---
 
-### PRACTICE · Clean your transcript
-- Kicker: Practice · In class
-- Title: Clean your *transcript*
-- On-slide:
-  - 01 · Anonymise on your machine: Swap names and personal details before AI sees the file.
-  - 02 · Clean it with AI: Follow the cleaning rules. Keep the transcript code and turn numbers.
-  - 03 · Check it against the original: Compare turn by turn. Fix what fails, then check again.
-  - Where we work: Your raw transcript and your project folder
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes:
-  - Bây giờ bạn làm sạch transcript của chính bạn ngay trên lớp.
-  - 1. Anonymise on your machine
-    - Bạn thay tên và thông tin cá nhân trên máy trước, ví dụ thành P1 và P2. AI chỉ được thấy bản đã ẩn danh.
-  - 2. Clean it with AI
-    - Bạn nhờ AI làm sạch theo đúng quy tắc vừa học, và giữ mã transcript cùng số lượt.
-  - 3. Check it against the original
-    - Bạn chạy chương trình kiểm tra, hoặc so từng lượt với bản đã ẩn danh. Lượt nào không đạt thì sửa rồi kiểm lại.
-    - Chưa có transcript của bạn thì dùng transcript mẫu của khoá.
-
-  > AI đã đổi chỗ nào mà đáng ra phải giữ nguyên?
-- 🎨 Visual hint: CARDS. Ba card line-art cùng cấp, số tím, tiêu đề đậm, mô tả xám; hiện theo click.
-
----
-
-### IMAGE · Practice demo video
-- On-slide:
-  - Video demo phủ kín slide, phát khi click, có tiếng (`../demo/practice-1-shared-repo/`)
-- Ví dụ: Không cần.
-- Câu hỏi hay gặp: None.
-- Speaker notes: Không có trên deck.
-- 🎨 Visual hint: Video toàn màn hình.
-
----
-
 ### PRACTICE · Take it home
 - Kicker: Practice
 - Title: Take it *home*
@@ -582,14 +622,15 @@ last_synced: 2026-12-18
 - Ví dụ: Không cần.
 - Câu hỏi hay gặp: None.
 - Speaker notes:
-  - Sau buổi này, bạn có hai việc làm ở nhà, nộp trước 20:00 thứ 3 22/12.
+  - Sau buổi này, bạn có hai việc làm ở nhà, nộp trước 20:00 thứ 5 24/12.
   - 1. Finish ingest (Homework)
     - Phần làm sạch transcript bạn đã bắt đầu trên lớp, về nhà bạn làm nốt.
     - Kiểm lại xong thì đưa vào folders của project, không cần đưa lên live hub.
   - 2. Principles (Homework)
     - Product principles nói sản phẩm ưu tiên điều gì khi hai hướng đều nghe hợp lý.
     - Design principles là quy tắc cho trải nghiệm, đủ cụ thể để AI đối chiếu được. Bạn lưu cả hai thành file AI đọc được.
-  - Câu hỏi cho lớp: bạn sẽ làm việc nào trước?
+
+  > bạn sẽ làm việc nào trước?
 - 🎨 Visual hint: TWO CARDS. Hai card viền ink, mỗi card một nhãn pill Homework, theo slide “Take it home” của Lesson 2.
 
 ---

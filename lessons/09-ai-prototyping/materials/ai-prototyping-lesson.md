@@ -285,10 +285,10 @@ Phạm vi của prototype ở buổi này là **một shell và một journey**:
 
 ### 4.2 Ví dụ thật: Urban Farm
 
-Urban Farm là một prototype thật cho app đặt rau củ. Các ví dụ dưới đây nằm rải trong deck, ngay sau khái niệm tương ứng.
+Urban Farm là một prototype thật. Bạn không cần biết app này bán gì, chỉ cần nhìn các màn dùng chung những gì. Các ví dụ dưới đây nằm rải trong deck, ngay sau khái niệm tương ứng.
 
 - **Folder:** `AGENTS.md`, `rules/`, `design-system/`, `templates/`, `patterns/`, và `KNOWN-GAPS.md` ghi phần chưa làm.
-- **Ba layer:** màu lấy từ `tokens.css`, các màn dùng chung một nút, Cart và Check out chung một bố cục.
+- **Ba layer:** màu lấy từ `tokens.css`, các màn dùng chung một nút, và hai màn chung một bố cục.
 - **Sửa đúng layer:** Figma vẽ nút Check out màu xanh, bản dựng ra màu tối ở mọi màn. `Btn` trong `design-system/components/actions.js` không truyền màu, nên chỗ cần sửa là component.
 - **Trông ổn mà sai:** nút ghi €20,00 gồm €10,00 phụ thêm, giỏ hàng không hiện khoản đó. Lỗi tìm thấy khi kiểm tra prototype; chưa dựng lại được ở bản hiện tại `[to confirm]`.
 - **Rules và pattern:** `AGENTS.md` ngắn và chỉ đường sang từng rule file. `patterns/delivery-choice.md` ghi đủ When, Use, Because, Not for.
@@ -422,5 +422,7 @@ Stop after each one. Show me the page next to my concept and wait.
 Page lệch concept thì sửa ở bộ phận bên dưới, đừng vá riêng trang đó.
 
 **Bước 4: One View xong khi** (1) trang nào cũng ráp từ cùng bộ phận, trang trông giống ảnh mà dùng nút riêng thì chưa đạt; (2) thử nội dung thật: tên dài, giá thật, thiếu ảnh; (3) có đủ trạng thái trống, đang tải, lỗi, vì concept thường chỉ vẽ đường thuận; (4) có một trang xem được hết token, component và template (trong khoá là `design-system.html`).
+
+**Bước 5: hỏi AI cái gì dùng lại được.** Prototype xong thì đừng đóng lại ngay. Hỏi AI: trong những gì vừa làm, template nào đáng dùng lại? Mỗi template cần ghi dùng cho việc gì và đã xuất hiện ở đâu trong prototype, để bạn kiểm AI có gom đúng không. Chỉ giữ cái nào lặp lại ở nhiều chỗ, rồi thêm vào Templates.
 
 Thứ tự "tách từ trên xuống, dựng từ dưới lên" là phương pháp của khoá. Atomic Design của Brad Frost nói chương trình thiết kế không đi thẳng một chiều, và các hướng dẫn của Figma và Claude Code khuyên đưa từng frame nhỏ, xin kế hoạch trước khi viết code, rồi so ảnh chụp với concept. Không nguồn nào quy định thứ tự này, và chưa có nghiên cứu đo hiệu quả.
