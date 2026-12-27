@@ -60,7 +60,7 @@ Mood board là collage ảnh, khung video, pattern hoặc chữ, cho thấy mộ
 
 Reference lấy từ nhiều nguồn: Pinterest để khám phá phong cách, Dribbble và Behance để xem tác phẩm kèm bối cảnh, Mobbin hoặc các thư viện giao diện để xem cách người ta làm màn hình thật (nguồn là các bài hướng dẫn của người làm nghề, chưa phải nghiên cứu). Mỗi hình đưa vào board kèm một dòng ghi vì sao bạn chọn, và ghi nguồn. Chọn từ ít nhất hai nguồn để board không chỉ phản ánh một phong cách.
 
-*Ví dụ trong Urban Farming (bản nháp, demo chưa chốt `[to confirm]`):* concept The Seasonal Pack. Bốn từ mood: tươi, êm, địa phương, ấm. Board gồm ảnh rau theo mùa từ Pinterest, hai giao diện mua theo gói từ Dribbble, một bảng màu đất. Mỗi hình có một dòng lý do, ví dụ "viền bo tròn cho cảm giác thân thiện".
+*Ví dụ một board (bản nháp, demo chưa chốt `[to confirm]`):* bốn từ mood là tươi, êm, địa phương, ấm. Board gồm vài ảnh chất liệu từ Pinterest, hai giao diện từ Dribbble, một bảng màu đất. Mỗi hình có một dòng lý do, ví dụ "viền bo tròn cho cảm giác thân thiện".
 
 **Prompt mẫu: từ mood.** Dùng khi bạn đã chọn từ mood và muốn kiểm xem chúng có mâu thuẫn nhau không, trước khi tìm hình:
 
@@ -160,7 +160,7 @@ Công cụ AI không đọc được ảnh thì dán mô tả từng hình và t
 
 ![Cùng một màn chọn gói theo mùa trong ba style](../assets/urban-three-styles.png)
 
-*Demo Urban Farming: ba hướng Chợ sáng, Bếp nhà và Vườn thoáng trên cùng một màn, cùng nội dung và layout. Tên gói và giá là chữ mẫu, không phải số liệu thật.*
+*Ba hướng Chợ sáng, Bếp nhà và Vườn thoáng trên cùng một màn demo, cùng nội dung và layout, chỉ khác màu, chữ, hình khối và mật độ. Tên gói và giá là chữ mẫu, không phải số liệu thật.*
 
 **Bạn kiểm ba điều:** nội dung và layout có giữ nguyên không; người không làm thiết kế có thấy các bản khác nhau không; mỗi bản có khớp nhóm từ mood của nó không. NN/g khuyên khi so biến thể thì khác biệt phải rõ và nên đảo thứ tự cho xem ([Megan Chan, 2024](https://www.nngroup.com/articles/testing-visual-design/)).
 
@@ -210,7 +210,7 @@ Key screens là năm đến bảy màn hình tĩnh cho các khoảnh khắc chí
 - Input (đưa vào cùng một lần): concept sketch có nhãn (từ bài tập về nhà Lesson 7), đoạn flow narrative tương ứng, trang visual direction.
 - Output: 5 đến 7 màn hình tĩnh, mỗi màn ghi nó thuộc bước nào của flow và dùng điểm nào của visual direction.
 
-**Cách một, dựng trong Figma** (hợp với bạn làm thiết kế): bạn dựng từ sketch, áp màu, chữ và phong cách từ visual direction. Ví dụ Urban Farming: màn chọn gói theo mùa, màu đất, bo tròn, đúng như trang visual direction.
+**Cách một, dựng trong Figma** (hợp với bạn làm thiết kế): bạn dựng từ sketch, áp màu, chữ và phong cách từ visual direction. Ví dụ trang visual direction ghi màu đất và góc bo tròn thì màn hình dùng đúng hai thứ đó.
 
 **Cách hai, đưa vào AI** (hợp với bạn làm sản phẩm hoặc muốn dựng nhanh): đưa concept sketch, visual direction và đoạn flow narrative tương ứng, và yêu cầu AI hỏi lại chỗ chưa rõ trước khi dựng. Bạn kiểm từng màn với sketch: có đúng khoảnh khắc không, có nhãn nào bị bỏ, có theo visual direction không.
 
@@ -242,7 +242,7 @@ Bạn làm một mình trên project của mình, người bên cạnh làm ngư
 | 4. Người bên cạnh xem mỗi màn 5 giây | 4 phút | Từ đầu tiên họ nghĩ đến |
 | 5. Chọn một bản, ghi lý do, bắt đầu trang visual direction | 5 phút | Bản được chọn |
 
-Ở bước 1, nhờ AI mở rộng board (mục 1.2) chỉ làm khi còn giờ. Chưa có concept sketch thì dùng ví dụ Urban Farming: viết mỗi thành phần của màn chọn gói theo mùa (The Seasonal Pack) thành một dòng thay cho ảnh sketch, với ba hướng "Chợ sáng" (tươi, địa phương), "Bếp nhà" (ấm, êm) và "Vườn thoáng" (tươi, êm).
+Ở bước 1, nhờ AI mở rộng board (mục 1.2) chỉ làm khi còn giờ. Chưa có concept sketch thì chọn một màn quen thuộc trong app bạn hay dùng, viết mỗi thành phần của màn đó thành một dòng thay cho ảnh sketch, rồi thử ba hướng "Chợ sáng" (tươi, địa phương), "Bếp nhà" (ấm, êm) và "Vườn thoáng" (tươi, êm).
 
 **Bài tập về nhà:** viết nốt trang visual direction nếu trên lớp chưa xong, rồi dựng 5 đến 7 key screens từ concept sketch ở Lesson 7 (bằng Figma hoặc bằng AI, bạn chọn). Mỗi key screen ghi input bạn đã dùng.
 
@@ -277,7 +277,7 @@ Các hình dưới đây lấy từ vòng thử brand cho trang của chính kho
 
 Thêm khối này vào trang visual direction. Mỗi dòng viết đủ cụ thể để người khác chọn ảnh mà không phải hỏi lại.
 
-| Mục | Cần ghi | Ví dụ Urban Farming (bản nháp `[to confirm]`) |
+| Mục | Cần ghi | Ví dụ (bản nháp `[to confirm]`) |
 |---|---|---|
 | Chủ thể và con người | Ai hoặc cái gì xuất hiện, đang làm gì | Rau theo mùa, tay người trồng đang đóng gói |
 | Ánh sáng | Nguồn sáng và độ tương phản | Ánh sáng tự nhiên buổi sáng, bóng mềm |

@@ -82,7 +82,7 @@ As a buyer, I choose how I get my order.
 - Time slots [to confirm]
 ```
 
-Slide trên lớp dùng PRD cho tab Plan của Travel Buddy làm ví dụ: mỗi yêu cầu Must have đi kèm tiêu chí nghiệm thu. Đoạn markdown trên là bản ngắn viết cho khoá, dựa trên file pattern của Urban Farm. Cấu trúc tham khảo [spec template của GitHub Spec Kit](https://github.com/github/spec-kit/blob/main/templates/spec-template.md).
+Slide trên lớp có một PRD mẫu, bạn chỉ cần nhìn các phần của nó: tóm tắt, vấn đề, người dùng, user story, rồi bảng requirement kèm tiêu chí nghiệm thu. Đoạn markdown trên là bản ngắn viết cho khoá, dựa trên một file pattern của project mẫu. Cấu trúc tham khảo [spec template của GitHub Spec Kit](https://github.com/github/spec-kit/blob/main/templates/spec-template.md).
 
 ### 1.2 Gắn requirement vào element (mẫu Link, tuỳ chọn)
 

@@ -29,7 +29,7 @@ Buổi này đầu giờ chữa bài về nhà của [Lesson 5](../../05-researc
 
 ## 1. Insight hub
 
-Insight hub là một phần của One shared brain của project (thư mục `insights/`), không phải một công cụ repository riêng.
+Insight hub là một phần của One shared brain của project (thư mục `insights/`), không phải một công cụ riêng. Tuỳ công ty, nó còn có tên là Research repository hay research hub.
 
 | | |
 |---|---|
@@ -39,7 +39,14 @@ Insight hub là một phần của One shared brain của project (thư mục `i
 | **How with AI** | AI giúp tìm entry liên quan, gợi ý tag, và thêm hoặc gộp card theo rule bạn viết. Chỉ được trích entry có ID |
 | **AI không làm** | Đưa insight chưa qua Challenge vào hub, hoặc tự quyết khi insight mâu thuẫn |
 
-**Ví dụ trên lớp.** Có năm ảnh. Hai ảnh đầu là cách làm truyền thống. Ảnh đầu là bảng gom feedback của khách theo điều khách muốn làm, mỗi card giữ người nói, câu nguyên văn và ngày (credit: Winnie @ Go1, Research Hub in Dovetail). Ảnh thứ hai là bảng Insights trong mẫu UX Research Hub của Notion: mỗi insight là một dòng có confidence, ngày, impact, severity và study nguồn, nhưng mọi ô đều do người nhập tay, không có gì kiểm tra insight có quote đỡ phía sau. Ba ảnh sau lấy từ hub của project demo Travel Buddy: trang Insights liệt kê card theo loại và tìm được theo ID, trang một insight có bảng Sources với câu trích nguyên văn, và trang một finding cho thấy các đường đi từ opportunity qua hypothesis và evidence.
+**Ví dụ trên lớp.** Có bốn ảnh. Bạn không cần hiểu project trong ảnh, chỉ cần nhìn cách sắp xếp.
+
+1. **Research hub trên Dovetail** (credit: Winnie @ Go1, Research Hub in Dovetail): mỗi card là một câu khách nói nguyên văn, kèm người nói và ngày. Mỗi cột là một điều khách muốn làm. Cột nhiều card nhất cho biết khách nhắc tới chuyện gì nhiều nhất, chưa nói được vấn đề nặng đến đâu.
+2. **Bảng Insights trong mẫu UX Research Hub của Notion:** mỗi insight là một dòng có confidence, ngày, impact, severity và study nguồn. Mọi ô đều do người nhập tay, không có gì kiểm tra insight có quote đỡ phía sau.
+3. **Trang Insights của một hub mẫu:** mỗi insight là một file, tìm được theo ID hoặc tên, xem theo Cards, Tree hoặc Matrix, và lọc theo severity.
+4. **Một card khi mở ra:** bảng thông tin để lọc và xếp hạng, phần Insight ghi cả điều chưa biết, và bảng Sources có mã nguồn, loại nguồn, câu trích nguyên văn và điều câu đó chứng minh.
+
+**Nhiều đợt research, một hub.** Một project thường có nhiều đợt research. Mỗi đợt có folder và mã riêng (R1, R2, R3, R4), dữ liệu gốc nằm yên trong folder của đợt đó. Mã đợt đứng trước mã quote, ví dụ `R3-I02#11` là đợt 3, người thứ hai, lượt nói 11. Đợt nào cũng chạy cùng một bộ rule ở dưới, nên một card có thể có nguồn từ hai đợt interview và một survey. Xong một đợt thì chạy rule trên folder của đợt đó, insight vào hub rồi mới coi là xong. Việc luôn chạy sau một việc khác như vậy gọi là **hook**.
 
 **Phát hiện.** Atomic research được đề xuất năm 2018 sau khi một team làm lại nghiên cứu vì không tìm được câu trả lời cũ. NN/g ghi nhận chỉ một tỷ lệ nhỏ tổ chức có vai trò riêng quản lý repository. Nguồn về atomic research chủ yếu là blog của agency và vendor.
 
@@ -47,7 +54,7 @@ Insight hub là một phần của One shared brain của project (thư mục `i
 
 1. **Giống một card cũ:** gộp nguồn mới vào card đó. Gộp là gộp nguồn, không gộp lời và không xoá ý kiến trái chiều.
 2. **Insight mới:** thêm một card mới.
-3. **Mâu thuẫn hoặc không chắc:** dừng và báo bạn. Decision và thứ hạng do bạn quyết, AI không tự đặt decision thành accepted.
+3. **Mâu thuẫn hoặc không chắc:** dừng và báo bạn. Ví dụ một card ghi giá không phải lý do chính khách rời đi, còn insight mới nói ngược lại. Decision và thứ hạng do bạn quyết, AI không tự đặt decision thành accepted.
 
 Sau đó script dựng một trang từ các card để cả team lọc theo loại, tag và mức mạnh. Trước mỗi lần chạy, lưu một checkpoint (commit hoặc copy folder) và cho AI ghi log card nào được thêm hay gộp, để hoàn tác được. Workflow `add-insights` của workspace duyệt từng dòng trước khi tạo card. Dùng rule như trên thì ít duyệt hơn, nên hãy thử trên một folder nhỏ trước.
 

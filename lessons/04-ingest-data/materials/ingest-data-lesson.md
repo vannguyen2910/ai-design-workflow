@@ -177,6 +177,8 @@ Có hai cách package, dùng cùng nhau:
 
 Rules file là ngữ cảnh cho AI, không phải ràng buộc cứng, nên bạn vẫn kiểm output.
 
+**Principles trên hub.** Trang Standards trên hub gom các chuẩn để đối chiếu, mỗi trang đến từ một file markdown trong folder standards, nên cả team và AI cùng đọc một nguồn. Mỗi principle có một ID, một mức và một câu hỏi có hoặc không. **Hard limit** thì không được vượt, chỉ product owner đổi được. **Default** thì đánh đổi được, nhưng phải nêu principle và lý do, rồi chờ product owner đồng ý.
+
 **Trách nhiệm khi dùng AI.** AI giúp bạn làm được nhiều việc hơn, nhưng sản phẩm đến tay người dùng vẫn là trách nhiệm của team. Ví dụ, AI tóm tắt sai một buổi phỏng vấn và team thiết kế theo bản tóm tắt đó, thì team vẫn là bên chịu trách nhiệm. Ý này lấy cảm hứng từ [bài của Dan Saffer trên UX Planet](https://uxplanet.org/10-principles-for-using-ai-in-design-650489ebadd8).
 
 ---
