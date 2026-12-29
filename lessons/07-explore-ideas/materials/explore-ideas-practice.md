@@ -60,10 +60,11 @@ Each solution must name the opportunity ID it answers. If it does not fit any ID
 Viết bảng trước, vẽ sau. Diagram chỉ vẽ lại những gì đã có trong bảng.
 
 1. Gom walkthrough notes cho solution đã chọn, mỗi note một step. Solution còn mới, chưa có product để đi thử, thì tự viết các step bạn hình dung và ghi "unknown" ở Source.
-2. Paste prompt bên dưới kèm notes để AI soạn bảng. Giữ bản AI viết riêng với bản bạn đã kiểm tra.
-3. Đọc lại từng row. Chỗ nào chưa có source thì ghi "unknown" và thêm một câu hỏi cho team.
-4. Vẽ **một trong hai** từ bảng đã kiểm tra: user flow nếu bạn cần nhìn các screen, process map nếu có nhiều người hoặc nhiều system cùng tham gia.
-5. Đi thử từng branch trên diagram. Thấy thiếu step thì sửa bảng trước, rồi vẽ lại.
+2. Đi lại sản phẩm một lần nữa, điền chỗ còn thiếu, đánh dấu chỗ bạn không xem được.
+3. Paste prompt bên dưới kèm notes để AI soạn bảng. Giữ bản AI viết riêng với bản bạn đã kiểm tra.
+4. Đọc lại từng row. Chỗ nào chưa có source thì ghi "unknown" và thêm một câu hỏi cho team.
+5. Vẽ **một trong hai** từ bảng đã kiểm tra: user flow nếu bạn cần nhìn các screen, process map nếu có nhiều người hoặc nhiều system cùng tham gia.
+6. Đi thử từng branch trên diagram. Thấy thiếu step thì sửa bảng trước, rồi vẽ lại.
 
 ```text
 Here are my walkthrough notes [paste], one note per step.
