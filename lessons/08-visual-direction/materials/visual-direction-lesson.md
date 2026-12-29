@@ -9,6 +9,7 @@ level: intermediate
 duration: "90 min"
 date: 2026-12-13
 draft: true
+slides: "https://claude.ai/artifact/3yLf33Fx85mnMJTitfndDd"
 previous-session: "Explore Ideas"
 next-session: "Design System in Code"
 ---

@@ -9,6 +9,7 @@ level: intermediate
 duration: "90 min"
 date: 2026-12-13
 draft: true
+slides: "https://claude.ai/artifact/1Wy4E1oBRUytK8DYL7b1h9"
 previous-session: "Insights, Persona & Opportunity"
 next-session: "Explore Ideas"
 ---

@@ -9,6 +9,7 @@ level: intermediate
 duration: "90 min"
 date: 2026-12-13
 draft: true
+slides: "https://claude.ai/artifact/FfGv8zMrXGUg6PvpdsfE1A"
 previous-session: "Audit & Test Plan"
 ---
 Đầu buổi chúng ta chữa bài về nhà của [Lesson 11](../../11-test-with-real-users/materials/test-with-real-users-lesson.md): audit report và test plan. Sau đó bạn học cách gộp kết quả vào một report và sửa đúng layer (mục 1), cách handoff (mục 2), rồi test theo cặp trên lớp ([bài practice](report-handoff-practice.md)). 10 đến 15 phút cuối buổi là wrap-up cả khoá.
