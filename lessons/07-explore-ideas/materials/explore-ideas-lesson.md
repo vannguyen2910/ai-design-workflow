@@ -141,7 +141,7 @@ Bạn kiểm: ba ý có thật sự đi ngược assumption không, AI đã thay
 | Cần ý khác số đông | Thử nghiệm design sprint của thoughtbot (2024): ý của AI nhanh nhưng nông, theo khuôn quen thuộc. Chỉ là thử nghiệm của một người với công cụ đã cũ |
 | Cần giữ kỹ năng | Phỏng vấn 22 người làm sản phẩm về vibe coding: lo ngại mất kỹ năng và không rõ ai sở hữu kết quả |
 
-**Bí ý thì làm gì (slide debate trên deck).** Cả lớp chọn A (bạn bắt đầu) hoặc B (AI bắt đầu), gõ vào chat kèm một lý do.
+**Khi bí ý (slide debate trên deck).** Cả lớp chọn A (bạn bắt đầu) hoặc B (AI bắt đầu), gõ vào chat kèm một lý do.
 
 - **A, bạn bắt đầu.** Bí thường là vì outcome còn to quá: "Đi làm thoải mái hơn" khó nghĩ hơn "Không bị ướt trong 15 phút đi xe". Rietzschel, Nijstad và Stroebe (Creativity Research Journal, 2014) thấy brief hẹp cho ý sáng tạo hơn brief rộng. Qin và cộng sự (CHI 2025, 60 người) thấy nhóm tự viết ít nhất ba ý trước khi dùng AI cảm thấy ý là của mình hơn và tự tin hơn vào khả năng sáng tạo.
 - **B, AI bắt đầu.** Trang trắng thì khó, có sẵn thứ để sửa dễ hơn. Haase và cộng sự (2025, preprint) thấy AI làm tốt hơn mức trung bình của con người khi nghĩ công dụng mới cho đồ vật. Cái giá là dễ bám theo ý đầu tiên nhìn thấy.
