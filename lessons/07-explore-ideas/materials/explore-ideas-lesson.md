@@ -42,17 +42,21 @@ Câu chuyện này do khoá tự dựng để làm ví dụ. Ví dụ thật l�
 
 ---
 
-## Ice breaker: What can this line become? (15 phút)
+## Mở đầu: chúng ta đang ở đâu trên Double Diamond
+
+Nửa đầu của Double Diamond là problem space: chúng ta có đang giải đúng problem không. Nửa sau là solution space: chúng ta có giải đúng cách chưa. Buổi này đứng ở chỗ handover: mang sang một opportunity, rồi đi tìm cách giải trước khi team bỏ công ra build.
+
+## Ice breaker: What can this line become? (10 phút)
 
 Hoạt động vẽ, làm bằng giấy và bút, chưa mở AI.
 
 1. (3 phút) Bạn chép một nét cong có sẵn ra giấy rồi vẽ tiếp thành bất cứ thứ gì.
 2. (3 phút) Cả lớp giơ hình lên camera, vài bạn kể về hình của bạn. **Nét cong giống như một opportunity.**
-3. (3 phút) Mở bốn hình AI vẽ từ cùng nét đó: tàu lượn, thuyền trên biển, con rắn, ngôi nhà trên đồi. **Mỗi hình vẽ giống như một solution.** Cả lớp tìm điểm chung của tất cả các hình: gần như ai cũng để nguyên chiều tờ giấy, dù không ai bắt vậy. Đó là một assumption.
-4. (3 phút) Bạn xoay tờ giấy, chép lại nét đó và vẽ một hình mới.
-5. (3 phút) Cả lớp giơ hình lần nữa, xem lần này có lạ hơn không.
+3. (4 phút) Mở bốn hình AI vẽ từ cùng nét đó: tàu lượn, thuyền trên biển, con rắn, ngôi nhà trên đồi. **Mỗi hình vẽ giống như một solution.**
 
-Một nét có nhiều cách vẽ, một opportunity cũng có nhiều solution. Cả buổi dùng lại đúng thứ tự này: tự nghĩ trước, xem AI, tìm assumption chung, rồi nghĩ khác đi. Giữ giấy và bút để dùng ở phần 4.
+Opportunity ở đây là chính đường cong, nói thành câu là "What can this line become?". Bốn hình đều giữ nguyên nét lên, xuống rồi lên lại, chỉ khác cách đọc nó.
+
+Một nét có nhiều cách vẽ, một opportunity cũng có nhiều solution. Cả buổi dùng lại đúng thứ tự này: tự nghĩ trước, xem AI, tìm assumption chung, rồi nghĩ khác đi. Để AI làm luôn từ đầu thì dễ nhận về những ý na ná nhau.
 
 ---
 
@@ -137,9 +141,18 @@ Bạn kiểm: ba ý có thật sự đi ngược assumption không, AI đã thay
 | Cần ý khác số đông | Thử nghiệm design sprint của thoughtbot (2024): ý của AI nhanh nhưng nông, theo khuôn quen thuộc. Chỉ là thử nghiệm của một người với công cụ đã cũ |
 | Cần giữ kỹ năng | Phỏng vấn 22 người làm sản phẩm về vibe coding: lo ngại mất kỹ năng và không rõ ai sở hữu kết quả |
 
+**Khi bí ý (slide debate trên deck).** Cả lớp chọn A (bạn bắt đầu) hoặc B (AI bắt đầu), gõ vào chat kèm một lý do.
+
+- **A, bạn bắt đầu.** Bí thường là vì outcome còn to quá: "Đi làm thoải mái hơn" khó nghĩ hơn "Không bị ướt trong 15 phút đi xe". Rietzschel, Nijstad và Stroebe (Creativity Research Journal, 2014) thấy brief hẹp cho ý sáng tạo hơn brief rộng. Qin và cộng sự (CHI 2025, 60 người) thấy nhóm tự viết ít nhất ba ý trước khi dùng AI cảm thấy ý là của mình hơn và tự tin hơn vào khả năng sáng tạo.
+- **B, AI bắt đầu.** Trang trắng thì khó, có sẵn thứ để sửa dễ hơn. Haase và cộng sự (2025, preprint) thấy AI làm tốt hơn mức trung bình của con người khi nghĩ công dụng mới cho đồ vật. Cái giá là dễ bám theo ý đầu tiên nhìn thấy.
+
+Cách làm của khoá: bí thì thu nhỏ outcome trước, viết ba ý dở cũng được. Vẫn bí thì nhờ AI hỏi ngược lại bạn (ví dụ "Hỏi tôi năm câu về lần gần nhất tôi bị ướt"), chưa xin ý.
+
 ### 1.5 Ask AI to disagree
 
 AI rất hay đồng tình với người hỏi. Cheng và cộng sự (arXiv 2510.01395) thử 11 model và thấy AI đồng tình với hành động của người dùng nhiều hơn con người 50%. Rathje và cộng sự (PsyArXiv, 2025; bảy nghiên cứu, 7.227 người) thấy chỉ trò chuyện ngắn với chatbot hay hùa theo là người ta giữ quan điểm đang có chặt hơn. Cả hai là preprint, chưa qua bình duyệt và không đo trên việc thiết kế.
+
+Trước khi xem cách hỏi, mỗi người gõ vào chat đúng câu mình sẽ gửi cho AI để biết solution có ổn không.
 
 Vì vậy đừng hỏi AI "ý này được không?", hỏi vậy thường được khen. Hãy hỏi "Vì sao ý này có thể thất bại? Còn thiếu bằng chứng gì?". *Ví dụ:* với ý nhận thông báo trời mưa trước khi đi, AI có thể chỉ ra ngay: lỡ trời đổ mưa khi bạn đang ở giữa đường thì sao?
 
@@ -156,9 +169,13 @@ Vì vậy đừng hỏi AI "ý này được không?", hỏi vậy thường đ�
 
 **Chuyện của Winnie.** Ideation workshop trước đây rất vui: mọi người dán ý lên board, làm cùng nhau, và có nhiều ý điên rồ. Tháng 2 năm 2026, Winnie dự một workshop ở Úc có thêm AI. Mỗi người ngồi với một laptop và nói chuyện với AI, còn mọi người ít nói chuyện với nhau hẳn. Cuối buổi, design và concept ra đều chung chung. Vì sao có thêm AI mà ý lại nhạt đi? Nghiên cứu ở mục 2.1 đã đo chuyện này.
 
+Deck chia phần này theo ba cách dùng AI trong workshop: **mở AI ngay từ đầu** (chuyện trên), **nhóm nghĩ trước, cần mới gọi AI** (mục 2.2), và **đi từng bước cùng AI** (mục 2.3 đến 2.5). Ba bước ở cách thứ ba là khoá ghép lại từ các nghiên cứu khác nhau, không phải của cùng một workshop.
+
 ### 2.1 Vì sao mọi người nghĩ trước
 
 Meincke, Nave và Terwiesch (Wharton, Nature Human Behaviour 2025) làm năm thí nghiệm brainstorming với ChatGPT. AI có thể nâng mức sáng tạo của từng ý, nhưng nhóm có AI ra tập ý hẹp hơn: 37 trên 45 phép so sánh thống kê cho thấy độ đa dạng giảm. Ví dụ ở một đề, món đồ chơi làm từ một viên gạch và một cái quạt, ý của nhóm dùng AI trùng nhau tới 94%, nhóm không dùng AI thì không ý nào trùng. Đây là brainstorming đơn giản, nên là một tín hiệu, chưa phải bằng chứng cho thiết kế sản phẩm thật.
+
+Bellemare-Pepin và cộng sự (Scientific Reports, 2026) so AI với 100.000 người bằng bài test sáng tạo: AI hơn người trung bình, nhưng nhóm người sáng tạo nhất vẫn hơn AI.
 
 **Suy luận của khoá.** Vẫn dùng AI, chỉ đổi thứ tự: bạn nghĩ trước, rồi mới nhờ AI phản biện.
 
@@ -201,9 +218,9 @@ Bốn bước, theo cách làm của khoá, chưa có nghiên cứu nào đo th�
 
 Đọc thêm: preprint Creativity Benchmark (arXiv 2509.09702, 2025; 678 người làm sáng tạo, 11.012 cặp ý tưởng quảng cáo) thấy điểm AI chấm tương quan yếu và không nhất quán với lựa chọn của người.
 
-### 2.6 Chọn thử: 7 giờ rưỡi sáng, mưa to (tuỳ chọn)
+### 2.6 Chọn thử: 7 giờ rưỡi sáng, mưa to
 
-Slide này đang ẩn trên deck, dùng khi lớp còn thời gian. Cả lớp trả lời trước khi xem các lựa chọn: "Mưa như trút, bạn phải có mặt ở công ty. Lúc đó bạn làm gì?" Sau đó mỗi người gõ 1, 2 hoặc 3 vào chat, kèm một câu vì sao.
+Cả lớp trả lời trước khi xem các lựa chọn: "Mưa như trút, bạn phải có mặt ở công ty. Lúc đó bạn làm gì?" Sau đó mỗi người gõ 1, 2 hoặc 3 vào chat, kèm một câu vì sao.
 
 | Solution | Được gì | Điều kiện |
 |---|---|---|
@@ -211,7 +228,7 @@ Slide này đang ẩn trên deck, dùng khi lớp còn thời gian. Cả lớp t
 | 2. Nhận thông báo trời mưa | Biết sớm, lúc còn ở nhà | Dự báo đúng và thông báo tới kịp |
 | 3. Xin làm ở nhà hôm mưa to | Khỏi phải ra đường | Công việc cho phép |
 
-Dù có làm hoạt động này hay không, buổi học đi tiếp với **thông báo trời mưa**, vì solution này có nhiều bước nên dễ nhìn ra flow. Chọn ý khác cũng không sai, miễn là ghi được lý do.
+Buổi học đi tiếp với **thông báo trời mưa**, vì solution này có nhiều bước nên dễ nhìn ra flow. Chọn ý khác cũng không sai, miễn là ghi được lý do.
 
 **Recap cuối mục (slide Recap trên deck).** Người nghĩ trước, AI giúp sau, nhóm quyết định.
 
@@ -241,15 +258,17 @@ Checklist dựa một phần trên bài của Kohler (Nielsen Norman Group, 2025
 
 Nghĩ trong đầu thì flow nào cũng thấy đủ. Thử kể thông báo trời mưa bằng một câu: "Trời mưa thì app báo." Nghe vậy tưởng xong rồi, nhưng app biết trời mưa bằng cách nào, và báo lúc mấy giờ? Viết ra từng dòng thì mới thấy mấy câu hỏi đó, mà lúc này chưa ai vẽ gì nên sửa còn dễ.
 
-**Flow narrative** là bản kể lại flow bằng chữ, viết thành bảng từng bước: bước, người làm, điều xảy ra và nguồn ghi chú. Đây là tên dùng trong buổi này, không phải thuật ngữ chuẩn của ngành. Chưa biết nguồn thì ghi unknown, không đoán. Nó là bản để kiểm tra với sản phẩm thật và là đầu vào để AI vẽ diagram. Bảng thiếu bước nào thì AI dễ tự đoán bước đó, và chỗ đoán nhìn vẫn hợp lý.
+**Flow narrative** là câu chuyện một người dùng solution để đạt mục tiêu của mình. Lý thuyết thiết kế gọi kiểu chuyện này là **scenario** (Rosson và Carroll, Scenario-Based Design, 2002); "flow narrative" là tên khoá này dùng, không phải thuật ngữ chuẩn.
 
 | | |
 |---|---|
-| **What** | Flow viết thành bảng, mỗi hàng một bước: ai làm, chuyện gì xảy ra, biết từ đâu |
-| **Why** | Chỗ nào thiếu thì AI dễ tự điền, và điền nghe hợp lý. Có cột Source thì thấy ngay chỗ nào đang đoán |
-| **When** | Trước mọi diagram, sau khi gom ghi chú walkthrough |
-| **How with AI** | AI soạn bản đầu, bạn sửa và kiểm tra. Giữ bản đầu của AI để so |
-| **AI không làm** | Tự thêm bước không có nguồn |
+| **What** | Một actor có mục tiêu, một context (khi nào, ở đâu), các action và event dẫn tới outcome |
+| **Why** | Design, product và tech cùng nhìn một sản phẩm; chỗ thiếu lộ ra trước khi có màn hình; action nào cũng phục vụ mục tiêu |
+| **When** | Sau khi chọn solution, trước user flow, process map và thiết kế màn hình; sản phẩm đổi thì quay lại sửa |
+
+Khi viết thành bảng, mỗi hàng là một action hoặc event: bước, người làm, điều xảy ra và nguồn. Cột nguồn trên deck ghi là tuỳ chọn. Chưa biết thì ghi unknown, không đoán.
+
+**Vì sao thời AI càng cần.** Trước đây, từ ý tới lúc build xong qua tay nhiều người, thiếu bước nào thì dọc đường có người hỏi. Giờ AI thường tự điền chỗ thiếu rồi làm tiếp, kết quả nhìn như đã xong. Vì vậy team phải thống nhất từng bước trước khi build. Đây là lý giải của khoá từ kinh nghiệm làm việc, chưa có nghiên cứu nào đo.
 
 **Vì sao AI không được vẽ trước.** AI vẽ ra một flow gọn từ mô tả một dòng, và người xem không còn phân biệt được đâu là thật. Hai diagram nhìn đều xong xuôi như nhau, nhưng chỉ bản có bảng mới trả lời được "bước này ở đâu ra?". Làm vậy lâu hơn ở bước kiểm tra. Nên quy trình đi theo flow narrative trước, diagram sau:
 
@@ -305,13 +324,13 @@ Nhánh "không mưa" hay bị quên, vì ai cũng chỉ nghĩ tới lúc trời 
 
 ### 3.4 What the user flow leaves out
 
-Trong bốn hàng của bảng, người dùng chỉ tự nhìn thấy lúc họ chọn giờ và lúc thông báo hiện lên. User flow cũng chỉ vẽ chừng đó, nên bỏ bớt ba hàng:
+User flow chỉ có lane của rider: chọn giờ đi, rồi nhận thông báo. Để có thông báo đó còn người khác làm việc: **forecaster** làm dự báo, **app team** lo gửi thông báo. Deck vẽ hai lane đó bằng các ô trống nét đứt, vì nhìn user flow không biết trong đó có gì:
 
-| Hàng trong bảng | User flow không cho thấy |
+| User flow không cho thấy | Nghĩa là |
 |---|---|
-| Hàng 2 | Weather service gửi dự báo cho app |
-| Hàng 3 | App thấy có mưa nên gửi thông báo |
-| Hàng 4 | Điện thoại để im lặng thì sao? Hàng này đang unknown, nhưng nhìn user flow thì tưởng thông báo lúc nào cũng tới |
+| Actor khác | App team và forecaster, mỗi bên một lane |
+| Chuyển giao | Lúc việc chuyển từ người này sang người khác, chỗ dễ rớt việc |
+| Chờ | App team chờ dự báo; người dùng chỉ thấy thông báo tới trễ |
 
 - **Với AI:** chỗ trống nào nó cũng dễ tự đoán, mà đoán nghe hợp lý. Nghiên cứu Ambig-SWE ([arXiv 2502.13069](https://arxiv.org/abs/2502.13069)) giao việc sửa code bị bỏ bớt thông tin và cho AI hỏi lại; một model vẫn không hỏi trong 44% trường hợp.
 - **Với team:** nhìn vào không biết step nào của ai, nên khó thấy đang thiếu chỗ nào.
@@ -322,7 +341,7 @@ Process map ghi ra ai làm và ai chuyển cho ai, nên ít chỗ phải đoán 
 
 ### 3.5 Process map: every row, with lanes
 
-Vẫn là bảng đó, nhưng lần này vẽ hết các hàng, kể cả phần người dùng không thấy. Mỗi bên có một lane, lấy từ cột Who.
+Vẫn là bảng đó, nhưng lần này vẽ hết các hàng, kể cả phần người dùng không thấy. Mỗi bên có một lane, lấy từ cột Who. Trên slide process map của deck, ba lane là Rider, App team và Forecaster; câu "điện thoại để im lặng thì sao?" nằm ở mũi tên cuối.
 
 | | |
 |---|---|
@@ -336,7 +355,7 @@ Process map dùng lại flow narrative đã kiểm tra, thêm ba cột (lane, ch
 
 **Bộ hình.** Dùng chung cho user flow và process map: pill (bắt đầu, kết thúc), rectangle (màn hình hoặc hành động), diamond (quyết định, đủ nhánh Yes và No), arrow (hướng đi), note (ngữ cảnh). Chỉ process map có: swimlane (mỗi lane một actor), parallelogram (bước tự động), handoff arrow (công việc đổi người làm).
 
-**Cách đọc.** Đọc từ trái sang phải theo bốn dấu hiệu: lane, chuyển giao, chờ, unknown. *Ví dụ (bản nháp, thông báo trời mưa):* bốn lane Rider, App, Weather service, Phone. App phải chờ bên thời tiết trả lời; chờ lâu quá thì người dùng ra khỏi nhà rồi thông báo mới tới. Điện thoại để im lặng thì người dùng có thấy không, chưa biết nên ghi unknown và hỏi team.
+**Cách đọc.** Đọc từ trái sang phải theo bốn dấu hiệu: lane, chuyển giao, chờ, unknown. *Ví dụ (bản nháp, thông báo trời mưa):* ba lane Rider, App team, Forecaster. App team phải chờ forecaster trả lời; chờ lâu quá thì người dùng ra khỏi nhà rồi thông báo mới tới. Điện thoại để im lặng thì người dùng có thấy không, chưa biết nên ghi unknown và hỏi team.
 
 **Làm tay và làm với AI.** Process map của Urban Farming: [bản làm tay](../assets/trad-process-map-farming.png) đủ từng bước và nhánh; [bản AI gộp theo giai đoạn](../assets/ai-process-map-farming.png) để nhìn toàn cảnh nhưng lược mất nhánh đổi ngày lấy hàng và không nhận được hàng. Kiểm xem AI có gộp mất nhánh quan trọng không.
 
@@ -415,40 +434,21 @@ Trước khi tin diagram, bạn tự đi hết flow như một người dùng th
 
 | | |
 |---|---|
-| **What** | Một bản vẽ thô của một ý tưởng, cho thấy cấu trúc chính, tương tác chính và điều làm nó khác cách làm hiển nhiên |
-| **Why** | Thấy ý tưởng trước khi có màn hình, và biết chỗ nào chưa nghĩ ra khi không ghi nhãn được |
-| **When** | Sau khi có flow của solution, trước visual concept ideation và prototype |
-| **How with AI** | AI đọc sketch như một người lạ và nói nó hiểu gì, chỗ nào thiếu nhãn. Bạn vẫn tự vẽ và tự viết "This works because..." |
-| **AI không làm** | Vẽ concept thay bạn |
+| **What** | Bản vẽ nhanh, thô của một ý thiết kế, cho thấy ý đó có thể chạy ra sao; chỉ gợi ý một hướng |
+| **Why** | Thử ý khi còn rẻ, so các hướng cạnh nhau, ai cũng dám sửa hoặc bỏ |
+| **When** | Sớm, khi còn nhiều hướng, trước wireframe và prototype; chỉ còn chỉnh chi tiết thì bỏ qua |
 
-Solution là hướng trả lời một opportunity; concept là một bản phác cụ thể của hướng đó, và một solution có thể có vài concept để so sánh. Concept sketch là công cụ để nghĩ, không phải wireframe. Một sketch gồm bốn phần: khoảnh khắc chính, lấy từ một bước trong flow (không phải cả flow), nhãn thành phần, ghi chú ý đồ, và một câu "This works because..." không kèm điều kiện. Người chưa nghe giải thích đọc được sketch trong khoảng 30 giây.
-
-**Sketch và wireframe.** Sketch còn đang hỏi: ô, nhãn và lý do. Wireframe đã quyết: nội dung, thứ tự, trạng thái, điều hướng. Sketch chưa rõ thì thêm nhãn, đừng thêm chi tiết.
+Định nghĩa dựa trên Buxton, Sketching User Experiences (2007). Sketch để tìm hướng, prototype để thử hướng đã chọn. Sketch chưa rõ thì thêm nhãn, đừng thêm chi tiết.
 
 *Ví dụ thật:* concept "The Seasonal Pack" của workshop Urban Farming vẽ vài khoảnh khắc theo thứ tự, ô còn trống và đường kẻ thô để người xem hiểu đây là ý đang bàn.
 
-**Four steps, one moment.** (1) Chọn một ý và một khoảnh khắc trong flow. (2) Vẽ và ghi nhãn từng phần, không làm đẹp. (3) Nói to câu "This works because..." rồi mới viết xuống; lỡ nói chữ "nếu" thì còn một assumption đang bị giấu, ghi nó ra riêng. (4) Dán prompt để AI đọc sketch như một người lạ. *Ví dụ:* sketch lúc nhận thông báo trời mưa có nhãn "Mưa lúc 8:00" và "Đi trước 7:30", "This works because user biết trời mưa lúc vẫn còn ở nhà".
+**Vẽ tay, không dùng AI.** Bốn bước: (1) Lấy giấy và bút: A4, giấy note, thứ gì có sẵn. (2) Chọn một ý và một khoảnh khắc quan trọng nhất với người dùng. (3) Vẽ thô rồi ghi nhãn: ô vuông, mũi tên, người que là đủ. (4) Nói to câu "This works because..." rồi mới viết xuống; lỡ nói chữ "nếu" thì còn một assumption đang bị giấu, ghi nó ra riêng. Vẽ xong đưa cho một người khác xem, họ hiểu sai chỗ nào thì thêm nhãn chỗ đó. *Ví dụ:* sketch lúc nhận thông báo trời mưa có nhãn "Rain at 8:00" và câu "This works because they know before leaving".
 
-**Activity: sketch storm (5 phút, chưa mở AI).** Cả lớp vẽ cùng một khoảnh khắc: người dùng còn ở nhà, sắp đi làm, và trời sắp mưa. Họ biết tin bằng cách nào?
+*Ví dụ thật trên deck:* sketch trên whiteboard (Crazy 8s, mỗi ô một ý; hai phương án đặt cạnh nhau) và một journey vẽ tay, màn theo thứ tự, ghi chú cạnh từng phần, cuối cùng là pros và cons.
 
-1. (4 phút) Chia tờ giấy thành bốn ô, mỗi ô vẽ khoảng một phút. Mỗi ô là một ý khác cho cùng khoảnh khắc đó.
-2. (1 phút) Chọn một ô, ghi nhãn rồi chụp gửi vào chat.
-
-Hai ô gần giống nhau thì vẽ lại ô sau theo một hướng khác. Chỉ xem ví dụ sau khi vẽ xong, vì xem trước thì dễ vẽ theo. Còn concept sketch cho project của bạn, chúng ta vẽ trong phần practice trên lớp ở Lesson 8.
-
-**Prompt mẫu: nhờ AI đọc sketch như người lạ.** Dùng sau khi sketch đã có nhãn và câu "This works because...":
-
-```
-Here is my concept sketch [attach] with labels and my line: This works because [paste].
-Read it as a stranger. Tell me what you think it is, what each part does, and which label is missing or unclear.
-Do not redesign it. Do not add features. Ask me up to 3 questions.
-```
-
-Bạn kiểm: chỗ AI hiểu sai thường là nhãn còn thiếu; sửa nhãn, đừng sửa AI. Không đính được ảnh thì gõ mỗi nhãn một dòng và dán vào.
+**Nhảy thẳng từ requirement ra prototype thì sao.** Team nhận "Trời mưa thì app gửi thông báo", prompt ra prototype luôn và bỏ qua flow với sketch. Bấm thử mới thấy: điện thoại để im lặng thì sao, không có dự báo thì hiện gì, chọn giờ đi ở đâu. Build nhanh mà sửa lâu, và chỉ một solution được build. Đây là kinh nghiệm làm việc, chưa có nghiên cứu nào đo.
 
 **Ví dụ.** Bản làm tay: [Crazy 8s của Urban Farming](../assets/trad-crazy8s-farming.png), nhiều ý, nét thô, là lúc bạn tự nghĩ. Bản đưa cho AI lấy từ một case khác, dịch vụ weekly box delivery, task đổi ngày giao: sketch có nhãn, ý đồ và câu "This works because...", AI dựng một lần, giữ đúng thứ tự và độ nhấn, chỗ sketch không nói thì để ô giữ chỗ.
-
-**Trước khi dựng, bảo AI hỏi tối đa ba câu.** Với sketch trên, AI hỏi: quá cut-off thì sao, bấm vào thì đi đâu, hiện các món thế nào. Hai câu đầu là câu hỏi về flow, sketch một màn không trả lời được.
 
 **Vì sao AI dựng được mockup mà vẫn sketch.** Ba lý do, mỗi lý do có nguồn nhưng còn sơ bộ:
 
@@ -466,20 +466,20 @@ Bạn kiểm: chỗ AI hiểu sai thường là nhãn còn thiếu; sửa nhãn,
 
 *Ví dụ cho lớp sketch và concept:* [WRI Product Studio](https://www.wri.org/update/how-wri-product-studio-using-ai-sharpen-product-discovery) (2026-09) dùng AI vẽ hàng chục concept thô, chọn năm, cho 46 người trong nghề xếp hạng. Một concept được 11 phiếu "giá trị nhất" và không phiếu nào "ít giá trị nhất". Đây là bản cập nhật dự án, không phải nghiên cứu. Case [Adobe Firefly](https://adobe.design/ideas/unexpected-lessons-from-an-ai-assisted-prototyping-experiment) ở trên cho thấy bước dựng thật sau đó.
 
-**Lỗi hay gặp khi đưa sketch cho AI.** Dùng để tự soát lúc vẽ ở Lesson 8:
+**Lỗi hay gặp.** Dùng để tự soát lúc vẽ ở Lesson 8:
 
 | Lỗi | Cách sửa |
 |---|---|
-| Ảnh mờ hoặc tối, AI không đọc hết được | Đặt giấy phẳng, chụp thẳng từ trên xuống, đủ sáng, rồi crop sát tờ giấy |
+| Ảnh mờ hoặc tối | Đặt giấy phẳng, chụp đủ sáng, rồi crop sát |
 | Nét chì nhạt, chữ nhỏ | Dùng bút đậm, viết chữ to |
 | Ô không có nhãn | Ghi tên từng phần |
 | Nhiều màn trong một ảnh | Mỗi khoảnh khắc chụp một ảnh |
 | Làm đẹp quá sớm | Dừng ở ô, nhãn và một câu lý do |
-| Tin luôn cách AI đọc | Bảo AI liệt kê lại từng nhãn nó thấy, so với tờ giấy rồi mới cho dựng |
+| Giữ cho riêng mình | Đưa một người xem, sửa chỗ họ hiểu sai |
 
 Concept sketch cho project của bạn không nằm trong bài tập về nhà. Cả lớp vẽ trong phần practice của Lesson 8, dựa trên solution và flow bạn mang tới.
 
-**Recap cuối mục (slide Recap trên deck).** Sketch để nghĩ, một khoảnh khắc có nhãn; câu "This works because..." không có chữ "nếu"; AI đọc sketch như người lạ, hiểu sai chỗ nào thì thêm nhãn ở chỗ đó. Dừng ở đây để hỏi thêm.
+**Recap cuối mục (slide Recap trên deck).** Sketch để nghĩ, một khoảnh khắc có nhãn; câu "This works because..." không có chữ "nếu"; người xem hiểu sai chỗ nào thì thêm nhãn ở chỗ đó. Dừng ở đây để hỏi thêm.
 
 ---
 
