@@ -14,7 +14,7 @@ lesson_file: "explore-ideas-lesson.md"
 ## Bạn sẽ có gì
 
 - Opportunity map đã có solution
-- Flow narrative (một bảng) cho solution đã chọn
+- Flow narrative (một bảng, file `flow-narrative.md`) cho solution đã chọn
 - User flow hoặc process map vẽ từ bảng đó
 
 Làm ở nhà, nộp trước 20:00 thứ 7. Đầu Lesson 8 cả lớp chữa bài, rồi vẽ concept sketch ngay trên lớp từ solution và flow bạn mang tới, nên phần sketch chưa cần làm ở nhà.
@@ -40,40 +40,37 @@ Làm theo đúng thứ tự này, giống trò vẽ nét cong ở đầu buổi:
 
 1. Chọn một opportunity có ít solution nhất, hoặc chỗ bạn thấy bí nhất.
 2. Tự viết ít nhất ba solution, chưa mở AI.
-3. Paste prompt bên dưới kèm map của bạn. AI chỉ ra assumption chung, rồi đưa ba solution đi ngược lại.
+3. Paste prompt bên dưới kèm map của bạn, ghi ID của opportunity. AI chỉ ra assumption chung, rồi đưa ba solution đi ngược lại.
 4. Ghi rõ solution nào của bạn, solution nào của AI. Solution không dẫn về opportunity thì ghi là hypothesis.
 5. Đọc lại cả tree, xem branch nào còn trống, rồi thêm solution cho các opportunity còn lại.
-6. Chọn một hướng và ghi lý do.
+6. Chọn những solution bạn muốn giải quyết nhất và ghi lý do.
 
 ```text
-Here is my map [paste the markdown, one ID per line] and my solutions for [opportunity ID] [paste].
-
-What assumption do my solutions share? Then give me 3 solutions that go against that assumption.
-
-If two solutions work the same way, keep one and replace the other with a different mechanism. Show what you replaced.
-
-Each solution must name the opportunity ID it answers. If it does not fit any ID, mark it hypothesis.
+Read my map, opportunity [ID]. What do my solutions all assume?
+Add three that break that assumption.
 ```
 
 ### 2. Flow narrative, rồi một diagram (Homework)
 
 Viết bảng trước, vẽ sau. Diagram chỉ vẽ lại những gì đã có trong bảng.
 
-1. Gom walkthrough notes cho solution đã chọn, mỗi note một step. Solution còn mới, chưa có product để đi thử, thì tự viết các step bạn hình dung và ghi "unknown" ở Source.
-2. Đi lại sản phẩm một lần nữa, điền chỗ còn thiếu, đánh dấu chỗ bạn không xem được.
-3. Paste prompt bên dưới kèm notes để AI soạn bảng. Giữ bản AI viết riêng với bản bạn đã kiểm tra.
-4. Đọc lại từng row. Chỗ nào chưa có source thì ghi "unknown" và thêm một câu hỏi cho team.
-5. Vẽ **một trong hai** từ bảng đã kiểm tra: user flow nếu bạn cần nhìn các screen, process map nếu có nhiều người hoặc nhiều system cùng tham gia.
-6. Đi thử từng branch trên diagram. Thấy thiếu step thì sửa bảng trước, rồi vẽ lại.
+1. Đánh dấu solution đã chọn trên opportunity map.
+2. Tự ghi các step thô ngay dưới solution đó, trước khi mở AI.
+3. Paste prompt bên dưới kèm map để AI xếp các step thành table.
+4. Đọc lại từng row. Row nào AI tự thêm thì xoá, chỗ chưa có source thì ghi "unknown". Lưu thành `flow-narrative.md`.
 
 ```text
-Here are my walkthrough notes [paste], one note per step.
+Read my map. Turn the steps under my chosen solution into a table: #, Step, Who, What happens, Source.
+Do not add steps. No source? Write unknown.
+```
 
-Write a flow narrative as a table with the columns: #, Step, Who, What happens, Next step, Planned solution, Source.
+5. Vẽ **một trong hai** từ table đã kiểm tra: user flow nếu chỉ có một người dùng, process map nếu có nhiều actor. Đính kèm `flow-narrative.md` rồi paste một prompt.
+6. Đi thử từng branch trên diagram. Thấy thiếu step thì sửa table trước, rồi vẽ lại.
 
-At a decision, write one row per outcome, each with its own Next step.
+```text
+User flow: Draw this flow narrative as a user flow. One box per row. Do not add steps. Dash the unknown ones.
 
-Use only my notes. If a step has no source, write unknown in Source and add a question for the team. Do not invent steps.
+Process map: Draw this flow narrative as a process map. One lane per Who. Do not add steps. Dash the unknown ones.
 ```
 
 Không có công cụ AI vẽ được diagram thì nộp bảng cũng được.
