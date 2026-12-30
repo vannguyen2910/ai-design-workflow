@@ -24,9 +24,9 @@ Cả buổi đi theo một câu chuyện: **một người đi xe máy đi làm 
 
 | Phần | Câu hỏi | Kết quả trong câu chuyện |
 |---|---|---|
-| 1. Từ opportunity đến solution | Có thể làm gì? | Ba solution: áo mưa, thông báo trời mưa, xin làm ở nhà |
-| 2. Facilitate workshop với AI | Nhóm còn ý gì, và nên làm cái nào trước? | Đi tiếp với thông báo trời mưa |
-| 3. Flow narrative | Nó chạy từng bước ra sao? | Bảng flow narrative của thông báo trời mưa, rồi user flow và process map vẽ từ bảng đó |
+| 1. Từ opportunity đến solution | Có thể làm gì? | Ba solution: áo mưa, notification dự báo thời tiết, xin làm ở nhà |
+| 2. Facilitate workshop với AI | Nhóm còn ý gì, và nên làm cái nào trước? | Đi tiếp với notification dự báo thời tiết |
+| 3. Flow narrative | Nó chạy từng bước ra sao? | Bảng flow narrative của notification dự báo thời tiết, rồi user flow và process map vẽ từ bảng đó |
 | 4. Concept sketching | Khoảnh khắc quan trọng nhất trông thế nào? | Sketch lúc người dùng biết trời sắp mưa, khi còn ở nhà |
 
 Câu chuyện này do khoá tự dựng để làm ví dụ. Ví dụ thật lấy từ Travel Buddy và Urban Farming.
@@ -71,7 +71,7 @@ GOAL hoặc PROBLEM       Đến chỗ làm và sẵn sàng bắt đầu ngày m
     │
     ├── Opportunity A   Tôi cần đến chỗ làm mà không bị ướt
     │       ├── Solution A1   Mua áo mưa               ← buổi này
-    │       └── Solution A2   Nhận thông báo trời mưa  ← buổi này
+    │       └── Solution A2   Nhận notification dự báo thời tiết  ← buổi này
     │
     └── Opportunity B   Tôi cần tránh kẹt xe
             ├── Solution B1   Xem tình hình giao thông ← buổi này
@@ -99,7 +99,7 @@ Opportunity là nhu cầu của người dùng. Solution là việc cụ thể, 
 | Tôi cần áo mưa | Tôi cần đến chỗ làm mà không bị ướt |
 | Tôi cần đi sớm hơn | Tôi cần tránh kẹt xe |
 
-Cách phân biệt nhanh: opportunity nói người dùng cần gì, solution nói làm gì. Viết "Tôi cần áo mưa" ở tầng opportunity là đã chọn sẵn solution, và nhóm sẽ không nghĩ tới thông báo trời mưa hay xin làm ở nhà.
+Cách phân biệt nhanh: opportunity nói người dùng cần gì, solution nói làm gì. Viết "Tôi cần áo mưa" ở tầng opportunity là đã chọn sẵn solution, và nhóm sẽ không nghĩ tới notification dự báo thời tiết hay xin làm ở nhà.
 
 *Ví dụ thật:* một nhánh trong opportunity map của Urban Farming, một opportunity tách thành hai ý nhỏ hơn, mỗi ý có solution riêng. Ý "tăng điểm bán" mới có một solution, nên đây là nhánh mỏng, nên nghĩ thêm trước. Xem thêm [opportunity map của Travel Buddy](https://vannguyen2910.github.io/ai-design-workflow-template/project/travel-app/work/opportunity-mapping-diagram/opportunity-map.html).
 
@@ -114,15 +114,13 @@ Dùng How might we sau khi đã chọn một opportunity và ngay trước khi b
 Bốn bước, theo đúng thứ tự của trò vẽ nét cong. Trong lớp chúng ta đi qua bằng chuyện ngày mưa; phần làm trên project của bạn là [bài tập về nhà](explore-ideas-practice.md).
 
 1. **Chọn một nhánh:** nhánh có ít solution nhất, hoặc nhánh bạn thấy vướng nhất. Ở đây là "Tôi cần đến chỗ làm mà không bị ướt".
-2. **Tự viết ít nhất ba solution** trước khi mở AI. Ví dụ: mua áo mưa, nhận thông báo trời mưa, đi xe buýt.
-3. **Dán prompt** kèm map. AI chỉ ra assumption chung, rồi đưa ba solution đi ngược assumption đó. Ở đây ý nào cũng ngầm hiểu là hôm đó bạn vẫn phải ra đường; đi ngược lại thì có ý xin làm ở nhà hôm mưa to.
+2. **Tự viết ít nhất ba solution** trước khi mở AI. Ví dụ: mua áo mưa, nhận notification dự báo thời tiết, đi xe buýt.
+3. **Dán prompt** kèm map, ghi ID của opportunity. AI chỉ ra assumption chung, rồi đưa ba solution đi ngược assumption đó. Ở đây ý nào cũng ngầm hiểu là hôm đó bạn vẫn phải ra đường; đi ngược lại thì có ý xin làm ở nhà hôm mưa to.
 4. **Đọc lại cả cây** xem nhánh nào còn trống.
 
 ```
-Here is my map [paste the markdown, one ID per line] and my solutions for [opportunity ID] [paste].
-What assumption do my solutions share? Then give me 3 solutions that go against that assumption.
-If two solutions work the same way, keep one and replace the other with a different mechanism. Show what you replaced.
-Each solution must name the opportunity ID it answers. If it does not fit any ID, mark it hypothesis.
+Read my map, opportunity [ID]. What do my solutions all assume?
+Add three that break that assumption.
 ```
 
 Bạn kiểm: ba ý có thật sự đi ngược assumption không, AI đã thay ý nào, và ý nào không có ID thì ghi hypothesis. Solution của AI hay hơn thì cứ giữ và ghi "từ AI". Không có file map thì dán riêng nhánh bạn chọn, kèm các ID.
@@ -154,7 +152,7 @@ AI rất hay đồng tình với người hỏi. Cheng và cộng sự (arXiv 25
 
 Trước khi xem cách hỏi, mỗi người gõ vào chat đúng câu mình sẽ gửi cho AI để biết solution có ổn không.
 
-Vì vậy đừng hỏi AI "ý này được không?", hỏi vậy thường được khen. Hãy hỏi "Vì sao ý này có thể thất bại? Còn thiếu bằng chứng gì?". *Ví dụ:* với ý nhận thông báo trời mưa trước khi đi, AI có thể chỉ ra ngay: lỡ trời đổ mưa khi bạn đang ở giữa đường thì sao?
+Vì vậy đừng hỏi AI "ý này được không?", hỏi vậy thường được khen. Hãy hỏi "Vì sao ý này có thể thất bại? Còn thiếu bằng chứng gì?". *Ví dụ:* với ý nhận notification dự báo thời tiết trước khi đi, AI có thể chỉ ra ngay: lỡ trời đổ mưa khi bạn đang ở giữa đường thì sao?
 
 **Tóm lại phần 1.** Bạn viết trước, AI vào sau. Hỏi AI các solution đang có chung assumption nào rồi đi ngược lại. Mỗi solution có một opportunity ID, không có thì ghi hypothesis. Ý đầu tiên không cần hay, nhưng nên là của bạn, vì AI chưa trải qua những chuyện bạn đã trải qua.
 
@@ -225,10 +223,10 @@ Cả lớp trả lời trước khi xem các lựa chọn: "Mưa như trút, b�
 | Solution | Được gì | Điều kiện |
 |---|---|---|
 | 1. Mua áo mưa | Dùng được ngay | Phải nhớ mang theo |
-| 2. Nhận thông báo trời mưa | Biết sớm, lúc còn ở nhà | Dự báo đúng và thông báo tới kịp |
+| 2. Nhận notification dự báo thời tiết | Biết sớm, lúc còn ở nhà | Dự báo đúng và thông báo tới kịp |
 | 3. Xin làm ở nhà hôm mưa to | Khỏi phải ra đường | Công việc cho phép |
 
-Buổi học đi tiếp với **thông báo trời mưa**, vì solution này có nhiều bước nên dễ nhìn ra flow. Chọn ý khác cũng không sai, miễn là ghi được lý do.
+Buổi học đi tiếp với **notification dự báo thời tiết**, vì solution này có nhiều bước nên dễ nhìn ra flow. Chọn ý khác cũng không sai, miễn là ghi được lý do.
 
 **Recap cuối mục (slide Recap trên deck).** Người nghĩ trước, AI giúp sau, nhóm quyết định.
 
@@ -250,29 +248,38 @@ Checklist dựa một phần trên bài của Kohler (Nielsen Norman Group, 2025
 
 ## 3. Flow narrative
 
-**Câu hỏi của phần này:** thông báo trời mưa chạy từng bước ra sao? Nhóm đã thống nhất được solution. Trước khi vẽ màn hình nào, chúng ta kể solution đó theo từng bước bằng chữ, rồi mới vẽ.
+**Câu hỏi của phần này:** notification dự báo thời tiết chạy từng bước ra sao? Nhóm đã thống nhất được solution. Trước khi vẽ màn hình nào, chúng ta kể solution đó theo từng bước bằng chữ, rồi mới vẽ.
 
 **Hai lỗi chatbot có thật (phụ lục của deck).** Cả hai ca đăng trên The Register: bot hỗ trợ của Cursor (2025) trả lời khách bằng một chính sách không có thật, và chatbot của DPD (2024) chửi và chê chính công ty khi khách yêu cầu. Hai bài báo không kết luận là do thiếu flow; câu hỏi để lớp suy đoán là nếu có flow, bước nào sẽ nằm ở đó, ví dụ "không biết thì chuyển người". Một AI agent trả lời đơn hàng cũng là một flow: xác thực khách, lấy đơn, lấy sự kiện giao vận, chỉ trả lời dựa trên kết quả công cụ, không xử lý được thì chuyển người (vẽ lại theo bài hướng dẫn của Arbisoft, blog của một công ty dịch vụ).
 
 ### 3.1 Write the steps before you draw
 
-Nghĩ trong đầu thì flow nào cũng thấy đủ. Thử kể thông báo trời mưa bằng một câu: "Trời mưa thì app báo." Nghe vậy tưởng xong rồi, nhưng app biết trời mưa bằng cách nào, và báo lúc mấy giờ? Viết ra từng dòng thì mới thấy mấy câu hỏi đó, mà lúc này chưa ai vẽ gì nên sửa còn dễ.
+Nghĩ trong đầu thì flow nào cũng thấy đủ. Thử kể notification dự báo thời tiết bằng một câu: "Trời mưa thì app báo." Nghe vậy tưởng xong rồi, nhưng app biết trời mưa bằng cách nào, và báo lúc mấy giờ? Viết ra từng dòng thì mới thấy mấy câu hỏi đó, mà lúc này chưa ai vẽ gì nên sửa còn dễ.
 
 **Flow narrative** là câu chuyện một người dùng solution để đạt mục tiêu của mình. Lý thuyết thiết kế gọi kiểu chuyện này là **scenario** (Rosson và Carroll, Scenario-Based Design, 2002); "flow narrative" là tên khoá này dùng, không phải thuật ngữ chuẩn.
+
+**Narrative arc (slide ví dụ).** Một câu chuyện có ba act: đang bình thường thì có trigger; khó khăn tăng dần tới climax; rồi được giải quyết và kết thúc. Flow narrative cũng kể theo thứ tự đó: có người dùng, trigger, các bước và kết quả. Hình và nguồn: [IxDF, How to Use Narrative as a Design Tool](https://ixdf.org/literature/article/how-to-use-narrative-as-a-design-tool).
 
 | | |
 |---|---|
 | **What** | Một actor có mục tiêu, một context (khi nào, ở đâu), các action và event dẫn tới outcome |
 | **Why** | Design, product và tech cùng nhìn một sản phẩm; chỗ thiếu lộ ra trước khi có màn hình; action nào cũng phục vụ mục tiêu |
-| **When** | Sau khi chọn solution, trước user flow, process map và thiết kế màn hình; sản phẩm đổi thì quay lại sửa |
+| **When** | Sớm, trước khi thiết kế chi tiết, lúc ý còn dễ đổi; thiết kế đổi thì quay lại sửa |
 
 Khi viết thành bảng, mỗi hàng là một action hoặc event: bước, người làm, điều xảy ra và nguồn. Cột nguồn trên deck ghi là tuỳ chọn. Chưa biết thì ghi unknown, không đoán.
+
+**Cách viết ở nhà.** (1) Đánh dấu solution đã chọn trên opportunity map. (2) Tự ghi các bước thô ngay dưới solution đó, trước khi mở AI. (3) Dán prompt kèm map. (4) Đọc lại từng hàng rồi lưu thành flow-narrative.md, làm đầu vào cho diagram.
+
+```
+Read my map. Turn the steps under my chosen solution into a table: #, Step, Who, What happens, Source.
+Do not add steps. No source? Write unknown.
+```
 
 **Vì sao thời AI càng cần.** Trước đây, từ ý tới lúc build xong qua tay nhiều người, thiếu bước nào thì dọc đường có người hỏi. Giờ AI thường tự điền chỗ thiếu rồi làm tiếp, kết quả nhìn như đã xong. Vì vậy team phải thống nhất từng bước trước khi build. Đây là lý giải của khoá từ kinh nghiệm làm việc, chưa có nghiên cứu nào đo.
 
 **Vì sao AI không được vẽ trước.** AI vẽ ra một flow gọn từ mô tả một dòng, và người xem không còn phân biệt được đâu là thật. Hai diagram nhìn đều xong xuôi như nhau, nhưng chỉ bản có bảng mới trả lời được "bước này ở đâu ra?". Làm vậy lâu hơn ở bước kiểm tra. Nên quy trình đi theo flow narrative trước, diagram sau:
 
-1. Bạn thu thập ghi chú walkthrough; AI soạn nháp flow narrative.
+1. Bạn đánh dấu solution và ghi các bước thô; AI soạn nháp flow narrative.
 2. Bạn kiểm tra flow narrative với sản phẩm thật; AI phân tích nó.
 3. Bạn chọn fix và quyết định; AI soạn code diagram từ flow narrative.
 4. Bạn đối chiếu diagram với flow narrative.
@@ -281,16 +288,16 @@ Flow narrative là nguồn chuẩn, diagram chỉ là cách nhìn nó. Có ba ga
 
 **Bạn và AI thay phiên.** (1) Bạn chỉ AI vào các file đã chốt: map, opportunity, solution. (2) AI soạn flow narrative dạng markdown. (3) Bạn sửa và kiểm với sản phẩm thật. (4) Agent vẽ diagram HTML. Muốn đổi flow thì quay lại sửa flow narrative rồi vẽ lại.
 
-### 3.2 The rain alert as a table
+### 3.2 The weather forecast notification as a table
 
-*Bản nháp cho thông báo trời mưa, nguồn trong bảng là giả định để làm ví dụ:*
+*Bản nháp cho notification dự báo thời tiết, nguồn trong bảng là giả định để làm ví dụ:*
 
 | # | Step | Who | What happens | Source |
 |---|---|---|---|---|
 | 1 | Set leaving time | Rider | Picks 7:30 as the time to leave | Interview 1 |
 | 2 | Get the forecast | Weather service | Sends the forecast to the app | Team decision |
-| 3 | Send the alert | App | Warns the rider if rain is coming | Team decision |
-| 4 | Show the alert | Phone | What if the phone is on silent? | unknown |
+| 3 | Send the notification | App | Notifies the rider of the forecast | Team decision |
+| 4 | Show the notification | Phone | What if the phone is on silent? | unknown |
 
 Hàng 4 chưa ai biết, nên ghi unknown và mang đi hỏi team. Kể bằng một câu thì không thấy chỗ này, viết ra bảng mới thấy.
 
@@ -304,11 +311,11 @@ Có bảng rồi thì không nghĩ thêm bước mới nữa, chỉ vẽ lại b
 |---|---|
 | **What** | Đường đi của một người dùng qua các bước để hoàn thành một task, gồm quyết định, nhánh lỗi và điểm kết |
 | **Why** | Thấy flow đứt ở đâu trước khi dựng màn hình, và cho AI biết thứ tự màn, điểm bắt đầu và kết thúc |
-| **When** | Sau khi bảng flow narrative đã kiểm tra, trước concept sketch và prototype; không cần khi thay đổi chỉ nằm trong một màn hình |
+| **When** | Sớm, trước khi làm màn hình chi tiết, khi task có nhiều bước hoặc nhiều lựa chọn; chỉ sửa một màn hình thì không cần |
 | **How with AI** | AI vẽ flow từ bảng đã kiểm tra, tìm friction so với mục tiêu và đề xuất ít nhất ba cấu trúc khác cho bước tệ nhất |
 | **AI không làm** | Vẽ diagram trước khi flow narrative được kiểm tra |
 
-*User flow của thông báo trời mưa:*
+*User flow của notification dự báo thời tiết:*
 
 ```
 Chọn giờ đi làm (7:30) → Trời có mưa không?
@@ -347,7 +354,7 @@ Vẫn là bảng đó, nhưng lần này vẽ hết các hàng, kể cả phần
 |---|---|
 | **What** | User flow cộng thêm các lane phía sau: ai hoặc cái gì hành động, chuyển giao ở đâu, chờ ở đâu |
 | **Why** | Thấy friction nằm sau màn hình, không chỉ trên màn hình |
-| **When** | Sau user flow, khi friction không giải thích được bằng màn hình, hoặc giải pháp chạm nhiều team |
+| **When** | Khi hệ thống phức tạp: nhiều actor (người, team, hệ thống) và nhiều handoff. Chỉ có một actor thì user flow là đủ |
 | **How with AI** | AI đặt các bước vào lane, đánh dấu chuyển giao và chờ, và liệt kê câu hỏi cần hỏi team thay vì đoán |
 | **AI không làm** | Đoán điều xảy ra phía sau khi bạn chưa có nguồn |
 
@@ -355,16 +362,14 @@ Process map dùng lại flow narrative đã kiểm tra, thêm ba cột (lane, ch
 
 **Bộ hình.** Dùng chung cho user flow và process map: pill (bắt đầu, kết thúc), rectangle (màn hình hoặc hành động), diamond (quyết định, đủ nhánh Yes và No), arrow (hướng đi), note (ngữ cảnh). Chỉ process map có: swimlane (mỗi lane một actor), parallelogram (bước tự động), handoff arrow (công việc đổi người làm).
 
-**Cách đọc.** Đọc từ trái sang phải theo bốn dấu hiệu: lane, chuyển giao, chờ, unknown. *Ví dụ (bản nháp, thông báo trời mưa):* ba lane Rider, App team, Forecaster. App team phải chờ forecaster trả lời; chờ lâu quá thì người dùng ra khỏi nhà rồi thông báo mới tới. Điện thoại để im lặng thì người dùng có thấy không, chưa biết nên ghi unknown và hỏi team.
+**Cách đọc.** Đọc từ trái sang phải theo bốn dấu hiệu: lane, chuyển giao, chờ, unknown. *Ví dụ (bản nháp, notification dự báo thời tiết):* ba lane Rider, App team, Forecaster. App team phải chờ forecaster trả lời; chờ lâu quá thì người dùng ra khỏi nhà rồi thông báo mới tới. Điện thoại để im lặng thì người dùng có thấy không, chưa biết nên ghi unknown và hỏi team.
 
 **Làm tay và làm với AI.** Process map của Urban Farming: [bản làm tay](../assets/trad-process-map-farming.png) đủ từng bước và nhánh; [bản AI gộp theo giai đoạn](../assets/ai-process-map-farming.png) để nhìn toàn cảnh nhưng lược mất nhánh đổi ngày lấy hàng và không nhận được hàng. Kiểm xem AI có gộp mất nhánh quan trọng không.
 
-**Demo trong lớp: từ bảng ra map.** Deck không có slide riêng cho phần này. Mở flow narrative của thông báo trời mưa, chỉ cột Who và cột Source, rồi dán prompt kèm file vào một phiên agent mới. Đối chiếu: ô nào không có hàng tương ứng là AI thêm vào. Sau đó thêm một hàng cho nhánh trời không mưa và vẽ lại, không sửa HTML. Demo chưa chạy thử `[to confirm]`; lỗi thì quay lại map Travel Buddy.
+**Demo trong lớp: từ bảng ra map.** Deck không có slide riêng cho phần này. Mở flow narrative của notification dự báo thời tiết, chỉ cột Who và cột Source, rồi dán prompt kèm file vào một phiên agent mới. Đối chiếu: ô nào không có hàng tương ứng là AI thêm vào. Sau đó thêm một hàng cho nhánh trời không mưa và vẽ lại, không sửa HTML. Demo chưa chạy thử `[to confirm]`; lỗi thì quay lại map Travel Buddy.
 
 ```
-Draw this flow narrative as a process map in one HTML file.
-One lane per value in Who. One box per row, no extra steps.
-Shade rows whose Source is unknown.
+Draw this flow narrative as a process map. One lane per Who. Do not add steps. Dash the unknown ones.
 ```
 
 **Từ file markdown ra map.** (1) Viết mỗi bước thành một hàng. (2) Kiểm cột Who và Source, chưa ai biết thì ghi unknown. (3) Đưa file cho AI vẽ: Who thành lane. (4) Muốn đổi thì sửa file rồi vẽ lại.
@@ -375,16 +380,15 @@ Shade rows whose Source is unknown.
 
 **Đi thử từng nhánh trước khi tin diagram.** Diagram gọn vẫn có thể thiếu bước, nên hãy kiểm tra bốn điều: mỗi điểm quyết định có đủ hai nhánh, có nhánh lỗi, mọi bước có thật trong sản phẩm, mọi mũi tên đi đúng bước. Drakopoulos và cộng sự (Computation, 2026) thử năm công cụ vẽ BPMN từ văn bản và thấy thường thiếu bước, logic không nhất quán; nghiên cứu chỉ dùng một quy trình. *Ví dụ:* dự báo nói không mưa mà ra giữa đường lại mưa, flow có nhánh cho lúc đó chưa?
 
-**Prompt mẫu: từ ghi chú walkthrough ra bảng.** Dùng khi bạn đã đi lại sản phẩm thật và có ghi chú từng bước:
+**Prompt mẫu: từ bảng ra diagram.** Đính kèm flow-narrative.md rồi dán một trong hai prompt:
 
 ```
-Here are my walkthrough notes [paste], one note per step.
-Write a flow narrative as a table with the columns: #, Step, Who, What happens, Next step, Planned solution, Source.
-At a decision, write one row per outcome, each with its own Next step.
-Use only my notes. If a step has no source, write unknown in Source and add a question for the team. Do not invent steps.
+User flow: Draw this flow narrative as a user flow. One box per row. Do not add steps. Dash the unknown ones.
+
+Process map: Draw this flow narrative as a process map. One lane per Who. Do not add steps. Dash the unknown ones.
 ```
 
-Bạn kiểm bảng với sản phẩm thật trước, rồi mới nhờ agent vẽ diagram bằng quy tắc ở mục 3.7. Không có agent vẽ thì giữ bảng: bảng đã là một cách nhìn dùng được.
+Bạn kiểm diagram: ô nào không có hàng trong bảng thì xoá, mỗi quyết định đủ hai đường. Không có công cụ vẽ thì giữ bảng: bảng đã là một cách nhìn dùng được.
 
 **Flow dùng tiếp vào đâu.** Hai diagram là đầu vào cho các việc phía sau:
 
@@ -430,7 +434,7 @@ Trước khi tin diagram, bạn tự đi hết flow như một người dùng th
 
 ## 4. Concept sketching
 
-**Câu hỏi của phần này:** khoảnh khắc quan trọng nhất trông thế nào? Trong flow của thông báo trời mưa, đó là lúc người dùng nhận được thông báo khi còn ở nhà.
+**Câu hỏi của phần này:** khoảnh khắc quan trọng nhất trông thế nào? Trong flow của notification dự báo thời tiết, đó là lúc người dùng nhận được thông báo khi còn ở nhà.
 
 | | |
 |---|---|
@@ -442,7 +446,7 @@ Trước khi tin diagram, bạn tự đi hết flow như một người dùng th
 
 *Ví dụ thật:* concept "The Seasonal Pack" của workshop Urban Farming vẽ vài khoảnh khắc theo thứ tự, ô còn trống và đường kẻ thô để người xem hiểu đây là ý đang bàn.
 
-**Vẽ tay, không dùng AI.** Bốn bước: (1) Lấy giấy và bút: A4, giấy note, thứ gì có sẵn. (2) Chọn một ý và một khoảnh khắc quan trọng nhất với người dùng. (3) Vẽ thô rồi ghi nhãn: ô vuông, mũi tên, người que là đủ. (4) Nói to câu "This works because..." rồi mới viết xuống; lỡ nói chữ "nếu" thì còn một assumption đang bị giấu, ghi nó ra riêng. Vẽ xong đưa cho một người khác xem, họ hiểu sai chỗ nào thì thêm nhãn chỗ đó. *Ví dụ:* sketch lúc nhận thông báo trời mưa có nhãn "Rain at 8:00" và câu "This works because they know before leaving".
+**Vẽ tay, không dùng AI.** Bốn bước: (1) Lấy giấy và bút: A4, giấy note, thứ gì có sẵn. (2) Chọn một ý và một khoảnh khắc quan trọng nhất với người dùng. (3) Vẽ thô rồi ghi nhãn: ô vuông, mũi tên, người que là đủ. (4) Nói to câu "This works because..." rồi mới viết xuống; lỡ nói chữ "nếu" thì còn một assumption đang bị giấu, ghi nó ra riêng. Vẽ xong đưa cho một người khác xem, họ hiểu sai chỗ nào thì thêm nhãn chỗ đó. *Ví dụ:* sketch lúc nhận notification dự báo thời tiết có nhãn "Rain at 8:00" và câu "This works because they know before leaving".
 
 *Ví dụ thật trên deck:* sketch trên whiteboard (Crazy 8s, mỗi ô một ý; hai phương án đặt cạnh nhau) và một journey vẽ tay, màn theo thứ tự, ghi chú cạnh từng phần, cuối cùng là pros và cons.
 
@@ -508,8 +512,8 @@ Hai dòng cuối có nguồn riêng: khảo sát 319 người đi làm (Lee và 
 | Bước | Bạn làm được gì | Trong chuyện ngày mưa |
 |---|---|---|
 | **Opportunity** | Dẫn mỗi nhu cầu về insight của nó | Tôi cần đến chỗ làm mà không bị ướt |
-| **Solutions** | Viết ý của bạn trước, rồi nhờ AI phản biện | Áo mưa, thông báo trời mưa, xin làm ở nhà |
-| **Một hướng** | Explore thêm, thống nhất cùng nhóm và ghi lý do | Thông báo trời mưa |
+| **Solutions** | Viết ý của bạn trước, rồi nhờ AI phản biện | Áo mưa, notification dự báo thời tiết, xin làm ở nhà |
+| **Một hướng** | Explore thêm, thống nhất cùng nhóm và ghi lý do | Notification dự báo thời tiết |
 | **Flow narrative** | Kiểm tra bảng, rồi vẽ user flow và process map | Thấy ngay chỗ chưa biết: điện thoại để im lặng |
 | **Concept sketch** | Cho thấy một khoảnh khắc mà người khác đọc được | Lúc nhận được thông báo, khi còn ở nhà |
 
