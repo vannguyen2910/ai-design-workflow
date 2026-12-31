@@ -114,3 +114,14 @@ const deadlines = m?.[2] === 'practice' && lesson ? lessonDeadlines(lesson.num, 
 		color: var(--text-muted);
 	}
 </style>
+
+<script>
+	// mermaid is large, so only pages with a diagram download it
+	const diagrams = document.querySelectorAll<HTMLElement>('pre.mermaid');
+	if (diagrams.length) {
+		import('mermaid').then(({ default: mermaid }) => {
+			mermaid.initialize({ startOnLoad: false });
+			mermaid.run({ nodes: diagrams });
+		});
+	}
+</script>
