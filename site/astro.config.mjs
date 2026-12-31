@@ -3,6 +3,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import { lessonPages, listBatches, listLessons } from './scripts/lessons.mjs';
 import remarkLinks from './scripts/remark-links.mjs';
+import remarkMermaid from './scripts/remark-mermaid.mjs';
 
 // one entry per lesson (its first page), used for page order; src/components/Sidebar.astro draws the sidebar
 const lessons = listLessons().map((l) => ({ label: `Lesson ${l.num}`, slug: `lessons/${l.slug}/${lessonPages(l)[0][0]}` }));
@@ -18,7 +19,7 @@ export default defineConfig({
 		// Lesson 1.2 was merged into Lesson 1
 		...Object.fromEntries(['overview', 'lesson', 'practice', 'reference'].map((p) => [`/lessons/your-first-agent/${p}`, `/ai-design-workflow/lessons/design-process-with-ai/${p}`])),
 	},
-	markdown: { remarkPlugins: [remarkLinks] },
+	markdown: { remarkPlugins: [remarkLinks, remarkMermaid] },
 	integrations: [
 		starlight({
 			title: 'AI Design Workflow',

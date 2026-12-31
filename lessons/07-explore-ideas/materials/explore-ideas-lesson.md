@@ -66,16 +66,17 @@ Một nét có nhiều cách vẽ, một opportunity cũng có nhiều solution.
 
 ### 1.1 One map, one more level
 
-```
-GOAL hoặc PROBLEM       Đến chỗ làm và sẵn sàng bắt đầu ngày mới
-    │
-    ├── Opportunity A   Tôi cần đến chỗ làm mà không bị ướt
-    │       ├── Solution A1   Mua áo mưa               ← buổi này
-    │       └── Solution A2   Nhận notification dự báo thời tiết  ← buổi này
-    │
-    └── Opportunity B   Tôi cần tránh kẹt xe
-            ├── Solution B1   Xem tình hình giao thông ← buổi này
-            └── Solution B2   Đi sớm hơn               ← buổi này
+```mermaid
+flowchart TD
+  G["GOAL hoặc PROBLEM<br/>Đến chỗ làm và sẵn sàng bắt đầu ngày mới"]
+  G --> A["Opportunity A<br/>Tôi cần đến chỗ làm mà không bị ướt"]
+  G --> B["Opportunity B<br/>Tôi cần tránh kẹt xe"]
+  A --> A1["Solution A1: Mua áo mưa<br/>← buổi này"]
+  A1 ~~~ A2["Solution A2: Nhận notification dự báo thời tiết<br/>← buổi này"]
+  A --> A2
+  B --> B1["Solution B1: Xem tình hình giao thông<br/>← buổi này"]
+  B1 ~~~ B2["Solution B2: Đi sớm hơn<br/>← buổi này"]
+  B --> B2
 ```
 
 Đây là cấu trúc Opportunity Solution Tree của Teresa Torres. Goal và opportunity đã có từ Lesson 5 thì giữ nguyên, chỉ thêm tầng solution. Goal cũng có thể viết thành Problem: "Sáng nào tới nơi cũng ướt hoặc trễ." Trong project của bạn, opportunity nào chưa có insight ID thì sửa trước khi nghĩ solution.
@@ -317,10 +318,11 @@ Có bảng rồi thì không nghĩ thêm bước mới nữa, chỉ vẽ lại b
 
 *User flow của notification dự báo thời tiết:*
 
-```
-Chọn giờ đi làm (7:30) → Trời có mưa không?
-    ├── Có    → Nhận thông báo → Mang áo mưa hoặc đi sớm hơn → Đến nơi không bị ướt
-    └── Không → Đi như mọi ngày
+```mermaid
+flowchart TD
+  S["Chọn giờ đi làm (7:30)"] --> Q{"Trời có mưa không?"}
+  Q -->|Có| N["Nhận thông báo"] --> M["Mang áo mưa hoặc đi sớm hơn"] --> D["Đến nơi không bị ướt"]
+  Q -->|Không| U["Đi như mọi ngày"]
 ```
 
 Nhánh "không mưa" hay bị quên, vì ai cũng chỉ nghĩ tới lúc trời mưa. Vẽ ra mà thấy thiếu nhánh thì quay lại thêm hàng vào bảng.
