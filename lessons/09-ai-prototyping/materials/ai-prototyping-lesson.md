@@ -169,10 +169,12 @@ Màu thương hiệu sai trên mọi màn thì sửa token, vì màu nằm ở �
 
 Bạn không cần biết code. AI làm phần kỹ thuật, bạn xem kết quả và nói chỗ nào chưa đúng.
 
-```mermaid
-flowchart LR
-  A["Key screens<br/>và visual direction"] --> B["AI liệt kê token<br/>và component"] --> C["Bạn duyệt<br/>danh sách"] --> D["AI dựng token"] --> E["AI dựng<br/>component"] --> F["Bạn kiểm tra trên<br/>design-system.html"]
-```
+Cách nào cũng đi qua bốn bước:
+
+1. AI đọc key screens và liệt kê token, component cần dựng.
+2. Bạn duyệt danh sách: gộp, đổi tên, bỏ bớt.
+3. AI dựng token, bạn kiểm tra trên `design-system.html`.
+4. AI dựng component, bạn kiểm tra lại trên cùng trang đó.
 
 ### 3.1 Đã có design system trong Figma
 
