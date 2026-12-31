@@ -1,7 +1,7 @@
 ---
 title: "Design System in Code"
-summary: "Đưa design system vào code, viết rules cho AI, rồi dựng One View từ concept page."
-subtitle: "Put your design system into code, set rules for AI, and build One View"
+summary: "Build design system bằng code để AI dùng được: chọn design system, dựng token và component, rồi viết rules. Lesson 10 mới build prototype."
+subtitle: "Build a design system that AI can use, before you build the prototype"
 type: lesson
 program: ai-design-workflow
 tags: [prototyping, design-systems, ai-in-ux, ux-class, intermediate]
@@ -14,415 +14,351 @@ practice_slides: "https://claude.ai/artifact/WXz6yTMvjSHV3pT8jx3WLW"
 previous-session: "Visual Direction"
 next-session: "Build the Prototype"
 ---
-Chúng ta đưa design system riêng vào code và viết rules file, để AI không tự vẽ lại từng màn hình. Bạn học ba layer của design system, viết những quy tắc công cụ AI phải làm theo, rồi dựng One View. [Lesson 10](../../10-build-prototype/materials/build-prototype-lesson.md) đi tiếp sang The Second View và cách share.
+Buổi này chỉ làm một việc: build design system bằng code để AI dùng được. Design system ở đây gồm token, component và rules. [Lesson 10](../../10-build-prototype/materials/build-prototype-lesson.md) mới build prototype dựa trên design system đó.
 
-> **AI soạn nháp. Bạn kiểm tra. Bạn quyết định.** Chất lượng prototype phụ thuộc vào bộ context đưa cho AI trước khi dựng, và một prompt cụ thể vẫn cần. Bạn giữ các quyết định; AI lắp ráp.
+> **AI soạn nháp. Bạn kiểm tra. Bạn quyết định.** Bạn chọn design system, duyệt danh sách cần dựng và so kết quả bằng mắt. Phần code để AI làm.
 
 ## Nội dung buổi học
 
-1. The Aim: vì sao dựng từng màn hình thì lệch dần
-2. One View: nền chuẩn và ba layer
-3. Đưa design system vào code: từ Figma hoặc open kit
-4. Rules cho AI: scope, rules và skill
-5. Build One View: dựng nền chuẩn từ concept page
+| Phần | Bạn làm gì | Kết quả |
+|---|---|---|
+| 1. See what changes | Xem vì sao AI cần design system | Biết hôm nay sẽ làm ra thứ gì |
+| 2. Plan the design system | Chọn một design system có sẵn, xem project cần gì từ đó | Tên design system bạn sẽ dùng |
+| 3. Build the design system | Nhờ AI dựng token và component, kiểm tra từng bước | Folder `design-system` và trang `design-system.html` |
+| 4. Write rules and patterns | Viết hướng dẫn để AI dùng design system đúng cách | `AGENTS.md` có năm rule, và một pattern |
 
 ## Sau buổi học, bạn có thể
 
-1. Hiểu vì sao các màn AI dựng ra càng làm càng lệch nhau
-2. Tách thiết kế thành những mảnh dùng lại được, và thấy mình đang thiếu mảnh nào
-3. Dặn AI trước khi nó dựng: được dùng gì, phải theo gì
-4. Chuẩn bị nền trước, rồi mới dựng màn hình
-5. Thấy một màn sai ở đâu và nên sửa ở chỗ nào
+1. Giải thích vì sao nên có design system trong code trước khi nhờ AI dựng màn hình
+2. Phân biệt token với component, và biết lỗi nào sửa ở đâu
+3. Chọn một design system để bắt đầu và liệt kê những gì key screens cần từ đó
+4. Nhờ AI dựng token và component theo cách hợp với thứ bạn đang có, rồi kiểm tra trên một trang
+5. Viết năm rule và một pattern để AI dùng đúng design system
 
 ---
 
-## 1. The Aim
+## Đi tiếp từ Lesson 7 và 8
 
-### 1.1 Dựng từng màn hình từ đầu thì lệch dần
+| Bạn đã có | Từ đâu | Dùng để làm gì |
+|---|---|---|
+| Solution đã chọn và flow narrative | Lesson 7 | Giữ lại cho Lesson 10, khi dựng màn hình |
+| Visual direction | Lesson 8 | Chọn design system gần nhất, và đổi token cho đúng style |
+| 5 đến 7 key screens | Lesson 8 | Cho biết project cần những token và component nào |
 
-Quy trình thường gặp: mô tả một màn, để AI dựng, rồi sang màn kế. Chưa có design system thì AI đoán từng màn, và bốn lỗi này hay xuất hiện:
+Chưa làm xong thì dùng bản đang có, phần còn thiếu bổ sung trong homework.
 
-- **Màu lệch dần.** Mỗi màn AI chọn một sắc độ khác.
-- **Nút mới liên tục.** Cùng một việc mà nút mỗi màn một kiểu.
-- **Menu và tên gọi đổi.** “Orders” thành “Purchases”, menu có lúc mất. AI không nhớ lần trước đã đặt tên gì.
-- **Phải sửa từng màn.** Muốn đổi một thứ thì sửa tay từng màn, dựng thêm là lệch thêm.
+---
 
-Khi thiết kế đổi, mọi màn đều phải sửa lại. Với Delivery App, ba màn "Giỏ hàng", "Chọn thời gian giao" và "Thanh toán" dựng ở ba lần prompt riêng dễ cho ra ba thanh điều hướng khác nhau và màu nút chính lệch. Sửa từng màn không chặn được lỗi tiếp theo; phải đổi thứ AI được đưa vào trước khi dựng. Mô tả này đến từ thực hành của chương trình, chưa có số đo.
+## 1. See what changes
 
-### 1.2 Pattern first
+### 1.1 Cùng một yêu cầu, có và không có design system
 
-Design system là **đầu vào** của prototype, không phải đầu ra của việc thiết kế. Bắt đầu từ thứ đã có: component (kể cả trạng thái) và cách đi từ màn này sang màn khác; mỗi màn chỉ là một cách sắp xếp những thứ đã tồn tại. Bộ nền này là design system của bạn. Bốn vấn đề ở 1.1 có cùng một cách sửa:
+Yêu cầu gửi cho AI: "Add a list page, a detail page and a saved page."
 
-| Vấn đề | Cách sửa |
+- **Không có design system:** AI tự chọn màu và kiểu nút cho từng màn. Xem riêng từng màn thì ổn, đặt cạnh nhau mới thấy lệch.
+- **Có design system:** nội dung ba màn khác nhau, còn màu, nút và menu giống nhau vì AI dùng lại cái có sẵn.
+
+Khi thiếu design system, bốn lỗi này hay xuất hiện. Danh sách đến từ thực hành của chương trình, chưa có số đo.
+
+| Lỗi | Cách sửa |
 |---|---|
-| Màu lệch dần | Mọi màn lấy màu từ token |
-| Nút mới liên tục | Component inventory: chỉ dùng cái đã có |
-| Menu và tên gọi đổi | Một shell chung và content voice ghi trong rules file |
-| Phải sửa từng màn | Sửa ở token hoặc component, mọi màn đổi theo |
+| Mỗi màn một sắc độ màu | Mọi màn lấy màu từ token |
+| Cùng một việc mà mỗi màn một kiểu nút | Chỉ dùng component đã có |
+| Menu và tên gọi thay đổi | Ghi thành rule |
+| Muốn đổi một thứ phải sửa từng màn | Sửa ở token hoặc component |
 
-Giống lập trình: định nghĩa một mẫu một lần, dùng lại nhiều lần, chỉ tuỳ chỉnh phần khác biệt. Mỗi màn do AI dựng là một bản sao của cùng một mẫu.
+Trong khảo sát 2025 của [Stack Overflow](https://survey.stackoverflow.co/2025/ai), 31.476 developer kể họ khó chịu điều gì khi dùng AI. Câu được chọn nhiều nhất, 66%, là kết quả "gần đúng nhưng chưa đúng".
 
-### 1.3 Tư duy hệ thống: AI-assisted, không phải AI-generated
+### 1.2 Trước đây và khi có AI
 
-Tư duy hệ thống nghĩa là bạn giữ các quyết định: định nghĩa hệ thống, đặt ràng buộc, review từng màn; AI lắp ráp.
-
-### 1.4 Các đội lớn đưa gì cho AI
-
-Điểm chung ở các nguồn công khai: đội không để AI tự nghĩ ra giao diện mà đưa design system vào dạng AI đọc được trước.
-
-| Đội | Điều nguồn mô tả | Mức nguồn |
+| | Trước đây | Khi có AI |
 |---|---|---|
-| BILL | Storybook là nguồn gốc; design system mở cho AI qua CLI, MCP server và skill. Designer có skill để tự set up project prototype. Token đầu vào giảm 45% ([bài của BILL](https://www.bill.com/engineering/how-we-made-our-design-system-bilingual), 2026-08) | Bốn task tự chọn, mỗi task chấm một lượt, chấm bởi engineer của chính BILL |
-| Atlassian | Hai template khởi đầu đã gồm navigation, kèm một file `guidelines.md`; khoảng 70% đúng design system trong một lượt từ ảnh chụp màn hình ([bài về templates](https://www.atlassian.com/blog/how-we-build/turning-handoffs-into-handshakes-integrating-design-systems-for-ai-prototyping-at-scale), 2025-11). Bộ skill cài vào repo kèm một chỉ dẫn ngắn trong `AGENTS.md` | Bài không nói cách đo con số 70%; bộ skill chỉ dành cho nhân viên |
-| Vercel | Một file `design.md`, một stylesheet và vòng đánh giá: 39 lỗi so với 91 khi không có file ([bài của Vercel](https://vercel.com/blog/how-our-agents-build-on-brand-pages-with-design-md), 2026-08) | Chỉ sáu trang; trang nào cũng còn lỗi đủ nặng để chưa phát hành được; chỉ đếm những lỗi đội đã biết |
-| Uber | Agent đọc design system và tạo spec accessibility ba nền tảng trong dưới 2 phút | Số liệu của chính Uber, không có số đo độ chính xác ([bài của Uber](https://www.uber.com/us/en/blog/automate-design-specs/)); ví dụ này là viết spec, chưa phải dựng prototype |
+| Ai dùng design system | Designer và developer | Designer, developer và AI |
+| Nằm ở đâu | Thư viện Figma và tài liệu | Code, kèm một file rules |
+| Làm một màn mới | Designer vẽ, developer dựng | AI dựng, designer kiểm tra |
+| Prototype | Các frame gắn link | Các trang chạy trên trình duyệt |
+| Việc chính của bạn | Vẽ từng màn | Quyết định component và kiểm tra kết quả |
 
-Một file markdown không phải lúc nào cũng tốt nhất. Atlassian thử [DESIGN.md](https://www.atlassian.com/blog/how-we-build/atlassians-design-md-is-here-what-we-learned-testing-portable-design-context-in-practice) (2026-06) và thấy nó kém hơn cách cho AI tra cứu qua MCP server và skill, tốn token và thời gian hơn. Họ chỉ thử trên một task đơn giản và nói kết quả chưa kết luận được.
+Phần không đổi vẫn là token, component và cách đặt tên rõ ràng.
 
-Đọc bảng này theo ba mức chắc chắn:
+UX Tools [khảo sát 1.478 designer và builder](https://www.uxtools.co/survey/2026/state-of-prototyping) vào tháng 3 và 4/2026: 43,8% dành hơn nửa thời gian dựng sản phẩm cho code do AI tạo, còn 37,7% chưa dùng cách này. Đây là khảo sát tự nguyện.
 
-- **Các công ty đang làm:** đưa design system và guideline cho AI trước khi nó dựng.
-- **Khoá đề xuất:** ba layer, shell là template gốc, cách xếp folder.
-- **Chưa ai đo:** thứ tự rules, shell, flow, build.
+### 1.3 AI làm đúng design system nhất khi nào
 
-Thông điệp rút ra là suy luận của chương trình: chất lượng đầu ra phụ thuộc vào bộ context đưa vào trước khi dựng, và một prompt cụ thể vẫn cần.
+**Nghiên cứu cho thấy.** [Cha và cộng sự (CHI EA 2026)](https://doi.org/10.1145/3772363.3798616) thử ba cách đưa design system cho AI trên sáu giao diện: đưa cả tài liệu hướng dẫn, chỉ đưa phần liên quan, và đưa component dựng sẵn. Cách thứ ba đúng design system nhiều nhất, khoảng 95%. Nghiên cứu này nhỏ, phần thử với người chỉ có chín người làm nghề, nên con số không áp dụng cho mọi dự án.
 
-**Giới hạn của bằng chứng.** Mọi số trong bảng do chính công ty công bố, trên mẫu nhỏ hoặc không nói cách đo; chưa có nghiên cứu độc lập. Chưa nguồn nào đo thứ tự rules, shell, flow, build; đây là phương pháp của chương trình cộng suy luận từ cấu trúc của các hệ thống thiết kế.
+**Khoá đề xuất.** Dựng design system trước, rồi mới nhờ AI dựng màn hình.
 
-### 1.5 Prototype trả lời câu hỏi nào
+Vài công ty cũng công bố cách làm tương tự. Mọi số trong bảng do chính công ty đưa ra, trên mẫu nhỏ hoặc không nói cách đo.
 
-Trước khi dựng, bạn viết một dòng: prototype trả lời câu hỏi nào, ai xem, họ sẽ làm gì. Câu hỏi quyết định loại prototype:
-
-| Câu hỏi | Cách dựng | Người xem làm gì |
+| Đội | Điều nguồn mô tả | Giới hạn |
 |---|---|---|
-| Nên chọn ý tưởng nào? | Thô, nhiều bản, chưa cần design system | Phản ứng với ý tưởng |
-| Nó hoạt động ra sao? | Một bản, đủ trạng thái, dựng từ One View | Làm thử một việc |
+| BILL | Design system mở cho AI qua CLI, MCP server và skill. Token đầu vào giảm 45% ([bài của BILL](https://www.bill.com/engineering/how-we-made-our-design-system-bilingual), 2026-08) | Bốn task tự chọn, chấm bởi engineer của chính BILL |
+| Atlassian | Template khởi đầu kèm file `guidelines.md`; khoảng 70% đúng design system trong một lượt từ ảnh chụp màn hình ([bài của Atlassian](https://www.atlassian.com/blog/how-we-build/turning-handoffs-into-handshakes-integrating-design-systems-for-ai-prototyping-at-scale), 2025-11) | Không nói cách đo con số 70% |
+| Vercel | Một file `design.md` và vòng đánh giá: 39 lỗi so với 91 khi không có file ([bài của Vercel](https://vercel.com/blog/how-our-agents-build-on-brand-pages-with-design-md), 2026-08) | Chỉ sáu trang, trang nào cũng còn lỗi cần sửa |
 
-Cả hai đều đúng. Loại đầu là lớp sketch và concept đã học ở Lesson 7. Phần còn lại của buổi dạy loại thứ hai.
+### 1.4 Chọn công cụ nào
 
-### 1.6 Prototype là gì, và cái gì đi cùng nó
+Hiện chưa có công cụ nào là chuẩn chung để làm AI prototype. Có ba nhóm:
 
-- **Là:** bản tham chiếu cho developer và thứ để test với người dùng.
-- **Không là:** code production, hay bằng chứng rằng thiết kế đúng. Prototype chạy được chỉ cho thấy ý tưởng **có thể** hoạt động, chưa cho thấy nó **có** hoạt động; buổi test ở Lesson 11 mới cho thấy điều đó.
+- **Code:** bạn mở folder của project và nhờ AI sửa thẳng vào file. Cách này kiểm soát được nhiều nhất, nhưng phải quen với folder và file.
+- **Design canvas:** bạn nhìn và chỉnh màn hình trực tiếp, gần với cách designer vẫn làm.
+- **App builder:** bạn chat và có ngay một app chạy trên trình duyệt, không phải cài gì.
 
-Khi chuyển cho người khác, ba thứ đi cùng prototype: link chạy được, rules file, và danh sách điều chưa làm (state chưa dựng, nội dung giả, màn hình thiếu).
+Cách nào cũng cần design system và rules trước, sau đó mới dựng màn hình và kiểm tra bằng mắt. Đổi công cụ thì bạn vẫn mang theo được những thứ này.
+
+Trong [khảo sát AI in Design 2026](https://stateofaidesign.com) với 906 designer (tháng 3/2026), 49% đã tìm được vài công cụ nhưng vẫn đang tìm thêm, 37% đã có bộ công cụ rõ ràng. Người trả lời có thể dùng AI nhiều hơn designer bình thường.
+
+Prompt trong bài viết cho công cụ mở được folder. Dùng cách khác thì bạn tải cùng những file đó lên, hoặc kết nối repo GitHub nếu công cụ cho phép.
 
 ---
 
-## 2. One View
+## 2. Plan the design system
 
-### 2.1 One View là gì
+### 2.1 Token và component
 
-**One View** là nền chuẩn mà mọi prototype xuất phát từ nó: cùng parent prototype, cấu trúc folder, component và content voice, gồm ba layer (2.2). Sửa một lần ở nền, rồi dựng các page từ đó. Trong khoá AI Prototype Development, One View là trang `design-system.html`: gom token, component inventory và template (gồm cả shell) để bạn kiểm tra hệ thống trước khi dựng màn hình. The Second View là prototype dựng từ trang này.
-
-**Content voice** là cách đặt nhãn, thông báo và thuật ngữ nhất quán giữa các màn hình. Ví dụ trong Delivery App: luôn gọi là "Đơn hàng", không lúc "Đơn" lúc "Order".
-
-### 2.2 Ba layer
-
-| Layer | Là gì | Ví dụ trong Delivery App | Ai định nghĩa |
-|---|---|---|---|
-| **Token** | Màu, cỡ chữ, khoảng cách, bo góc | Màu chính, cỡ chữ tiêu đề | Design system |
-| **Component** | Phần giao diện dùng lại được, dựng từ token, đủ các trạng thái cần có | Nút, ô nhập, thẻ chọn | Design system |
-| **Template** | Bố cục dùng lại được | Header và menu của app (shell), trang danh sách, trang chi tiết | Từng product |
-
-Template là bố cục dùng lại được. Template gốc, còn gọi là shell, là khung bao mọi màn hình; các template theo loại màn nằm bên trong nó. Với shell, bạn quyết một lần năm thứ: header, side nav, mục điều hướng, vị trí nút chính và màn hình hẹp.
-
-Cả trăm màn hình thường chỉ có khoảng mười layout khác nhau, và một flow thì hai đến ba template là đủ. Một màn hình dùng một template; không có template hợp thì AI phải dừng và hỏi.
-
-**Page** là template đã có nội dung thật. Đây là chỗ thử cả ba layer chứ không thêm layer nào: tên dài, thiếu ảnh hay không có kết quả sẽ cho thấy layer nào chưa chịu được. Khi page vỡ, bạn sửa ở layer bên dưới rồi dựng lại page. Sai ở mọi màn thì sửa ở token; sai ở một màn thì sửa ngay màn đó.
-
-```mermaid
-flowchart LR
-  subgraph OV["One View (design-system.html)"]
-    T["Token"] --> C["Component"] --> TP["Template<br/>(shell + loại màn)"]
-  end
-  TP --> SV["The Second View<br/>các màn hình của journey"]
-```
-
-Ba layer token, component, template là phần của design system mà chúng ta dùng lại. **Experience pattern** là cụm component lặp ở nhiều màn (search, navigation, bộ lọc, trạng thái rỗng); dựng nó ở bài tập về nhà là tuỳ chọn. Design system dùng làm chuẩn trong buổi này chỉ có token và component; template, gồm cả shell, thuộc về từng product, nên bạn tự định nghĩa.
-
-### 2.3 Tên gọi khác nhau theo hệ thống
-
-| Hệ thống | Cách gọi shell | Cách gọi template |
+| | Là gì | Ví dụ |
 |---|---|---|
-| Shopify Polaris | Khung admin do nền tảng cấp; app chỉ dựng nội dung trong khung | Template là mẫu trang đầy đủ (Homepage, Index, Details, Settings); composition là nhóm component nhỏ |
-| Material Design 3 | Layout scaffold | Canonical layout: feed, list-detail, supporting pane |
-| Atomic Design | Header là một organism | Template là bộ khung cấp trang, chưa có nội dung cuối; trang mới là nơi kiểm tra hệ thống |
+| **Token** | Giá trị thiết kế được đặt tên | `color-primary`, `text-title`, `space-16` |
+| **Component** | Phần giao diện dựng một lần rồi dùng lại ở nhiều màn | Button, input, choice card |
 
-Mỗi nơi gọi khác nhau, nên bộ từ của buổi này là bộ ở 2.2. Cột shell trong bảng ứng với template gốc của khoá.
+Công ty đổi màu thương hiệu thì bạn đổi giá trị `color-primary` một lần, mọi màn cập nhật theo. Không có token thì phải tìm và sửa trên từng màn, rất dễ sót.
 
-### 2.4 Vì sao thứ tự này
+Component lấy màu và cỡ chữ từ token, nên đổi token thì component cũng đổi theo. Mỗi component có nhiều state, ví dụ bị khoá, đang tải hoặc báo lỗi. Đây là những trường hợp product owner hay ghi trong acceptance criteria.
 
-- **Phát hiện:** Material khuyên tạo layout mới bằng scaffold, bắt đầu từ một canonical layout, và kiểm tra qua các breakpoint. Brad Frost mô tả template là bộ khung cấp trang, và nội dung thật là nơi kiểm tra hệ thống: nội dung làm vỡ một pattern thì quay lại sửa layer dưới.
-- **Suy luận:** layer càng thấp càng ít thay đổi và càng nhiều thứ phụ thuộc, nên cố định trước. Đổi shell là đổi mọi màn; đổi một màn thì không ảnh hưởng layer nào.
-- **Phương pháp của chương trình:** cố định quy tắc, rồi shell, rồi đưa flow vào, rồi dựng. Chưa có nghiên cứu đo hiệu quả của thứ tự này. Điều các công ty ở 1.4 đang làm là đưa design system cho AI trước; cách chia ba layer và thứ tự dựng là đề xuất của khoá.
+[Sparkbox](https://sparkbox.com/foundry/design_system_roi_impact_of_design_systems_business_value_carbon_design_system) cho 8 developer dựng cùng một trang form theo hai cách. Dùng design system có sẵn nhanh hơn 47% so với code từ đầu. Đây là một thử nghiệm nhỏ.
+
+### 2.2 Bắt đầu từ một design system có sẵn
+
+Chúng ta không vẽ lại từ đầu. Có ba nơi để bắt đầu:
+
+1. **File Figma của team bạn:** đã có màu, chữ và component thì dùng luôn.
+2. **Một bộ Figma tải về:** thiết kế được ngay, nhưng còn thiếu code.
+3. **Một bộ có cả Figma và code:** nên chọn nếu bạn chưa có design system, vì component đã có người viết code và kiểm thử.
+
+| Design system | File Figma | Code |
+|---|---|---|
+| Carbon | [File chính thức của IBM](https://carbondesignsystem.com/designing/kits/figma/) | [React, Apache 2.0](https://github.com/carbon-design-system/carbon) |
+| Ant Design | [File miễn phí của cộng đồng](https://www.figma.com/community/file/831698976089873405) | [React, MIT](https://github.com/ant-design/ant-design) |
+| Material UI | [Bản miễn phí chính thức](https://mui.com/material-ui/design-resources/material-ui-for-figma/) | [React, MIT](https://github.com/mui/material-ui) |
+| shadcn/ui | [Các file miễn phí của cộng đồng](https://ui.shadcn.com/docs/figma) | [React, MIT](https://github.com/shadcn-ui/ui) |
+
+Chọn bộ gần với visual direction của bạn nhất thì phải sửa ít nhất. Đừng trộn hai bộ. File Figma và code có thể lệch phiên bản, nhất là file do cộng đồng làm, nên bạn so thử vài component trước khi dùng. Thông tin trong bảng xem ngày 29/12/2026.
+
+License của code không đồng nghĩa bạn được dùng logo hay thương hiệu của họ `[to confirm]`.
+
+### 2.3 Vì sao cần xem trước mình cần gì
+
+Một design system có rất nhiều component, còn bạn chỉ cần một phần. Mở key screens của Lesson 8 và liệt kê trước khi dựng:
+
+- **See what repeats:** màn danh sách và màn đã lưu đều có card. Đó là một component, dựng một lần.
+- **Agree on names:** bạn, team và AI gọi cùng một tên.
+- **Decide before building:** hai card làm cùng một việc thì giữ một. Quyết định trên danh sách nhanh hơn là dựng xong rồi sửa.
+
+Bạn không phải tự viết danh sách này từ đầu. Prompt ở phần 3 yêu cầu AI liệt kê trước, bạn gộp, đổi tên và sửa rồi mới cho dựng.
+
+Trong [thử nghiệm của Figma](https://www.figma.com/blog/measuring-the-value-of-design-systems/), designer có design system xong việc nhanh hơn 34%. Figma nói đây là mức cao nhất có thể đạt được, vì design system trong thử nghiệm rất khớp với bài làm.
+
+### 2.4 Lỗi có ở mọi màn thì sửa ở đâu
+
+Màu thương hiệu sai trên mọi màn thì sửa token, vì màu nằm ở đó. Sửa từng màn thì màn dựng sau vẫn sai. Nút nào cũng sai state thì sửa component. Chỉ khi lỗi nằm riêng ở một màn mới sửa màn đó.
 
 ---
 
-## Trọn quy trình
+## 3. Build the design system
 
-Trước khi vào từng bước, nhìn trọn đường đi trên Urban Farm. Ba phần còn lại đi theo đúng thứ tự này:
+Bạn không cần biết code. AI làm phần kỹ thuật, bạn xem kết quả và nói chỗ nào chưa đúng.
 
-1. **Design system (phần 3):** đưa token và component vào code, từ Figma hoặc từ một open kit.
-2. **Rules (phần 4):** ghi cho AI biết dựng đến đâu, được dùng gì, và thế nào là xong.
-3. **Break down (phần 5):** đưa các trang concept để AI tách ra shell, template và bộ phận. Danh sách token và component dùng để kiểm xem phần đã làm còn thiếu gì.
-4. **Build and check (phần 5):** dựng shell, template rồi page, và đặt từng trang cạnh concept. Có One View rồi thì Lesson 10 mới dựng tiếp prototype.
+Cách nào cũng đi qua bốn bước:
 
-Kiểm sau mỗi bước. Sai thì sửa ở layer bên dưới, đừng chỉ vá một màn. Đây là thứ tự của khoá.
+1. AI đọc key screens và liệt kê token, component cần dựng.
+2. Bạn duyệt danh sách: gộp, đổi tên, bỏ bớt.
+3. AI dựng token, bạn kiểm tra trên `design-system.html`.
+4. AI dựng component, bạn kiểm tra lại trên cùng trang đó.
 
----
+### 3.1 Đã có design system trong Figma
 
-## 3. Đưa design system vào code
+Có ba cách dựng, chọn theo thứ bạn đang có. Cả ba đều cho ra token và component trong code.
 
-### 3.1 Đưa design system từ Figma sang code
+| Bạn đang có | Cách làm |
+|---|---|
+| Figma, gói trả phí | Kết nối AI với Figma qua Figma MCP |
+| Figma, gói free | Lưu file `.fig` rồi đưa cho AI |
+| Chưa có design system | Dùng lại một repo mã nguồn mở và đổi token (mục 3.2) |
 
-Phần này dành cho người không code. Bạn export, giao việc và kiểm bằng mắt; phần cài đặt thì công cụ AI làm. Cách làm theo thực hành của các team design system engineering: token nằm trong file JSON theo định dạng [DTCG](https://www.w3.org/community/design-tokens/2025/10/28/design-tokens-specification-reaches-first-stable-version/) (báo cáo của một W3C Community Group, chưa phải W3C Standard), CSS được build tự động từ đó.
+Theo [tài liệu của Figma](https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/) (xem 27/12/2026), gói free chỉ gọi được MCP 20 lượt mỗi tháng nên rất dễ hết.
 
-| Bước | Bạn làm | Công cụ AI làm | Kiểm |
-|---|---|---|---|
-| 1. Export token | Mở Variables trong Figma, [Export modes](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables), lưu vào folder `tokens` | | Đủ collection và mode |
-| 2. Build token | Dán prompt | Cài và chạy [Style Dictionary](https://styledictionary.com/info/dtcg/), sinh CSS | Đọc danh sách lỗi và phần thiếu |
-| 3. Component | Chọn cái journey cần, mỗi lần một cái | Viết component và trang xem thử (Storybook) | Đặt cạnh Figma: màu, chữ, khoảng cách, state |
-| 4. Để sau | Đưa concept page (phần 5) | Tách và dựng shell, template | Xem ở độ rộng điện thoại và máy tính |
-
-**Dựng một lần bằng một prompt.** Kết nối công cụ AI với Figma qua [Figma MCP](https://developers.figma.com/docs/figma-mcp-server/tools-and-prompts/) (làm một lần), copy link frame design system, rồi dán prompt này. Chỗ trong ngoặc vuông là bạn điền.
+**Cách một: Figma MCP.** Kết nối công cụ AI với Figma, chỉ làm một lần. Copy link đúng frame design system, đừng lấy link cả file. Tạo một folder có key screens rồi dán prompt:
 
 ```text
-I am a designer and I don't code. Here is our design system in Figma:
-[paste the link]
-Build it as web pages I can open in my browser, in two parts:
+I am a designer and I don't code. Read my key screens in this folder first.
+List the tokens and components my key screens need, and wait for my ok.
+Our design system is in Figma: [paste the link]
+Then build only that list, in a design-system folder:
 1. Colours, text styles and spacing
-2. Buttons, inputs and cards
-After each part, show me the page, tell me what to compare with Figma, and wait.
-Use only what is in my file. If something is missing, ask me.
+2. Components, with their states
+I can't read code. Show it all on design-system.html.
+Stop after each step. I check the page, then say "next".
+If something is not in Figma, ask me.
 ```
 
-Sau mỗi phần, bạn so với Figma rồi mới cho làm tiếp. Shell và template làm sau, từ concept page ở phần 5. Không kết nối được thì đính ảnh chụp các frame và kiểm màu kỹ hơn, hoặc làm theo từng bước ở bảng trên với file export.
+Sau mỗi bước, mở `design-system.html` và so với Figma. Chưa đúng thì nói bằng lời bình thường, ví dụ "góc nút tròn hơn bản Figma". Không kết nối được thì đính kèm ảnh chụp frame. Lúc này AI phải đoán mã màu nên bạn cần kiểm tra màu kỹ hơn.
 
-**Đưa luôn file `.fig` cho AI được không?** Không nên. File từ Save local copy là định dạng riêng của Figma, và [Figma khuyên không đưa nó cho công cụ bên thứ ba](https://help.figma.com/hc/en-us/articles/8403626871063) vì có thể đọc sai. Token thì đưa file JSON, component và màn hình thì đưa link từng frame.
-
-Prompt token:
+**Cách hai: file `.fig`.** Trong Figma, chọn File rồi Save local copy. Bỏ file vào cùng folder với key screens, thêm ảnh chụp các frame chính để so, rồi dán prompt vào công cụ AI mở được folder:
 
 ```text
-Tôi không biết code. Folder tokens có các file JSON export từ Figma variables.
-Hãy set up những gì cần để biến chúng thành CSS (Style Dictionary) và tự chạy.
-Giải thích từng bước bằng lời thường và hỏi tôi trước khi cài đặt.
-Không đổi giá trị nào. Liệt kê phần bị lỗi hoặc còn thiếu.
+I am a designer and I don't code. Read my key screens and design-system.fig in this folder.
+If you need to install something, tell me what it is and wait for my ok.
+List the tokens and components my key screens need, and which ones you found
+in the .fig file. If you can't read something, say so. Don't guess.
+When I say ok, build only that list in a design-system folder: tokens first, then components.
+Show them on one page, design-system.html. Stop after each step until I say "next".
 ```
 
-Prompt component:
+[Figma khuyên không đưa file `.fig` cho công cụ bên ngoài](https://help.figma.com/hc/en-us/articles/8403626871063) vì đây là định dạng riêng và có thể bị đọc sai. Cách này phù hợp để làm bài tập, và bạn phải so từng component. File của công ty thì hỏi trước khi đưa cho công cụ AI. Bạn có thể thử với [file .fig mẫu](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/urban-farming/work/prototype/assets/Urban%20Farm.fig).
+
+### 3.2 Chưa có design system: dùng lại một repo
+
+Lấy bộ bạn đã chọn ở phần 2, đổi token theo visual direction, và chỉ giữ những component mà key screens cần. Ví dụ với Ant Design:
+
+1. **Kiểm tra repo.** Trên [trang GitHub](https://github.com/ant-design/ant-design), xem license và lần cập nhật gần nhất. Ant Design dùng license MIT, bản mới nhất vào ngày 2026-12-08 là 6.7.3.
+2. **Kiểm tra component.** Trên [trang Components](https://ant.design/components/overview/), tìm nút, ô nhập, card mà key screens cần.
+3. **Dán prompt** trong folder có key screens và visual direction:
 
 ```text
-Làm một component: [tên]. Đúng theo frame Figma này: [link].
-Chỉ dùng token trong CSS. Làm trang xem thử hiện đủ variant và state (Storybook).
-Chạy kiểm accessibility, nói tôi cần xem gì, rồi dừng.
+I am a designer and I don't code. Read my key screens and visual direction in this folder first.
+List the tokens and components my key screens need, and wait for my ok.
+Reuse this public design system. Install it as a package, don't copy the repo:
+github.com/ant-design/ant-design
+Change only its tokens to match my visual direction. Save it in a design-system folder,
+and show the components on that list on one page, design-system.html.
+Check text contrast. If a component is missing, ask me.
 ```
 
-Màu hay spacing sai thì sửa ở Figma rồi export lại, đừng sửa file CSS sinh ra.
+4. **So với visual direction.** Màu hoặc góc bo chưa đúng thì nhờ AI sửa token, đừng sửa từng nút.
 
-Ba điều chưa chắc: mode trong Figma có từ gói Professional trở lên, còn gói nào export được thì trang hướng dẫn không ghi riêng [to confirm]; file export có thể không gồm text style và shadow [to confirm]; Style Dictionary [chưa hỗ trợ đầy đủ](https://styledictionary.com/info/dtcg/) DTCG 2025.10, nên có thể có token build lỗi.
-
-Khi design system dùng cho sản phẩm thật, phần đóng gói, phiên bản, test tự động và Code Connect cần engineer. Ví dụ Urban Farm ở mục sau chưa theo cách này: token được trích thẳng ra CSS, không có file JSON nguồn.
-
-### 3.2 Chưa có design system, hoặc nhiều team dùng chung
-
-**Chưa có design system.** Đừng viết component từ đầu. Chọn một bộ mã nguồn mở:
-
-| Bộ | License | Cách dùng | Hợp khi |
-|---|---|---|---|
-| shadcn/ui | MIT | Chép code component vào repo của bạn, bạn tự bảo trì | Muốn sửa sâu, muốn giao diện riêng |
-| Mantine | MIT | Cài package, đổi theme | Cần nhiều component chạy ngay |
-| Material UI | MIT | Cài package, đổi theme | Team quen Material Design |
-| Ant Design | MIT | Cài package, đổi theme | Sản phẩm quản trị, nhiều bảng và form |
-
-Thứ tự làm: chọn một bộ, đổi token (màu, chữ, khoảng cách, bo góc), giữ những component mà journey đang cần, rồi viết rule "chỉ dùng component đã có" và dựng prototype để test. Thiếu component thì quay lại bước giữ component, đừng để AI tự vẽ cái mới. Đừng trộn hai bộ. License của code không đồng nghĩa bạn được dùng logo hay thương hiệu của họ `[to confirm]`.
-
-**Ví dụ: tìm được repo Ant Design trên mạng.**
-
-1. Đọc repo: license (MIT), bản phát hành gần nhất (6.7.3, xem ngày 2026-12-08), còn ai bảo trì không.
-2. Thử component trên trang ant.design, tìm đúng những cái journey cần.
-3. Cài bằng `npm install antd`. Không fork cả repo, vì fork thì bạn phải tự bảo trì cả thư viện.
-4. Đổi token một chỗ:
-
-```jsx
-<ConfigProvider theme={{ token: { colorPrimary: '#2f6b3a', borderRadius: 20, fontSize: 16, controlHeight: 40 } }}>
-  <App />
-</ConfigProvider>
-```
-
-5. Viết rule: chỉ dùng component của antd và các token này. Đổi màu xong thì kiểm tra lại contrast.
+Muốn dùng repo khác thì thay link và kiểm tra license trước. Thiếu component thì thêm vào design system, đừng để AI tự vẽ cái mới trên màn.
 
 ![Cùng một thẻ, trước và sau khi đổi token](../assets/ant-design/ant-demo.png)
 
-**Một team, một repo.** Để design system ngay trong repo của dự án là đủ.
+**Đổi token xong phải kiểm tra độ tương phản.** Trong lần chạy thử của khoá, chữ trắng trên nút xanh lá chỉ đạt 3,1:1. Đổi sang màu đậm hơn trong cùng bảng màu thì đạt 9,5:1. Chữ cỡ này cần ít nhất 4,5:1 theo WCAG AA. [WebAIM](https://webaim.org/projects/million/) kiểm tra một triệu trang chủ trong năm 2026, 83,9% có chữ không đủ tương phản.
 
-**Nhiều team, nhiều repo.** Tách design system thành một repo riêng và phát hành theo phiên bản. Repo của từng team cài một phiên bản cụ thể, không chép tay.
+**Công ty đã có design system** thì theo design system của công ty. Visual direction của bạn không thay token của công ty.
 
-| Cách lấy | Team nhận được gì | Hợp khi |
-|---|---|---|
-| Package có phiên bản (mặc định) | Bản đóng gói, không sửa trực tiếp | Nhiều team cần giống nhau |
-| Registry | Code được chép vào repo | Mỗi team cần chỉnh riêng, chấp nhận dễ lệch |
-| Git submodule | Cả repo, ghim ở một commit | Không muốn dựng registry |
+### 3.3 Kiểm tra trên design-system.html
 
-Rule về design system đi cùng package; `AGENTS.md` của team chỉ cần ghi đọc rule đó trước khi dựng. Token đăng nhập để lấy package private không được commit.
+AI làm việc với folder code, còn bạn mở trang `design-system.html` bằng trình duyệt. Trang này cần có:
 
-Khi team cần component chưa có:
+- **Token:** màu, chữ và khoảng cách, mỗi giá trị một tên
+- **Component:** đủ những component bạn đã duyệt
+- **State:** mặc định, bị khoá, báo lỗi
 
-1. Dựng tạm trong repo của mình, đánh dấu là tạm.
-2. Mở issue ở repo design system: cần gì, màn nào, vì sao component hiện có không đủ.
-3. Gửi pull request vào repo design system để người phụ trách duyệt.
-4. Khi có phiên bản mới, nâng lên và xoá bản tạm.
+Xem [trang mẫu](https://vannguyen2910.github.io/ai-design-workflow-template/project/urban-farming/work/prototype/design-system/docs/design-system.html) và [folder của nó](https://github.com/vannguyen2910/ai-design-workflow-template/tree/main/project/urban-farming/work/prototype/design-system). Product owner và developer cũng góp ý được trên trang này mà không cần mở code.
 
-Phải có một người chốt quyết định cuối. Xem sơ đồ và nguồn ở [báo cáo research](../../../docs/research/reference/2026-12-08-shared-design-system.md).
+### 3.4 Nhiều team dùng chung
+
+Một team, một project thì để design system ngay trong project là đủ. Nhiều team dùng chung thì tách ra một repo riêng:
+
+- Mỗi lần cập nhật có một version mới, từng team tự chọn lúc nào chuyển sang version đó.
+- Team nào cần thêm component thì gửi đề xuất về repo chung, gọi là pull request. Phải có một người chốt quyết định cuối.
+
+Xem [danh sách version](https://github.com/ant-design/ant-design/releases) và [đề xuất](https://github.com/ant-design/ant-design/pulls) thật của Ant Design. Sơ đồ và nguồn nằm ở [báo cáo research](../../../docs/research/reference/2026-12-08-shared-design-system.md).
 
 ---
 
-## 4. Rules cho AI: scope, rules và skill
+## 4. Write rules and patterns
 
-### 4.1 Một journey: một đường đi từ đầu đến thành công
+Có token và component rồi, AI vẫn cần biết dùng chúng thế nào. File hướng dẫn giúp giảm lỗi, nhưng bạn vẫn phải kiểm tra: trong thử nghiệm của Vercel ở mục 1.3, trang nào cũng còn lỗi cần sửa.
 
-Phạm vi của prototype ở buổi này là **một shell và một journey**: đường chính từ lúc người dùng bắt đầu đến lúc đạt mục tiêu, ví dụ từ mở app đến đặt xong một đơn. Prototype là thứ để test đường chính, không phải bằng chứng cho toàn bộ trải nghiệm. Theo quan sát của chương trình, journey thứ hai tốn ít công hơn journey đầu; chưa có số đo.
+### 4.1 Năm rule để bắt đầu
 
-### 4.2 Ví dụ thật: Urban Farm
+Rules là những điều AI phải theo ở mọi màn. Viết trong file `AGENTS.md`, mỗi rule một dòng.
 
-Urban Farm là một prototype thật. Bạn không cần biết app này bán gì, chỉ cần nhìn các màn dùng chung những gì. Các ví dụ dưới đây nằm rải trong deck, ngay sau khái niệm tương ứng.
-
-- **Folder:** `AGENTS.md`, `rules/`, `design-system/`, `templates/`, `patterns/`, và `KNOWN-GAPS.md` ghi phần chưa làm.
-- **Ba layer:** màu lấy từ `tokens.css`, các màn dùng chung một nút, và hai màn chung một bố cục.
-- **Sửa đúng layer:** Figma vẽ nút Check out màu xanh, bản dựng ra màu tối ở mọi màn. `Btn` trong `design-system/components/actions.js` không truyền màu, nên chỗ cần sửa là component.
-- **Trông ổn mà sai:** nút ghi €20,00 gồm €10,00 phụ thêm, giỏ hàng không hiện khoản đó. Lỗi tìm thấy khi kiểm tra prototype; chưa dựng lại được ở bản hiện tại `[to confirm]`.
-- **Rules và pattern:** `AGENTS.md` ngắn và chỉ đường sang từng rule file. `patterns/delivery-choice.md` ghi đủ When, Use, Because, Not for.
-
-### 4.3 Prototype cần set up rule nào
-
-Tám rule dưới đây lấy từ prototype Urban Farm. Viết dần theo giai đoạn, không cần đủ ngay.
-
-| Viết khi nào | Rule | Giữ cho điều gì |
+| Rule | Nói gì với AI | Ví dụ |
 |---|---|---|
-| Ngay từ đầu | Scope | Chỉ dựng flow sẽ đem test |
-| Ngay từ đầu | Tokens | Không tự bịa màu, spacing |
-| Ngay từ đầu | Components | Chỉ dùng component có sẵn |
-| Ngay từ đầu | Done | Kiểm tra và ghi phần chưa làm |
-| Có màn thứ hai | Layout | Mọi màn chung một khung |
-| Có màn thứ hai | Data and content | Giá, ngày, chữ không lệch giữa các màn |
-| Bấm được | States | Có trạng thái rỗng, đang tải, lỗi |
-| Trước khi cho dùng thử | Accessibility | WCAG 2.1 AA: tương phản, focus, vùng chạm |
+| **Scope** | Chỉ dựng flow bạn sẽ test | Nhờ làm màn danh sách thì không tự thêm màn cài đặt |
+| **Tokens** | Không tự thêm màu hoặc khoảng cách mới | Chỉ lấy giá trị trong `design-system` |
+| **Components** | Dùng component có sẵn, thiếu thì hỏi | Không tự vẽ thêm một kiểu card |
+| **Layout** | Màn cùng kiểu thì dùng cùng layout | Màn đã lưu làm theo màn danh sách |
+| **Done** | Kiểm tra trước khi báo xong | Nói rõ phần nào chưa làm |
 
-Khi làm với công cụ AI: mỗi lần sửa một layer và nêu tên layer, chỉ đính kèm file bước đó cần, lưu checkpoint trước khi sửa cấu trúc.
+Xem [AGENTS.md mẫu](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/urban-farming/work/prototype/AGENTS.md). Project đó lớn nên file dài hơn, bạn chưa cần viết nhiều như vậy.
 
-### 4.4 Rules và skill: xem ví dụ thật
+Viết ngắn, chỉ ghi quy định riêng của project. Một [nghiên cứu năm 2026 về AGENTS.md](https://arxiv.org/abs/2602.11988) cho thấy AI làm theo hướng dẫn trong file khá tốt, nhưng file này thường không giúp AI hoàn thành nhiều việc hơn, còn chi phí chạy tăng hơn 20%. Nghiên cứu thử trên việc sửa code, chưa thử trên giao diện.
 
-Rules và skill đã học ở Lesson 1, ở đây chúng ta chỉ xem ví dụ thật và chọn cái cần set up. Hook thì xem ở Lesson 10.
+### 4.2 Pattern: cách xử lý một tình huống
 
-Câu để thảo luận trước khi vào phần rules: AI dựng một màn đẹp hơn design system của team bạn, bạn giữ bản đó hay bắt nó làm lại? Nếu giữ, ai là người thêm nó vào hệ thống?
+Rule áp dụng cho mọi màn. Pattern chỉ cách xử lý một tình huống cụ thể, viết bằng bốn dòng. Ví dụ màn đã lưu khi người dùng chưa lưu gì:
 
-### 4.5 Một rule ở Delivery App
-
-Thiếu component trong inventory thì yêu cầu thêm trước, rồi mới dựng. Prototype cần rule nào thì xem mục 4.3.
-
-### 4.6 Phải cập nhật cùng design system
-
-Rules file và design system có thể lệch nhau khi một bên đổi mà bên kia không đổi (kinh nghiệm của một agency, chưa phải kết quả đo). Quy tắc của chương trình: khi thêm component hoặc đổi token, cập nhật `design-system-notes.md` và rules file trong cùng lượt.
-
-### 4.7 Quy tắc nhận từ người khác chưa thuộc về bạn
-
-Bộ quy tắc mẫu đến từ kinh nghiệm của người khác. Nó chỉ thuộc về bạn sau khi bạn dựng một lần, thấy quy tắc nào AI vẫn vi phạm hoặc còn thiếu, và viết lại bằng lời riêng. Quy tắc không bắt được gì chưa chắc là sai: đánh dấu, đừng xoá, xem lại sau journey thứ hai.
-
-### 4.8 Đọc thêm: biến pattern thành định luật thiết kế
-
-**Design pattern** là cách giải đã dùng được cho một việc của người dùng, ví dụ chọn khung giờ giao ([GOV.UK Design System](https://design-system.service.gov.uk/patterns/)). Template cho biết mỗi thứ đặt ở đâu. Pattern cho biết người dùng làm việc đó ra sao, kể cả khi không còn khung giờ nào hợp. Một pattern có thể trải qua nhiều màn.
-
-Nếu chỉ đưa AI một đoạn HTML mẫu của danh sách khung giờ, AI biết nó trông thế nào nhưng không biết khi nào dùng, và khi không chắc thì quay về default. Viết thành một dòng bốn phần thì AI có lý do để chọn. Ví dụ ở màn Chọn thời gian giao:
-
-| Phần | Ví dụ |
+| Dòng | Nội dung |
 |---|---|
-| Khi | Có hơn 5 khung giờ để chọn |
-| Dùng | Danh sách cuộn (scrolling) |
-| Vì | Chip bị chồng trên small screen |
-| Không dùng cho | Chọn ngày giao |
+| **When** | Danh sách chưa có gì |
+| **Use** | Một câu thông báo và một nút |
+| **Because** | Người dùng cần biết làm gì tiếp theo |
+| **Not for** | Lúc đang tải hoặc bị lỗi |
 
-Còn hai việc đi kèm:
+Cách viết này gần với acceptance criteria, không cần biết code vẫn viết được. Mỗi pattern để một file riêng trong folder `patterns`.
 
-- **Ghi ra những thứ AI hay tự thêm**, như nền cream với serif, font Inter, card grid kiểu icon, đánh số 01/02/03 không có thứ tự thật. Mỗi thứ được giải thích trong một câu hoặc bị thay; không cần cấm.
-- **Ghi lại mỗi lần bạn loại một kết quả của AI:** trường hợp, lý do, cách kiểm tra, rồi chuyển dần thành dòng trong rules file.
+### 4.3 Nhờ AI lưu rules và làm thử
 
-Giữ rules file là một file markdown của bạn, đưa vào mọi project. Thấy AI lặp lại một lỗi thì ghi vào rules file ngay, ví dụ chữ trắng trên nền vàng khó đọc, hoặc khoảng cách không nhỏ hơn 16px.
+Mở `design-system.html` và hỏi: AI không được tự đổi những gì? Viết bốn dòng pattern cho một tình huống hay gặp, rồi dán prompt:
 
-Rules giữ giới hạn chung; dòng bốn phần nói khi nào chọn pattern nào. Không cần cấm mọi default của AI, chỉ không để chúng xuất hiện ngẫu nhiên. Nguồn: lời kể của người dùng trên Reddit, chưa phải nghiên cứu đo.
+```text
+Read design-system first. Write AGENTS.md with five short rules:
+1. Scope: build only the flow we test
+2. Tokens: use only values in design-system
+3. Components: use what exists, ask if one is missing
+4. Layout: same type of screen, same layout
+5. Done: check, then say what is not built
+Save my pattern in a patterns folder and point to it from AGENTS.md:
+[paste When, Use, Because, Not for]
+Then test it: build one test screen, a list with no items.
+Tell me which rules and which pattern you used.
+```
 
-### 4.9 Skill cho một prototype
+Màn thử chỉ để kiểm tra rules, chưa phải prototype. Kết quả chưa đúng thì sửa câu trong rule rồi cho dựng lại. Chỉ sửa màn đó thì lần sau AI vẫn làm sai.
 
-Ví dụ skill Build a screen: chọn template, đọc pattern, dựng màn, kiểm tra, ghi phần chưa làm. Skill `prototype` của toolkit thì rộng hơn, đi từ design system, shell, Screen plan và journey, đến review và Known gaps, với một chỗ kiểm tra sau mỗi bước (Check A đến E, xem bài practice của buổi này). Skill là file nằm trong folder của bạn nên không tự đổi; bạn nên ghi phiên bản hoặc ngày vào đầu `SKILL.md`. Nhiều công ty cũng không cho skill, plugin hay connector tự cập nhật, vì phần được load vào có thể đổi sau khi đã được duyệt.
+### 4.4 Khi project lớn hơn
 
-**Prototype cần build skill nào.** Rule là điều lúc nào cũng đúng; skill là các bước bạn chạy lại nhiều lần.
+Mỗi rule có thể tách thành một file riêng với năm mục: Applies when, Why, Do, Don't, Check. Ví dụ `tokens.md` và `states.md` trong [folder rules mẫu](https://github.com/vannguyen2910/ai-design-workflow-template/tree/main/project/urban-farming/work/prototype/rules). Mục Do có cả ví dụ đúng và ví dụ sai. Bạn cũng có thể viết rule từ lỗi mà AI vừa làm.
 
-| Skill | Gọi khi | Kết quả |
-|---|---|---|
-| Set up design system | Bắt đầu dự án | File token và component lấy từ Figma |
-| Build a screen | Thêm một màn | Chọn template, đọc pattern, dựng, tự kiểm tra |
-| Write a pattern | Một cách tương tác lặp lại | File When, Use, Because, Not for |
-| Review the prototype | Trước khi gửi link | Danh sách lỗi và known gaps |
-| Set up the prototype | Bắt đầu prototype | Folder, rules và shell |
-| Connect the flow | Gắn link giữa các màn theo flow | Mỗi nút đi tới màn kế |
-| Add the states | Màn mới chỉ có đường thuận | Trạng thái trống, đang tải, lỗi |
-| Prepare the test | Trước khi test với người dùng | Task, dữ liệu test và danh sách việc còn thiếu |
+Ba pattern thật để tham khảo. Bạn không cần hiểu project này, chỉ cần xem file ghi gì:
 
-Bốn skill cuối dành riêng cho việc build prototype. Mới làm thì viết Build a screen và Review the prototype trước. Tám skill này là đề xuất của khoá, chưa thử với lớp thật.
+| Pattern | Điều file ghi rõ |
+|---|---|
+| [browse-and-search.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/urban-farming/work/prototype/patterns/browse-and-search.md) | Dùng ô search và nút filter nào, gọi đúng tên component |
+| [cart-editing.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/urban-farming/work/prototype/e2e-high-level-flow/urban-farm/patterns/cart-editing.md) | Đổi số lượng và xoá món là hai việc khác nhau |
+| [payment-and-place-order.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/urban-farming/work/prototype/e2e-high-level-flow/urban-farm/patterns/payment-and-place-order.md) | Thiếu thông tin thì chưa đặt hàng, lỗi hiện ngay dưới ô còn trống |
 
-### 4.10 Package trong toolkit (tuỳ chọn)
+### 4.5 AI làm khác design system thì giữ hay bỏ
 
-Toolkit của khoá có sẵn hai lớp đầu trong `skills/prototype/`: rules là `starter/project-rules.md` (file rules mẫu để copy vào `AGENTS.md` hoặc file rules mà công cụ của bạn đọc, rồi viết lại) và skill là `SKILL.md`. Cách dùng: copy thư mục `starter` thành `work/prototype/`, đưa `project-rules.md` cho công cụ AI ở mỗi lần dựng, và chạy các bước của skill theo thứ tự. Không bắt buộc. Toolkit chưa có hook mẫu. Skill `prototype` còn ở trạng thái bản nháp, chưa thử với lớp thật.
+AI tự thêm một kiểu card trông đẹp hơn card team đang dùng. Chỉ để test ý tưởng thì có thể giữ. Developer sẽ dùng tiếp thì nên bỏ, hoặc thêm card đó vào design system trước. Quyết định xong thì ghi vào file rules.
 
-Khi cần cập nhật skill, bạn đọc phần thay đổi, thử trên project mẫu rồi mới đưa vào project thật; với skill từ nguồn ngoài, không bật cập nhật tự động mà giữ một phiên bản đã đọc.
+### 4.6 Design system sẵn sàng khi nào
 
-Bộ này là cách khoá xếp lại các thực hành có thật, không phải một package có sẵn của các công ty lớn: họ phát hành skill và MCP qua npm hoặc registry, để rules trong repo, và kiểm tra bằng lint, CI hoặc hook. Chưa tìm thấy case study công khai nào dùng đủ cả bộ.
+- **Enough components:** nút, card, ô nhập nào trên key screens cũng đã có.
+- **Real content:** đã thử với tên dài, số thật và trường hợp thiếu ảnh.
+- **All states:** có đủ lúc trống, đang tải và báo lỗi. Bản thiết kế thường thiếu ba trường hợp này.
+- **One place to look:** một trang xem được mọi token và component.
 
 ---
 
-## 5. Build One View
+## Xem trước Lesson 10
 
-### 5.1 Dựng từ concept page
+Cuối buổi, demo gửi lại đúng yêu cầu ở mục 1.1, lần này AI đã có design system và rules. Ba màn có nội dung khác nhau nhưng dùng chung component và layout. Lớp chỉ xem, chưa cần làm theo.
 
-Dựng prototype là dựng hai lượt. Lượt một dựng One View từ các **concept page**: những trang bạn đã thiết kế trong Figma hoặc có ảnh chụp. Lượt hai dựng The Second View (Lesson 10) từ One View và flow. Phần 3 mới đưa token và component vào code, còn shell, template và page thì dựng ở đây.
+Ở Lesson 10, bạn đưa design system, key screens và flow cho AI để build prototype.
 
-Ví dụ là 11 màn concept của Urban Farm (`assets/urban-farm/concept-pages.webp`). Bài tập làm tối đa năm màn chính, đủ để thấy chỗ lặp lại.
+## Bài tập về nhà
 
-**Bước 1: nhờ AI tách ra, chưa dựng.** Đính các trang (mỗi màn một frame hoặc một ảnh) rồi dán prompt:
+Build design system cho project của bạn, xong trước Lesson 10. Chưa cần dựng màn hình nào. Chi tiết từng bước nằm trong [bài practice](ai-prototyping-practice.md).
 
-```text
-Here are the concept pages of our app. I don't code.
-Don't build yet. Break them down for me:
-1. Colours, text styles and spacing
-2. Components that repeat
-3. The shell: what stays on every screen
-4. Templates: group pages with the same layout
-Tell me what looks inconsistent or missing, and ask me.
-```
+Làm tất cả trong cùng một folder, vì prompt sau cần đọc file của bước trước. Giữ folder này lại, Lesson 10 chúng ta build prototype ngay trong đó. Folder mẫu để tải về: [workspace template](https://github.com/vannguyen2910/ai-design-workflow-template).
 
-Đọc danh sách và sửa. Lỗi hay gặp: AI tạo mỗi trang một template. Một app cỡ này thường chỉ cần hai đến bốn template, bạn bảo nó gộp lại. Concept có chỗ hai màn làm khác nhau thì AI nên hỏi, đừng để nó tự chọn. Chỉ có ảnh mà không có design system thì AI phải đoán màu và khoảng cách, nên dặn nó đánh dấu giá trị đoán.
+Design system của công ty có thể là thông tin mật. Nếu không chắc, dùng bản của giảng viên.
 
-**Bước 2: xem bản phân rã.** Gợi ý cho Urban Farm (đề xuất để dạy, bạn sẽ khác):
+## Lưu ý về bằng chứng
 
-| Nhóm | Màn | Ý |
-|---|---|---|
-| Browse | Main, Explore, Activities | Lướt xem, nội dung xếp thành hàng |
-| Summary | Cart, Check out, Success | Đọc thông tin rồi làm một bước tiếp |
-| Form | Delivery type, Payment | Chọn hoặc nhập rồi gửi |
-| Bạn quyết | Curated details, Account, Subscription | Gộp vào template có sẵn hay thêm mới |
-
-Shell chỉ có một: thanh đầu trang, cộng phần đáy tuỳ màn (thanh tab hoặc nút hành động). Prototype thật của Urban Farm có một shell và ba template Browse, Summary, Form; Browse hiện còn là bản nháp, chưa màn nào dùng.
-
-**Bước 3: dựng từ dưới lên.** Tách thì đi từ trên xuống, dựng thì đi từ dưới lên: token và component (phần 3), shell, template, rồi page.
-
-```text
-Build in this order: tokens, components, shell, templates, pages.
-Stop after each one. Show me the page next to my concept and wait.
-```
-
-Page lệch concept thì sửa ở bộ phận bên dưới, đừng vá riêng trang đó.
-
-**Bước 4: One View xong khi** (1) trang nào cũng ráp từ cùng bộ phận, trang trông giống ảnh mà dùng nút riêng thì chưa đạt; (2) thử nội dung thật: tên dài, giá thật, thiếu ảnh; (3) có đủ trạng thái trống, đang tải, lỗi, vì concept thường chỉ vẽ đường thuận; (4) có một trang xem được hết token, component và template (trong khoá là `design-system.html`).
-
-**Bước 5: hỏi AI cái gì dùng lại được.** Prototype xong thì đừng đóng lại ngay. Hỏi AI: trong những gì vừa làm, template nào đáng dùng lại? Mỗi template cần ghi dùng cho việc gì và đã xuất hiện ở đâu trong prototype, để bạn kiểm AI có gom đúng không. Chỉ giữ cái nào lặp lại ở nhiều chỗ, rồi thêm vào Templates.
-
-Thứ tự "tách từ trên xuống, dựng từ dưới lên" là phương pháp của khoá. Atomic Design của Brad Frost nói chương trình thiết kế không đi thẳng một chiều, và các hướng dẫn của Figma và Claude Code khuyên đưa từng frame nhỏ, xin kế hoạch trước khi viết code, rồi so ảnh chụp với concept. Không nguồn nào quy định thứ tự này, và chưa có nghiên cứu đo hiệu quả.
+- Phần lớn số liệu trong bài đến từ thử nghiệm nhỏ hoặc do chính công ty công bố. Chúng cho thấy hướng nên làm, chưa đủ để dự đoán kết quả cho project của bạn.
+- Thứ tự chọn design system, dựng token, dựng component rồi viết rules là phương pháp của khoá. Chưa có nghiên cứu nào đo hiệu quả của thứ tự này.
+- Các prompt trong bài chưa được chạy thử nguyên văn với lớp `[to confirm]`.
