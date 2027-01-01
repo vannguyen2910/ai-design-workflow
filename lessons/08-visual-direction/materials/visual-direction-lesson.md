@@ -71,6 +71,7 @@ Mood board là collage ảnh, khung video, pattern hoặc chữ, cho thấy mộ
 ```
 Here are images I saved [attach] and my mood words [paste].
 Build 2 or 3 moodboards from these images only. Name each mood and describe its colour, type, shape and density.
+If you cannot arrange images, list which image numbers go on each board.
 Then suggest other moods or styles I could try, and mark them as your suggestions.
 ```
 
@@ -161,7 +162,7 @@ Chia từ mood thành 2 đến 3 nhóm, mỗi nhóm là một hướng. Đọc m
 ```
 Here is my moodboard [attach] and my mood words [paste].
 First list the default look you would normally produce, and avoid it.
-Group the words into 2 or 3 directions. Give each direction a name, and describe its colour with roles, type (heading, body), shape (corner radius, shadow) and density. Say which images on my board it comes from.
+Group the words into 2 or 3 directions. Give each direction a name, and describe its colour with roles, type (heading, body), shape (corner radius, shadow), density and imagery. Say which images on my board it comes from.
 Each direction must start from a different idea about the user or brand, and differ on at least three of colour, type, shape, density and imagery, so a non-designer sees it.
 Do not build any screen yet. I will edit the descriptions first.
 ```
@@ -170,7 +171,8 @@ Do not build any screen yet. I will edit the descriptions first.
 
 ```
 Here is my concept sketch with labels [attach] and my edited style descriptions [paste].
-Build the same one screen once per direction, as web pages I can open side by side.
+The screen is: [name, and what the user does there].
+Build that one screen once per direction. Put all versions side by side in one HTML file.
 Keep the content and the layout identical. Change only colour, type, shape and density.
 Do not add features that are not on my sketch.
 ```
@@ -210,7 +212,7 @@ Visual direction là một trang ghi lại điều board và bản style đượ
 **Carry to Lesson 9.** Cuối trang visual direction thêm một khối ba dòng, để Lesson 9 dùng lại mà không phải làm lại:
 
 - **Token hạt giống:** màu theo vai trò (primary, background, text, accent), hai kiểu chữ (heading, body), bo góc, mật độ.
-- **Thành phần lặp lại** bạn thấy trên các key screens: ít nhất nút, thẻ, ô nhập.
+- **Thành phần lặp lại:** ít nhất nút, thẻ, ô nhập. Lúc viết trang, bạn ghi những thành phần dự kiến. Dựng key screens xong thì bạn sửa lại theo các màn đó.
 - **Open kit gần nhất** nếu bạn chưa có design system trong Figma (xem Lesson 9, mục 3.2).
 
 Đây mới là hạt giống, chưa phải design system: chưa có component kèm trạng thái, chưa có template.
@@ -234,7 +236,8 @@ Visual direction là một trang ghi lại điều board và bản style đượ
 Here is my moodboard [attach], my mood words [paste], my reasons [paste] and the style I picked [paste].
 Write a one-page visual direction: mood words, colour palette with roles (primary, background, text, accent), two type styles (heading, body), shape (corner radius, shadow, density), and one line of why for each choice.
 Use only what you can see on my board and in the style I picked. If something is missing, ask me.
-End with a list of the parts that repeat (buttons, cards, inputs) and the closest open design kit, so I can carry them to the next lesson.
+If my product uses photos or illustrations, add an imagery block: subject and people, light, colour, composition, image type and what to leave out.
+End with the parts that will likely repeat (buttons, cards, inputs). Suggest one open design kit, mark it as a suggestion, and say if you are not sure.
 ```
 
 Bạn kiểm: mỗi lựa chọn có gắn về một hình trên board không; chỗ AI tự thêm mà board không có thì xoá. Đường dự phòng: tự viết trang này, rồi nhờ AI chỉ kiểm chỗ thiếu.
@@ -340,8 +343,8 @@ Chốt danh sách 5 đến 7 màn rồi mới dựng.
 **Prompt mẫu: key screens.**
 
 ```
-Here is my concept sketch with labels [attach], the flow rows for these steps [paste] and my visual direction [paste].
-Before you build, ask me what is unclear.
+Here is my screen list [paste], my concept sketch with labels [attach], the flow rows for these steps [paste] and my visual direction [paste].
+Ask me what is unclear and wait for my answers before you build.
 Then build [5 to 7] static screens as web pages I can open, one per key moment in the flow.
 For each screen, say which step of the flow it comes from and which part of the direction it uses.
 Do not add features that are not on my sketch.
