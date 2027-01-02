@@ -38,6 +38,8 @@ Trigger hay gặp nhất mà học viên kể là một câu hỏi bất ngờ c
 
 **Khoảnh khắc thật: AI trả 18 dòng assumption, 17 dòng đạt** (Lesson 3, mục 2.3, cách dùng AI 3)
 
+Cập nhật 2027-01-02: Winnie bỏ ví dụ này khỏi phần chiếu vì quá trừu tượng. Slide đang ẩn ở appendix.
+
 AI đọc brief và trả 18 dòng theo dạng `assumption | vị trí | quote`. Khi mở đúng chỗ để đối chiếu, 17 dòng đạt. Dòng còn lại trích hai dòng brief nhưng quote chỉ có ở một dòng. Đây là chất liệu cho bài kiểm tra ở theme 2: chiếu hai dòng, một dòng đúng và một dòng trích sai, để khán giả tìm ra dòng nào sai và nói vì sao. Dòng sai có thật trong bộ mẫu của lesson, nên người nói cần mở bộ mẫu để lấy đúng hai dòng. [to confirm: file mẫu nằm ở đâu].
 
 **Hình để chiếu:** `lessons/03-discover-the-problem/assets/source-check.html`.

@@ -53,10 +53,16 @@ Hai diagram vẽ từ cùng một table. **User flow** cho thấy người dùng
 4. Trên process map, đánh dấu chỗ việc chuyển từ lane này sang lane khác và chỗ phải chờ. Step nào chưa có source thì vẽ nét đứt và ghi thành một câu hỏi cho team.
 5. Khoanh **một khoảnh khắc** quan trọng nhất với người dùng. Bạn dùng khoảnh khắc này cho hai phần sau.
 
-```text
-User flow: Draw this flow narrative as a user flow. Use only the rows the user sees or does, one box per row. Do not add steps. Dash the unknown ones.
+User flow:
 
-Process map: Draw this flow narrative as a process map. One lane per Who. Do not add steps. Dash the unknown ones.
+```text
+Draw this flow narrative as a user flow. Use only the rows the user sees or does, one box per row. Do not add steps. Dash the unknown ones.
+```
+
+Process map:
+
+```text
+Draw this flow narrative as a process map. One lane per Who. Do not add steps. Dash the unknown ones.
 ```
 
 *Ví dụ:* trên user flow, câu hỏi "Trời có mưa không?" có hai đường, và đường "không mưa" hay bị quên. Process map có ba lane là Rider, App team và Forecaster. Điện thoại để im lặng thì chưa biết xử lý ra sao, nên đó là câu hỏi cho team. Khoảnh khắc được khoanh là lúc rider nhận thông báo khi còn ở nhà.
@@ -101,6 +107,8 @@ Cách làm và công cụ là do bạn chọn. Bước sau dùng output của b�
 
 ### 4. Moodboard và style (Homework, sau buổi)
 
+Prompt mẫu để dựng board, mô tả style và dựng màn nằm ở mục 1 của [bài lesson](visual-direction-lesson.md).
+
 - Chọn 4 đến 5 từ mood cho sản phẩm, lấy từ flow và concept sketch bạn đã chọn.
 - Lưu những hình bạn thích từ ít nhất hai nguồn, ghi một dòng vì sao bạn chọn mỗi hình.
 - Đính hình và từ mood vào công cụ AI, yêu cầu AI chỉ dựng 2 đến 3 board từ hình bạn đưa. Bạn giữ, bỏ hoặc sửa mô tả, và ghi lý do.
@@ -109,9 +117,11 @@ Cách làm và công cụ là do bạn chọn. Bước sau dùng output của b�
 
 ### 5. Visual direction (Homework, sau buổi)
 
+Prompt mẫu viết visual direction nằm ở mục 2.1 của [bài lesson](visual-direction-lesson.md).
+
 - Viết một trang từ style bạn đã chọn: từ mood, màu, chữ, hình khối, mật độ và lý do cho từng lựa chọn.
 - Nếu sản phẩm có ảnh hoặc minh hoạ, thêm khối Imagery.
-- Cuối trang thêm khối "Carry to Lesson 9": token hạt giống, thành phần lặp lại, open kit gần nhất.
+- Cuối trang thêm khối "Carry to Lesson 9": token hạt giống, thành phần lặp lại, open kit gần nhất. Dựng key screens xong, bạn quay lại sửa dòng thành phần lặp lại.
 
 ### 6. Key screens (Homework, sau buổi)
 
