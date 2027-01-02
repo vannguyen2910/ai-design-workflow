@@ -4,6 +4,8 @@ Phần này được chuyển ra khỏi speaker notes ngày 2026-12-24, để no
 
 Số slide theo deck ngày 2027-01-02. Các slide ẩn nằm sau slide "Thank you", gom ở cuối file.
 
+Các ví dụ đời thường trong notes ở slide 17, 18, 20, 25, 26 và 35 (tin nhắn mời khách, báo tin không vui, viết requirement, biên bản họp, đi biển hay đi núi, dọn hộp thư) là giả định để minh hoạ, không phải chuyện đã xảy ra.
+
 ## Slide 5: After the hype (`t0-hype`)
 
 Hai dẫn chứng này không còn trong phần nói, dùng khi có người hỏi:
@@ -57,6 +59,12 @@ Nếu có người hỏi:
 - Một nghiên cứu về chẩn đoán da liễu, đăng trên Nature Medicine năm 2026, cho thấy người không chuyên tin lời giải thích của AI dù đúng hay sai, còn bác sĩ thì không bị kéo theo câu sai.
 
 - Nhiều bạn vào team đã có sẵn AI, có prompt chung, có rule, có design system dựng sẵn. Các bạn chạy được ngay, nhưng đang dùng lại setup của người khác và chưa hiểu vì sao nó chạy. Khi setup đó sai hoặc không hợp với bài toán mới, bạn không biết sửa ở đâu. Đây là quan sát và lập luận của tôi, chưa có nghiên cứu đo trực tiếp với designer. BCG X viết gần ý này về junior kỹ thuật.
+
+Câu hỏi tình huống trên slide: người mới vào nghề nhờ AI viết requirement và acceptance criteria, làm sao biết đúng hay sai. Gợi ý đáp:
+
+- Nếu phòng chọn hỏi lại AI: AI vẫn có thể trả lời rất chắc mà sai, nên cần một nguồn ngoài AI.
+
+- Nếu phòng chọn hỏi người hiểu sản phẩm: mang theo bản nháp và hỏi vào từng trường hợp cụ thể, đừng chỉ hỏi "ổn chưa".
 
 ## Slide 25: Looks done. Isn’t. (`t3-rework`)
 

@@ -29,6 +29,7 @@ Cập nhật 2027-01-02 theo deck: có một hoạt động khởi động ở �
 - **Câu hỏi qua Zoom chat hoặc bật mic**, bất cứ lúc nào. Winnie đọc và trả lời từng câu theo thứ tự.
 - **Điểm dừng cuối mỗi theme.** Mỗi phần từ 01 đến 05 kết bằng một slide "Your questions" với một câu gợi, để xử lý câu hỏi ngay thay vì dồn sang cuối buổi. Nếu chưa ai hỏi, Winnie mở đầu bằng câu hay gặp ghi trong notes của slide.
 - **Câu hỏi cuối mỗi slide** trong speaker notes là để Winnie nói, khán giả trả lời miệng nếu muốn. Câu hỏi luôn role-neutral, vì phòng có BA, PO và Designer.
+- **Câu hỏi tình huống ở slide người mới vào nghề.** Người mới nhờ AI viết requirement, làm sao biết đúng hay sai. Khán giả gõ vào chat, chưa ai trả lời thì đưa ba lựa chọn A, B, C.
 - **Không tạo poll, không nhờ người hỗ trợ bật poll.** Có thể nhờ một người đọc chat giúp để gom câu hỏi. [to confirm]
 
 ## Khung 120 phút
