@@ -41,7 +41,7 @@ Có One View rồi, lượt hai là: rules, flow, dựng từng màn, review.
 4. **Review:** bạn mở các file đã đổi và mở trang ra dùng, đối chiếu với rules file. Xem thêm phân cấp, độ tương phản và khoảng cách, ba chỗ NN/g thấy AI còn yếu.
 
 ```mermaid
-flowchart LR
+flowchart TD
   OV["One View"] --> F["Flow<br/>(từ Lesson 7)"] --> B["Dựng từng màn"] --> RV["Review"]
   RV -. "sửa ở layer rộng nhất<br/>mà lỗi còn đúng" .-> OV
 ```
@@ -126,7 +126,7 @@ Màn hình không dẫn đi đâu thì sửa ở flow.
 Một thay đổi ở One View có thể cập nhật sang The Second View, nhưng **chỉ layer token tự động cập nhật**: cả `design-system.html` và các màn hình đều dùng `tokens.css`. Với component và template (gồm cả shell), thay đổi được đưa sang qua một prompt có kiểm soát, theo quy tắc đã viết. Quy tắc của chương trình: sửa ở nguồn trước, dựng lại phần bị ảnh hưởng, rồi review.
 
 ```mermaid
-flowchart LR
+flowchart TD
   OV["Đổi ở One View"] --> TK["Token"]
   OV --> OT["Component, template"]
   TK -- "tự động qua tokens.css" --> SV["The Second View"]
@@ -147,16 +147,15 @@ Cả buổi gói trong một hình. Đây là cách khoá xếp lại, chưa ph�
 
 ```mermaid
 flowchart TD
-  Q["Câu hỏi cần trả lời"] --> OV["One View<br/>token, component, template + shell"]
-  Q --> FR["Flow + requirement"]
-  Q --> RS["Rules + skill"]
-  OV --> AI["AI dựng"]
-  FR --> AI
-  RS --> AI
+  Q["Câu hỏi cần trả lời"] --> IN
+  subgraph IN[" "]
+    OV["One View<br/>token, component, template + shell"] ~~~ FR["Flow + requirement"] ~~~ RS["Rules + skill"]
+  end
+  IN --> AI["AI dựng"]
   H["Hook (nâng cao)"] --> AI
   AI --> SV["The Second View"]
   SV --> RV["Review, chia sẻ, test"]
-  RV -. "sửa ở layer rộng nhất mà lỗi còn đúng" .-> OV
+  RV -. "sửa ở layer<br/>rộng nhất mà<br/>lỗi còn đúng" .-> OV
 ```
 
 AI nằm ở giữa và chỉ lắp ráp. Phần bạn quyết định là đầu vào và chỗ mỗi lỗi quay về; lỗi chỉ của một màn thì sửa ở màn đó.

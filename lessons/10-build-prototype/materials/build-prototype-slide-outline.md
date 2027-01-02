@@ -2,11 +2,11 @@
 title: "Build the Prototype"
 lesson_file: "build-prototype-lesson.md"
 level: ""
-slide_count: 28
+slide_count: 29
 duration: "90 min"
 status: draft
 built_deck: "https://claude.ai/artifact/LgfijAcJGCY6MWqRqFScL4"
-last_synced: 2026-12-27
+last_synced: 2027-01-01
 ---
 
 ## Session metadata
@@ -27,9 +27,9 @@ last_synced: 2026-12-27
 
 ---
 
-### 1 · COVER · Build the Prototype
+### 1 · COVER · Build the Prototype Journey
 - Kicker: 2026 · UX Level Up
-- Title: Build the Prototype
+- Title: Build the Prototype Journey
 - On-slide:
   - Lesson 10 · Develop
   - Build screens from One View and your flow, fix at the right layer, then share it
@@ -151,9 +151,9 @@ last_synced: 2026-12-27
   - The Second View
   - Token
   - Component
-  - Template
+  - Shell + templates
   - Token changed
-  - The real prototype
+  - Real prototype
   - rebuilt
   - with a prompt
   - automatic
@@ -184,25 +184,19 @@ last_synced: 2026-12-27
 - Kicker: Feed the build · 1
 - Title: Build prototype from a flow
 - On-slide:
-  - Steps and actors
-  - Who does what, in which order
-  - Decisions
-  - Each yes and no branch
-  - Gaps
-  - “No source yet”: ask, don’t invent
   - Build the screens for “Getting started” in this process map. Cover both branches. Ask before you add a step.
   - Ảnh: Travel Buddy process map: steps by actor, a decision with yes and no branches, steps with no source marked orange
 - Speaker notes:
   - Dựng Second View thì AI cần biết đi đâu trước. User flow hoặc process map đã làm ở Lesson 7 cho nó điều đó.
   - 1. Đây là một process map mẫu: mỗi cột là một actor, mỗi ô là một bước. Bạn không cần đọc nội dung từng ô, chỉ cần nhìn cấu trúc.
-  - 2. Steps and actors: ai làm gì, theo thứ tự nào. Từ đó AI biết cần những màn nào.
-  - 3. Decisions: nhánh “có” và “không” đều phải dựng, không chỉ đường thuận.
-  - 4. Gaps: ô màu cam là bước chưa có nguồn. Dặn AI hỏi lại, đừng tự nghĩ ra.
-  - 5. Prompt: dựng từng đoạn của map, đừng dựng cả map một lượt.
+    - Steps and actors: ai làm gì, theo thứ tự nào. Từ đó AI biết cần những màn nào.
+    - Decisions: nhánh “có” và “không” đều phải dựng, không chỉ đường thuận.
+    - Gaps: ô màu cam là bước chưa có nguồn. Dặn AI hỏi lại, đừng tự nghĩ ra.
+  - 2. Prompt: dựng từng đoạn của map, đừng dựng cả map một lượt.
     - Đưa cho AI bản markdown hoặc bảng đã kiểm tra, kèm ảnh sơ đồ nếu cần. Chữ thì AI đọc chắc hơn ảnh.
 
   > Flow của bạn có nhánh nào chưa vẽ?
-- 🎨 Visual hint: Ảnh assets/process-map-flow.png, ba card và prompt vẽ thành ô chat
+- 🎨 Visual hint: Ảnh assets/process-map-flow.png bên trái, prompt vẽ thành ô chat bên phải. Hai click.
 
 ---
 
@@ -270,7 +264,10 @@ last_synced: 2026-12-27
   - 1. Figma
     - Bạn nhìn thứ tự các khối và các lựa chọn.
   - 2. Prototype
-    - Bản này có thêm tiêu đề lớn, mỗi khối nằm trong một thẻ, và danh sách dùng radio thay cho checkbox.
+    - Bố cục và thứ tự các khối gần giống thiết kế.
+    - Danh sách điểm lấy hàng dùng radio thay cho checkbox, vì ở đây bạn chỉ chọn một điểm.
+    - Ba điểm lấy hàng có ba tên khác nhau, còn Figma lặp một tên ba lần.
+    - Màu của nút chọn chuyển sang xanh, và bản đồ là bản vẽ đơn giản.
   - 3. Câu hỏi
     - Chỗ khác nào là cố ý, chỗ nào AI tự thêm? Muốn biết thì đối chiếu với pattern và rules file. Sai thật thì câu tiếp theo là sửa ở đâu.
 
@@ -394,14 +391,14 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 
 ---
 
-### 15 · DIAGRAM · One View, then Second View
-- Kicker: Recap · Build and check
+### 15 · DIAGRAM · Build, then fix
+- Kicker: Recap · The Second View
 - Title: Build, then fix
 - On-slide:
-  - One View comes from concept pages: AI breaks them down first, then you build bottom up and stop after each step.
   - The Second View is built from One View and your flow, one screen at a time.
+  - Ask for a screen plan first, fix it, then build screen by screen.
   - Fix at the widest layer where the error is still true. Only tokens update by themselves.
-  - Your turn · type it in chat: Which of your screens would share a template?
+  - Your turn · type it in chat: Which error would you fix at the token layer?
 - Ví dụ: Không cần.
 - Speaker notes:
   - Chúng ta dừng ở đây trước khi sang quiz. Phần The Second View có ba ý.
@@ -468,11 +465,12 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
   - Có ba cách, mỗi cách hợp một tình huống.
   - Câu hỏi cho lớp: Bạn thường gửi prototype cho team bằng cách nào?
   - Câu hỏi cho lớp: Theo bạn, gửi một đường link thì cần lưu ý gì?
-- 🎨 Visual hint: TYPOGRAPHIC. Section divider nền vàng, số 05 lớn.
+- 🎨 Visual hint: TYPOGRAPHIC. Section divider nền vàng, số 02 lớn.
 
 ---
 
 ### 19 · COMPARE · Code prototypes aren't Figma
+- Status: Ẩn trên deck.
 - Kicker: Why it matters
 - Title: Code prototypes *aren't Figma*
 - On-slide:
@@ -531,6 +529,7 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 ---
 
 ### 21 · MILESTONE · Send the link?
+- Status: Ẩn trên deck.
 - Title: Send the link?
 - On-slide:
   - The prototype holds real customer data. A stakeholder needs to see it now. Do you send the link?
@@ -549,23 +548,21 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 ---
 
 ### 22 · DIAGRAM · Prototype hub
-- Kicker: Option 3
+- Kicker: (không có)
 - Title: Prototype *hub*
 - On-slide:
   - One place for all the product's prototypes
   - Each prototype has a link, an update date and an owner
   - Use it when there are many prototypes and they're hard to find
   - Prototype hub
-  - Onboarding
-  - link · date · owner
-  - Checkout
-  - link · date · owner
-  - Dashboard
-  - link · date · owner
-  - Prototype
-  - Prototype
-  - Prototype
-- Ví dụ: Hub liệt kê Onboarding, Checkout, Dashboard; mỗi dòng có link, ngày cập nhật và người phụ trách.
+  - 4 of 6 ready
+  - Onboarding: link · date · owner · Ready
+  - Checkout: link · date · owner · Ready
+  - Dashboard: link · date · owner · Ready
+  - Search: link · date · owner · Ready
+  - Settings: link · date · owner · Draft
+  - Payment: link · date · owner · Draft
+- Ví dụ: Hub có sáu thẻ, bốn thẻ Ready và hai thẻ Draft; mỗi thẻ có link, ngày cập nhật và người phụ trách. Tên thẻ và trạng thái là minh hoạ.
 - Speaker notes:
 
   - Hub là một trang liệt kê mọi prototype, để team khỏi hỏi “link ở đâu”.
@@ -579,11 +576,26 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
   - Nếu thiếu giờ, bạn có thể lướt qua slide này.
 
   > Câu hỏi cho lớp: Product của bạn đang có bao nhiêu prototype?
-- 🎨 Visual hint: SCHEMATIC. Một thẻ hub liệt kê các prototype.
+- 🎨 Visual hint: SCHEMATIC. Trái: tiêu đề và ba dòng; phải: trang hub dạng lưới sáu thẻ.
 
 ---
 
-### 23 · DIAGRAM · One link everyone can open
+### 23 · IMAGE · Hub example
+- Kicker: (không có)
+- Title: Hub example
+- On-slide:
+  - Ảnh: Prototype hub: a grid of banker scenarios, each card with a description and a Ready status
+- Speaker notes:
+  - Đây là ví dụ một prototype hub: mỗi thẻ là một tình huống của người dùng.
+  - Trên thẻ có tên, mô tả ngắn và trạng thái. Nhìn vào là biết cái nào xem được.
+  - Thẻ có nhiều scenario thì bấm vào để chọn.
+
+  > Trong hub của bạn, mỗi thẻ cần ghi gì?
+- 🎨 Visual hint: Một ảnh chụp prototype hub chiếm gần cả slide.
+
+---
+
+### 24 · DIAGRAM · One link everyone can open
 - Kicker: Recap · Share prototype
 - Title: One link *everyone can open*
 - On-slide:
@@ -610,7 +622,7 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 
 ---
 
-### 24 · STATEMENT · Q&A
+### 25 · STATEMENT · Q&A
 - Kicker: Your questions on
 - Title: Q&A
 - On-slide:
@@ -628,7 +640,7 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 
 ---
 
-### 25 · PRACTICE · In class and homework
+### 26 · PRACTICE · In class and homework
 - Kicker: Practice
 - Title: Build the prototype
 - On-slide:
@@ -654,7 +666,7 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 
 ---
 
-### 26 · END
+### 27 · END
 - Kicker: Takeaway
 - Title: Fix at the widest layer where the error is still true
 - On-slide:
@@ -668,7 +680,7 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 
 ---
 
-### 27 · DIAGRAM · Share file HTML
+### 28 · DIAGRAM · Share file HTML
 - Status: Ẩn trên deck.
 - Kicker: Option 1
 - Title: Share an HTML file
@@ -702,7 +714,7 @@ Nguồn: layer ladder của lesson Scaling the Prototype, gốc có bốn bậc.
 
 ---
 
-### 28 · PROCESS · Live site on GitHub
+### 29 · PROCESS · Live site on GitHub
 - Status: Ẩn trên deck.
 - Kicker: Option 2
 - Title: Live site *on GitHub*

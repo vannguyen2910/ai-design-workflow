@@ -75,11 +75,11 @@ Dùng lại layer ladder ở Lesson 9 (chỗ sửa, không phải sáu layer aud
 | Chỉ một màn hình | Màn hình đó |
 
 ```mermaid
-flowchart LR
+flowchart TD
   T["Token<br/>mọi màn"] --> C["Component<br/>mọi chỗ dùng"] --> SH["Shell<br/>mọi loại màn"] --> TP["Template<br/>mọi màn cùng loại"] --> SC["Màn hình<br/>chỉ màn đó"]
 ```
 
-Chọn bậc rộng nhất mà lỗi còn đúng (đọc từ trái sang phải). Hai cách sai: **fix too low** (sửa từng màn, các bản lệch nhau thêm) và **push too high** (đưa vào hệ thống thứ chỉ một màn cần). Sau khi sửa ở nguồn, dựng lại phần bị ảnh hưởng và test lại đường chính một lần ngắn.
+Chọn bậc rộng nhất mà lỗi còn đúng (đọc từ trên xuống). Hai cách sai: **fix too low** (sửa từng màn, các bản lệch nhau thêm) và **push too high** (đưa vào hệ thống thứ chỉ một màn cần). Sau khi sửa ở nguồn, dựng lại phần bị ảnh hưởng và test lại đường chính một lần ngắn.
 
 Atlassian là ví dụ ở quy mô lớn. Theo blog của Atlassian (tháng 12/2025), họ audit toàn hệ thống component, ưu tiên component dùng nhiều nhất, và sửa ở token màu và chữ để component sau tự thừa hưởng; họ công bố hơn 6.000 issue được xử lý từ tháng 6/2024 đến tháng 6/2025. Con số do Atlassian tự công bố, không chia theo mức nghiêm trọng, và bài không nhắc đến AI.
 

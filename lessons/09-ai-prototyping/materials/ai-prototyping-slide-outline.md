@@ -22,7 +22,7 @@ last_synced: 2026-12-31
 | Running example | Một app có màn danh sách, màn chi tiết và màn đã lưu. Ví dụ thật lấy từ một project mẫu (Urban Farming) và Ant Design; học viên làm trên project riêng |
 | Chia giờ `[to confirm]` | Nghỉ 5 phút trước recap phần 3. Các phần còn lại chưa ước tính lại, chưa dạy thử với lớp |
 
-**Deck:** https://claude.ai/artifact/XeNWGZiasHHRgF1Sai5bak (phiên bản 1798643818-e1b3). File này được đồng bộ ngược từ deck; nội dung on-slide trích từ chính slide.
+**Deck:** https://claude.ai/artifact/XeNWGZiasHHRgF1Sai5bak (phiên bản 1798726288-05b9). File này được đồng bộ ngược từ deck; nội dung on-slide trích từ chính slide.
 
 ---
 
@@ -1074,44 +1074,45 @@ last_synced: 2026-12-31
 
 ---
 
-### IMAGE · Edit the cart
+### IMAGE · Edit quantity
 - Slide: 42 (`pattern-cart`)
 - Kicker: Pattern example
-- Title: Edit the cart
+- Title: Edit quantity
 - On-slide:
-  - [cart-editing.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/urban-farming/work/prototype/e2e-high-level-flow/urban-farm/patterns/cart-editing.md)
+  - [edit-quantity.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/urban-farming/work/prototype/patterns/edit-quantity.md)
   - What the file says
-  - Ảnh: cart-editing.md: When, Use, Because, Not for
+  - Ảnh: edit-quantity.md: When, Use, Because, Not for
   - On the screen
   - Ảnh: Two items, each with a stepper
-  - At 1, the minus button is off. Removing an item is a separate action.
+  - At the minimum, minus is off. Removing an item is a separate action.
 - Speaker notes:
-  - **Ý chính:** Pattern này ghi rõ đổi số lượng và xoá món là hai việc khác nhau.
+  - **Ý chính:** Đổi số lượng và xoá món là hai việc khác nhau. Danh sách nào có số lượng cũng dùng được pattern này.
   1. File ghi dùng nút cộng và trừ cho từng món, còn xoá thì dùng một nút riêng. Dòng Because giải thích vì sao.
-  2. Trên màn hình, món nào cũng có nút cộng và trừ giống nhau.
-  3. Khi số lượng là 1 thì nút trừ bị khoá, nên người dùng không xoá nhầm món.
+  2. Giỏ hàng trên màn hình là một ví dụ: món nào cũng có nút cộng và trừ giống nhau.
+  3. Khi số lượng ở mức thấp nhất thì nút trừ bị khoá, nên người dùng không xoá nhầm món.
   - Nếu không ghi điều này, mỗi lần dựng AI có thể làm một kiểu.
-  - **Chuyển slide:** Ví dụ cuối là lúc thanh toán, khi người dùng điền thiếu thông tin.
+  - **Chuyển slide:** Ví dụ cuối là lúc người dùng gửi đi mà còn thiếu thông tin.
 - 🎨 Visual hint: Ảnh chụp thật, nhãn ngắn, hiện dần theo click.
 
 ---
 
-### IMAGE · Pay and place the order
+### IMAGE · Submit and confirm
 - Slide: 43 (`pattern-payment`)
 - Kicker: Pattern example
-- Title: Pay and place the order
+- Title: Submit and confirm
 - On-slide:
-  - [payment-and-place-order.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/urban-farming/work/prototype/e2e-high-level-flow/urban-farm/patterns/payment-and-place-order.md)
+  - [submit-a-form.md](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/urban-farming/work/prototype/patterns/submit-a-form.md)
   - What the file says
-  - Ảnh: payment-and-place-order.md: When, Use, Because, Not for
+  - Ảnh: submit-a-form.md: When, Use, Because, Not for
   - On the screen
   - Ảnh: Empty card fields, each with its error message
-  - Missing details? The order waits, and the error sits under the field.
+  - Missing details? Nothing is sent, and the error sits under the field.
 - Speaker notes:
-  - **Ý chính:** Pattern này nói rõ phải làm gì khi người dùng điền thiếu thông tin.
-  1. Đọc dòng Because: không được đặt hàng khi còn thiếu thông tin.
-  2. Trên màn hình, ô nào còn trống thì lỗi hiện ngay dưới ô đó.
+  - **Ý chính:** Pattern này nói rõ phải làm gì khi người dùng gửi đi mà thông tin còn thiếu hoặc sai.
+  1. Đọc dòng Because: không được gửi gì đi khi thông tin còn thiếu hoặc sai.
+  2. Màn hình thanh toán là một ví dụ: ô nào còn trống thì lỗi hiện ngay dưới ô đó.
   3. Lỗi nói rõ cần điền gì, ví dụ số thẻ có 13 đến 19 chữ số.
+  - Đặt hàng, đăng ký hay lưu cài đặt đều dùng được pattern này.
   - Bạn nào là product owner có thể viết những dòng này, vì nó gần giống acceptance criteria.
   - **Chuyển slide:** Có rules và patterns rồi, nhưng nếu AI làm khác mà lại đẹp hơn thì sao?
 - 🎨 Visual hint: Ảnh chụp thật, nhãn ngắn, hiện dần theo click.
@@ -1173,7 +1174,7 @@ last_synced: 2026-12-31
   3. Trong lúc chờ, cho lớp xem AI đọc file nào và dùng lại component nào.
   4. Đặt ba màn cạnh nhau và so màu, nút, menu.
   - Nếu công cụ chạy chậm hoặc bị lỗi, chuyển sang slide kế để xem kết quả có sẵn.
-- 🎨 Visual hint: Nền tím, line-art người chỉ vào bảng.
+- 🎨 Visual hint: Nền trắng, icon màn hình có nút play.
 
 ---
 

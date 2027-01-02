@@ -376,7 +376,7 @@ Rules ép transcript giữ đúng những thứ bạn cần kiểm sau này: l�
 Participant từ chối ghi hình thì bạn ghi chú tay, gõ lại theo cùng rules rồi làm tiếp từ bước 2.
 
 ```mermaid
-flowchart LR
+flowchart TD
   R["Recording"] --> T["Transcript đã clean up<br/>(theo transcript-rules.md)"]
   T --> AI["AI trả finding, SUS,<br/>task success, recommendation"]
   S["SUS + test plan + rules file"] --> AI
