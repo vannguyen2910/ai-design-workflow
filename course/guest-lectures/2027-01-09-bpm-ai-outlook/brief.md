@@ -33,7 +33,7 @@ Cập nhật 2027-01-02 theo deck: có một hoạt động khởi động ở �
 
 ## Khung 120 phút
 
-Cập nhật 2027-01-02: deck có 53 slide hiện và 18 slide ẩn ở appendix. Mỗi phần gồm trang section, vài chuyện hoặc số liệu, và một slide "Your questions". Các mốc phút giữ theo khung cũ, chưa tập thử với deck mới [to confirm].
+Cập nhật 2027-01-02: deck có 53 slide hiện và 18 slide ẩn ở appendix. Mỗi phần gồm trang section, vài chuyện hoặc số liệu, và một slide "Your questions". Các mốc phút giữ theo khung cũ, chưa tập thử với deck mới [to confirm]. Ước tính theo độ dài notes: phần nói khoảng 35 đến 45 phút, nên buổi có thể hụt giờ nếu phòng ít hỏi.
 
 | Phút | Phần | Nội dung chính trên deck |
 |---|---|---|
@@ -44,7 +44,7 @@ Cập nhật 2027-01-02: deck có 53 slide hiện và 18 slide ẩn ở appendix
 | 51 đến 69 | 03. Learned, not shared | Chỉ thấy kết quả của người khác, việc trông như đã xong, thử một việc nhỏ, chia sẻ trong đội. |
 | 69 đến 87 | 04. Presented, not understood | Dùng nhiều hơn tin, hỏi nguồn, nói rõ khi AI quyết định, đặt giới hạn, phép thử tắt AI, truy về nguồn. |
 | 87 đến 105 | 05. AI first, same ideas | Ba màn hình ba lần prompt, METR, làm tay rồi mới tới AI, thời gian để nghĩ. |
-| 105 đến 120 | 06. Your role on the map | Bottleneck, Double Diamond, chọn việc để giao, dùng an toàn, một việc cho tuần này, Q&A. |
+| 105 đến 120 | 06. Your role on the map | Bottleneck, Double Diamond, chọn việc để giao, dùng an toàn, một việc cho tuần này, câu kết, Q&A. |
 
 Slide 17 trên 18 dòng đạt đã ẩn ở appendix. Deck không có slide giới thiệu khoá, Winnie dán link vào chat khi kết thúc.
 
@@ -56,6 +56,10 @@ Slide 17 trên 18 dòng đạt đã ẩn ở appendix. Deck không có slide gi�
 4. **Điểm dừng cho câu hỏi.**
 
 Số liệu nào lên slide cũng ghi nguồn, năm và giới hạn. Ví dụ không dựa nhiều vào kiến thức chuyên ngành, vì khán giả đến từ nhiều ngành.
+
+## Câu kết
+
+Trả lời câu hỏi mở đầu "chúng ta còn quyết định ở đâu" bằng ba chỗ: chọn đúng vấn đề để giải, biết chỗ nào phải kiểm tra, và chọn ý nào đáng làm tiếp.
 
 ## Cách nói về khoá học
 
@@ -71,5 +75,6 @@ Không bán trong 90 phút đầu. Mỗi theme chỉ có một câu liên hệ �
 - [ ] Chuẩn bị ví dụ ở phần 04: chọn một câu trích trên bảng Delivery App để truy về nguồn.
 - [ ] Chuẩn bị link để lại thông tin để dán vào chat cuối buổi. Không tạo Zoom poll.
 - [ ] Quyết định có nhờ một người hỗ trợ đọc chat để gom câu hỏi hay không, vì 35 người chat cùng lúc khó theo dõi một mình.
+- [ ] Xin phép lớp trước khi kể chuyện học viên ở slide 38.
 - [x] Dựng deck trong Artifact Slides.
 - [ ] Tập thử một lượt với notes mới để canh thời gian.

@@ -4,6 +4,14 @@ Phần này được chuyển ra khỏi speaker notes ngày 2026-12-24, để no
 
 Số slide theo deck ngày 2027-01-02. Các slide ẩn nằm sau slide "Thank you", gom ở cuối file.
 
+## Slide 5: After the hype (`t0-hype`)
+
+Hai dẫn chứng này không còn trong phần nói, dùng khi có người hỏi:
+
+- Phẫu thuật: Seymour và cộng sự, Annals of Surgery, 2002, 16 bác sĩ nội trú, thấy nhóm tập trên VR mổ thật ít lỗi hơn. Chưa đối chiếu bài gốc: https://pubmed.ncbi.nlm.nih.gov/12368674/
+
+- Tập lái: EASA công nhận một thiết bị tập lái trực thăng dùng VR, ngày 26/4/2021: https://www.easa.europa.eu/newsroom-and-events/press-releases/easa-approves-first-virtual-reality-vr-based-flight-simulation
+
 ## Slide 7: Where do you still decide? (`themes`)
 
 Nếu có người hỏi năm theme này từ đâu ra: tôi lấy từ recap của một hội nghị AI ở Australia. Đây là nguồn thứ cấp, nên tôi kể lại ý chính, không trích nguyên văn.
@@ -19,6 +27,8 @@ Nếu có người hỏi năm theme này từ đâu ra: tôi lấy từ recap c�
 ## Slide 11: Frame the problem (`t1-story`)
 
 - Đây là một khoảnh khắc thật từ lớp. Khi tôi hỏi các bạn trigger nào hay gặp nhất, câu trả lời là một câu hỏi bất ngờ của cấp trên, hoặc câu "đang ở đâu trên roadmap rồi".
+
+- Ví dụ nhắc lịch hẹn trong notes là giả định để minh hoạ. Bảng trên slide là của một project app du lịch.
 
 ## Slide 14: Role boundaries are blurring (`t1-global-posts`)
 
@@ -110,7 +120,7 @@ Nếu có người hỏi:
 
 - Vì vậy khi ước lượng công việc, tôi để riêng thời gian cho bước đọc lại, đừng coi đó là phần làm thêm. Đây là lời khuyên của tôi, không phải kết luận của khảo sát.
 
-- Trong lớp của tôi, một học viên cũng chia sẻ điều tương tự về việc kiểm tra output của AI. Đó chỉ là tín hiệu từ một lớp nhỏ, không chứng minh gì. [to confirm: xin phép lớp trước khi nhắc]
+- Trong lớp của tôi, một học viên nói việc kiểm tra thông tin AI sinh ra tốn rất nhiều công sức, một học viên khác thấy nhiều quá, nhanh quá. Cái mệt còn đến từ việc học sau giờ làm và bài tập của khoá. Đó chỉ là tín hiệu từ một lớp nhỏ, không chứng minh gì. [to confirm: xin phép lớp trước khi nhắc]
 
 Nếu có người hỏi:
 
@@ -127,6 +137,8 @@ Nếu có người hỏi:
 ## Slide 42: Faster is not always better (`t5-metr`)
 
 - METR, tháng 7/2025: 16 developer có kinh nghiệm, 246 task. Khi được dùng AI, thời gian hoàn thành tăng 19%. Họ đã dự đoán sẽ nhanh hơn 24%.
+
+- Câu liên hệ sang BA, PO, Designer (tài liệu viết nhanh hơn nhưng đọc và sửa lâu hơn) là giả định, nghiên cứu chỉ đo developer.
 
 Nếu có người hỏi:
 
